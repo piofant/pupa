@@ -7936,7 +7936,8 @@
      "hot_reason": "",
      "keys": [
       "83b4f03de1cf",
-      "8237c0005310"
+      "8237c0005310",
+      "4747f325157b"
      ],
      "found": "2026-11-25T16:45:00+03:00"
     },
@@ -8380,7 +8381,8 @@
      "hot_reason": "",
      "keys": [
       "434321664c6f",
-      "73b79f6ccbf6"
+      "73b79f6ccbf6",
+      "ff6e8a8b637f"
      ],
      "found": "2026-11-23T08:45:04+03:00"
     },
@@ -12353,6 +12355,30 @@
      "found": "2026-11-26T12:45:00+03:00"
     },
     {
+     "key": "6ec50fd4f965",
+     "title": "Психологический квест «Полярный экспресс»",
+     "date": "2026-12-18",
+     "time": "18:00",
+     "place": "Москва, Дербеневская набережная, 11кА, вход со двора",
+     "price": "бесплатно",
+     "link": "https://mipinstitute.timepad.ru/event/4328820/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mipinstitute.timepad.ru/event/4328820/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Московский институт психологии",
+     "author_url": "https://mipinstitute.timepad.ru/",
+     "image": "https://ucare.timepad.ru/75da5622-354a-40be-85e8-624c267077e6/-/crop/1455x818/0,31/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6ec50fd4f965"
+     ],
+     "found": "2026-11-28T20:45:04+03:00"
+    },
+    {
      "key": "27523cb00ada",
      "title": "Балет «Щелкунчик» школы «Сувенир»",
      "date": "2026-12-18",
@@ -12451,6 +12477,31 @@
       "84f426e72556"
      ],
      "found": "2026-11-23T12:45:07+03:00"
+    },
+    {
+     "key": "d696985071af",
+     "title": "Плейбэк-спектакль «Трёхгрошовая Ёлка»",
+     "date": "2026-12-18",
+     "time": "20:00",
+     "place": "Москва, Хамовнический вал, 28",
+     "price": "1100–2400 ₽",
+     "link": "https://d-scene.timepad.ru/event/4320063/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://d-scene.timepad.ru/event/4320063/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Другая Сцена плейбэк-театр",
+     "author_url": "https://d-scene.timepad.ru/",
+     "image": "https://ucare.timepad.ru/83fff048-a15e-44e0-a1eb-86cab5f5203d/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d696985071af"
+     ],
+     "found": "2026-11-28T20:45:04+03:00"
     },
     {
      "key": "19ecd5aabeab",
@@ -14202,14 +14253,14 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-11-28T16:45:01+03:00",
-     "events": 216
+     "last_post": "2026-11-28T20:45:04+03:00",
+     "events": 218
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-11-28T14:53:25+03:00",
+     "last_post": "2026-11-28T17:01:01+03:00",
      "events": 23
     },
     {
@@ -14363,14 +14414,14 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-11-28T11:03:29+03:00",
+     "last_post": "2026-11-28T18:35:02+03:00",
      "events": 0
     },
     {
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-11-28T09:15:13+03:00",
+     "last_post": "2026-11-28T20:02:43+03:00",
      "events": 0
     },
     {
