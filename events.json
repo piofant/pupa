@@ -819,25 +819,26 @@
      "found": "2026-11-20T20:30:01+03:00"
     },
     {
-     "key": "37fab88f0bf2",
-     "title": "Лекция про Теда Банди в Открытой гостиной",
+     "key": "194e4e2cd0e1",
+     "title": "Лекция «Маршрут преступления»: дело Теда Банди",
      "date": "2026-11-30",
      "time": "18:30",
-     "place": "Санкт-Петербург, Литейный проспект, 17-19, Открытая гостиная",
+     "place": "Открытая гостиная",
      "price": "бесплатно",
-     "link": "https://otkrytaya-gostinaya.timepad.ru/event/4309769/",
-     "source": "Страница на Таймпаде",
+     "link": "https://t.me/open_living/3244",
+     "source": "Пост в канале",
      "signup_url": "https://otkrytaya-gostinaya.timepad.ru/event/4309769/",
      "cats": [
       "watch"
      ],
      "adult": false,
-     "author": "Открытая Гостиная",
-     "author_url": "https://otkrytaya-gostinaya.timepad.ru/",
-     "image": "https://ucare.timepad.ru/1d3580f7-c1dc-456e-922d-cad40e4fcd35/-/preview/308x600/-/format/jpeg/-/format/jpeg/poster_org_69453.jpg",
+     "author": "Гостиная: открыто",
+     "author_url": "https://t.me/open_living",
+     "image": "https://cdn4.telesco.pe/file/gGlzlY0Ym4Cv36HtlrVIX1amL0PzVvO2nAqygzBT9rfSEVkNn9AQOPXYCE8T9PSCjLi0rKfGOzuodEu4YKPtbF01OKZCzm5VGW60UjQuM6AbYLjiwdk-rPEc50yLWIy-NA8NgxGmKB-wELJQJjucDpxjJAjHCdqkfYI2tXxWsJiKNhs3ZLiJRtrOknNerRKVXYHkmoj89yQCepL20gPr9N3mKpqVx_eNhL9kYnAK1F9Q7JeGIbsC6yJAdCtngzNQicCQhZrI9-1QvGeEWVvIgIyNuMUU09GcoxMGcwB8LgUajeDGYYvm-VmMwibHsPBNBK_U5ae1WhD6kZRShiKP7w",
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "194e4e2cd0e1",
       "37fab88f0bf2"
      ],
      "found": "2026-11-22T20:30:28+03:00"
@@ -1099,13 +1100,13 @@
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
-     "key": "7431cddf5db9",
-     "title": "Лекция «История рождества»",
+     "key": "591d0e46cf9b",
+     "title": "Лекция «История Рождества»",
      "date": "2026-12-01",
      "time": "18:00",
      "place": "Открытая гостиная",
      "price": null,
-     "link": "https://t.me/open_living/3231",
+     "link": "https://t.me/open_living/3244",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -1114,13 +1115,39 @@
      "adult": false,
      "author": "Гостиная: открыто",
      "author_url": "https://t.me/open_living",
-     "image": "https://cdn4.telesco.pe/file/m62L-IQ9SKnBghjnXa89ZsmENUPobRTUqzVkODztui2BSrZdO2j20YsJGR1d2qKiro9VbQ-75DQf8ew1C2trpIe-qytBd7NCWWqAtidoOYo4S6zL7t-3ovQ5gTz0qLpJ5GFf1jjU7UtA5W81LarknEqeUyztcTpQVr_nSHg_A5yUU7bvKdu07PNY3g5EACwKGQDjKUJfDAGi_gbE2u_MlA54ib0u5FDc3P0Qu2T6L4BuQxsh2sLyI8NgQbGXKvJNIY3LlGykI2OlXuWyB3rjFmGXXpmP7Ly9k64WqYhi4Lg0f3uUNHrDmqiokHRGB8LOaorHuVmgkDnWpqiW37Zjfg.jpg",
+     "image": "https://cdn4.telesco.pe/file/gGlzlY0Ym4Cv36HtlrVIX1amL0PzVvO2nAqygzBT9rfSEVkNn9AQOPXYCE8T9PSCjLi0rKfGOzuodEu4YKPtbF01OKZCzm5VGW60UjQuM6AbYLjiwdk-rPEc50yLWIy-NA8NgxGmKB-wELJQJjucDpxjJAjHCdqkfYI2tXxWsJiKNhs3ZLiJRtrOknNerRKVXYHkmoj89yQCepL20gPr9N3mKpqVx_eNhL9kYnAK1F9Q7JeGIbsC6yJAdCtngzNQicCQhZrI9-1QvGeEWVvIgIyNuMUU09GcoxMGcwB8LgUajeDGYYvm-VmMwibHsPBNBK_U5ae1WhD6kZRShiKP7w",
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "591d0e46cf9b",
       "7431cddf5db9"
      ],
      "found": "2026-11-20T20:30:01+03:00"
+    },
+    {
+     "key": "3451330ac962",
+     "title": "Свободный вечер в SensCafe",
+     "date": "2026-12-01",
+     "time": "18:00",
+     "place": "SensCafe",
+     "price": "по тарифу тайм-кафе",
+     "link": "https://t.me/sensualcafe/8844",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "body"
+     ],
+     "adult": false,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": "https://cdn4.telesco.pe/file/ebZWToG-bkP58EGga483XAYvHbZhPFTb6RKH499gf9LFdgTgkrIYzgQaR8-9FQXqP1zVYZ70UsLnV6Y9GkVjBhcQj3_BHu85luZr-0MHdd5DqhnVrRIhPVolAlId6J17dxWUas2djuPdRCBBZOoN1IjSYOPp_84wUpAMlwZu9o4wdyNwTRcu7NW-m1xoCUoWNn0aG5GbTFE7ARYyrmqk3n0BzSpjr5NozfF1BwW06P3-vTw7dFQpB9Frube6HXdxaUaZVc0QM1Xo6dfs8KUTob27UGtO9vCW45fsfCSga2eojUenNjk1GHy4Qjyw4W-k8t8cl8LfMiDJBjQGWoocxA.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3451330ac962"
+     ],
+     "found": "2026-11-29T20:30:03+03:00"
     },
     {
      "key": "f004335ca75c",
@@ -1295,6 +1322,31 @@
      "found": "2026-11-15T20:30:01+03:00"
     },
     {
+     "key": "d4cf30a4b5ab",
+     "title": "Сессия совместного письма",
+     "date": "2026-12-02",
+     "time": "18:00",
+     "place": "Открытая гостиная",
+     "price": null,
+     "link": "https://t.me/open_living/3244",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Гостиная: открыто",
+     "author_url": "https://t.me/open_living",
+     "image": "https://cdn4.telesco.pe/file/gGlzlY0Ym4Cv36HtlrVIX1amL0PzVvO2nAqygzBT9rfSEVkNn9AQOPXYCE8T9PSCjLi0rKfGOzuodEu4YKPtbF01OKZCzm5VGW60UjQuM6AbYLjiwdk-rPEc50yLWIy-NA8NgxGmKB-wELJQJjucDpxjJAjHCdqkfYI2tXxWsJiKNhs3ZLiJRtrOknNerRKVXYHkmoj89yQCepL20gPr9N3mKpqVx_eNhL9kYnAK1F9Q7JeGIbsC6yJAdCtngzNQicCQhZrI9-1QvGeEWVvIgIyNuMUU09GcoxMGcwB8LgUajeDGYYvm-VmMwibHsPBNBK_U5ae1WhD6kZRShiKP7w",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d4cf30a4b5ab"
+     ],
+     "found": "2026-11-29T20:30:03+03:00"
+    },
+    {
      "key": "b1858960f394",
      "title": "Мастер-класс по коллажному календарю на 2027",
      "date": "2026-12-02",
@@ -1441,6 +1493,30 @@
       "2efb63f612a3"
      ],
      "found": "2026-11-17T09:00:01+03:00"
+    },
+    {
+     "key": "9551b1abbf4b",
+     "title": "Тёплые знакомства в Открытой гостиной",
+     "date": "2026-12-03",
+     "time": "18:00",
+     "place": "Открытая гостиная",
+     "price": null,
+     "link": "https://t.me/open_living/3244",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Гостиная: открыто",
+     "author_url": "https://t.me/open_living",
+     "image": "https://cdn4.telesco.pe/file/gGlzlY0Ym4Cv36HtlrVIX1amL0PzVvO2nAqygzBT9rfSEVkNn9AQOPXYCE8T9PSCjLi0rKfGOzuodEu4YKPtbF01OKZCzm5VGW60UjQuM6AbYLjiwdk-rPEc50yLWIy-NA8NgxGmKB-wELJQJjucDpxjJAjHCdqkfYI2tXxWsJiKNhs3ZLiJRtrOknNerRKVXYHkmoj89yQCepL20gPr9N3mKpqVx_eNhL9kYnAK1F9Q7JeGIbsC6yJAdCtngzNQicCQhZrI9-1QvGeEWVvIgIyNuMUU09GcoxMGcwB8LgUajeDGYYvm-VmMwibHsPBNBK_U5ae1WhD6kZRShiKP7w",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9551b1abbf4b"
+     ],
+     "found": "2026-11-29T20:30:03+03:00"
     },
     {
      "key": "d7d7fbb19c7e",
@@ -1789,6 +1865,30 @@
      "found": "2026-11-29T12:30:01+03:00"
     },
     {
+     "key": "cf36b88d5cdf",
+     "title": "Скетчинг клуб",
+     "date": "2026-12-04",
+     "time": "18:00",
+     "place": "ПМК «Юность», Купчинская ул., 15, корп. 1",
+     "price": "бесплатно",
+     "link": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "\"Юность\" в Купчино",
+     "author_url": "https://yunost-v-kupchino.timepad.ru/",
+     "image": "https://ucare.timepad.ru/ea50b980-5a7a-45d8-acc8-643c74f3c107/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cf36b88d5cdf"
+     ],
+     "found": "2026-11-29T20:30:03+03:00"
+    },
+    {
      "key": "6ba7a40473a1",
      "title": "Круг поддержки «Праздники не праздники»",
      "date": "2026-12-04",
@@ -1808,7 +1908,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "6ba7a40473a1"
+      "6ba7a40473a1",
+      "7ed0961352a4"
      ],
      "found": "2026-11-25T16:30:12+03:00"
     },
@@ -2336,13 +2437,13 @@
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
-     "key": "938f35db6f6c",
-     "title": "Лекция о поздних рассказах Роберта Шекли",
+     "key": "5dc3d2d56bfb",
+     "title": "Лекция «Роберт Шекли. Поздние рассказы», часть 4",
      "date": "2026-12-05",
      "time": "14:00",
-     "place": null,
+     "place": "Открытая гостиная",
      "price": null,
-     "link": "https://t.me/open_living/3242",
+     "link": "https://t.me/open_living/3244",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -2351,10 +2452,11 @@
      "adult": false,
      "author": "Гостиная: открыто",
      "author_url": "https://t.me/open_living",
-     "image": "https://cdn4.telesco.pe/file/BfIZoR07hU3MBE8SVgZ08QagA8JEIZaC4oCg62Q2DCTimlnNoM5jVlRQnPq09qDMAsRwqGakpWpmysrlvepro8c3IGKcPV5KBmcDn11oAobpD0pDci3vFMyjKfsVaFMfP-IFIYsic6Zcln6osmXdkNgFAQI2Bv-T_CUps-WZIvSqJzgCZj0_Zn09JbFWOMc42gbVe5NyORUk6gbYRp2jh7HqZ5JmdnmV9RJazPbUlWidDcPAxrfcP0vgccPRwYRndZc60qdgt9VZnidUSxRgqQ8hWRY4GcWxsl5Nx9wCSLOeksQdxppUgmGCUpHhkpic59IKlaA1GeFKHAvLhYFHxA.jpg",
+     "image": "https://cdn4.telesco.pe/file/gGlzlY0Ym4Cv36HtlrVIX1amL0PzVvO2nAqygzBT9rfSEVkNn9AQOPXYCE8T9PSCjLi0rKfGOzuodEu4YKPtbF01OKZCzm5VGW60UjQuM6AbYLjiwdk-rPEc50yLWIy-NA8NgxGmKB-wELJQJjucDpxjJAjHCdqkfYI2tXxWsJiKNhs3ZLiJRtrOknNerRKVXYHkmoj89yQCepL20gPr9N3mKpqVx_eNhL9kYnAK1F9Q7JeGIbsC6yJAdCtngzNQicCQhZrI9-1QvGeEWVvIgIyNuMUU09GcoxMGcwB8LgUajeDGYYvm-VmMwibHsPBNBK_U5ae1WhD6kZRShiKP7w",
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "5dc3d2d56bfb",
       "938f35db6f6c"
      ],
      "found": "2026-11-27T20:30:00+03:00"
@@ -2430,6 +2532,30 @@
       "154813a780c9"
      ],
      "found": "2026-11-24T12:30:00+03:00"
+    },
+    {
+     "key": "ff3c15a08460",
+     "title": "Чувственный бондаж: практический тренинг",
+     "date": "2026-12-05",
+     "time": "15:00",
+     "place": "SensCafe",
+     "price": null,
+     "link": "https://t.me/sensualcafe/8847",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": "https://cdn4.telesco.pe/file/eRVhnVYHGNSJcRw9h7nDajekgxHZurRIvG4SOq7f7SzWLFBAq9zcxVh_QEeQEGhboST9NE1ER_7Nei-V2T7Sl1YGtd0KOR_2cfkrYmsevLrtwIuc5Y8auXHemzhfodaKkKl8c50V0Ojfa5h0r-n895SdoxBNaBGChskyPWN4oMcWUEYWWkVGXg6fI3mTB9BOHtW2Drjae5jhq-gv75ppdjt86rWVTYDAyT0AIXAK8XFYH0x98E3fw3s47yUzqxb5E3e61c1L1DxCE82SLi4uq-S4lGnTP-AvTznfi5TjqRHUyWbB2xqW88XKojLaoOFRhJ9MnrkmFxB_1xSJFCELtg.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ff3c15a08460"
+     ],
+     "found": "2026-11-29T20:30:03+03:00"
     },
     {
      "key": "ad74c32a6e91",
@@ -2554,6 +2680,30 @@
       "b2e518a4f2dc"
      ],
      "found": "2026-11-15T19:53:57+03:00"
+    },
+    {
+     "key": "ae1d8fec45a8",
+     "title": "Лекция на РЖЯ о цунами",
+     "date": "2026-12-05",
+     "time": "18:00",
+     "place": "Шушары, ул. Окуловская, 18, стр. 1",
+     "price": "бесплатно",
+     "link": "https://spb-gbu-ttsbs-pushk-event.timepad.ru/event/4330865/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://spb-gbu-ttsbs-pushk-event.timepad.ru/event/4330865/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "СПб ГБУ \"ТЦБС Пушкинского района\" филиал № 12 \"Притяжение\"",
+     "author_url": "https://spb-gbu-ttsbs-pushk-event.timepad.ru/",
+     "image": "https://ucare.timepad.ru/f46ef818-6b8b-45c8-b5f4-63264ca5e857/-/crop/11472x2451/0,1074/-/resize/2240x478/-/quality/lightest/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ae1d8fec45a8"
+     ],
+     "found": "2026-11-29T20:30:03+03:00"
     },
     {
      "key": "779f31d9d272",
@@ -3012,7 +3162,8 @@
       "35ea977f2bcb",
       "6261cb2996e3",
       "bbe095780f7a",
-      "dfaedfa8e0d0"
+      "dfaedfa8e0d0",
+      "66d314f11191"
      ],
      "found": "2026-11-24T08:30:14+03:00"
     },
@@ -3685,6 +3836,30 @@
      "found": "2026-11-29T12:30:01+03:00"
     },
     {
+     "key": "ec95ac006a62",
+     "title": "Скетчинг клуб",
+     "date": "2026-12-11",
+     "time": "18:00",
+     "place": "ПМК «Юность», Купчинская ул., 15, корп. 1",
+     "price": "бесплатно",
+     "link": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "\"Юность\" в Купчино",
+     "author_url": "https://yunost-v-kupchino.timepad.ru/",
+     "image": "https://ucare.timepad.ru/ea50b980-5a7a-45d8-acc8-643c74f3c107/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ec95ac006a62"
+     ],
+     "found": "2026-11-29T20:30:03+03:00"
+    },
+    {
      "key": "1c05d26d4bb6",
      "title": "Янтры: рисуем мандалы",
      "date": "2026-12-11",
@@ -4152,7 +4327,8 @@
      "keys": [
       "73580f6939e7",
       "b0355ac9644b",
-      "35d58cdd3ca7"
+      "35d58cdd3ca7",
+      "dec48ab1d520"
      ],
      "found": "2026-11-16T02:48:51+03:00"
     },
@@ -4743,6 +4919,30 @@
       "25072dd08aec"
      ],
      "found": "2026-11-29T12:30:01+03:00"
+    },
+    {
+     "key": "fbdd9231281f",
+     "title": "Скетчинг клуб",
+     "date": "2026-12-18",
+     "time": "18:00",
+     "place": "ПМК «Юность», Купчинская ул., 15, корп. 1",
+     "price": "бесплатно",
+     "link": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "\"Юность\" в Купчино",
+     "author_url": "https://yunost-v-kupchino.timepad.ru/",
+     "image": "https://ucare.timepad.ru/ea50b980-5a7a-45d8-acc8-643c74f3c107/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fbdd9231281f"
+     ],
+     "found": "2026-11-29T20:30:03+03:00"
     },
     {
      "key": "3e5bcbcdd653",
@@ -5379,6 +5579,30 @@
      "found": "2026-11-21T20:30:00+03:00"
     },
     {
+     "key": "f11e3d46ac90",
+     "title": "Колесо баланса: новогодняя перезагрузка",
+     "date": "2026-12-24",
+     "time": "18:30",
+     "place": "Библиотека Ленина, ул. Воскова, 2",
+     "price": "бесплатно",
+     "link": "https://biblioteka-lenina.timepad.ru/event/4330886/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-lenina.timepad.ru/event/4330886/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Библиотека Ленина",
+     "author_url": "https://biblioteka-lenina.timepad.ru/",
+     "image": "https://ucare.timepad.ru/b97345b6-63c8-4f7c-9f25-3baa10b08726/-/crop/1672x940/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f11e3d46ac90"
+     ],
+     "found": "2026-11-29T20:30:03+03:00"
+    },
+    {
      "key": "a3442e3c0d89",
      "title": "Рождественская композиция со свечами",
      "date": "2026-12-24",
@@ -5523,6 +5747,30 @@
       "47c17f08ea53"
      ],
      "found": "2026-11-29T12:30:01+03:00"
+    },
+    {
+     "key": "a9c252af6e77",
+     "title": "Скетчинг клуб",
+     "date": "2026-12-25",
+     "time": "18:00",
+     "place": "ПМК «Юность», Купчинская ул., 15, корп. 1",
+     "price": "бесплатно",
+     "link": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "\"Юность\" в Купчино",
+     "author_url": "https://yunost-v-kupchino.timepad.ru/",
+     "image": "https://ucare.timepad.ru/ea50b980-5a7a-45d8-acc8-643c74f3c107/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a9c252af6e77"
+     ],
+     "found": "2026-11-29T20:30:03+03:00"
     },
     {
      "key": "6dfb69a1cd6d",
@@ -6188,15 +6436,15 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-11-29T16:30:00+03:00",
-     "events": 127
+     "last_post": "2026-11-29T20:30:03+03:00",
+     "events": 132
     },
     {
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-11-29T13:33:39+03:00",
-     "events": 18
+     "last_post": "2026-11-29T20:01:41+03:00",
+     "events": 20
     },
     {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
@@ -6220,18 +6468,18 @@
      "events": 12
     },
     {
+     "title": "Гостиная: открыто",
+     "username": "open_living",
+     "kind": "folder",
+     "last_post": "2026-11-29T17:47:01+03:00",
+     "events": 9
+    },
+    {
      "title": "Школа КИ и Перфоманса СПБ",
      "username": "cischoolspb",
      "kind": "extra",
      "last_post": "2026-11-18T02:29:15+03:00",
      "events": 7
-    },
-    {
-     "title": "Гостиная: открыто",
-     "username": "open_living",
-     "kind": "folder",
-     "last_post": "2026-11-28T10:01:19+03:00",
-     "events": 6
     },
     {
      "title": "Канал Just Friends коммьюнити",
@@ -6265,7 +6513,7 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-11-28T18:55:47+03:00",
+     "last_post": "2026-11-29T20:24:47+03:00",
      "events": 3
     },
     {
@@ -6321,7 +6569,7 @@
      "title": "Massage Band",
      "username": "sensmassagemasters",
      "kind": "folder",
-     "last_post": "2026-11-27T19:03:02+03:00",
+     "last_post": "2026-11-29T19:02:29+03:00",
      "events": 1
     },
     {
@@ -6356,7 +6604,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-11-28T22:06:27+03:00",
+     "last_post": "2026-11-29T19:45:58+03:00",
      "events": 1
     },
     {
@@ -6370,7 +6618,7 @@
      "title": "НОТАБЕНЕ — плейбэк-театр",
      "username": "playback_notabene",
      "kind": "extra",
-     "last_post": "2026-11-20T15:48:32+03:00",
+     "last_post": "2026-11-29T20:11:48+03:00",
      "events": 1
     },
     {
@@ -6384,7 +6632,7 @@
      "title": "Стендап и импро школа Меерсона",
      "username": "meerschool",
      "kind": "extra",
-     "last_post": "2026-11-28T10:07:01+03:00",
+     "last_post": "2026-11-29T16:53:13+03:00",
      "events": 1
     },
     {
