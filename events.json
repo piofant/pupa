@@ -7062,7 +7062,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -7072,7 +7073,8 @@
      "hot_reason": "",
      "keys": [
       "875432cb3e66",
-      "f7772fe2f320"
+      "f7772fe2f320",
+      "28b496de4568"
      ],
      "found": "2026-11-15T23:19:36+03:00"
     },
@@ -7176,6 +7178,55 @@
      "found": "2026-11-23T16:45:01+03:00"
     },
     {
+     "key": "15ed35a70f2b",
+     "title": "Показ курса «Стендап с нуля»",
+     "date": "2026-11-30",
+     "time": "20:00",
+     "place": "Арт-пространство «Сияние», улица Советской армии 8",
+     "price": "бесплатно",
+     "link": "https://art-prostranstvo-siyanie.timepad.ru/event/4329784/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://art-prostranstvo-siyanie.timepad.ru/event/4329784/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Арт-пространство \"Сияние\"",
+     "author_url": "https://art-prostranstvo-siyanie.timepad.ru/",
+     "image": "https://ucare.timepad.ru/2fed8065-733d-40df-a95c-8fb5dfd253d0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "15ed35a70f2b"
+     ],
+     "found": "2026-11-29T16:45:06+03:00"
+    },
+    {
+     "key": "544a70f1c26e",
+     "title": "Мастер-класс по росписи кулона горячей эмалью",
+     "date": "2026-12-01",
+     "time": "10:15",
+     "place": "Москва, Таганская 15 А, музей «Эмалис»",
+     "price": "2499 ₽",
+     "link": "https://art-rezidentsiya-muzeya-e.timepad.ru/event/4330233/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://art-rezidentsiya-muzeya-e.timepad.ru/event/4330233/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Арт-резиденция Музея эмальерного искусства \"Эмалис\"",
+     "author_url": "https://art-rezidentsiya-muzeya-e.timepad.ru/",
+     "image": "https://ucare.timepad.ru/3ed9c8f1-1529-4579-ac6a-daac350e8628/-/crop/2240x478/0,608/-/preview/-/quality/lightest/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "544a70f1c26e"
+     ],
+     "found": "2026-11-29T16:45:06+03:00"
+    },
+    {
      "key": "bfb97dc1006c",
      "title": "Обнимательная встреча Sumerki",
      "date": "2026-12-01",
@@ -7226,6 +7277,31 @@
       "30d80d86a946"
      ],
      "found": "2026-11-21T16:45:18+03:00"
+    },
+    {
+     "key": "a242778e50e6",
+     "title": "Берггольц и Самойлов: Ленинград–Москва",
+     "date": "2026-12-01",
+     "time": "19:00",
+     "place": "Центральный Дом Актера, Арбат 35, Гостиная, 7 этаж",
+     "price": "бесплатно",
+     "link": "https://tsentralnyy-dom-akt.timepad.ru/event/4330108/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tsentralnyy-dom-akt.timepad.ru/event/4330108/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Центральный Дом Актера им.А.А.Яблочкиной",
+     "author_url": "https://tsentralnyy-dom-akt.timepad.ru/",
+     "image": "https://ucare.timepad.ru/41660a4a-de91-488f-b2d1-0ca2cf1607f8/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a242778e50e6"
+     ],
+     "found": "2026-11-29T16:45:06+03:00"
     },
     {
      "key": "1f8b27bda938",
@@ -7451,6 +7527,30 @@
       "99f5d3893f72"
      ],
      "found": "2026-11-26T12:45:00+03:00"
+    },
+    {
+     "key": "b1d70bd121fa",
+     "title": "Мастер-класс по росписи кулона горячей эмалью",
+     "date": "2026-12-02",
+     "time": "10:15",
+     "place": "Москва, Таганская 15 А, музей «Эмалис»",
+     "price": "2499 ₽",
+     "link": "https://art-rezidentsiya-muzeya-e.timepad.ru/event/4330233/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://art-rezidentsiya-muzeya-e.timepad.ru/event/4330233/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Арт-резиденция Музея эмальерного искусства \"Эмалис\"",
+     "author_url": "https://art-rezidentsiya-muzeya-e.timepad.ru/",
+     "image": "https://ucare.timepad.ru/3ed9c8f1-1529-4579-ac6a-daac350e8628/-/crop/2240x478/0,608/-/preview/-/quality/lightest/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b1d70bd121fa"
+     ],
+     "found": "2026-11-29T16:45:06+03:00"
     },
     {
      "key": "dd26fbe38924",
@@ -8441,8 +8541,8 @@
      "title": "Тактильный ретрит «Телесные ритмы»",
      "date": "2026-12-05",
      "time": "16:00",
-     "place": "Москва, ЦАО (адрес сообщается после покупки билета)",
-     "price": "5000 ₽ персона, 6000 ₽ пара; вторая волна дороже на 50%",
+     "place": "Москва, ЦАО (адрес сообщается обладателям билетов)",
+     "price": "5000 ₽ персона, 6000 ₽ пара (первая волна)",
      "link": "https://t.me/sram_sram18/3029",
      "source": "Пост в канале",
      "signup_url": null,
@@ -8454,7 +8554,7 @@
      "author_url": "https://t.me/sram_sram18",
      "image": "https://cdn4.telesco.pe/file/kESk5LOeDdWlfoWPavzJptyPUWEeS7SkWWFp_ZiNX-BJ1Qz7Mc4Krab5yAiWy-1NL9kOoYr8sx5byWTYBzhDsuVvutotKpm8Ph3BjsoNwzQ7PpMmgegGqjqunz0ylHr7eZg-D6kwL74yfdawkThS6GjUyDNauHKnruhTs5Dp78-LfLqZYxTAEGoDjqlzSgHw2Cs_rKokIBSq3ioxx_YOziZSRKv5AGqG46NLooIoz20o47sNKDNysI0Ltf9oilMrOszwWx_Suk1dHetgXlAGZj9Lmi3dnrd5sa0agx7ULHtebISxMuUFGoCvL-DpBNdP3f4wFoVSVCyF5uHuycbauQ",
      "hot": true,
-     "hot_reason": "тактильный ретрит, до 30 человек",
+     "hot_reason": "ретрит до 30 человек, разовый",
      "keys": [
       "54232560e9c7"
      ],
@@ -9070,6 +9170,31 @@
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
+     "key": "1359fe1fb773",
+     "title": "Презентация книги «Другой дневник» Анны Ганджи",
+     "date": "2026-12-06",
+     "time": "19:00",
+     "place": "Библиотека на Газетном, Газетный переулок 3–5, стр. 1",
+     "price": "бесплатно",
+     "link": "https://iep2.timepad.ru/event/4330501/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://iep2.timepad.ru/event/4330501/",
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Институт Гайдара",
+     "author_url": "https://iep2.timepad.ru/",
+     "image": "https://ucare.timepad.ru/77a893a4-2ba0-4a7a-a6df-f5dd50c60da4/-/crop/2880x1618/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1359fe1fb773"
+     ],
+     "found": "2026-11-29T16:45:06+03:00"
+    },
+    {
      "key": "ff5cab6710d9",
      "title": "Спектакль «Снегопад для Киры»",
      "date": "2026-12-06",
@@ -9267,6 +9392,30 @@
       "e9fe76aa29fb"
      ],
      "found": "2026-11-21T20:45:00+03:00"
+    },
+    {
+     "key": "a1e2b0fa3af2",
+     "title": "Шибаришная: Кинк и Фетиш",
+     "date": "2026-12-08",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/shibarish/4959",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": "https://cdn4.telesco.pe/file/bLT5XEKBkChZAQyJVrHYiRMrdeRUZ-mIf6YmrTFVjO02B1kNH_zyF7E5tVtvVCw3zMMhEcXOK2OrMIXB-krK5plOt1RVWOlU9U6SjnanUAPPE1L1vE6cEe-fmktm1a1TwWCpb9r0Ny16Jmy6rJJtnO85Zk7hqBV7Wg9tdt-HZH5c_6fLIUPyXw7RTA5LOg6yrF6iLVEG2sJDx6Ywv2S6vZT-Upvvj3xjii4JXZFczzFgMw0oZcbKJwfzOj17g8ohJap9tyjEdeap3y8I9GBy9i_LnlemOimcEjUqLPcQg8Vlmpa9xdG6gGV8us4HVyPw2dQrQkl6A7y5RhZaMBgOGQ.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a1e2b0fa3af2"
+     ],
+     "found": "2026-11-29T16:45:06+03:00"
     },
     {
      "key": "1a811574a76d",
@@ -10276,6 +10425,31 @@
       "f21bd923c895"
      ],
      "found": "2026-11-16T08:45:01+03:00"
+    },
+    {
+     "key": "553b4cc1753b",
+     "title": "«Диссипация»: 8-часовой перформанс",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "place": "театр akthaus, Воротниковский переулок 7с3",
+     "price": "бесплатно",
+     "link": "https://studiya-5o5.timepad.ru/event/4330548/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://studiya-5o5.timepad.ru/event/4330548/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "студия 505",
+     "author_url": "https://studiya-5o5.timepad.ru/",
+     "image": "https://ucare.timepad.ru/d1e34d01-454f-46cb-bd09-4a3149a94a21/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": true,
+     "hot_reason": "разовый восьмичасовой перформанс",
+     "keys": [
+      "553b4cc1753b"
+     ],
+     "found": "2026-11-29T16:45:06+03:00"
     },
     {
      "key": "a79b3d65286f",
@@ -12048,6 +12222,30 @@
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
+     "key": "05a8cf48f3a6",
+     "title": "Шибаришная: новогодний отель",
+     "date": "2026-12-22",
+     "time": null,
+     "place": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/bizarreclubmsk/8715",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "author_url": "https://t.me/bizarreclubmsk",
+     "image": "https://cdn4.telesco.pe/file/SI55ZxzynOc726-ztyU5AJ2WJUKA2m_w07F3wZloheFg-CcURwlDpyB-q6wsP8kLGkyc1w2CCm54xNerXpiP2I2oS7CAsJLZBU0BBBoSxIEyOrql0iPtom-L1gsZy_ZkhDnjk-dCrxE_XC2sHts5__Fwt3VAm4mq1oe5hsYv97CJbgpIIiGzJqUyprdpGT3D2S1P4ZrcLwHERc2h_8sp5Oz4GiewczMi_YWUa-jqpty9bxAbRhDc7lfd-nAbu7Gpy3QsvepLRFl4hG_UhB8CM9GnAPd4yRraViS6g6Hmg7vGt3_31UVZY6DORSz1KwG46KyZERE9GIKK72Aq07CVrA",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "05a8cf48f3a6"
+     ],
+     "found": "2026-11-29T16:45:06+03:00"
+    },
+    {
      "key": "7b48e91c66c4",
      "title": "«Детский дом»: мистериальная психодрама",
      "date": "2026-12-23",
@@ -12317,6 +12515,30 @@
       "27d94c902e3c"
      ],
      "found": "2026-11-15T23:28:44+03:00"
+    },
+    {
+     "key": "b0c0de92c390",
+     "title": "Мастер-класс «Бархатный новый год»",
+     "date": "2026-12-26",
+     "time": "17:00",
+     "place": "Усадьба Барышникова, Мясницкая 42, 2 этаж",
+     "price": "500 ₽",
+     "link": "https://seasons-project.timepad.ru/event/4330676/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://seasons-project.timepad.ru/event/4330676/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Seasons of life",
+     "author_url": "https://seasons-project.timepad.ru/",
+     "image": "https://ucare.timepad.ru/ae981776-ca82-43a4-ac4a-e0f57f5b80cf/-/crop/1536x865/0,136/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b0c0de92c390"
+     ],
+     "found": "2026-11-29T16:45:06+03:00"
     },
     {
      "key": "c95b71c05e10",
@@ -12811,6 +13033,31 @@
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
+     "key": "b65cdfca4e6e",
+     "title": "Концерт «Зимние танцы»: Пьяццолла",
+     "date": "2026-12-29",
+     "time": "19:00",
+     "place": "КЦ «Фавор», 2-й Троицкий переулок 6, стр. 9",
+     "price": "1300 ₽",
+     "link": "https://prostranstvo-favor.timepad.ru/event/4330639/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://prostranstvo-favor.timepad.ru/event/4330639/",
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Культурный центр «Фавор»",
+     "author_url": "https://prostranstvo-favor.timepad.ru/",
+     "image": "https://ucare.timepad.ru/7a2052cb-51ff-4d54-b166-6d250a10f149/-/crop/2606x1466/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b65cdfca4e6e"
+     ],
+     "found": "2026-11-29T16:45:06+03:00"
+    },
+    {
      "key": "853d6c2b6345",
      "title": "Мастер-класс «Ёлка как в Пинтерест»",
      "date": "2026-12-29",
@@ -13081,6 +13328,31 @@
      "found": "2026-11-29T12:45:00+03:00"
     },
     {
+     "key": "f0bc1b85405f",
+     "title": "Открытая сцена Школы Бурлеска",
+     "date": "2027-01-09",
+     "time": "18:30",
+     "place": "«Sisters», Большая Переяславская 46, стр. 1",
+     "price": "1500 ₽",
+     "link": "https://ladies-of-burlesque.timepad.ru/event/4330685/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://ladies-of-burlesque.timepad.ru/event/4330685/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "School of Burlesque",
+     "author_url": "https://ladies-of-burlesque.timepad.ru/",
+     "image": "https://ucare.timepad.ru/fd4f71fa-0892-41fd-931d-1fe7df2d2bdf/-/crop/2500x1406/0,236/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f0bc1b85405f"
+     ],
+     "found": "2026-11-29T16:45:06+03:00"
+    },
+    {
      "key": "ffad6ea5b316",
      "title": "Контактная импровизация: класс и джем",
      "date": "2027-01-13",
@@ -13110,14 +13382,14 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-11-29T12:45:00+03:00",
-     "events": 202
+     "last_post": "2026-11-29T16:45:06+03:00",
+     "events": 211
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-11-29T12:02:15+03:00",
+     "last_post": "2026-11-29T15:21:01+03:00",
      "events": 29
     },
     {
@@ -13177,11 +13449,25 @@
      "events": 2
     },
     {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-11-29T16:12:26+03:00",
+     "events": 2
+    },
+    {
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
      "last_post": "2026-11-27T17:47:34+03:00",
      "events": 2
+    },
+    {
+     "title": "18+ Канал Шибаришной",
+     "username": "shibarish",
+     "kind": "folder",
+     "last_post": "2026-11-29T16:09:44+03:00",
+     "events": 1
     },
     {
      "title": "Sumerki: cuddles (Москва)",
@@ -13201,22 +13487,8 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-11-28T16:00:29+03:00",
+     "last_post": "2026-11-29T15:27:00+03:00",
      "events": 1
-    },
-    {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-11-29T09:15:12+03:00",
-     "events": 1
-    },
-    {
-     "title": "18+ Канал Шибаришной",
-     "username": "shibarish",
-     "kind": "folder",
-     "last_post": "2026-11-26T17:37:38+03:00",
-     "events": 0
     },
     {
      "title": "FLUR",
@@ -13243,7 +13515,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-11-26T19:32:49+03:00",
+     "last_post": "2026-11-29T13:40:22+03:00",
      "events": 0
     },
     {
