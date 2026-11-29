@@ -533,32 +533,6 @@
      "found": "2026-11-25T20:30:01+03:00"
     },
     {
-     "key": "5c3adebf6869",
-     "title": "Feel it: «Вижу, слышу, чувствую»",
-     "date": "2026-11-29",
-     "time": "19:00",
-     "place": "Васильевский остров",
-     "price": "1500 ₽",
-     "link": "https://t.me/feelfeelit/1034",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": true,
-     "author": "Feel it | Почувствуй",
-     "author_url": "https://t.me/feelfeelit",
-     "image": "https://cdn4.telesco.pe/file/CZ2b2b6LG_xUn1DoLkS8yFVUk5l8j9ci3ivY0F34dk3ivWghjAD9JICWNS1tnoLtZ54Rby1LB5XYcMTr8MDLGE7pFEtIzcfbUs9rx-keVt_UTuehr9BEfiFLIGUFJ09cmnKJ2TVKQeb-vkX386bIXmPnTXrqiqI2w4ClhyronP3Ua8_Jjn2jCFs4vVrVx2ifm7qszTYlB3vxTTEn3ONdOUqhrw-cpgTWwccVfkMCOoR0ozudu3nrWKGOqROfDLrQZvGm-_SWEMY-2BbP0Ay-elcQ18iul3WgyEZ5owfj5zzCHUt3KnxETJocQCZxdtp3zqOAYcivQnHCY80YGzP-kw.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "5c3adebf6869",
-      "51eca8b6fb44"
-     ],
-     "found": "2026-11-27T20:30:00+03:00"
-    },
-    {
      "key": "b9d2bdc4bd3a",
      "title": "«Одиночество»: перформанс Cielo",
      "date": "2026-11-29",
@@ -620,10 +594,11 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
+      "body",
       "calm",
       "music"
      ],
-     "adult": false,
+     "adult": true,
      "author": "TANTRA🤍TIME | Санкт-Петербург",
      "author_url": "https://t.me/tantratime_spb",
      "image": "https://cdn4.telesco.pe/file/ialMHNTUydhR7xeEGI608j-acUS9iuy4J7r8rRrjtMBgk4j3qR3tfjR8Hp3tEUTc15i6E-VkqBkzz6uF-di1G4gEqQYc7IN9xJuzbuBAdvTcoqn7qfDcOSJaa_TYMm0SCOPoOOBo5e_c209N7uzCcGAr4zqJ-clBDF6nu6jM1z74VPRz3VuUFfm36JO5ObmjC71cHSH-h5G4CSerouQ6TtZYFubajwLUpW0qukHlS-gkkE5UPcTW3GDy8C-tqtFejHhVq63QgMGjMdgV6aXFbwZqjA-4-j8QFFqzGqQRBcuHcOsELGIuucB3zPLQoGEAPAisY4FBYf8AX_BpmrUwnA.jpg",
@@ -632,7 +607,9 @@
      "keys": [
       "bf86230dcd58",
       "b0c5cd2eac15",
-      "41d25161bb0d"
+      "41d25161bb0d",
+      "5c3adebf6869",
+      "51eca8b6fb44"
      ],
      "found": "2026-11-25T16:30:12+03:00"
     },
@@ -1318,6 +1295,30 @@
      "found": "2026-11-15T20:30:01+03:00"
     },
     {
+     "key": "b1858960f394",
+     "title": "Мастер-класс по коллажному календарю на 2027",
+     "date": "2026-12-02",
+     "time": "18:30",
+     "place": "ПМК «Наш Этаж», ул. Бабушкина, 42к1",
+     "price": "бесплатно",
+     "link": "https://pmk-nash-etazh.timepad.ru/event/4330087/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pmk-nash-etazh.timepad.ru/event/4330087/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "ПМК «Наш Этаж»",
+     "author_url": "https://pmk-nash-etazh.timepad.ru/",
+     "image": "https://ucare.timepad.ru/857503ad-aec7-4be2-8adf-ac914c2a9a33/-/crop/2026x1140/147,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b1858960f394"
+     ],
+     "found": "2026-11-29T16:30:00+03:00"
+    },
+    {
      "key": "9574e7bc500c",
      "title": "Вечер галантного массажа",
      "date": "2026-12-02",
@@ -1812,6 +1813,30 @@
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
+     "key": "0a793b447450",
+     "title": "«Мастерская чудес»: роспись ёлочных шаров и игрушек",
+     "date": "2026-12-04",
+     "time": "19:00",
+     "place": "Молодежный клуб «Ленинец», Ленинский пр., 137",
+     "price": "бесплатно",
+     "link": "https://pmk-leninets.timepad.ru/event/4328788/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pmk-leninets.timepad.ru/event/4328788/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Молодежный клуб «Ленинец»",
+     "author_url": "https://pmk-leninets.timepad.ru/",
+     "image": "https://ucare.timepad.ru/bc40dbc8-c878-42d0-a03b-03f863d7fed8/-/crop/2042x1148/0,415/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0a793b447450"
+     ],
+     "found": "2026-11-29T16:30:00+03:00"
+    },
+    {
      "key": "35b74d48113d",
      "title": "«Смешно устроены»: психологический стендап Олеси Клевер",
      "date": "2026-12-04",
@@ -1961,6 +1986,31 @@
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
+     "key": "b7eb1160ef2c",
+     "title": "Ридинг «Танцевать и наблюдать»: Эрин Мэннинг",
+     "date": "2026-12-04",
+     "time": "19:30",
+     "place": "Книжный «Все свободны», Некрасова, 23",
+     "price": "600 ₽",
+     "link": "https://brovka-2026.timepad.ru/event/4329005/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://brovka-2026.timepad.ru/event/4329005/",
+     "cats": [
+      "circles",
+      "dance"
+     ],
+     "adult": false,
+     "author": "бровка",
+     "author_url": "https://brovka-2026.timepad.ru/",
+     "image": "https://ucare.timepad.ru/2b01024f-c202-418d-be1d-f0ec610290e3/-/crop/1280x721/0,96/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b7eb1160ef2c"
+     ],
+     "found": "2026-11-29T16:30:00+03:00"
+    },
+    {
      "key": "86dd3d7e70e1",
      "title": "Плейбек-перформанс «Смелость быть»",
      "date": "2026-12-04",
@@ -2088,6 +2138,30 @@
       "2e8646fdf065"
      ],
      "found": "2026-11-27T16:30:03+03:00"
+    },
+    {
+     "key": "9ddcd8f73062",
+     "title": "«Мастерская чудес»: ёлочные игрушки-конфеты",
+     "date": "2026-12-05",
+     "time": "12:00",
+     "place": "Молодежный клуб «Ленинец», Ленинский пр., 137",
+     "price": "бесплатно",
+     "link": "https://pmk-leninets.timepad.ru/event/4328788/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pmk-leninets.timepad.ru/event/4328788/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Молодежный клуб «Ленинец»",
+     "author_url": "https://pmk-leninets.timepad.ru/",
+     "image": "https://ucare.timepad.ru/bc40dbc8-c878-42d0-a03b-03f863d7fed8/-/crop/2042x1148/0,415/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9ddcd8f73062"
+     ],
+     "found": "2026-11-29T16:30:00+03:00"
     },
     {
      "key": "958a26e2ceff",
@@ -2507,6 +2581,31 @@
      "found": "2026-11-27T08:30:15+03:00"
     },
     {
+     "key": "5d65d52cb58b",
+     "title": "Human Animal: мастер-класс «Живое тело»",
+     "date": "2026-12-05",
+     "time": "18:30",
+     "place": "ТОТ Коломенская",
+     "price": null,
+     "link": "https://t.me/totyoga/3061",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": false,
+     "author": "ТОТ ЙОГА ЦЕНТР",
+     "author_url": "https://t.me/totyoga",
+     "image": "https://cdn4.telesco.pe/file/tJLRiRUvx-9t4IUR5w71s9pRda0oPSTejvbLGCNqxcZ_vczGs3B47n6HA-5HKI2PerL3MM1aMjDnmdLyQTeLppMm0RSDfMKeUlPJV3-v2OZNjLSrLuUj8ovdYt-Nb7URjofihwJ78Iro9m8nxWQn4Xn0wF08lU3Y6ui6BRHMFSahfI7UoU0wXzSHVSwmugt0XSWTIfMxkGxVIV-6rFOyc47bj33p3fYvCYkFdy_pHrrm2KEzH_vc7wwlqeDSvytThs4c88Ms-q4GTT36Mh5-5ICVTgMqo5m9cvOLZTn8s6B-1X8ODoRuNB69wQyVqsygdy59GSe5kbL-RHRFmEYOow.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5d65d52cb58b"
+     ],
+     "found": "2026-11-29T16:30:00+03:00"
+    },
+    {
      "key": "24abfebfafcc",
      "title": "Режиссёрский клуб: режиссёрские акции",
      "date": "2026-12-05",
@@ -2558,6 +2657,31 @@
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
+     "key": "d062ade2e676",
+     "title": "Пси-доминирование в БДСМ: разговорный вечер",
+     "date": "2026-12-05",
+     "time": "19:00",
+     "place": null,
+     "price": "2000 ₽ участник, 4000 ₽ пара",
+     "link": "https://t.me/sensualcafe/8843",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": "https://cdn4.telesco.pe/file/SJv0TlraVDDHLHHLjjZqe0rzBpYQdlxpLZgBqb4-lwkvWr4XNZGwytBgcDSb77Op7c7uDEOLGEqc_172R63-56Ib4pLB1RuzNQ3XYusJAXxGhie1R4ba9vtiqbKA3h4VMSR5q-c-_7Y7jic54gl5lltAFWewVtdEC6G_s4POcXjeDfVXRRAr7v3xRIp_lYustyKK7QQdt_NnL8a5ehHV0L3ClxLxMb9fUkQRGRSdMKua2gopOUAiddwXNky15Ao_n47_-rQrgTukRau_8jpHeNZrwtM4EsIdFtBbUzeq2sQikFuW09Ydi2wyrSsJkWzK-BDf-UAhlVnPtPdla8P5uQ.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d062ade2e676"
+     ],
+     "found": "2026-11-29T16:30:00+03:00"
+    },
+    {
      "key": "f6798f8e144c",
      "title": "ProAm: шоу длинной формы преподавателей и резидентов",
      "date": "2026-12-05",
@@ -2604,7 +2728,8 @@
      "hot_reason": "закрытая ночь с отбором по анкете",
      "keys": [
       "3deeed0692c0",
-      "28062ea8a143"
+      "28062ea8a143",
+      "6922d2bcc650"
      ],
      "found": "2026-11-15T19:53:57+03:00"
     },
@@ -4253,6 +4378,30 @@
       "e9c88ae0dd11"
      ],
      "found": "2026-11-19T16:30:00+03:00"
+    },
+    {
+     "key": "705c022e72ef",
+     "title": "Практикум про границы по аниме «Очень приятно, Бог»",
+     "date": "2026-12-14",
+     "time": "19:00",
+     "place": "Библиотека Комиксов, 7-я Красноармейская, 30",
+     "price": "бесплатно",
+     "link": "https://comix-library.timepad.ru/event/4330402/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://comix-library.timepad.ru/event/4330402/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Библиотека Комиксов",
+     "author_url": "https://comix-library.timepad.ru/",
+     "image": "https://ucare.timepad.ru/b621b293-521c-471d-9abd-ee7d5a49a892/-/crop/1672x940/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "705c022e72ef"
+     ],
+     "found": "2026-11-29T16:30:00+03:00"
     },
     {
      "key": "dfea496870ec",
@@ -6039,21 +6188,21 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-11-29T12:30:01+03:00",
-     "events": 122
+     "last_post": "2026-11-29T16:30:00+03:00",
+     "events": 127
     },
     {
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-11-29T08:29:53+03:00",
-     "events": 17
+     "last_post": "2026-11-29T13:33:39+03:00",
+     "events": 18
     },
     {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-11-29T12:06:54+03:00",
+     "last_post": "2026-11-29T14:15:51+03:00",
      "events": 14
     },
     {
@@ -6095,7 +6244,7 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-11-29T11:59:58+03:00",
+     "last_post": "2026-11-29T14:02:32+03:00",
      "events": 5
     },
     {
@@ -6127,6 +6276,13 @@
      "events": 3
     },
     {
+     "title": "ТОТ ЙОГА ЦЕНТР",
+     "username": "totyoga",
+     "kind": "extra",
+     "last_post": "2026-11-29T12:37:45+03:00",
+     "events": 3
+    },
+    {
      "title": "Improv Life",
      "username": "ImprovLifeblog",
      "kind": "extra",
@@ -6148,13 +6304,6 @@
      "events": 2
     },
     {
-     "title": "ТОТ ЙОГА ЦЕНТР",
-     "username": "totyoga",
-     "kind": "extra",
-     "last_post": "2026-11-27T15:46:45+03:00",
-     "events": 2
-    },
-    {
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
@@ -6169,13 +6318,6 @@
      "events": 1
     },
     {
-     "title": "Feel it | Почувствуй",
-     "username": "feelfeelit",
-     "kind": "folder",
-     "last_post": "2026-11-29T11:08:26+03:00",
-     "events": 1
-    },
-    {
      "title": "Massage Band",
      "username": "sensmassagemasters",
      "kind": "folder",
@@ -6186,7 +6328,7 @@
      "title": "Sensual Party 5 декабря",
      "username": "sensualparty",
      "kind": "folder",
-     "last_post": "2026-11-24T21:14:01+03:00",
+     "last_post": "2026-11-29T14:40:56+03:00",
      "events": 1
     },
     {
@@ -6274,6 +6416,13 @@
      "events": 0
     },
     {
+     "title": "Feel it | Почувствуй",
+     "username": "feelfeelit",
+     "kind": "folder",
+     "last_post": "2026-11-29T11:08:26+03:00",
+     "events": 0
+    },
+    {
      "title": "FREEMA SPORT CLUB",
      "username": "freemasportclub",
      "kind": "folder",
@@ -6291,7 +6440,7 @@
      "title": "OWG Youth",
      "username": "owgyouth",
      "kind": "folder",
-     "last_post": "2026-11-28T17:35:28+03:00",
+     "last_post": "2026-11-29T13:32:12+03:00",
      "events": 0
     },
     {
