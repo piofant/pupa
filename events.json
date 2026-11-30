@@ -7903,7 +7903,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "craft"
      ],
      "adult": true,
      "author": "Уютное пространство",
@@ -7913,7 +7914,8 @@
      "hot_reason": "",
      "keys": [
       "7be49e113acb",
-      "72bcbb465aa2"
+      "72bcbb465aa2",
+      "d9492df59051"
      ],
      "found": "2026-11-26T20:45:16+03:00"
     },
@@ -8239,6 +8241,30 @@
      "found": "2026-11-19T16:45:08+03:00"
     },
     {
+     "key": "d5cf311fe038",
+     "title": "Дискуссионный клуб на Шухова",
+     "date": "2026-12-03",
+     "time": "19:30",
+     "place": "Москва, улица Шухова, 17 к2",
+     "price": "бесплатно",
+     "link": "https://pia.timepad.ru/event/2983190/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pia.timepad.ru/event/2983190/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Приключения и активности",
+     "author_url": "https://pia.timepad.ru/",
+     "image": "https://ucare.timepad.ru/135f7d44-c9d5-4167-87ca-efa7ace829f1/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d5cf311fe038"
+     ],
+     "found": "2026-11-30T20:45:18+03:00"
+    },
+    {
      "key": "bdc92a710b32",
      "title": "Плейбэк-перформанс «Где водятся волшебники?»",
      "date": "2026-12-03",
@@ -8537,31 +8563,6 @@
      "found": "2026-11-21T16:45:18+03:00"
     },
     {
-     "key": "b92cbe3a6b0c",
-     "title": "КИ: анатомические поезда по Майерсу",
-     "date": "2026-12-04",
-     "time": "19:00",
-     "place": "Бауманская, БЦ Басманов",
-     "price": null,
-     "link": "https://t.me/cimsk/7461",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "body"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "b92cbe3a6b0c"
-     ],
-     "found": "2026-11-30T08:45:13+03:00"
-    },
-    {
      "key": "e810986bd54c",
      "title": "Лекция «Одиссей 2.0: Кончаловский, Нолан, Пазолини»",
      "date": "2026-12-04",
@@ -8609,6 +8610,32 @@
       "cc8c3001c1a7"
      ],
      "found": "2026-11-22T08:45:00+03:00"
+    },
+    {
+     "key": "e4df6359ef53",
+     "title": "Тренировка по Майерсу для танца",
+     "date": "2026-12-04",
+     "time": "19:00",
+     "place": "Бауманская, Басманово",
+     "price": "2600 ₽ при оплате сегодня, потом 3200 ₽",
+     "link": "https://t.me/cimsk/7466",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://cdn4.telesco.pe/file/lB4fi6WLhmnP8aJMwUQsFCnN-C86UbcIXaKKdnwA-M5LcC2vlx2berUogW_w96ZKVTyzk6YiOPhzKtMCYvXiUjxbgfaC0Vs3w5kqf8ztavN4gPUZAv8l87XbqKJ-pEKw16nloncWG4DA2-Gk8iZ5S4ao9hv67jer_0RHWEhoW7q__L6QJNV7kfO_HoO3AEnzLsQ24dnYFHDosxeM4cYxuqH5cYdAIJvvYk0bGxsf0bSN1JkWL0yWt4pq_8jzldpOt17o-H46UB4AwLWGf7HO8VLumz53I4veAVzXFweWwgnU9lLNydSFlhpYO47ciWJmkjNdBfLCvnJZnyQ4wnmG4g.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e4df6359ef53",
+      "b92cbe3a6b0c"
+     ],
+     "found": "2026-11-30T08:45:13+03:00"
     },
     {
      "key": "3053e8f23655",
@@ -10333,6 +10360,30 @@
      "found": "2026-11-28T12:45:03+03:00"
     },
     {
+     "key": "8797b50237cd",
+     "title": "Мастер-класс по новогодним композициям",
+     "date": "2026-12-11",
+     "time": "18:00",
+     "place": "Москва, Профсоюзная улица, 93А, 6 этаж",
+     "price": "5500 ₽",
+     "link": "https://greencell.timepad.ru/event/4335241/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://greencell.timepad.ru/event/4335241/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Зеленая Ячейка",
+     "author_url": "https://greencell.timepad.ru/",
+     "image": "https://ucare.timepad.ru/40ad6141-3b61-468c-b917-14563701a4a5/-/crop/1672x940/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8797b50237cd"
+     ],
+     "found": "2026-11-30T20:45:18+03:00"
+    },
+    {
      "key": "bdd5c75d6e94",
      "title": "Искусство загадывать желания",
      "date": "2026-12-11",
@@ -11022,6 +11073,31 @@
       "f21bd923c895"
      ],
      "found": "2026-11-16T08:45:01+03:00"
+    },
+    {
+     "key": "90b9eff49134",
+     "title": "Чай по-московски: экскурсия с дегустацией",
+     "date": "2026-12-13",
+     "time": "13:00",
+     "place": "Москва, м. Трубная, чайная «Колокольников Чай»",
+     "price": "2500 ₽",
+     "link": "https://mosnowtourist.timepad.ru/event/4334493/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mosnowtourist.timepad.ru/event/4334493/",
+     "cats": [
+      "calm",
+      "watch"
+     ],
+     "adult": false,
+     "author": "ТУРИСТ",
+     "author_url": "https://mosnowtourist.timepad.ru/",
+     "image": "https://ucare.timepad.ru/ba4ca538-5924-40a3-bf0d-4e528b652ec5/-/crop/1462x822/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "90b9eff49134"
+     ],
+     "found": "2026-11-30T20:45:18+03:00"
     },
     {
      "key": "553b4cc1753b",
@@ -12454,13 +12530,13 @@
      "found": "2026-11-17T20:45:01+03:00"
     },
     {
-     "key": "f8914a2dfc0c",
+     "key": "cd49689c71b0",
      "title": "Каддл с кино",
      "date": "2026-12-19",
      "time": null,
-     "place": null,
+     "place": "Sense Cuddle",
      "price": "2 000 ₽",
-     "link": "https://t.me/sensecuddle/1740",
+     "link": "https://t.me/sensecuddle/1745",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -12470,10 +12546,11 @@
      "adult": false,
      "author": "Sense Cuddle Канал",
      "author_url": "https://t.me/sensecuddle",
-     "image": "https://cdn4.telesco.pe/file/jQtg4L5Tr27i_qu1MvSMK-nLLAhsQYO_rCNMFgs4UDU_IEO0bHO9zMSoeHb_0llL2RZuHz307KwuG-L-sif9DrHjS7tzkUuirWGWcaC7oqPVwHMreGyJQIwB-wyJ3VwqUvLBrP1YZ3nhbewnaotGrvTXs4ebCLWoOID79uVzN0w6Fd3_yw2oMaGX0rKAfrzhOVjk0Dk-ooiNH2pFqhx7YKM7kUVXW3hePXSqZjOdBYlqmWkNv_zCX9sBDt8nkYi3LBa6JE2EJzoUu3kpgObXX2mcqoGCXQL5VXOv6ONzc-vMVCmVtFTWXWfTiB0OGS6SMzRlPs_MtH7rPk5Je-uzqg.jpg",
+     "image": "https://cdn4.telesco.pe/file/WO27F-9zPxTI1Qsyq5YyEl-D90jJbp9Mp6rZw_5muFA7m67f1qqXcPgdJssTWc-qkFG63WeVupq6V9NlS0Np27XlZXc3RZ0MsH8ufxzJstWkWb6fkZLpR4T96p783P25gCAKAfjPRjsFxChJDCKnHqi6KJOxYWoNPHwekg5tU45btCIH6lK8ClOy3dHW8MXXK2xxwiAezoa_VnlkyosLHKOZIzNDiEeuzOVwfsWoMbl-3EVing26ils-HbKbre6gz-bsXjJmoZaXsV50Sm4hVNd0G2825JUzjGg03HJfBslPH_UQow5nW8Q3bQ1z5CGJNArXKdnzQXY5QaLrXvRpCA.jpg",
      "hot": true,
-     "hot_reason": "только при предзаписи 10 человек",
+     "hot_reason": "давно не было такого формата",
      "keys": [
+      "cd49689c71b0",
       "f8914a2dfc0c"
      ],
      "found": "2026-11-17T20:45:01+03:00"
@@ -14180,14 +14257,14 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-11-30T16:45:00+03:00",
-     "events": 202
+     "last_post": "2026-11-30T20:45:18+03:00",
+     "events": 205
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-11-30T16:01:28+03:00",
+     "last_post": "2026-11-30T18:05:12+03:00",
      "events": 38
     },
     {
@@ -14222,14 +14299,14 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-11-30T10:03:20+03:00",
+     "last_post": "2026-11-30T17:03:03+03:00",
      "events": 4
     },
     {
      "title": "Sense Cuddle Канал",
      "username": "sensecuddle",
      "kind": "folder",
-     "last_post": "2026-11-27T15:15:42+03:00",
+     "last_post": "2026-11-30T17:26:35+03:00",
      "events": 3
     },
     {
@@ -14257,7 +14334,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-11-30T16:43:46+03:00",
+     "last_post": "2026-11-30T20:15:55+03:00",
      "events": 2
     },
     {
@@ -14306,7 +14383,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-11-29T13:40:22+03:00",
+     "last_post": "2026-11-30T19:46:57+03:00",
      "events": 0
     },
     {
