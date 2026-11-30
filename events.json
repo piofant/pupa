@@ -7267,7 +7267,8 @@
      "hot_reason": "",
      "keys": [
       "bfb97dc1006c",
-      "e2694b4947cd"
+      "e2694b4947cd",
+      "1e72408ccba6"
      ],
      "found": "2026-11-25T08:45:00+03:00"
     },
@@ -7790,7 +7791,8 @@
      "keys": [
       "1a49867ad62e",
       "2b464456944e",
-      "1c7a6f511cd0"
+      "1c7a6f511cd0",
+      "92962ee36d7b"
      ],
      "found": "2026-11-23T20:45:06+03:00"
     },
@@ -7866,6 +7868,30 @@
       "20d43a45f870"
      ],
      "found": "2026-11-16T12:45:07+03:00"
+    },
+    {
+     "key": "6df73cfbf4e5",
+     "title": "Контактная импровизация: джем по средам",
+     "date": "2026-12-02",
+     "time": "21:05",
+     "place": "Аптекарский пер., 9, Центр Рипа",
+     "price": null,
+     "link": "https://t.me/cimsk/7465",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://cdn4.telesco.pe/file/eWVaK49SmyQ5wLs0_c2yhFOI0bdMWbEsenYo-kPgUB076MnmcuTS4x08uramoxxtzpzdqMm4vgp9C2mse0A7PTb4J0FwCZftuwOEDwx6pAvEyyzebgt56a9fwxm1JqUyW0gUS5fz7u78X0GPOh91tTdXXP2NpzFy5N3SX5JLvCigwpXlrYIuO45Bw3YneUdAmMbplL9SacEsZtxtcpUSSp8GiOL6QA2RP5gkVOBYyLIxa6nEntcq1_rtcrISg934MA0TyDWtS1Km19VXheHBI7u2xB9Oe1xBgiG68Scs3JFwSVy-QVFAKjbh70neTgEtcPVFTu1UnUVLLPnFE82VjA",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6df73cfbf4e5"
+     ],
+     "found": "2026-11-30T16:45:00+03:00"
     },
     {
      "key": "fa25177c50b6",
@@ -8412,6 +8438,31 @@
      "found": "2026-11-22T08:45:00+03:00"
     },
     {
+     "key": "3053e8f23655",
+     "title": "Театральный ужин «Демоническая женщина»",
+     "date": "2026-12-04",
+     "time": "19:30",
+     "place": "Ресторан ИЛЬ ФОРНО, ул. Неглинная, 8/10",
+     "price": "бесплатно",
+     "link": "https://gotonight.timepad.ru/event/4204717/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://gotonight.timepad.ru/event/4204717/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театральный ужин \"Каменный гость\"",
+     "author_url": "https://gotonight.timepad.ru/",
+     "image": "https://ucare.timepad.ru/00397f2c-aaef-4d18-bd62-c3d0b309a40a/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3053e8f23655"
+     ],
+     "found": "2026-11-30T16:45:00+03:00"
+    },
+    {
      "key": "e4f2356a301d",
      "title": "Bodywork: практика прикосновений",
      "date": "2026-12-04",
@@ -8891,16 +8942,18 @@
      "signup_url": null,
      "cats": [
       "dance",
-      "body"
+      "body",
+      "watch"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
      "author_url": "https://t.me/cimsk",
-     "image": null,
+     "image": "https://cdn4.telesco.pe/file/qjnxx9i5iVnQYLDKWaLquWw_HFW2Q8gftYXZLmEtcAmGMLeQjItMYVK7ccNcLRe3ptTdWAZiPYiJvDrrSmDN1lNPz-rKq38zpbBqRdr8FWYdlFEHQTF3cLtA9-uEJbsrUUoWXPjeYdjIPOpfrfnUpmVWZNxaBCAzMQUHHePXJ57B7Tb_MferFhsi5wQ0zwOKlSlWyv12w3U1NJisMrwyBBIfr4wIT8vJhqB5PJb5im15csAmLFoAGmX3RY-G-7u9Rz1L2hAarV0hljOxeAwKQXmlURRgGELO9HvqkQx8sRDnUWVBMfIG1NXktalJgPM_zsjYEDoJhiBKqwI86Gn0Mw",
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "c0e61d0daacc"
+      "c0e61d0daacc",
+      "cf3ccc02d3fc"
      ],
      "found": "2026-11-30T08:45:13+03:00"
     },
@@ -12123,9 +12176,10 @@
      "hot": true,
      "hot_reason": "особый формат для опытных",
      "keys": [
-      "8e9084befb32"
+      "8e9084befb32",
+      "1f2eff0f8a06"
      ],
-     "found": "2026-11-30T12:45:00+03:00"
+     "found": "2026-11-15T23:19:36+03:00"
     },
     {
      "key": "aed25de995e4",
@@ -12225,30 +12279,6 @@
       "050f32adf1bb"
      ],
      "found": "2026-11-17T20:45:01+03:00"
-    },
-    {
-     "key": "1f2eff0f8a06",
-     "title": "Группа Обни с Лерой Викторовной",
-     "date": "2026-12-19",
-     "time": null,
-     "place": "Obni(me) Москва",
-     "price": null,
-     "link": "https://t.me/cuddle_moscow/4909",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Obni(me) Москва",
-     "author_url": "https://t.me/cuddle_moscow",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "1f2eff0f8a06"
-     ],
-     "found": "2026-11-15T23:19:36+03:00"
     },
     {
      "key": "f8914a2dfc0c",
@@ -13977,22 +14007,22 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-11-30T12:45:00+03:00",
-     "events": 201
+     "last_post": "2026-11-30T16:45:00+03:00",
+     "events": 202
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-11-30T12:03:06+03:00",
-     "events": 37
+     "last_post": "2026-11-30T16:01:28+03:00",
+     "events": 38
     },
     {
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
      "last_post": "2026-11-30T12:16:45+03:00",
-     "events": 12
+     "events": 11
     },
     {
      "title": "FoShoo — любительский театр",
@@ -14054,21 +14084,21 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-11-30T09:54:25+03:00",
+     "last_post": "2026-11-30T16:43:46+03:00",
      "events": 2
     },
     {
      "title": "Sumerki: cuddles (Москва)",
      "username": "sumerki_cuddles",
      "kind": "folder",
-     "last_post": "2026-11-26T16:10:32+03:00",
+     "last_post": "2026-11-30T16:00:29+03:00",
      "events": 1
     },
     {
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-11-29T15:27:00+03:00",
+     "last_post": "2026-11-30T13:55:20+03:00",
      "events": 1
     },
     {
@@ -14096,7 +14126,7 @@
      "title": "SECTION",
      "username": "section_ecosystem",
      "kind": "folder",
-     "last_post": "2026-11-08T12:01:38+03:00",
+     "last_post": "2026-11-30T14:14:51+03:00",
      "events": 0
     },
     {
@@ -14145,7 +14175,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-11-30T11:08:01+03:00",
+     "last_post": "2026-11-30T13:34:02+03:00",
      "events": 0
     },
     {
