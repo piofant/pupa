@@ -238,6 +238,32 @@
      "found": "2026-11-18T09:00:02+03:00"
     },
     {
+     "key": "3d29bf591262",
+     "title": "Концерт-перформанс «Возможно мы»",
+     "date": "2026-11-30",
+     "time": "20:00",
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2258",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": "https://cdn4.telesco.pe/file/uJTQGbvg4Hhr7JCesrkoremnvWQ9CNHrubcqobld4_KQQipNiECNg2z2v-Nl8mXfYuavEHT4szTiR04zPtGEglyN_AwqPxxqkT2jLz-AvDFoStyUGf4IHDo9MSNuUbuUKC20BiveRK6anrpkJC2DHPaoSBDH2HywtejMA1vzFg6INzwH95n54mIYx2IUPOy9JJg7-wlryCQOIubsRhTdW-zx3kbddTrKZrLB67OgQvXmdllFBV15IUZLNh19JO5Ex-YKey0GQO-2tDWLtJ3yxBwktQ1Og8iGqa1YwUjtL8X8ldhflMsrSphRFwqYBRkrar660Wx_x5Pw52A5ECm7-Q.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3d29bf591262",
+      "9dba143c1dd3"
+     ],
+     "found": "2026-11-19T16:30:00+03:00"
+    },
+    {
      "key": "bbe1a53777d8",
      "title": "«Как далеко мы ушли от животных»: разговорная встреча",
      "date": "2026-11-30",
@@ -311,31 +337,6 @@
       "17beaf3797a1"
      ],
      "found": "2026-11-24T20:30:11+03:00"
-    },
-    {
-     "key": "9dba143c1dd3",
-     "title": "Концерт-перформанс «Возможно мы»",
-     "date": "2026-11-30",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/domradio_online/2214",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "music"
-     ],
-     "adult": false,
-     "author": "Дом Радио",
-     "author_url": "https://t.me/domradio_online",
-     "image": "https://cdn4.telesco.pe/file/AJydpyXF26pG1FAdtvZyTIxO-ambtVWsNyw9yDqxJ7dFGqkSc3fSoYS3csB0sImc5dHswrXmZXoJXmNYucjcF4QsF36393L1dGZuQkYy5b35zLfMqKWjmTfM6UxnuLzPN88zXex0nSqkGRRW84CQuXF90r3LC1QjC6_fyDBxd_XqLMkxpsiOqiKL7VlbZiNELs6tPCvuZUbunNTeuu-h_sc4zqNOWZ313a5va3SRmDhvvzIgLO_20P20eKe5RDA2bvjkp9YRcmEfvzxmR_Z54ybXanW9u5fx-unP7X-Cco1rhVc0fAcVROTesbeO1ceAhzbihS7Zlayd4zjS5TacDw.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "9dba143c1dd3"
-     ],
-     "found": "2026-11-19T16:30:00+03:00"
     },
     {
      "key": "ca8d0e909654",
@@ -734,6 +735,31 @@
       "1ffb5fb0e976"
      ],
      "found": "2026-11-25T08:30:00+03:00"
+    },
+    {
+     "key": "dc46248c71ae",
+     "title": "Лекция-практикум по сказкотерапии: архетип «Помощник»",
+     "date": "2026-12-02",
+     "time": "19:00",
+     "place": "пр. Тореза 98к1, зал «Четыре угла»",
+     "price": "500 ₽",
+     "link": "https://eto-raduga.timepad.ru/event/4332878/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://eto-raduga.timepad.ru/event/4332878/",
+     "cats": [
+      "circles",
+      "watch"
+     ],
+     "adult": false,
+     "author": "ЭТО Радуга",
+     "author_url": "https://eto-raduga.timepad.ru/",
+     "image": "https://ucare.timepad.ru/992b4b9f-90d1-49cd-8c0e-b9edaaa30776/-/crop/1365x768/6,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "dc46248c71ae"
+     ],
+     "found": "2026-11-30T16:30:01+03:00"
     },
     {
      "key": "973610155bd5",
@@ -1420,7 +1446,7 @@
      "author_url": "https://t.me/lifeisecstatic",
      "image": "https://cdn4.telesco.pe/file/XeGp3CeCvUVEhglnpp2Z6F2tPMG2K7dHs2xTxY7rbMsyKm5h4x2jBPuij3Nbc-IoeJCHRKqi2t62C76_bxuGAsYts1Yxfk--2TQ9xpjYlt96tXhkUId9vqn0M4FQt402PneHYkVqBBz47zp8dG93OT34ITnL35gbyfyNdAyr8jm-g_h7DRrfz0u4vMmY8jWrj6AuEzezVN1XZQ_34fgPoz6qrnlJuMBx6fYo8utg3alXQnTsFxUj2LFGEj9S9wxFMCXWKGWRt67QgBADps0LIrTtY4212n6rJjEYcHmz5TBBKKEnkBGP2oq5IPDyvWRomO2hPWD-UyJEHgZ5yJ8uIA.jpg",
      "hot": true,
-     "hot_reason": "юбилейный выпуск раз в год",
+     "hot_reason": "юбилей проекта, разовый вечер",
      "keys": [
       "f83876247d27",
       "b00a223f2be6",
@@ -2735,6 +2761,30 @@
      "found": "2026-11-16T02:48:51+03:00"
     },
     {
+     "key": "04d3ea112761",
+     "title": "Комикстерий: день свободного рисования",
+     "date": "2026-12-06",
+     "time": "13:00",
+     "place": "Библиотека Комиксов, 7-я Красноармейская 30",
+     "price": "бесплатно",
+     "link": "https://comix-library.timepad.ru/event/4331293/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://comix-library.timepad.ru/event/4331293/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека Комиксов",
+     "author_url": "https://comix-library.timepad.ru/",
+     "image": "https://ucare.timepad.ru/d095a8b9-b2f0-43f8-9927-78abf1f5d894/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "04d3ea112761"
+     ],
+     "found": "2026-11-30T16:30:01+03:00"
+    },
+    {
      "key": "d842527cd491",
      "title": "Праздник богини Хатхор",
      "date": "2026-12-06",
@@ -2858,6 +2908,30 @@
       "8a2c52ab5000"
      ],
      "found": "2026-11-17T20:30:01+03:00"
+    },
+    {
+     "key": "5e474cd47d5a",
+     "title": "Ролевая игра «Чикаго 30-х»",
+     "date": "2026-12-06",
+     "time": "18:00",
+     "place": "пространство рядом с м. Звенигородская",
+     "price": "1000 ₽",
+     "link": "https://t.me/jf_festival/1266",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Канал Just Friends коммьюнити",
+     "author_url": "https://t.me/jf_festival",
+     "image": "https://cdn4.telesco.pe/file/Rxri_W00zNAMmO4PnBa-vMKH9XSVCbHFN2_YA3hjiyfJgGjDocAiHxQupT3pCIyrUImEDb-9PiLX7PoZWyp7D_tVpewjdX6fSxCi4sMHkkBKg7Ar4QS45q1uk4PZ_NnhEVuUZe4gAiDxuVlQ9NE9KAK_rYH0PYWASWAqTyw_2BnuE3keKbXG-wFZttu00fJTG6HoRtqSx12x99qckbVda7xWcTv7vK-sskT1gDxKMvTxIJKSj7eSMYWeHAUsues-F6829YJhHDvX4nKlmEXoPIGl9RM4eIlDEKOKViqjglkNynDSZttSHXzxOrFelBdRqv-y62Wa-UBnG2h2p5DzLg.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5e474cd47d5a"
+     ],
+     "found": "2026-11-30T16:30:01+03:00"
     },
     {
      "key": "35ea977f2bcb",
@@ -3929,6 +4003,31 @@
      "found": "2026-11-26T12:30:00+03:00"
     },
     {
+     "key": "ba15285a83f4",
+     "title": "Арт-терапия «Я есть»: мандала моего тела",
+     "date": "2026-12-12",
+     "time": "14:30",
+     "place": "ул. Республиканская, 18 к1, оф. 17",
+     "price": "бесплатно",
+     "link": "https://meditatsiya-yoga.timepad.ru/event/4333092/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://meditatsiya-yoga.timepad.ru/event/4333092/",
+     "cats": [
+      "craft",
+      "body"
+     ],
+     "adult": false,
+     "author": "Молодежный психологический центр \"Квартира.ru\"",
+     "author_url": "https://meditatsiya-yoga.timepad.ru/",
+     "image": "https://ucare.timepad.ru/183efbca-091f-41df-975e-363b1a7f0d65/-/crop/1280x720/0,240/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ba15285a83f4"
+     ],
+     "found": "2026-11-30T16:30:01+03:00"
+    },
+    {
      "key": "ba831182632c",
      "title": "«Коза-дереза и путеводная звезда»",
      "date": "2026-12-12",
@@ -4598,6 +4697,30 @@
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
+     "key": "6aece16690d9",
+     "title": "Рождественский венок: скрапбукинг",
+     "date": "2026-12-17",
+     "time": "18:00",
+     "place": "ТК «Космос», ул. Типанова 27/39, секция 203",
+     "price": "бесплатно",
+     "link": "https://biblioteka-kosmos-event.timepad.ru/event/4132614/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-kosmos-event.timepad.ru/event/4132614/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека «Космос»",
+     "author_url": "https://biblioteka-kosmos-event.timepad.ru/",
+     "image": "https://ucare.timepad.ru/88f7546c-3d77-4e2d-9213-f64999ab4f74/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6aece16690d9"
+     ],
+     "found": "2026-11-30T16:30:01+03:00"
+    },
+    {
      "key": "8d7255004fe7",
      "title": "«Манифест верности»: показ танцперформанса",
      "date": "2026-12-17",
@@ -4889,6 +5012,31 @@
       "adb4fd69bf2f"
      ],
      "found": "2026-11-19T16:30:00+03:00"
+    },
+    {
+     "key": "cff6cf1f1468",
+     "title": "Спектакль «Бальзаминов»",
+     "date": "2026-12-18",
+     "time": "19:00",
+     "place": "Камерный театр «На Первой линии», В.О., 1-я линия 52, ауд. 48",
+     "price": "бесплатно",
+     "link": "https://phil-theatre.timepad.ru/event/4331676/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://phil-theatre.timepad.ru/event/4331676/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Камерный театр «На Первой линии»",
+     "author_url": "https://phil-theatre.timepad.ru/",
+     "image": "https://ucare.timepad.ru/ac81e8f2-2a34-4ffe-836f-17a9cfe410ea/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cff6cf1f1468"
+     ],
+     "found": "2026-11-30T16:30:01+03:00"
     },
     {
      "key": "1a45c0e06de4",
@@ -5210,6 +5358,30 @@
      "found": "2026-11-25T20:30:01+03:00"
     },
     {
+     "key": "2d5f5386f8be",
+     "title": "Картхолдер из кофейной пачки",
+     "date": "2026-12-20",
+     "time": "16:00",
+     "place": "Экоцентр Сборка, Газовая 10 Н",
+     "price": "900–1500 ₽",
+     "link": "https://ecosborka.timepad.ru/event/3948571/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://ecosborka.timepad.ru/event/3948571/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Экоцентр Сборка",
+     "author_url": "https://ecosborka.timepad.ru/",
+     "image": "https://ucare.timepad.ru/2516b350-c3d6-4e4f-ba6f-e2239a29bfdb/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2d5f5386f8be"
+     ],
+     "found": "2026-11-30T16:30:01+03:00"
+    },
+    {
      "key": "0ce5f60636ea",
      "title": "Мастер-класс «Каталог новогодних существ»",
      "date": "2026-12-20",
@@ -5452,6 +5624,30 @@
       "0ebc281fe77c"
      ],
      "found": "2026-11-27T08:30:15+03:00"
+    },
+    {
+     "key": "8f502597f375",
+     "title": "Макраме: новогодняя игрушка",
+     "date": "2026-12-24",
+     "time": "16:00",
+     "place": "пр. Тореза 98к1, зал «Четыре угла»",
+     "price": "500 ₽",
+     "link": "https://eto-raduga.timepad.ru/event/4332876/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://eto-raduga.timepad.ru/event/4332876/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "ЭТО Радуга",
+     "author_url": "https://eto-raduga.timepad.ru/",
+     "image": "https://ucare.timepad.ru/a208edf3-f118-4d88-952c-7701bf77decc/-/crop/1365x768/6,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8f502597f375"
+     ],
+     "found": "2026-11-30T16:30:01+03:00"
     },
     {
      "key": "ddee73c0f127",
@@ -6134,6 +6330,30 @@
      "found": "2026-11-24T12:30:00+03:00"
     },
     {
+     "key": "b447b4b419a2",
+     "title": "Макраме: новогодняя игрушка",
+     "date": "2026-12-29",
+     "time": "16:00",
+     "place": "пр. Тореза 98к1, зал «Четыре угла»",
+     "price": "500 ₽",
+     "link": "https://eto-raduga.timepad.ru/event/4332876/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://eto-raduga.timepad.ru/event/4332876/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "ЭТО Радуга",
+     "author_url": "https://eto-raduga.timepad.ru/",
+     "image": "https://ucare.timepad.ru/a208edf3-f118-4d88-952c-7701bf77decc/-/crop/1365x768/6,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b447b4b419a2"
+     ],
+     "found": "2026-11-30T16:30:01+03:00"
+    },
+    {
      "key": "6d88ae870cee",
      "title": "Живопись «Живой холст»",
      "date": "2026-12-29",
@@ -6331,6 +6551,30 @@
      "found": "2026-11-17T20:30:01+03:00"
     },
     {
+     "key": "b3c43c676ad0",
+     "title": "Коллажный мастер-класс: зин «тираж: 1 экз.»",
+     "date": "2027-01-06",
+     "time": "15:30",
+     "place": "Библиотечный Центр Общения «Современник», Заневский пр. 28",
+     "price": "бесплатно",
+     "link": "https://sovremennik-events.timepad.ru/event/4331582/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://sovremennik-events.timepad.ru/event/4331582/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотечный Центр Общения \"Современник\"",
+     "author_url": "https://sovremennik-events.timepad.ru/",
+     "image": "https://ucare.timepad.ru/729f1797-23a0-4b4e-be35-5f39cccd4a30/-/crop/1300x730/0,246/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b3c43c676ad0"
+     ],
+     "found": "2026-11-30T16:30:01+03:00"
+    },
+    {
      "key": "f523d0abfb0f",
      "title": "Play.Kiss: поцелуйная игра",
      "date": "2027-01-06",
@@ -6409,8 +6653,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-11-30T12:30:13+03:00",
-     "events": 131
+     "last_post": "2026-11-30T16:30:01+03:00",
+     "events": 140
     },
     {
      "title": "SensCafe 18+",
@@ -6423,7 +6667,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-11-30T11:32:51+03:00",
+     "last_post": "2026-11-30T15:49:00+03:00",
      "events": 15
     },
     {
@@ -6437,15 +6681,22 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-11-30T12:14:14+03:00",
+     "last_post": "2026-11-30T15:20:02+03:00",
      "events": 14
     },
     {
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
-     "last_post": "2026-11-29T17:47:01+03:00",
+     "last_post": "2026-11-30T15:27:41+03:00",
      "events": 9
+    },
+    {
+     "title": "Канал Just Friends коммьюнити",
+     "username": "jf_festival",
+     "kind": "folder",
+     "last_post": "2026-11-30T16:28:31+03:00",
+     "events": 7
     },
     {
      "title": "Школа КИ и Перфоманса СПБ",
@@ -6453,13 +6704,6 @@
      "kind": "extra",
      "last_post": "2026-11-18T02:29:15+03:00",
      "events": 7
-    },
-    {
-     "title": "Канал Just Friends коммьюнити",
-     "username": "jf_festival",
-     "kind": "folder",
-     "last_post": "2026-11-28T14:25:45+03:00",
-     "events": 6
     },
     {
      "title": "Каледонский Лес",
@@ -6479,14 +6723,14 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-11-30T11:59:57+03:00",
+     "last_post": "2026-11-30T13:59:57+03:00",
      "events": 4
     },
     {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-11-30T12:26:42+03:00",
+     "last_post": "2026-11-30T13:01:06+03:00",
      "events": 3
     },
     {
@@ -6535,7 +6779,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-11-30T09:54:25+03:00",
+     "last_post": "2026-11-30T13:19:14+03:00",
      "events": 2
     },
     {
@@ -6766,7 +7010,7 @@
      "title": "Ясно в Поляне",
      "username": "vse_yap",
      "kind": "folder",
-     "last_post": "2026-11-26T19:17:26+03:00",
+     "last_post": "2026-11-30T12:55:47+03:00",
      "events": 0
     }
    ]
