@@ -256,6 +256,30 @@
      "found": "2026-11-30T08:30:07+03:00"
     },
     {
+     "key": "fc34876db12d",
+     "title": "Роспись свечей в Московском Рынке",
+     "date": "2026-12-01",
+     "time": "19:00",
+     "place": "Московский Рынок, Решетникова 12, 2 этаж",
+     "price": "бесплатно",
+     "link": "https://moskovskiy-rynok.timepad.ru/event/4329006/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://moskovskiy-rynok.timepad.ru/event/4329006/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Московский Рынок",
+     "author_url": "https://moskovskiy-rynok.timepad.ru/",
+     "image": "https://ucare.timepad.ru/761f6708-2e68-49f3-b4a5-c1872be37a2b/-/crop/1280x720/0,776/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fc34876db12d"
+     ],
+     "found": "2026-12-01T16:30:00+03:00"
+    },
+    {
      "key": "4a8f97648794",
      "title": "Точка Импро: пробный урок по импровизации",
      "date": "2026-12-01",
@@ -607,6 +631,31 @@
      "found": "2026-11-18T08:30:00+03:00"
     },
     {
+     "key": "7651fa748d58",
+     "title": "Шоу «Среднячок»",
+     "date": "2026-12-02",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/shamina_sharit/3795",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Шамина шарит — дайджест импрова",
+     "author_url": "https://t.me/shamina_sharit",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7651fa748d58"
+     ],
+     "found": "2026-12-01T16:30:00+03:00"
+    },
+    {
      "key": "721f52be0e79",
      "title": "Мастер-класс «Этюд акрилом»",
      "date": "2026-12-03",
@@ -873,6 +922,31 @@
       "5fca506b7340"
      ],
      "found": "2026-11-19T20:30:00+03:00"
+    },
+    {
+     "key": "dafa63562d71",
+     "title": "Спектакль «Аплодисменты»: русские водевили",
+     "date": "2026-12-03",
+     "time": "19:30",
+     "place": "ДК им. Газа, пр. Стачек 72А, 3 этаж",
+     "price": "400 ₽",
+     "link": "https://teatr-tdi.timepad.ru/event/4337557/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-tdi.timepad.ru/event/4337557/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр Драматических Импровизаций",
+     "author_url": "https://teatr-tdi.timepad.ru/",
+     "image": "https://ucare.timepad.ru/309c8c10-d150-4bd5-97d2-ca55e8049fb3/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "dafa63562d71"
+     ],
+     "found": "2026-12-01T16:30:00+03:00"
     },
     {
      "key": "10183a1f17ae",
@@ -1576,7 +1650,8 @@
      "hot_reason": "",
      "keys": [
       "2e4e0dad3d32",
-      "21798ca42c82"
+      "21798ca42c82",
+      "a6dea64c52a9"
      ],
      "found": "2026-11-17T16:30:07+03:00"
     },
@@ -1902,6 +1977,31 @@
      "found": "2026-11-26T16:30:08+03:00"
     },
     {
+     "key": "f9473588ac66",
+     "title": "Абстрактная каллиграфия",
+     "date": "2026-12-05",
+     "time": "14:45",
+     "place": "Библиотека «Малоохтинская», Новочеркасский пр. 49/20",
+     "price": "бесплатно",
+     "link": "https://biblioteka-malookhtinskay.timepad.ru/event/4329197/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-malookhtinskay.timepad.ru/event/4329197/",
+     "cats": [
+      "craft",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Библиотека «Малоохтинская»",
+     "author_url": "https://biblioteka-malookhtinskay.timepad.ru/",
+     "image": "https://ucare.timepad.ru/eb44a5e3-ca25-4fe3-89b8-718a9bc8a1be/-/crop/2048x1152/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f9473588ac66"
+     ],
+     "found": "2026-12-01T16:30:00+03:00"
+    },
+    {
      "key": "67d07f226d28",
      "title": "Лекция-практикум «Допустимые сексуальные практики как исследовательский опыт»",
      "date": "2026-12-05",
@@ -2027,6 +2127,31 @@
       "4a163797c02b"
      ],
      "found": "2026-11-27T12:30:00+03:00"
+    },
+    {
+     "key": "6c59d8ea4e6c",
+     "title": "Магия круга: рисуем мандалу",
+     "date": "2026-12-05",
+     "time": "16:00",
+     "place": "Библиотека «Малоохтинская», Новочеркасский пр. 49/20",
+     "price": "бесплатно",
+     "link": "https://biblioteka-malookhtinskay.timepad.ru/event/4316841/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-malookhtinskay.timepad.ru/event/4316841/",
+     "cats": [
+      "craft",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Библиотека «Малоохтинская»",
+     "author_url": "https://biblioteka-malookhtinskay.timepad.ru/",
+     "image": "https://ucare.timepad.ru/88ea83c0-2e4c-461c-acc4-650919a7857a/-/crop/1920x1080/128,72/-/preview/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6c59d8ea4e6c"
+     ],
+     "found": "2026-12-01T16:30:00+03:00"
     },
     {
      "key": "dfa6a2bca4fe",
@@ -2939,6 +3064,31 @@
      "found": "2026-11-30T08:30:07+03:00"
     },
     {
+     "key": "6d5eecec2111",
+     "title": "Спектакль «Пикник» по пьесе Аррабаля",
+     "date": "2026-12-06",
+     "time": "19:00",
+     "place": "Детский творческий центр «Театральная Семья», пр. Обуховской Обороны 121а",
+     "price": "бесплатно",
+     "link": "https://detskiy-tvorcheskiy-event.timepad.ru/event/4334399/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://detskiy-tvorcheskiy-event.timepad.ru/event/4334399/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Детский творческий центр \"Театральная Семья\"",
+     "author_url": "https://detskiy-tvorcheskiy-event.timepad.ru/",
+     "image": "https://ucare.timepad.ru/79999925-cd9d-450b-a5d5-5ade52f10f32/-/crop/5892x3314/0,303/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6d5eecec2111"
+     ],
+     "found": "2026-12-01T16:30:00+03:00"
+    },
+    {
      "key": "bcf6ecdfa4bc",
      "title": "Шоу «Гексли» (импро)",
      "date": "2026-12-06",
@@ -2986,7 +3136,8 @@
      "keys": [
       "8770683424a8",
       "3f484e8db253",
-      "be6d1a28ed27"
+      "be6d1a28ed27",
+      "8b499bcea2a1"
      ],
      "found": "2026-11-23T12:00:22+03:00"
     },
@@ -4177,13 +4328,13 @@
      "found": "2026-11-28T16:30:00+03:00"
     },
     {
-     "key": "d092999a069b",
-     "title": "Ecstatic Dance в ТОТ",
+     "key": "8510c3a535c5",
+     "title": "Ecstatic Dance в ТОТ Сенная",
      "date": "2026-12-12",
      "time": "19:30",
-     "place": "ТОТ Сенная, Московский пр., 4",
+     "place": "ТОТ Йога Центр, Сенная",
      "price": "1500 рублей при оплате до 11.12; 2000 рублей в день меропри…",
-     "link": "https://t.me/totyoga/3059",
+     "link": "https://t.me/totyoga/3063",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -4193,10 +4344,11 @@
      "adult": false,
      "author": "ТОТ ЙОГА ЦЕНТР",
      "author_url": "https://t.me/totyoga",
-     "image": "https://cdn4.telesco.pe/file/WR1fkXek8njGg0gKlp3y02vv_OnfoWJJc9z1ZdXofayI0xskiUjdpa2E0X4Z_4CgQJtrv17e5dzN5imzg2Z6Kv53BZVd99vJJ5VxgBIfuQE3v2ShdeaMQ0t7FDvAKbYcIth3JlewD8PQd1ZFZqrOdFKNL4NcQmqP1NtPJ2a7bB1nY_8Zcr01U-KXoRlh1kL6CvvsNoba__Lvf7XtbaI7Cj8kSYtqZnRhX-B6fb97Ue83ufiG8-EyWrf4vT_JZM2zr5PETdUy4hbO_9unjJ5TrezjpgWkWfu8t7zcfMn_DEF1OsUG0LUsBytYigDGH-IsfRMucCi9xPZFX0n5AaMtgw.jpg",
+     "image": "https://cdn4.telesco.pe/file/phsWUaq4oUkFo0gZMg3MqoK1dDqBt7BSOF7tcM28l5htlUMobLn-mpg9Rn6BabLvBhnhk6lvlWbieOgRWOwQqvKnKOU9hS1XHg0N1srJj8q9CVB7O47Icl8qmd4xUF16kiJOjsHXqfqKZFQ6JuJxvpxO2sKgo1PzIr_QGr8cDNF2lc0NgJsjq1TqOU5tPEKWuSXhQXyGAfWGwkF7l4OYHFWf_Pd4Y0ygD_1nOtM-ALXNp4Q3m-1I5KLjQKYz5Kn6ZuvhNXwNS2U4lPYbYbvu5_1NSg6UHRSRjhiywq8MgT28oIXqo-hTPnAeS33bKHDh8YHyzN79hKUCMky0nJFgBQ.jpg",
      "hot": true,
      "hot_reason": "всего 16 участников",
      "keys": [
+      "8510c3a535c5",
       "d092999a069b"
      ],
      "found": "2026-11-27T09:00:02+03:00"
@@ -4577,26 +4729,27 @@
      "found": "2026-11-21T20:30:00+03:00"
     },
     {
-     "key": "637ac92238c3",
-     "title": "Лекция «Любовь как маленькая смерть» о любви в танце",
+     "key": "67534f94a5bd",
+     "title": "Лекция «Любовь как маленькая смерть» о современном танце",
      "date": "2026-12-15",
-     "time": null,
-     "place": "Дом Радио",
-     "price": null,
-     "link": "https://t.me/domradio_online/2237",
-     "source": "Пост в канале",
-     "signup_url": null,
+     "time": "20:00",
+     "place": "Дом Радио, Невский 62",
+     "price": "бесплатно",
+     "link": "https://domradio.timepad.ru/event/4334959/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://domradio.timepad.ru/event/4334959/",
      "cats": [
       "watch",
       "dance"
      ],
      "adult": false,
      "author": "Дом Радио",
-     "author_url": "https://t.me/domradio_online",
-     "image": "https://cdn4.telesco.pe/file/DDFm6PYsMvNZUkZanYreFt-JK4FfgY8wkhRjTvmNxxtqW-zw6kpiHHx6zQWIjzPg9Oyy3XDONnX0aUUPWyeD1hssDOoUNbxrp7hmSUAy0ZGbpdE5SldeMdzLT4k7EushAHGQ6Y4oAG3P_tpchvScWsjBFu_zPLCp5DSl2-0ktmgVVqEXPd6JyPaZDjSmutk8QMElzGHTuRPd3FBkdP8H97rZNu30spsA523_7JTePgaozGi_Eqt9KCecXRgENFV3OAcnXUFqntKtmkNskej1lmq9FfUD_nLGQh2pnd4QS9vfGIVqDJ3Zbx0bSH3lvfw__nlRI1yGLD4gekO-ETnSXA.jpg",
+     "author_url": "https://domradio.timepad.ru/",
+     "image": "https://ucare.timepad.ru/1049ed5b-1a18-476d-b578-840a45c0340f/-/crop/2667x1498/0,714/-/resize/1920x1080/",
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "67534f94a5bd",
       "637ac92238c3",
       "7d3aeaf54e14"
      ],
@@ -5310,6 +5463,31 @@
      "found": "2026-12-01T12:30:00+03:00"
     },
     {
+     "key": "79bea0be962a",
+     "title": "108 кругов Сурья Намаскар на солнцестояние",
+     "date": "2026-12-19",
+     "time": "19:00",
+     "place": "ТОТ Йога Центр, Сенная",
+     "price": null,
+     "link": "https://t.me/totyoga/3063",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "ТОТ ЙОГА ЦЕНТР",
+     "author_url": "https://t.me/totyoga",
+     "image": "https://cdn4.telesco.pe/file/phsWUaq4oUkFo0gZMg3MqoK1dDqBt7BSOF7tcM28l5htlUMobLn-mpg9Rn6BabLvBhnhk6lvlWbieOgRWOwQqvKnKOU9hS1XHg0N1srJj8q9CVB7O47Icl8qmd4xUF16kiJOjsHXqfqKZFQ6JuJxvpxO2sKgo1PzIr_QGr8cDNF2lc0NgJsjq1TqOU5tPEKWuSXhQXyGAfWGwkF7l4OYHFWf_Pd4Y0ygD_1nOtM-ALXNp4Q3m-1I5KLjQKYz5Kn6ZuvhNXwNS2U4lPYbYbvu5_1NSg6UHRSRjhiywq8MgT28oIXqo-hTPnAeS33bKHDh8YHyzN79hKUCMky0nJFgBQ.jpg",
+     "hot": true,
+     "hot_reason": "проходит дважды в год",
+     "keys": [
+      "79bea0be962a"
+     ],
+     "found": "2026-12-01T16:30:00+03:00"
+    },
+    {
      "key": "cc41c42cf76d",
      "title": "«Подарок для Королевы»: вечер партнёров Playground",
      "date": "2026-12-19",
@@ -5576,6 +5754,31 @@
       "f9decf2117f2"
      ],
      "found": "2026-11-16T20:30:04+03:00"
+    },
+    {
+     "key": "190c43e95553",
+     "title": "Книжный клуб + рукоделие",
+     "date": "2026-12-23",
+     "time": "19:00",
+     "place": "Палата ремёсел, Каменностровский 64Ф",
+     "price": "бесплатно",
+     "link": "https://palata-remesel.timepad.ru/event/4334597/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://palata-remesel.timepad.ru/event/4334597/",
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Молодёжное пространство \"Палата ремёсел\"",
+     "author_url": "https://palata-remesel.timepad.ru/",
+     "image": "https://ucare.timepad.ru/707da57a-1455-427c-8773-3cbe2017bda0/-/crop/2560x1441/0,446/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "190c43e95553"
+     ],
+     "found": "2026-12-01T16:30:00+03:00"
     },
     {
      "key": "d115c0f6d4a3",
@@ -5965,6 +6168,31 @@
       "6dfb69a1cd6d"
      ],
      "found": "2026-11-28T20:30:00+03:00"
+    },
+    {
+     "key": "41b24473388d",
+     "title": "Спектакль «Снился мне сад»",
+     "date": "2026-12-25",
+     "time": "19:30",
+     "place": "Малый зал ДК им. Газа, пр. Стачек 72",
+     "price": "бесплатно",
+     "link": "https://teatr-tdi.timepad.ru/event/4337555/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-tdi.timepad.ru/event/4337555/",
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Театр Драматических Импровизаций",
+     "author_url": "https://teatr-tdi.timepad.ru/",
+     "image": "https://ucare.timepad.ru/5d0ef002-0cd1-4529-bf9b-c4c6c75761d7/-/crop/2560x1440/0,99/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "41b24473388d"
+     ],
+     "found": "2026-12-01T16:30:00+03:00"
     },
     {
      "key": "1d674762c946",
@@ -6586,7 +6814,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "music",
+      "calm"
      ],
      "adult": false,
      "author": "Ecstatic Dance Spb",
@@ -6596,9 +6826,61 @@
      "hot_reason": "раз в год, Новый год",
      "keys": [
       "dfcd771d368f",
-      "363c7d73e198"
+      "363c7d73e198",
+      "98933b0e37b8"
      ],
      "found": "2026-11-17T20:30:01+03:00"
+    },
+    {
+     "key": "b272aa0e5c56",
+     "title": "Горячие классы йоги «Провожаем старый год»",
+     "date": "2026-12-31",
+     "time": null,
+     "place": "ТОТ Йога Центр, Сенная",
+     "price": null,
+     "link": "https://t.me/totyoga/3063",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "ТОТ ЙОГА ЦЕНТР",
+     "author_url": "https://t.me/totyoga",
+     "image": "https://cdn4.telesco.pe/file/phsWUaq4oUkFo0gZMg3MqoK1dDqBt7BSOF7tcM28l5htlUMobLn-mpg9Rn6BabLvBhnhk6lvlWbieOgRWOwQqvKnKOU9hS1XHg0N1srJj8q9CVB7O47Icl8qmd4xUF16kiJOjsHXqfqKZFQ6JuJxvpxO2sKgo1PzIr_QGr8cDNF2lc0NgJsjq1TqOU5tPEKWuSXhQXyGAfWGwkF7l4OYHFWf_Pd4Y0ygD_1nOtM-ALXNp4Q3m-1I5KLjQKYz5Kn6ZuvhNXwNS2U4lPYbYbvu5_1NSg6UHRSRjhiywq8MgT28oIXqo-hTPnAeS33bKHDh8YHyzN79hKUCMky0nJFgBQ.jpg",
+     "hot": true,
+     "hot_reason": "формат только в последний день года",
+     "keys": [
+      "b272aa0e5c56"
+     ],
+     "found": "2026-12-01T16:30:00+03:00"
+    },
+    {
+     "key": "8b1a5c70c34c",
+     "title": "Рождественский Ecstatic Wild Weekend «Волшебная академия счастья»",
+     "date": "2027-01-03",
+     "time": null,
+     "place": "Ретритный центр «Медведица Шанти», Тверская область",
+     "price": null,
+     "link": "https://t.me/lifeisecstatic/5739",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
+     "author_url": "https://t.me/lifeisecstatic",
+     "image": "https://cdn4.telesco.pe/file/dCXhmeF1izDBqki7f3iRkqsdMUDYMnBirB6nWMoA0RdutLYgsfZAiX-X-eX-FKr1BFypg3FuNUINUHd0kc23zdpkSwAEy6tFqe92Igr4mDNPoQRFGG515GhxVEQP_nsbg8HCNGSRIRMo2F00ShTrNMTz5X6HYeglDIpocncYUwdnumVZ5-mx1ya05xbt2K4r2tttGesDAm3-wFOpOdIk6Zx-YB1GBwRb8HdHhDCWtOqTr3sAljO6djstMRuJqzOThkOjieCfSt62dv2qihShZKaRSDOsP6smKy_qN7ktB3Qz7aWuObJUouFsXSf05pg4gbNfbnsULvYCpxq1on9hLg.jpg",
+     "hot": true,
+     "hot_reason": "пятидневный ретрит раз в сезон",
+     "keys": [
+      "8b1a5c70c34c"
+     ],
+     "found": "2026-12-01T16:30:00+03:00"
     },
     {
      "key": "b3c43c676ad0",
@@ -6703,8 +6985,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-01T12:30:00+03:00",
-     "events": 142
+     "last_post": "2026-12-01T16:30:00+03:00",
+     "events": 150
     },
     {
      "title": "SensCafe 18+",
@@ -6717,7 +6999,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-01T09:55:23+03:00",
+     "last_post": "2026-12-01T15:50:37+03:00",
      "events": 14
     },
     {
@@ -6731,14 +7013,14 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-11-30T15:20:02+03:00",
-     "events": 13
+     "last_post": "2026-12-01T15:11:18+03:00",
+     "events": 12
     },
     {
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
-     "last_post": "2026-11-30T15:27:41+03:00",
+     "last_post": "2026-12-01T14:45:34+03:00",
      "events": 8
     },
     {
@@ -6752,14 +7034,14 @@
      "title": "Школа КИ и Перфоманса СПБ",
      "username": "cischoolspb",
      "kind": "extra",
-     "last_post": "2026-11-18T02:29:15+03:00",
+     "last_post": "2026-12-01T13:32:49+03:00",
      "events": 7
     },
     {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-01T11:59:57+03:00",
+     "last_post": "2026-12-01T13:59:57+03:00",
      "events": 5
     },
     {
@@ -6777,18 +7059,25 @@
      "events": 5
     },
     {
-     "title": "Play.Event - общение и саморазвитие",
-     "username": "play_events",
-     "kind": "folder",
-     "last_post": "2026-11-28T10:04:00+03:00",
-     "events": 4
+     "title": "ТОТ ЙОГА ЦЕНТР",
+     "username": "totyoga",
+     "kind": "extra",
+     "last_post": "2026-12-01T12:48:43+03:00",
+     "events": 5
     },
     {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-01T09:31:07+03:00",
-     "events": 3
+     "last_post": "2026-12-01T16:16:45+03:00",
+     "events": 4
+    },
+    {
+     "title": "Play.Event - общение и саморазвитие",
+     "username": "play_events",
+     "kind": "folder",
+     "last_post": "2026-11-28T10:04:00+03:00",
+     "events": 4
     },
     {
      "title": "Playground.SPb 18+",
@@ -6798,17 +7087,17 @@
      "events": 3
     },
     {
-     "title": "ТОТ ЙОГА ЦЕНТР",
-     "username": "totyoga",
+     "title": "Шамина шарит — дайджест импрова",
+     "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-11-30T18:31:15+03:00",
+     "last_post": "2026-12-01T14:05:13+03:00",
      "events": 3
     },
     {
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-11-29T20:24:47+03:00",
+     "last_post": "2026-12-01T12:33:51+03:00",
      "events": 2
     },
     {
@@ -6823,13 +7112,6 @@
      "username": "rabbitholelab",
      "kind": "folder",
      "last_post": "2026-11-29T22:33:55+03:00",
-     "events": 2
-    },
-    {
-     "title": "Шамина шарит — дайджест импрова",
-     "username": "shamina_sharit",
-     "kind": "extra",
-     "last_post": "2026-12-01T10:51:47+03:00",
      "events": 2
     },
     {
@@ -7046,7 +7328,7 @@
      "title": "эМпров Театр",
      "username": "mprovtheatre",
      "kind": "extra",
-     "last_post": "2026-11-27T14:52:52+03:00",
+     "last_post": "2026-12-01T15:52:52+03:00",
      "events": 0
     },
     {
