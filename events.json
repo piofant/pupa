@@ -7506,6 +7506,54 @@
      "found": "2026-11-29T16:45:06+03:00"
     },
     {
+     "key": "3fca5b5882ba",
+     "title": "Мастер-класс: макраме-ёлочка и саше",
+     "date": "2026-12-02",
+     "time": "17:00",
+     "place": "Флаувау, Мясницкая 14/2 с.1",
+     "price": "2000 ₽",
+     "link": "https://flauvau.timepad.ru/event/4340647/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://flauvau.timepad.ru/event/4340647/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Флаувау",
+     "author_url": "https://flauvau.timepad.ru/",
+     "image": "https://ucare.timepad.ru/3d44f1e9-39a8-4185-b5e8-c8d4097cc9d0/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3fca5b5882ba"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
+     "key": "fcca5413c4a9",
+     "title": "Мастер-класс: хвойный венчик с гирляндой",
+     "date": "2026-12-02",
+     "time": "17:00",
+     "place": "Флаувау, Мясницкая 14/2 с.1",
+     "price": "3900 ₽",
+     "link": "https://flauvau.timepad.ru/event/4340819/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://flauvau.timepad.ru/event/4340819/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Флаувау",
+     "author_url": "https://flauvau.timepad.ru/",
+     "image": "https://ucare.timepad.ru/09da8837-8a72-4f34-90af-52860eac4120/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fcca5413c4a9"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
      "key": "dd26fbe38924",
      "title": "Презентация выставки «Китайское искусство»",
      "date": "2026-12-02",
@@ -7607,7 +7655,7 @@
      "title": "Обнимательные встречи Obni(me)",
      "date": "2026-12-02",
      "time": "19:00",
-     "place": null,
+     "place": "Москва",
      "price": "2900 ₽",
      "link": "https://t.me/cuddle_moscow/4958",
      "source": "Пост в канале",
@@ -7623,6 +7671,7 @@
      "hot_reason": "",
      "keys": [
       "63d149fbbb0d",
+      "a9c54587825e",
       "95c0cff62cac"
      ],
      "found": "2026-11-30T12:45:00+03:00"
@@ -7651,7 +7700,8 @@
       "7be49e113acb",
       "72bcbb465aa2",
       "d9492df59051",
-      "e0a1a6f0fbac"
+      "e0a1a6f0fbac",
+      "d71834bf5339"
      ],
      "found": "2026-11-26T20:45:16+03:00"
     },
@@ -7880,9 +7930,82 @@
      "hot_reason": "",
      "keys": [
       "accd6520e731",
-      "f3fb2a43f868"
+      "f3fb2a43f868",
+      "c59e3da670a5"
      ],
      "found": "2026-11-30T08:45:13+03:00"
+    },
+    {
+     "key": "d3e06c10e246",
+     "title": "Мастер-класс: бархатный шар с новогодним декором",
+     "date": "2026-12-03",
+     "time": "13:00",
+     "place": "Флаувау, Мясницкая 14/2 с.1",
+     "price": "2900 ₽",
+     "link": "https://flauvau.timepad.ru/event/4340189/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://flauvau.timepad.ru/event/4340189/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Флаувау",
+     "author_url": "https://flauvau.timepad.ru/",
+     "image": "https://ucare.timepad.ru/f70a9bce-f6e3-4ff6-be1c-ccbae249961b/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d3e06c10e246"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
+     "key": "0936c501fded",
+     "title": "Мастер-класс: макраме-ёлочка и саше",
+     "date": "2026-12-03",
+     "time": "13:00",
+     "place": "Флаувау, Мясницкая 14/2 с.1",
+     "price": "2000 ₽",
+     "link": "https://flauvau.timepad.ru/event/4340647/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://flauvau.timepad.ru/event/4340647/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Флаувау",
+     "author_url": "https://flauvau.timepad.ru/",
+     "image": "https://ucare.timepad.ru/3d44f1e9-39a8-4185-b5e8-c8d4097cc9d0/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0936c501fded"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
+     "key": "78c6e544fb20",
+     "title": "Мастер-класс: хвойный венчик с гирляндой",
+     "date": "2026-12-03",
+     "time": "13:00",
+     "place": "Флаувау, Мясницкая 14/2 с.1",
+     "price": "3900 ₽",
+     "link": "https://flauvau.timepad.ru/event/4340819/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://flauvau.timepad.ru/event/4340819/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Флаувау",
+     "author_url": "https://flauvau.timepad.ru/",
+     "image": "https://ucare.timepad.ru/09da8837-8a72-4f34-90af-52860eac4120/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "78c6e544fb20"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "02e7f9a532fb",
@@ -7955,7 +8078,8 @@
      "hot_reason": "",
      "keys": [
       "703a9b011e11",
-      "16cccb10c607"
+      "16cccb10c607",
+      "8b3c338340e3"
      ],
      "found": "2026-11-30T08:45:13+03:00"
     },
@@ -8235,7 +8359,7 @@
      "date": "2026-12-04",
      "time": "18:30",
      "place": "м. Бутырская",
-     "price": null,
+     "price": "1500 ₽",
      "link": "https://t.me/uyutnoeprostranstvoo/769",
      "source": "Пост в канале",
      "signup_url": null,
@@ -8252,7 +8376,8 @@
      "keys": [
       "c58a340fd297",
       "0838b7972da6",
-      "7d89caee64c8"
+      "7d89caee64c8",
+      "659618e88f71"
      ],
      "found": "2026-11-29T12:45:00+03:00"
     },
@@ -8577,6 +8702,30 @@
       "48d4647ef67d"
      ],
      "found": "2026-11-23T16:45:01+03:00"
+    },
+    {
+     "key": "9a0e337b318b",
+     "title": "Мастер-класс «Рождественские венки»",
+     "date": "2026-12-05",
+     "time": "13:00",
+     "place": "Пелегрина, Народная 12 стр 2",
+     "price": "6000 ₽",
+     "link": "https://pelegrina.timepad.ru/event/4337729/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pelegrina.timepad.ru/event/4337729/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Пелегрина",
+     "author_url": "https://pelegrina.timepad.ru/",
+     "image": "https://ucare.timepad.ru/5cbd6de1-e674-43b3-b2ab-e314127f10de/-/crop/1641x924/0,499/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9a0e337b318b"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "8152a8af7f16",
@@ -9070,7 +9219,8 @@
      "keys": [
       "a35ca7da67e5",
       "6727e41e883c",
-      "b4ae1af28002"
+      "b4ae1af28002",
+      "7a9ac6a4e93e"
      ],
      "found": "2026-11-17T08:45:00+03:00"
     },
@@ -9635,6 +9785,30 @@
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
+     "key": "972171fcfa8c",
+     "title": "Караоке",
+     "date": "2026-12-06",
+     "time": "20:30",
+     "place": "Уютное пространство, Бутырская",
+     "price": "1000 ₽",
+     "link": "https://t.me/uyutnoeprostranstvoo/774",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Уютное пространство",
+     "author_url": "https://t.me/uyutnoeprostranstvoo",
+     "image": "https://cdn4.telesco.pe/file/mE_YcsMYBl8LeiLaexwxCaLr3PQlEesIkBOM6zVWk3xF4O2f_wSMIj8UwW-V8K9KInhGDMnTPMGKx9ZVoy-0fmWwKdYvDR68VTUjlR9oTssbmodhpW0u4LQnleZW6IwIJi66kkWH3yH9cfBDGwaGydDxtJykIskcM6wJVNgWQ9zFsh1Fe3kgCZxvCyVCsTBIg7ZNQjXc3K3z6MdKdl-Khp6pcGgAfLFYgy-3iomFFYkMmZ-Zlunnto74trIU4gGXtNp1sr7pns6pmF_-6knfQk7-mkYe0KNAT9hKkqBMUE_JkZx2AdoHPV5IHwCjpYpvtGG9_gXJMFwZE6EvUKWdSg.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "972171fcfa8c"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
      "key": "bb5af65b98bc",
      "title": "Спектакль «Урод» в FoShoo",
      "date": "2026-12-06",
@@ -9832,6 +10006,30 @@
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
+     "key": "cbcb8630f9d6",
+     "title": "Мастер-класс: рождественские композиции в коробках",
+     "date": "2026-12-08",
+     "time": "19:30",
+     "place": "Пелегрина, Народная 12с2",
+     "price": "6000 ₽",
+     "link": "https://pelegrina.timepad.ru/event/4337738/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pelegrina.timepad.ru/event/4337738/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Пелегрина",
+     "author_url": "https://pelegrina.timepad.ru/",
+     "image": "https://ucare.timepad.ru/019dd059-6868-4763-8288-f4dddea11629/-/crop/1920x1080/0,735/-/preview/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cbcb8630f9d6"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
      "key": "24224ef8809d",
      "title": "Кинк и Фетиш: вечеринка Шибаришной",
      "date": "2026-12-08",
@@ -10009,6 +10207,32 @@
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
+     "key": "998d046014a3",
+     "title": "Театрализованная читка «Бунин. Окаянные дни»",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "place": "Павильон «Рабочий и колхозница», пр. Мира 123Б",
+     "price": "бесплатно",
+     "link": "https://lektorij-vdnh.timepad.ru/event/4337094/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://lektorij-vdnh.timepad.ru/event/4337094/",
+     "cats": [
+      "watch",
+      "theatre",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Лекторий ВДНХ х АРТ-Лаборатория",
+     "author_url": "https://lektorij-vdnh.timepad.ru/",
+     "image": "https://ucare.timepad.ru/c49af2d1-4090-433a-8d46-ac7fac4b77cc/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "998d046014a3"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
      "key": "042d1f8ded1a",
      "title": "Антикринж + импровизация",
      "date": "2026-12-09",
@@ -10058,6 +10282,30 @@
       "c36414aa546e"
      ],
      "found": "2026-11-16T12:45:07+03:00"
+    },
+    {
+     "key": "1b39643d0130",
+     "title": "Стендап в Триггер баре",
+     "date": "2026-12-09",
+     "time": "19:30",
+     "place": "Бар Триггер, Варшавское шоссе 45",
+     "price": "бесплатно",
+     "link": "https://stendap-tsekh.timepad.ru/event/4337924/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://stendap-tsekh.timepad.ru/event/4337924/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Стендап Цех",
+     "author_url": "https://stendap-tsekh.timepad.ru/",
+     "image": "https://ucare.timepad.ru/cca961c7-5c92-4980-8608-e5e846668e06/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1b39643d0130"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "0fe31e2131c9",
@@ -10303,6 +10551,30 @@
       "9c77163d1ccf"
      ],
      "found": "2026-11-27T12:45:00+03:00"
+    },
+    {
+     "key": "0b436cc8d5c8",
+     "title": "Мастер-класс «Рождественские венки»",
+     "date": "2026-12-10",
+     "time": "19:30",
+     "place": "Пелегрина, Народная 12 стр 2",
+     "price": "6000 ₽",
+     "link": "https://pelegrina.timepad.ru/event/4337729/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pelegrina.timepad.ru/event/4337729/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Пелегрина",
+     "author_url": "https://pelegrina.timepad.ru/",
+     "image": "https://ucare.timepad.ru/5cbd6de1-e674-43b3-b2ab-e314127f10de/-/crop/1641x924/0,499/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0b436cc8d5c8"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "8a8e650a37d5",
@@ -10575,7 +10847,8 @@
       "820ef97ea3b6",
       "c7151538d843",
       "bb63697ede95",
-      "c56d4b88d51b"
+      "c56d4b88d51b",
+      "d3c1535a8d81"
      ],
      "found": "2026-11-15T23:19:36+03:00"
     },
@@ -10703,6 +10976,30 @@
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
+     "key": "71c1111789eb",
+     "title": "Мастер-класс «Рождественские венки»",
+     "date": "2026-12-12",
+     "time": "13:00",
+     "place": "Пелегрина, Народная 12 стр 2",
+     "price": "6000 ₽",
+     "link": "https://pelegrina.timepad.ru/event/4337729/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pelegrina.timepad.ru/event/4337729/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Пелегрина",
+     "author_url": "https://pelegrina.timepad.ru/",
+     "image": "https://ucare.timepad.ru/5cbd6de1-e674-43b3-b2ab-e314127f10de/-/crop/1641x924/0,499/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "71c1111789eb"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
      "key": "c568d938f138",
      "title": "Мастер-класс «Ёлка как в Пинтерест»",
      "date": "2026-12-12",
@@ -10749,6 +11046,30 @@
       "c3463da0b80d"
      ],
      "found": "2026-11-27T12:45:00+03:00"
+    },
+    {
+     "key": "c781ba0d4650",
+     "title": "Чайная дегустация пуэров",
+     "date": "2026-12-12",
+     "time": "15:00",
+     "place": "Зелёная Ячейка, Профсоюзная 93А",
+     "price": "бесплатно",
+     "link": "https://greencell.timepad.ru/event/4337698/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://greencell.timepad.ru/event/4337698/",
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "Зеленая Ячейка",
+     "author_url": "https://greencell.timepad.ru/",
+     "image": "https://ucare.timepad.ru/932540c0-33b4-4beb-a4fd-90702f5c1b61/-/crop/2048x1151/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c781ba0d4650"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "7111ad2ab49f",
@@ -10969,6 +11290,30 @@
       "e3dc4e90f1a2"
      ],
      "found": "2026-11-16T12:45:07+03:00"
+    },
+    {
+     "key": "561bb66fcd71",
+     "title": "DESIRE: Зодиак, астрология соблазна",
+     "date": "2026-12-12",
+     "time": null,
+     "place": "Москва",
+     "price": null,
+     "link": "https://t.me/sram_sram18/3034",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Срамота 18+",
+     "author_url": "https://t.me/sram_sram18",
+     "image": "https://cdn4.telesco.pe/file/mroVk-eUgt1YMRVQGWYQOto71zI8r37C2Z_IRBk93ygw36Tiay4bv_zMtuvK3upGVTHyFU6WZg1jAoadToImZZof01geCDTt661Y35FbcGNUT2IwZmwBgVKaRqSsWJqfRu3DqF3WiH8yuQ3fbnxCrpwj7oLFUUbm15hXe7nOXD011SKR0aF805e2gj-r9NTUQIgpqMBzkmYPfKMDfO6vVCUHB4GLX3ypQ9yTl6b3WHWIodY21m1aFHWKvWT-xsMWUZVHH6lSYJE38wjahr5PL3jJ_FI0zfLnuiVyjsJFL7rtBHtz3R_dCTGojss85xUqX5LzFvvIOl_uEfqvBXVMBA.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "561bb66fcd71"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "f4bc0c4332a5",
@@ -11511,6 +11856,30 @@
      "found": "2026-11-20T16:45:15+03:00"
     },
     {
+     "key": "c03e8988e0a2",
+     "title": "Стендап в баре Чук",
+     "date": "2026-12-13",
+     "time": "19:00",
+     "place": "Клуб Бар Чук, Староваганьковский пер. 19 стр.3",
+     "price": "бесплатно",
+     "link": "https://stendap-tsekh.timepad.ru/event/4337925/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://stendap-tsekh.timepad.ru/event/4337925/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Стендап Цех",
+     "author_url": "https://stendap-tsekh.timepad.ru/",
+     "image": "https://ucare.timepad.ru/2daa0e44-9647-4765-8334-4a4eb1525b59/-/crop/1672x940/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c03e8988e0a2"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
      "key": "373ea27b649f",
      "title": "Мастерская коллажа «Портрет уходящего года»",
      "date": "2026-12-13",
@@ -11736,6 +12105,30 @@
       "258d554e2d8d"
      ],
      "found": "2026-11-20T16:45:15+03:00"
+    },
+    {
+     "key": "42189730b4a1",
+     "title": "Мастер-класс: рождественские композиции в коробках",
+     "date": "2026-12-15",
+     "time": "19:30",
+     "place": "Пелегрина, Народная 12с2",
+     "price": "6000 ₽",
+     "link": "https://pelegrina.timepad.ru/event/4337738/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pelegrina.timepad.ru/event/4337738/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Пелегрина",
+     "author_url": "https://pelegrina.timepad.ru/",
+     "image": "https://ucare.timepad.ru/019dd059-6868-4763-8288-f4dddea11629/-/crop/1920x1080/0,735/-/preview/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "42189730b4a1"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "aaaf8daf2af8",
@@ -11985,6 +12378,30 @@
      "found": "2026-11-25T16:45:00+03:00"
     },
     {
+     "key": "fec857d1cd75",
+     "title": "Мастер-класс «Рождественские венки»",
+     "date": "2026-12-17",
+     "time": "19:30",
+     "place": "Пелегрина, Народная 12 стр 2",
+     "price": "6000 ₽",
+     "link": "https://pelegrina.timepad.ru/event/4337729/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pelegrina.timepad.ru/event/4337729/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Пелегрина",
+     "author_url": "https://pelegrina.timepad.ru/",
+     "image": "https://ucare.timepad.ru/5cbd6de1-e674-43b3-b2ab-e314127f10de/-/crop/1641x924/0,499/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fec857d1cd75"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
      "key": "78b6cb112804",
      "title": "Трогательный Практикум (LeMoor)",
      "date": "2026-12-17",
@@ -12183,6 +12600,31 @@
       "d696985071af"
      ],
      "found": "2026-11-28T20:45:04+03:00"
+    },
+    {
+     "key": "9b1fa0cf8bf7",
+     "title": "Рок-квартирник от Добролюбов Арт",
+     "date": "2026-12-18",
+     "time": "20:00",
+     "place": "Уютное пространство, Бутырская",
+     "price": "1500 ₽",
+     "link": "https://t.me/uyutnoeprostranstvoo/774",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Уютное пространство",
+     "author_url": "https://t.me/uyutnoeprostranstvoo",
+     "image": "https://cdn4.telesco.pe/file/mE_YcsMYBl8LeiLaexwxCaLr3PQlEesIkBOM6zVWk3xF4O2f_wSMIj8UwW-V8K9KInhGDMnTPMGKx9ZVoy-0fmWwKdYvDR68VTUjlR9oTssbmodhpW0u4LQnleZW6IwIJi66kkWH3yH9cfBDGwaGydDxtJykIskcM6wJVNgWQ9zFsh1Fe3kgCZxvCyVCsTBIg7ZNQjXc3K3z6MdKdl-Khp6pcGgAfLFYgy-3iomFFYkMmZ-Zlunnto74trIU4gGXtNp1sr7pns6pmF_-6knfQk7-mkYe0KNAT9hKkqBMUE_JkZx2AdoHPV5IHwCjpYpvtGG9_gXJMFwZE6EvUKWdSg.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9b1fa0cf8bf7"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "80a6fc47f893",
@@ -12775,6 +13217,32 @@
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
+     "key": "9f05b57fa0e0",
+     "title": "Новогодний вечер практик",
+     "date": "2026-12-20",
+     "time": "18:00",
+     "place": "Уютное пространство, Бутырская",
+     "price": "2000 ₽",
+     "link": "https://t.me/uyutnoeprostranstvoo/774",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Уютное пространство",
+     "author_url": "https://t.me/uyutnoeprostranstvoo",
+     "image": "https://cdn4.telesco.pe/file/mE_YcsMYBl8LeiLaexwxCaLr3PQlEesIkBOM6zVWk3xF4O2f_wSMIj8UwW-V8K9KInhGDMnTPMGKx9ZVoy-0fmWwKdYvDR68VTUjlR9oTssbmodhpW0u4LQnleZW6IwIJi66kkWH3yH9cfBDGwaGydDxtJykIskcM6wJVNgWQ9zFsh1Fe3kgCZxvCyVCsTBIg7ZNQjXc3K3z6MdKdl-Khp6pcGgAfLFYgy-3iomFFYkMmZ-Zlunnto74trIU4gGXtNp1sr7pns6pmF_-6knfQk7-mkYe0KNAT9hKkqBMUE_JkZx2AdoHPV5IHwCjpYpvtGG9_gXJMFwZE6EvUKWdSg.jpg",
+     "hot": true,
+     "hot_reason": "новогодний формат, раз в год",
+     "keys": [
+      "9f05b57fa0e0",
+      "f055045910b5"
+     ],
+     "found": "2026-12-02T08:45:00+03:00"
+    },
+    {
      "key": "d9809d4a29cb",
      "title": "Театральный вечер студии «Пикколо»",
      "date": "2026-12-20",
@@ -12874,30 +13342,6 @@
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
-     "key": "f055045910b5",
-     "title": "Новогодний вечер практик",
-     "date": "2026-12-20",
-     "time": null,
-     "place": "Уютное пространство",
-     "price": null,
-     "link": "https://t.me/uyutnoeprostranstvoo/773",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm"
-     ],
-     "adult": false,
-     "author": "Уютное пространство",
-     "author_url": "https://t.me/uyutnoeprostranstvoo",
-     "image": "https://cdn4.telesco.pe/file/B15KSbv01aHUmpvSxTZHRK1jpC1PCEf5W8RcMnZZS7pQnJcD2Gd4bVkZPmYi970J1MSXPUEFchC2RPqZ4buBlaxo53KBvnhkuwmIWWiWUyhTqtQfL4sxauz8F5-AiHSq46C7HyVzkyOByG84LhkEWly_reO7MDXZiTb39cRdK5Tcu-3nONm9kFxVZWO__pDPJqdNd5JUghBOza96hgC3txOoLfy9YlM6W5mjDYrPhhDIwZQafM7LOBz7FgcDh-UD85OxgADONqdUuaDMXQ4zjMTFfAoIxwxT1YxxHAbaQ0j6GosbAI8F6ezQKjcI0gKCKim7STxVx15KQP4J_432kw.jpg",
-     "hot": true,
-     "hot_reason": "новогодний формат раз в год",
-     "keys": [
-      "f055045910b5"
-     ],
-     "found": "2026-12-02T08:45:00+03:00"
-    },
-    {
      "key": "480463f6c471",
      "title": "Спектакль «Любовь Громова» в FoShoo",
      "date": "2026-12-20",
@@ -12920,7 +13364,8 @@
      "keys": [
       "480463f6c471",
       "01e4c7c41592",
-      "e006b7508657"
+      "e006b7508657",
+      "934e2b78d3d6"
      ],
      "found": "2026-11-17T08:45:00+03:00"
     },
@@ -12948,6 +13393,31 @@
       "ee1d83025b7d"
      ],
      "found": "2026-11-25T20:45:14+03:00"
+    },
+    {
+     "key": "4069fe3de9fc",
+     "title": "Спектакль «Медея»",
+     "date": "2026-12-21",
+     "time": "20:00",
+     "place": "VS театр (Новая сцена), Ольховская 14с2",
+     "price": "1000–2000 ₽",
+     "link": "https://teatr-ostrov.timepad.ru/event/4331185/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-ostrov.timepad.ru/event/4331185/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "театр ОСТРОВ",
+     "author_url": "https://teatr-ostrov.timepad.ru/",
+     "image": "https://ucare.timepad.ru/51bb0a2a-f3f3-4984-bd3d-9e070f22360e/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4069fe3de9fc"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "415a59a5823b",
@@ -13200,6 +13670,54 @@
      "found": "2026-11-23T20:45:06+03:00"
     },
     {
+     "key": "096933f79a4d",
+     "title": "Мастер-класс: рождественские композиции в коробках",
+     "date": "2026-12-24",
+     "time": "19:30",
+     "place": "Пелегрина, Народная 12с2",
+     "price": "6000 ₽",
+     "link": "https://pelegrina.timepad.ru/event/4337738/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pelegrina.timepad.ru/event/4337738/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Пелегрина",
+     "author_url": "https://pelegrina.timepad.ru/",
+     "image": "https://ucare.timepad.ru/019dd059-6868-4763-8288-f4dddea11629/-/crop/1920x1080/0,735/-/preview/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "096933f79a4d"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
+     "key": "20a9121b1e18",
+     "title": "Новогодний каддл «Обнималити»",
+     "date": "2026-12-25",
+     "time": "18:30",
+     "place": "Уютное пространство, Чистые пруды",
+     "price": "1800 ₽; две подруги 2600 ₽",
+     "link": "https://t.me/uyutnoeprostranstvoo/774",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Уютное пространство",
+     "author_url": "https://t.me/uyutnoeprostranstvoo",
+     "image": "https://cdn4.telesco.pe/file/mE_YcsMYBl8LeiLaexwxCaLr3PQlEesIkBOM6zVWk3xF4O2f_wSMIj8UwW-V8K9KInhGDMnTPMGKx9ZVoy-0fmWwKdYvDR68VTUjlR9oTssbmodhpW0u4LQnleZW6IwIJi66kkWH3yH9cfBDGwaGydDxtJykIskcM6wJVNgWQ9zFsh1Fe3kgCZxvCyVCsTBIg7ZNQjXc3K3z6MdKdl-Khp6pcGgAfLFYgy-3iomFFYkMmZ-Zlunnto74trIU4gGXtNp1sr7pns6pmF_-6knfQk7-mkYe0KNAT9hKkqBMUE_JkZx2AdoHPV5IHwCjpYpvtGG9_gXJMFwZE6EvUKWdSg.jpg",
+     "hot": true,
+     "hot_reason": "новогодний каддл раз в год",
+     "keys": [
+      "20a9121b1e18"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
      "key": "dc1e423e5617",
      "title": "Мастер-класс: венок из искусственной хвои",
      "date": "2026-12-25",
@@ -13393,6 +13911,30 @@
       "b0c0de92c390"
      ],
      "found": "2026-11-29T16:45:06+03:00"
+    },
+    {
+     "key": "c75c633ff193",
+     "title": "Мастер-класс «Рождественские венки»",
+     "date": "2026-12-26",
+     "time": "17:00",
+     "place": "Пелегрина, Народная 12 стр 2",
+     "price": "6000 ₽",
+     "link": "https://pelegrina.timepad.ru/event/4337729/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pelegrina.timepad.ru/event/4337729/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Пелегрина",
+     "author_url": "https://pelegrina.timepad.ru/",
+     "image": "https://ucare.timepad.ru/5cbd6de1-e674-43b3-b2ab-e314127f10de/-/crop/1641x924/0,499/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c75c633ff193"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "8af157122b25",
@@ -13715,6 +14257,31 @@
      "found": "2026-11-24T16:45:00+03:00"
     },
     {
+     "key": "47137f25b1ef",
+     "title": "Лекция-концерт «Импровизация: свобода проявляться»",
+     "date": "2026-12-27",
+     "time": "19:00",
+     "place": "Москва, м. Кропоткинская",
+     "price": "2300–3800 ₽",
+     "link": "https://anna-auris.timepad.ru/event/4337742/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://anna-auris.timepad.ru/event/4337742/",
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Анна Аурис",
+     "author_url": "https://anna-auris.timepad.ru/",
+     "image": "https://ucare.timepad.ru/6ede8f59-c8c6-48b1-8c25-6e52c944c397/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "47137f25b1ef"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
      "key": "2e89e27c9aad",
      "title": "Киберхор: поём новогоднее",
      "date": "2026-12-27",
@@ -13888,6 +14455,30 @@
       "978bf7edc26c"
      ],
      "found": "2026-11-20T12:45:23+03:00"
+    },
+    {
+     "key": "747473ebeedd",
+     "title": "Мастер-класс: рождественские композиции в коробках",
+     "date": "2026-12-28",
+     "time": "19:30",
+     "place": "Пелегрина, Народная 12с2",
+     "price": "6000 ₽",
+     "link": "https://pelegrina.timepad.ru/event/4337738/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pelegrina.timepad.ru/event/4337738/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Пелегрина",
+     "author_url": "https://pelegrina.timepad.ru/",
+     "image": "https://ucare.timepad.ru/019dd059-6868-4763-8288-f4dddea11629/-/crop/1920x1080/0,735/-/preview/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "747473ebeedd"
+     ],
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "2da66546964a",
@@ -14411,49 +15002,49 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-02T12:45:00+03:00",
-     "events": 205
+     "last_post": "2026-12-02T16:45:13+03:00",
+     "events": 225
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-02T11:11:01+03:00",
+     "last_post": "2026-12-02T16:01:01+03:00",
      "events": 29
     },
     {
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-01T20:56:06+03:00",
+     "last_post": "2026-12-02T15:28:50+03:00",
      "events": 11
     },
     {
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-01T21:43:34+03:00",
+     "last_post": "2026-12-02T13:20:32+03:00",
+     "events": 8
+    },
+    {
+     "title": "Уютное пространство",
+     "username": "uyutnoeprostranstvoo",
+     "kind": "extra",
+     "last_post": "2026-12-02T15:29:09+03:00",
      "events": 8
     },
     {
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-01T18:36:01+03:00",
-     "events": 6
+     "last_post": "2026-12-02T14:51:01+03:00",
+     "events": 7
     },
     {
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
      "last_post": "2026-12-01T21:38:09+03:00",
-     "events": 5
-    },
-    {
-     "title": "Уютное пространство",
-     "username": "uyutnoeprostranstvoo",
-     "kind": "extra",
-     "last_post": "2026-12-01T22:29:41+03:00",
      "events": 5
     },
     {
@@ -14502,7 +15093,7 @@
      "title": "Потанцуем полежим ⚪️",
      "username": "mariamtanec",
      "kind": "folder",
-     "last_post": "2026-12-01T14:44:12+03:00",
+     "last_post": "2026-12-02T16:04:38+03:00",
      "events": 1
     },
     {
@@ -14586,7 +15177,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-02T09:15:14+03:00",
+     "last_post": "2026-12-02T14:43:22+03:00",
      "events": 0
     },
     {
