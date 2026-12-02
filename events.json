@@ -7404,35 +7404,10 @@
       "1c7a6f511cd0",
       "92962ee36d7b",
       "fa25177c50b6",
+      "03d331acd3bb",
       "126ca3f72cd2"
      ],
      "found": "2026-11-23T20:45:06+03:00"
-    },
-    {
-     "key": "b947226084f5",
-     "title": "Каддл в Норе",
-     "date": "2026-12-02",
-     "time": "19:30",
-     "place": "Нора (Москва)",
-     "price": null,
-     "link": "https://t.me/da_budet_cuddle/1860",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Каддл пати Марии Зобниной и команды",
-     "author_url": "https://t.me/da_budet_cuddle",
-     "image": "https://cdn4.telesco.pe/file/JdCLkaNePyqsP2ubOCuUtKGCVfI8BR4kTP_ajKt5SD5dMoQOEd8aJEV9iyopH520j0HybEw6m1l5Egu3qPgZ7j0UsEOv8ysfoX1Mv0inMwW-XUi8WKu1djTTJfRbZ36QHWxkWJWnGm6w6kG2lkoeVcea8xI3BAxEFDuU1GxeLlzu_0lr7XGhPNThdVatNO1-06wX0WzdslSVR2Y8NG3AeOonWIbZg6KtdU3rNKExJmDRA6upSODnz_37g6WteTuWBJqzP5WGEuEyUKaIc1Q5J6_qSVkG3cssgrX-DaJYvbIloew7yqiDC17-fQOrHj_g4oQuBHzjmqyGg8uE_eFqCg.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "b947226084f5",
-      "b7b13322591d"
-     ],
-     "found": "2026-12-01T08:45:01+03:00"
     },
     {
      "key": "50f8d5d977d3",
@@ -7457,6 +7432,32 @@
       "50f8d5d977d3"
      ],
      "found": "2026-11-28T16:45:01+03:00"
+    },
+    {
+     "key": "b947226084f5",
+     "title": "Новогодний каддл в будни",
+     "date": "2026-12-02",
+     "time": "19:30",
+     "place": "Нора",
+     "price": null,
+     "link": "https://t.me/da_budet_cuddle/1860",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Каддл пати Марии Зобниной и команды",
+     "author_url": "https://t.me/da_budet_cuddle",
+     "image": "https://cdn4.telesco.pe/file/JdCLkaNePyqsP2ubOCuUtKGCVfI8BR4kTP_ajKt5SD5dMoQOEd8aJEV9iyopH520j0HybEw6m1l5Egu3qPgZ7j0UsEOv8ysfoX1Mv0inMwW-XUi8WKu1djTTJfRbZ36QHWxkWJWnGm6w6kG2lkoeVcea8xI3BAxEFDuU1GxeLlzu_0lr7XGhPNThdVatNO1-06wX0WzdslSVR2Y8NG3AeOonWIbZg6KtdU3rNKExJmDRA6upSODnz_37g6WteTuWBJqzP5WGEuEyUKaIc1Q5J6_qSVkG3cssgrX-DaJYvbIloew7yqiDC17-fQOrHj_g4oQuBHzjmqyGg8uE_eFqCg.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b947226084f5",
+      "b7b13322591d"
+     ],
+     "found": "2026-12-01T08:45:01+03:00"
     },
     {
      "key": "c7ff8126b76e",
@@ -8494,7 +8495,8 @@
      "hot_reason": "ретрит до 30 человек, разовый",
      "keys": [
       "54232560e9c7",
-      "7a3d8132e099"
+      "7a3d8132e099",
+      "9835cadfb535"
      ],
      "found": "2026-11-29T12:45:00+03:00"
     },
@@ -8795,30 +8797,6 @@
       "846f34f6b66a"
      ],
      "found": "2026-11-30T12:45:00+03:00"
-    },
-    {
-     "key": "9835cadfb535",
-     "title": "Телесные ритмы: тактильная встреча",
-     "date": "2026-12-05",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/sram_sram18/3030",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "Срамота 18+",
-     "author_url": "https://t.me/sram_sram18",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "9835cadfb535"
-     ],
-     "found": "2026-12-02T09:00:02+03:00"
     },
     {
      "key": "faed5b65e973",
@@ -9730,27 +9708,27 @@
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
-     "key": "c4030946d2d6",
-     "title": "ИмпроКультура: антикринж для интровертов",
+     "key": "042d1f8ded1a",
+     "title": "Антикринж + импровизация",
      "date": "2026-12-09",
      "time": "19:30",
      "place": "ул. Сергия Радонежского 15-17с28",
      "price": "990 ₽",
-     "link": "https://improvhome.timepad.ru/event/2597941/",
+     "link": "https://improvhome.timepad.ru/event/3598525/",
      "source": "Страница на Таймпаде",
-     "signup_url": "https://improvhome.timepad.ru/event/2597941/",
+     "signup_url": "https://improvhome.timepad.ru/event/3598525/",
      "cats": [
       "theatre"
      ],
      "adult": false,
-     "author": "improvhome",
+     "author": "ИмпроКультура",
      "author_url": "https://improvhome.timepad.ru/",
      "image": "https://ucare.timepad.ru/38a0a93a-d232-40f5-92b5-7afd39d3fa5b/-/crop/11340x6372/0,0/-/resize/1920x1080/",
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "c4030946d2d6",
-      "042d1f8ded1a"
+      "042d1f8ded1a",
+      "c4030946d2d6"
      ],
      "found": "2026-11-15T23:28:44+03:00"
     },
@@ -10145,6 +10123,31 @@
       "100ea0aac1b5"
      ],
      "found": "2026-11-18T16:45:01+03:00"
+    },
+    {
+     "key": "aabbc05c1e2f",
+     "title": "Лекция о балах Достоевского и мастер-класс по бальным танцам",
+     "date": "2026-12-11",
+     "time": "19:00",
+     "place": "Библиотека им. Ф.М. Достоевского, Чистопрудный бульвар 23 стр 1",
+     "price": "бесплатно",
+     "link": "https://biblioteka-im-f-m-dostoev.timepad.ru/event/4324122/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-im-f-m-dostoev.timepad.ru/event/4324122/",
+     "cats": [
+      "watch",
+      "dance"
+     ],
+     "adult": false,
+     "author": "Библиотека им.Ф.М.Достоевского",
+     "author_url": "https://biblioteka-im-f-m-dostoev.timepad.ru/",
+     "image": "https://ucare.timepad.ru/6104af30-2c6a-4ccb-8571-ce55ba56c168/-/crop/1920x1081/0,180/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "aabbc05c1e2f"
+     ],
+     "found": "2026-12-02T12:45:00+03:00"
     },
     {
      "key": "203de57c5e04",
@@ -12072,7 +12075,8 @@
      "hot_reason": "ретрит раз в год, ночь солнцестояния",
      "keys": [
       "9d05ba174456",
-      "933bf04887cf"
+      "933bf04887cf",
+      "97158bff1d93"
      ],
      "found": "2026-11-25T16:45:00+03:00"
     },
@@ -12271,31 +12275,6 @@
       "f8914a2dfc0c"
      ],
      "found": "2026-11-17T20:45:01+03:00"
-    },
-    {
-     "key": "97158bff1d93",
-     "title": "Карачун: банная ночь возрождения",
-     "date": "2026-12-19",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/sram_sram18/3030",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm",
-      "body"
-     ],
-     "adult": true,
-     "author": "Срамота 18+",
-     "author_url": "https://t.me/sram_sram18",
-     "image": null,
-     "hot": true,
-     "hot_reason": "банная ночь раз в сезон",
-     "keys": [
-      "97158bff1d93"
-     ],
-     "found": "2026-12-02T09:00:02+03:00"
     },
     {
      "key": "87f753bf69c0",
@@ -13875,7 +13854,8 @@
      "keys": [
       "890f912b94d9",
       "9332fa91a960",
-      "9349a1765740"
+      "9349a1765740",
+      "2cede12ab146"
      ],
      "found": "2026-11-19T16:45:08+03:00"
     },
@@ -14130,14 +14110,14 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-02T08:45:00+03:00",
-     "events": 204
+     "last_post": "2026-12-02T12:45:00+03:00",
+     "events": 205
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-01T17:21:02+03:00",
+     "last_post": "2026-12-02T11:11:01+03:00",
      "events": 29
     },
     {
@@ -14159,7 +14139,7 @@
      "username": "sram_sram18",
      "kind": "folder",
      "last_post": "2026-12-01T18:36:01+03:00",
-     "events": 8
+     "events": 6
     },
     {
      "title": "LeMoor Cloob инфо",
@@ -14193,7 +14173,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-01T14:05:13+03:00",
+     "last_post": "2026-12-02T12:43:55+03:00",
      "events": 2
     },
     {
@@ -14207,7 +14187,7 @@
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2026-12-01T07:52:58+03:00",
+     "last_post": "2026-12-02T08:56:01+03:00",
      "events": 1
     },
     {
@@ -14298,14 +14278,14 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-01T11:07:10+03:00",
+     "last_post": "2026-12-02T11:42:30+03:00",
      "events": 0
     },
     {
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-02T00:47:05+03:00",
+     "last_post": "2026-12-02T09:15:14+03:00",
      "events": 0
     },
     {
