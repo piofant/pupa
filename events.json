@@ -8399,7 +8399,7 @@
      "title": "Вечер практик в Уютном пространстве",
      "date": "2026-12-04",
      "time": "18:30",
-     "place": "Бутырская, Уютное пространство",
+     "place": "Уютное пространство, м. Бутырская",
      "price": "1500 ₽",
      "link": "https://t.me/uyutnoeprostranstvoo/769",
      "source": "Пост в канале",
@@ -8475,10 +8475,10 @@
     },
     {
      "key": "d95f10d093e4",
-     "title": "Блюзовая вечеринка",
+     "title": "Блюзовая вечеринка в ОКЦ САО",
      "date": "2026-12-04",
      "time": "19:00",
-     "place": "ГБУ ОКЦ САО, Кронштадтский б-р, 37г",
+     "place": "ГБУ ОКЦ САО, Кронштадтский бульвар 37г",
      "price": "бесплатно",
      "link": "https://kyltorg-sao.timepad.ru/event/4312482/",
      "source": "Страница на Таймпаде",
@@ -8522,6 +8522,33 @@
      "found": "2026-11-21T16:45:18+03:00"
     },
     {
+     "key": "e4df6359ef53",
+     "title": "КИ-класс по Майерсу: поддержки и тонус",
+     "date": "2026-12-04",
+     "time": "19:00",
+     "place": "БЦ Басманов, Бауманская",
+     "price": "3200 ₽",
+     "link": "https://t.me/cimsk/7466",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://cdn4.telesco.pe/file/lB4fi6WLhmnP8aJMwUQsFCnN-C86UbcIXaKKdnwA-M5LcC2vlx2berUogW_w96ZKVTyzk6YiOPhzKtMCYvXiUjxbgfaC0Vs3w5kqf8ztavN4gPUZAv8l87XbqKJ-pEKw16nloncWG4DA2-Gk8iZ5S4ao9hv67jer_0RHWEhoW7q__L6QJNV7kfO_HoO3AEnzLsQ24dnYFHDosxeM4cYxuqH5cYdAIJvvYk0bGxsf0bSN1JkWL0yWt4pq_8jzldpOt17o-H46UB4AwLWGf7HO8VLumz53I4veAVzXFweWwgnU9lLNydSFlhpYO47ciWJmkjNdBfLCvnJZnyQ4wnmG4g.jpg",
+     "hot": true,
+     "hot_reason": "последнее занятие цикла",
+     "keys": [
+      "e4df6359ef53",
+      "b92cbe3a6b0c",
+      "dccb92c3d440"
+     ],
+     "found": "2026-11-30T08:45:13+03:00"
+    },
+    {
      "key": "e810986bd54c",
      "title": "Лекция «Одиссей 2.0: Кончаловский, Нолан, Пазолини»",
      "date": "2026-12-04",
@@ -8547,10 +8574,10 @@
     },
     {
      "key": "e4c9df46b1cb",
-     "title": "Наброски с натурщиком в Марьиной Роще",
+     "title": "Наброски с натуры в Марьиной Роще",
      "date": "2026-12-04",
      "time": "19:00",
-     "place": "Октябрьская ул. 58",
+     "place": "КЦ «Марьина роща», Октябрьская 58",
      "price": "бесплатно",
      "link": "https://artsvao.timepad.ru/event/2996771/",
      "source": "Страница на Таймпаде",
@@ -8593,33 +8620,6 @@
       "cc8c3001c1a7"
      ],
      "found": "2026-11-22T08:45:00+03:00"
-    },
-    {
-     "key": "e4df6359ef53",
-     "title": "Тренировка по Майерсу для танца",
-     "date": "2026-12-04",
-     "time": "19:00",
-     "place": "Бауманская, Басманово",
-     "price": "2600 ₽ при оплате сегодня, потом 3200 ₽",
-     "link": "https://t.me/cimsk/7466",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://cdn4.telesco.pe/file/lB4fi6WLhmnP8aJMwUQsFCnN-C86UbcIXaKKdnwA-M5LcC2vlx2berUogW_w96ZKVTyzk6YiOPhzKtMCYvXiUjxbgfaC0Vs3w5kqf8ztavN4gPUZAv8l87XbqKJ-pEKw16nloncWG4DA2-Gk8iZ5S4ao9hv67jer_0RHWEhoW7q__L6QJNV7kfO_HoO3AEnzLsQ24dnYFHDosxeM4cYxuqH5cYdAIJvvYk0bGxsf0bSN1JkWL0yWt4pq_8jzldpOt17o-H46UB4AwLWGf7HO8VLumz53I4veAVzXFweWwgnU9lLNydSFlhpYO47ciWJmkjNdBfLCvnJZnyQ4wnmG4g.jpg",
-     "hot": true,
-     "hot_reason": "последнее занятие цикла",
-     "keys": [
-      "e4df6359ef53",
-      "b92cbe3a6b0c",
-      "dccb92c3d440"
-     ],
-     "found": "2026-11-30T08:45:13+03:00"
     },
     {
      "key": "3053e8f23655",
@@ -8697,24 +8697,24 @@
     },
     {
      "key": "40ce95aad97f",
-     "title": "Практика «Добаюкивание»",
+     "title": "Практика «Добаюкивание» в гамаках",
      "date": "2026-12-05",
      "time": "12:00",
      "place": "м. Алексеевская",
      "price": "0–13000 ₽",
      "link": "https://elena-kulikova-org.timepad.ru/event/4331154/",
      "source": "Страница на Таймпаде",
-     "signup_url": "https://elena-kulikova-org.timepad.ru/event/4331154/",
+     "signup_url": "https://arkhitektura-otnosheniy.timepad.ru/event/4306830/",
      "cats": [
       "body",
       "calm"
      ],
      "adult": false,
-     "author": "Елена Куликова",
+     "author": "Архитектура отношений",
      "author_url": "https://elena-kulikova-org.timepad.ru/",
-     "image": "https://ucare.timepad.ru/b21e174e-f377-417a-91b0-77a8042a2e47/",
+     "image": "https://ucare.timepad.ru/db428f18-301f-4b13-9804-abfecd5185ce/-/crop/1640x922/34,0/-/resize/1920x1080/",
      "hot": true,
-     "hot_reason": "разовая длинная практика",
+     "hot_reason": "редкая шестичасовая практика",
      "keys": [
       "40ce95aad97f"
      ],
@@ -8891,6 +8891,30 @@
      "found": "2026-11-24T16:45:00+03:00"
     },
     {
+     "key": "ae86bdc263aa",
+     "title": "Энергодыхание под музыку",
+     "date": "2026-12-05",
+     "time": "13:00",
+     "place": "Калашный переулок 10с3",
+     "price": "4500 ₽",
+     "link": "https://gerdmitry.timepad.ru/event/4195101/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://gerdmitry.timepad.ru/event/4195101/",
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "ИП Герасименко Д.В.",
+     "author_url": "https://gerdmitry.timepad.ru/",
+     "image": "https://ucare.timepad.ru/5be46812-78d5-493e-9f0e-5cefd606a6c2/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ae86bdc263aa"
+     ],
+     "found": "2026-12-03T19:00:01+03:00"
+    },
+    {
      "key": "10b7329d56d1",
      "title": "Мастер-класс «Не надо стесняться»",
      "date": "2026-12-05",
@@ -8923,7 +8947,7 @@
      "title": "Китайская чайная церемония «Погружение в Китай»",
      "date": "2026-12-05",
      "time": "15:00",
-     "place": "Лофт Сити холл, Садовническая 78",
+     "place": "лофт Сити холл, Садовническая 78",
      "price": "2500 ₽",
      "link": "https://leslove.timepad.ru/event/4254471/",
      "source": "Страница на Таймпаде",
@@ -9020,8 +9044,8 @@
      "title": "Тактильный ретрит «Телесные ритмы»",
      "date": "2026-12-05",
      "time": "16:00",
-     "place": "Москва, ЦАО (адрес сообщается обладателям билетов)",
-     "price": "5000 ₽ персона, 6000 ₽ пара (первая волна)",
+     "place": "Москва, ЦАО (адрес после покупки билета)",
+     "price": "5000 ₽ с персоны, пара 6000 ₽",
      "link": "https://t.me/sram_sram18/3029",
      "source": "Пост в канале",
      "signup_url": null,
@@ -9033,7 +9057,7 @@
      "author_url": "https://t.me/sram_sram18",
      "image": "https://cdn4.telesco.pe/file/kESk5LOeDdWlfoWPavzJptyPUWEeS7SkWWFp_ZiNX-BJ1Qz7Mc4Krab5yAiWy-1NL9kOoYr8sx5byWTYBzhDsuVvutotKpm8Ph3BjsoNwzQ7PpMmgegGqjqunz0ylHr7eZg-D6kwL74yfdawkThS6GjUyDNauHKnruhTs5Dp78-LfLqZYxTAEGoDjqlzSgHw2Cs_rKokIBSq3ioxx_YOziZSRKv5AGqG46NLooIoz20o47sNKDNysI0Ltf9oilMrOszwWx_Suk1dHetgXlAGZj9Lmi3dnrd5sa0agx7ULHtebISxMuUFGoCvL-DpBNdP3f4wFoVSVCyF5uHuycbauQ",
      "hot": true,
-     "hot_reason": "ретрит до 30 человек, разовый",
+     "hot_reason": "ретрит до 30 человек, гендерный баланс",
      "keys": [
       "54232560e9c7",
       "7a3d8132e099",
@@ -9140,10 +9164,10 @@
     },
     {
      "key": "c28148af1bf2",
-     "title": "Групповое занятие по игре на ханге",
+     "title": "Групповое занятие по ханг-драму",
      "date": "2026-12-05",
      "time": "18:00",
-     "place": "Олимпийский пр. 22",
+     "place": "Олимпийский проспект 22",
      "price": "2000 ₽",
      "link": "https://nhoc-handpans.timepad.ru/event/3431219/",
      "source": "Страница на Таймпаде",
@@ -9189,7 +9213,7 @@
     },
     {
      "key": "9c58f3e84346",
-     "title": "Антикринж и импровизация",
+     "title": "Антикринж + импровизация",
      "date": "2026-12-05",
      "time": "18:30",
      "place": "ул. Сергия Радонежского 15-17с28",
@@ -9237,7 +9261,7 @@
     },
     {
      "key": "c0e61d0daacc",
-     "title": "КИ «Движение до движения» + джем",
+     "title": "КИ: класс «Движение до движения» и джем",
      "date": "2026-12-05",
      "time": "19:00",
      "place": "Йогаплатформа",
@@ -9258,7 +9282,8 @@
      "hot_reason": "",
      "keys": [
       "c0e61d0daacc",
-      "cf3ccc02d3fc"
+      "cf3ccc02d3fc",
+      "79e7c947890e"
      ],
      "found": "2026-11-30T08:45:13+03:00"
     },
@@ -9341,7 +9366,7 @@
     },
     {
      "key": "2d2b8b0069ad",
-     "title": "Тактильная чайная",
+     "title": "Тактильная чайная в Тактильном Доме",
      "date": "2026-12-05",
      "time": null,
      "place": "Тактильный Дом",
@@ -9350,9 +9375,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
+      "body",
       "calm",
-      "circles",
-      "body"
+      "circles"
      ],
      "adult": false,
      "author": "Тактильный Дом (пространство чувственного опыта)",
@@ -9362,16 +9387,17 @@
      "hot_reason": "отдельный формат, редко проходит",
      "keys": [
       "2d2b8b0069ad",
-      "846f34f6b66a"
+      "846f34f6b66a",
+      "3ec082aa35ec"
      ],
      "found": "2026-11-30T12:45:00+03:00"
     },
     {
      "key": "1a2aa969ae1b",
-     "title": "Открытые чайные церемонии в T.FRAME",
+     "title": "Открытая чайная церемония T.FRAME",
      "date": "2026-12-06",
      "time": "11:00",
-     "place": "Карманицкий пер. 3",
+     "place": "Москва, Карманицкий переулок 3",
      "price": "849 ₽",
      "link": "https://tifreym.timepad.ru/event/3071441/",
      "source": "Страница на Таймпаде",
@@ -9392,11 +9418,11 @@
     },
     {
      "key": "faed5b65e973",
-     "title": "Хоротерапия: пение в группе",
+     "title": "Хоротерапия: пение без сцены",
      "date": "2026-12-06",
      "time": "11:00",
      "place": "Циферблат на Кузнецком мосту",
-     "price": "1200 ₽ + тариф циферблата",
+     "price": "1200 ₽",
      "link": "https://sonya-brusnika.timepad.ru/event/4038373/",
      "source": "Страница на Таймпаде",
      "signup_url": "https://sonya-brusnika.timepad.ru/event/4038373/",
@@ -9707,16 +9733,17 @@
     },
     {
      "key": "9e5d199f071a",
-     "title": "«Душа поёт» (LeMoor)",
+     "title": "«Душа поёт» от ЛеМур клуба",
      "date": "2026-12-06",
      "time": "16:00",
      "place": "м. Бутырская",
-     "price": "1800 ₽ (пара 3000 ₽)",
+     "price": "1800 ₽",
      "link": "https://t.me/lemoorcloob/985",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "music"
+      "music",
+      "circles"
      ],
      "adult": false,
      "author": "LeMoor Cloob инфо",
@@ -9852,10 +9879,10 @@
     },
     {
      "key": "f7fffef2b47d",
-     "title": "Обнимательная встреча",
+     "title": "Классическая обнимательная встреча Obni(me)",
      "date": "2026-12-06",
      "time": "18:00",
-     "place": "Obni(me) Москва",
+     "place": null,
      "price": "2900 ₽",
      "link": "https://t.me/cuddle_moscow/4958",
      "source": "Пост в канале",
@@ -9903,7 +9930,7 @@
      "title": "Бодиворк про тонус и КИ-джем",
      "date": "2026-12-06",
      "time": "19:00",
-     "place": "Доброслободская 3",
+     "place": "Басманов, Доброслободская 3",
      "price": null,
      "link": "https://t.me/cimsk/7480",
      "source": "Пост в канале",
@@ -10021,6 +10048,30 @@
       "972171fcfa8c"
      ],
      "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
+     "key": "b2812e70446a",
+     "title": "Караоке в Добролюбов Арт",
+     "date": "2026-12-06",
+     "time": "20:30",
+     "place": "Добролюбов Арт, м. Бутырская",
+     "price": "1000 ₽",
+     "link": "https://t.me/uyutnoeprostranstvoo/775",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Уютное пространство",
+     "author_url": "https://t.me/uyutnoeprostranstvoo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b2812e70446a"
+     ],
+     "found": "2026-12-03T19:00:01+03:00"
     },
     {
      "key": "bb5af65b98bc",
@@ -15465,7 +15516,7 @@
      "username": null,
      "kind": "timepad",
      "last_post": "2026-12-03T16:45:15+03:00",
-     "events": 228
+     "events": 229
     },
     {
      "title": "Контактная Импровизация в Москве",
@@ -15482,17 +15533,17 @@
      "events": 10
     },
     {
-     "title": "FoShoo — любительский театр",
-     "username": "fo_shoo",
-     "kind": "extra",
-     "last_post": "2026-12-02T13:20:32+03:00",
-     "events": 8
-    },
-    {
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
      "last_post": "2026-12-03T13:57:41+03:00",
+     "events": 9
+    },
+    {
+     "title": "FoShoo — любительский театр",
+     "username": "fo_shoo",
+     "kind": "extra",
+     "last_post": "2026-12-02T13:20:32+03:00",
      "events": 8
     },
     {
