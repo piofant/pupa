@@ -8418,7 +8418,8 @@
       "c58a340fd297",
       "0838b7972da6",
       "7d89caee64c8",
-      "659618e88f71"
+      "659618e88f71",
+      "9e8641e5ac31"
      ],
      "found": "2026-11-29T12:45:00+03:00"
     },
@@ -9339,26 +9340,28 @@
      "found": "2026-11-17T08:45:00+03:00"
     },
     {
-     "key": "846f34f6b66a",
+     "key": "2d2b8b0069ad",
      "title": "Тактильная чайная",
      "date": "2026-12-05",
      "time": null,
      "place": "Тактильный Дом",
      "price": null,
-     "link": "https://t.me/feel_family_studio/1059",
+     "link": "https://t.me/feel_family_studio/1069",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "calm",
+      "circles",
       "body"
      ],
      "adult": false,
      "author": "Тактильный Дом (пространство чувственного опыта)",
      "author_url": "https://t.me/feel_family_studio",
-     "image": "https://cdn4.telesco.pe/file/auNonpt6Uum-XrgolcbibudJKw9rY1u564HLmxL3L889L8OQtaqsFpqjjhGTB6jRgBQKIZl2OodWdlK5zfS0wSVjwNqmZWDhbXfEwXHLKo4ULA-nxLPfdRw_kS5-s0S7LRMyIX28nYDRY4gICBEXrX_mJPykze2Y8nPlHg55CY66pOpgbrNmenX0TzKzyghepn9vtnr93N8TWUFzELYyTwejXfvfC9_e01-7JaXEkGhF76LeI744b9mPNGpbcMtCN9seWG_tQTr-Cr-G4Mkl3WPPyGg-ObOdOmbSdssbHsCfeV5yjNaoadNsjsSRgCZHmq9lX3xpeSXkq87ZSr6OsA.jpg",
+     "image": "https://cdn4.telesco.pe/file/UgYpk4Zml6WIkqL3ouClXF-eik97WAf5HPmME4rfgb_oSIW9CRt8ysX9CmrRAQ-wjcKN00jqgxGkUN8egZHjmUSK05whdmARx6Jx2H0ERP0cqFvmqcTtsu4pEmNsT1qAAB7SPxmUIXEyEhaLsba4qsObzrKq2puwk8iOjBG4CdFm5aNb2Jh8KsNC6GAbebY7xGhrGaqve_WvUTQR64q0s8_dE75qv242Bq47PY4tViifPaISJBA1oxJJiKGfJILNS8hzC7P9EKBWyJ2Ve74l8DaBe5_jngDXS4PJnWZhCkuOTF0E7kYHu9RuBsnc5uY_VBpcGwwNJKLQgJS1cYoiSw",
      "hot": true,
      "hot_reason": "отдельный формат, редко проходит",
      "keys": [
+      "2d2b8b0069ad",
       "846f34f6b66a"
      ],
      "found": "2026-11-30T12:45:00+03:00"
@@ -9532,6 +9535,30 @@
       "bcb70c260f7f"
      ],
      "found": "2026-11-27T12:45:00+03:00"
+    },
+    {
+     "key": "fb040cae0e1b",
+     "title": "Роспись стен в Социальном доме «Обручевский»",
+     "date": "2026-12-06",
+     "time": "13:00",
+     "place": "Москва, ул. Обручева, 28, корп. 4, стр. 1",
+     "price": "бесплатно",
+     "link": "https://funkoridor.timepad.ru/event/4340018/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://funkoridor.timepad.ru/event/4340018/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волонтерский арт-проект «Весёлый Коридор» Ассоциации СВОД",
+     "author_url": "https://funkoridor.timepad.ru/",
+     "image": "https://ucare.timepad.ru/2f61fbae-f5b8-4bbd-95af-215cb72f3573/-/crop/3456x1944/0,527/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fb040cae0e1b"
+     ],
+     "found": "2026-12-03T16:45:15+03:00"
     },
     {
      "key": "587def690120",
@@ -9872,13 +9899,13 @@
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
-     "key": "dba98ffcac6c",
-     "title": "КИ: из бодиворка в танец + джем",
+     "key": "1d60dfdb64cd",
+     "title": "Бодиворк про тонус и КИ-джем",
      "date": "2026-12-06",
      "time": "19:00",
-     "place": "центр Басманов",
+     "place": "Доброслободская 3",
      "price": null,
-     "link": "https://t.me/cimsk/7461",
+     "link": "https://t.me/cimsk/7480",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -9888,10 +9915,11 @@
      "adult": false,
      "author": "Контактная Импровизация в Москве",
      "author_url": "https://t.me/cimsk",
-     "image": null,
+     "image": "https://cdn4.telesco.pe/file/MsY3SjGqcxy00v8Rf1KhRTTn-fGk5-19wuDpzPKPjCiIKC614_tpvneFqhOqo2ly0B5I-5a9wK9plDwYNaKVfWj1GyCf5q7wKOrdqMMURd13xAChR-1Ipa7X_d-9eiXCX42BCANE3npk7uITmXt4DHn62CEXIGL4OWU4ckv2J6Wk3L8Z6DiYLWhNwB0XdWUCPRtizzIlzgZaxgywIUWsBb7udVo6ukliUKBi86ab2ygKqDHAV0VW-qnY3UEP0hdf88Oz7c5Qw7mZ4usmfzSvC2P03IhNS3kaSiar4AtKcPH8NX1i4Kqfm-Q4MHgP9zigCSbf0MXrSXoTrC-IJEy7QQ.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "1d60dfdb64cd",
       "dba98ffcac6c"
      ],
      "found": "2026-11-30T08:45:13+03:00"
@@ -13299,7 +13327,8 @@
      "hot_reason": "редкий формат, давно не проводили",
      "keys": [
       "cd49689c71b0",
-      "f8914a2dfc0c"
+      "f8914a2dfc0c",
+      "5072570f4a45"
      ],
      "found": "2026-11-17T20:45:01+03:00"
     },
@@ -13522,7 +13551,8 @@
      "hot_reason": "новогодний формат раз в год",
      "keys": [
       "9f05b57fa0e0",
-      "f055045910b5"
+      "f055045910b5",
+      "3ad2ac98ee32"
      ],
      "found": "2026-12-02T08:45:00+03:00"
     },
@@ -15434,14 +15464,14 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-03T12:45:14+03:00",
-     "events": 227
+     "last_post": "2026-12-03T16:45:15+03:00",
+     "events": 228
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-03T11:03:33+03:00",
+     "last_post": "2026-12-03T14:03:31+03:00",
      "events": 29
     },
     {
@@ -15462,7 +15492,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-03T10:03:44+03:00",
+     "last_post": "2026-12-03T13:57:41+03:00",
      "events": 8
     },
     {
@@ -15483,7 +15513,7 @@
      "title": "Sense Cuddle Канал",
      "username": "sensecuddle",
      "kind": "folder",
-     "last_post": "2026-11-30T17:26:35+03:00",
+     "last_post": "2026-12-03T15:21:27+03:00",
      "events": 3
     },
     {
@@ -15525,14 +15555,14 @@
      "title": "Тактильный Дом (пространство чувственного опыта)",
      "username": "feel_family_studio",
      "kind": "folder",
-     "last_post": "2026-11-30T11:57:20+03:00",
+     "last_post": "2026-12-03T14:56:34+03:00",
      "events": 1
     },
     {
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-02T20:24:04+03:00",
+     "last_post": "2026-12-03T15:50:00+03:00",
      "events": 1
     },
     {
@@ -15546,7 +15576,7 @@
      "title": "Poly-datings | Поли-знакомства",
      "username": "PolyDatings",
      "kind": "folder",
-     "last_post": "2026-12-01T12:59:09+03:00",
+     "last_post": "2026-12-03T13:38:01+03:00",
      "events": 0
     },
     {
@@ -15595,7 +15625,7 @@
      "title": "Кнут и Пряник 18+",
      "username": "knutundprianik",
      "kind": "folder",
-     "last_post": "2026-12-01T13:46:30+03:00",
+     "last_post": "2026-12-03T14:32:49+03:00",
      "events": 0
     },
     {
