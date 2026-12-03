@@ -10130,54 +10130,6 @@
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
-     "key": "34992fb122f4",
-     "title": "Вечер пения в Добролюбов Арт",
-     "date": "2026-12-06",
-     "time": "20:30",
-     "place": "Добролюбов Арт, Бутырская",
-     "price": "1000 ₽",
-     "link": "https://t.me/uyutnoeprostranstvoo/775",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "music"
-     ],
-     "adult": false,
-     "author": "Уютное пространство",
-     "author_url": "https://t.me/uyutnoeprostranstvoo",
-     "image": "https://cdn4.telesco.pe/file/Zp7YYFbKPQIcg0hIfatmoAtoZE_fs9ZAgyg8fl-pB2U6r3eQddhsZjhFolwNrF7U2o6PHFf1K2jUT1y2zt5ijFNryH_5lygA2AfhJf9MhZERMJ4UnL_98FPhL62KKcoNxcJvsU8MJ6BWooKBjz5LobKTz4BdxxZZ1jbi9bYnqD7lVZS1T8RYL8gcWZ9kLpkBru8HteJvc24PWIVgmwVOdweynzs2FLlSNtN7TiH0Al649IKLzWC8Rfy5tOhlNsZxZqWHd5OhIAmYNE_p7OY0Cdlrgw5N2gfpNvRWImpuPeWU2s6upeR4csJ08_uL94TZdTga-bFWrFXGzLDt2rOgHg.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "34992fb122f4"
-     ],
-     "found": "2026-12-03T12:45:14+03:00"
-    },
-    {
-     "key": "972171fcfa8c",
-     "title": "Караоке",
-     "date": "2026-12-06",
-     "time": "20:30",
-     "place": "Уютное пространство, Бутырская",
-     "price": "1000 ₽",
-     "link": "https://t.me/uyutnoeprostranstvoo/774",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "music"
-     ],
-     "adult": false,
-     "author": "Уютное пространство",
-     "author_url": "https://t.me/uyutnoeprostranstvoo",
-     "image": "https://cdn4.telesco.pe/file/mE_YcsMYBl8LeiLaexwxCaLr3PQlEesIkBOM6zVWk3xF4O2f_wSMIj8UwW-V8K9KInhGDMnTPMGKx9ZVoy-0fmWwKdYvDR68VTUjlR9oTssbmodhpW0u4LQnleZW6IwIJi66kkWH3yH9cfBDGwaGydDxtJykIskcM6wJVNgWQ9zFsh1Fe3kgCZxvCyVCsTBIg7ZNQjXc3K3z6MdKdl-Khp6pcGgAfLFYgy-3iomFFYkMmZ-Zlunnto74trIU4gGXtNp1sr7pns6pmF_-6knfQk7-mkYe0KNAT9hKkqBMUE_JkZx2AdoHPV5IHwCjpYpvtGG9_gXJMFwZE6EvUKWdSg.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "972171fcfa8c"
-     ],
-     "found": "2026-12-02T16:45:13+03:00"
-    },
-    {
      "key": "b2812e70446a",
      "title": "Караоке в Добролюбов Арт",
      "date": "2026-12-06",
@@ -10193,13 +10145,15 @@
      "adult": false,
      "author": "Уютное пространство",
      "author_url": "https://t.me/uyutnoeprostranstvoo",
-     "image": null,
+     "image": "https://cdn4.telesco.pe/file/Zp7YYFbKPQIcg0hIfatmoAtoZE_fs9ZAgyg8fl-pB2U6r3eQddhsZjhFolwNrF7U2o6PHFf1K2jUT1y2zt5ijFNryH_5lygA2AfhJf9MhZERMJ4UnL_98FPhL62KKcoNxcJvsU8MJ6BWooKBjz5LobKTz4BdxxZZ1jbi9bYnqD7lVZS1T8RYL8gcWZ9kLpkBru8HteJvc24PWIVgmwVOdweynzs2FLlSNtN7TiH0Al649IKLzWC8Rfy5tOhlNsZxZqWHd5OhIAmYNE_p7OY0Cdlrgw5N2gfpNvRWImpuPeWU2s6upeR4csJ08_uL94TZdTga-bFWrFXGzLDt2rOgHg.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "b2812e70446a"
+      "b2812e70446a",
+      "34992fb122f4",
+      "972171fcfa8c"
      ],
-     "found": "2026-12-03T19:00:01+03:00"
+     "found": "2026-12-02T16:45:13+03:00"
     },
     {
      "key": "bb5af65b98bc",
@@ -10273,6 +10227,31 @@
       "642939e74708"
      ],
      "found": "2026-11-17T16:45:01+03:00"
+    },
+    {
+     "key": "2681757e93d7",
+     "title": "Биоданза: практика свободного движения",
+     "date": "2026-12-07",
+     "time": "19:00",
+     "place": "Москва, пер. Аптекарский, д. 9, этаж 3, Культурный центр Рипа",
+     "price": "бесплатно",
+     "link": "https://kult-center-ripa-event.timepad.ru/event/4341372/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://kult-center-ripa-event.timepad.ru/event/4341372/",
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Культурный центр Рипа",
+     "author_url": "https://kult-center-ripa-event.timepad.ru/",
+     "image": "https://ucare.timepad.ru/50b5cdf3-6282-4b6a-8954-cba6b017e875/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2681757e93d7"
+     ],
+     "found": "2026-12-03T20:45:13+03:00"
     },
     {
      "key": "f4e8d220eb30",
@@ -10476,6 +10455,31 @@
      "found": "2026-11-21T20:45:00+03:00"
     },
     {
+     "key": "151a8821879f",
+     "title": "Кинк и Фетиш: вечеринка с испытаниями кнутом",
+     "date": "2026-12-08",
+     "time": "22:30",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/shibarish/4966",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": "https://cdn4.telesco.pe/file/AvaJ5M2D6avYKuxFg_ISWxddnCnb1aU2cgJC7tsCPPKRFwITvJJ6wVydFOC1iOU0qk2CFFlmpK17KdBhMjhpysoWGkW3qAK5viVhcpA83XfZLaW0oBL-EZIN3II8lb7ZrDD_y2SFkCjGctvK8rQoUG7B3wSL9yQ341GRmkJ98bIy7us9LT9nuRvbzAZzpDQ3ws9NA_4JcwjAH5h-UHl7Ztm9wOKbpOCdJUOfnh-c1eA9SDcIIwR3MXOe8tAKswMoQZdXH7cwgomhxS6M3icYiW6HxUaJNtU3KXPHoV-YHeaSlskPtWCC4xH0VOUewcsZBuyCKe9fsXwcp456NerTxw.jpg",
+     "hot": true,
+     "hot_reason": "разовая тематическая вечеринка",
+     "keys": [
+      "151a8821879f"
+     ],
+     "found": "2026-12-03T20:45:13+03:00"
+    },
+    {
      "key": "3b88d9407d9b",
      "title": "Поэтический вечер в Норе",
      "date": "2026-12-08",
@@ -10501,6 +10505,30 @@
       "b69d6a72e99b"
      ],
      "found": "2026-11-28T12:45:03+03:00"
+    },
+    {
+     "key": "55fc5f8875c2",
+     "title": "Мастер-класс «Роспись козы»",
+     "date": "2026-12-09",
+     "time": "18:30",
+     "place": "Москва, Пресненская набережная, 10, фудхолл «Дружба-Сити»",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-city.timepad.ru/event/4340076/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-city.timepad.ru/event/4340076/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Сити\"",
+     "author_url": "https://fudkholl-druzhba-city.timepad.ru/",
+     "image": "https://ucare.timepad.ru/3e05ca81-2a6c-48d1-a229-96421011628f/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "55fc5f8875c2"
+     ],
+     "found": "2026-12-03T20:45:13+03:00"
     },
     {
      "key": "2068b037c515",
@@ -12722,6 +12750,31 @@
      "found": "2026-11-23T20:45:06+03:00"
     },
     {
+     "key": "473167787384",
+     "title": "Квартирник «Голоса Есенина»",
+     "date": "2026-12-17",
+     "time": "12:00",
+     "place": "Москва",
+     "price": "бесплатно",
+     "link": "https://golosa-esenina.timepad.ru/event/4341364/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://golosa-esenina.timepad.ru/event/4341364/",
+     "cats": [
+      "circles",
+      "music"
+     ],
+     "adult": false,
+     "author": "Голоса Есенина",
+     "author_url": "https://golosa-esenina.timepad.ru/",
+     "image": "https://ucare.timepad.ru/bbc49cbb-e382-49d2-a8ea-c8f6723dc592/-/crop/1280x721/0,15/-/resize/1920x1080/",
+     "hot": true,
+     "hot_reason": "малая группа, максимум 20 человек",
+     "keys": [
+      "473167787384"
+     ],
+     "found": "2026-12-03T20:45:13+03:00"
+    },
+    {
      "key": "bfee74a76063",
      "title": "Спектакль «Джульетта и её Ромео»",
      "date": "2026-12-17",
@@ -13093,6 +13146,30 @@
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
+     "key": "84bae56d7375",
+     "title": "Снежный маркет и своп «Под Ёлку»",
+     "date": "2026-12-19",
+     "time": "11:30",
+     "place": "Москва, ул. Ташкентская, д. 9, Галерея Выхино",
+     "price": "бесплатно",
+     "link": "https://galereya-vykhino.timepad.ru/event/4341288/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://galereya-vykhino.timepad.ru/event/4341288/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Галерея Выхино",
+     "author_url": "https://galereya-vykhino.timepad.ru/",
+     "image": "https://ucare.timepad.ru/6bc0dec8-2716-4673-926b-cd03f0c51b87/-/crop/3000x1688/0,144/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "84bae56d7375"
+     ],
+     "found": "2026-12-03T20:45:13+03:00"
+    },
+    {
      "key": "19ecd5aabeab",
      "title": "Мастер-класс «Интерьерная ёлочка» из проволоки",
      "date": "2026-12-19",
@@ -13163,6 +13240,30 @@
       "3be28875019c"
      ],
      "found": "2026-11-22T16:45:16+03:00"
+    },
+    {
+     "key": "37a89f881f58",
+     "title": "Мастер-класс по изготовлению игрушек",
+     "date": "2026-12-19",
+     "time": "14:00",
+     "place": "Москва, Пресненская набережная, 10, фудхолл «Дружба-Сити»",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-city.timepad.ru/event/4340166/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-city.timepad.ru/event/4340166/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Сити\"",
+     "author_url": "https://fudkholl-druzhba-city.timepad.ru/",
+     "image": "https://ucare.timepad.ru/08060b6f-81ad-43d9-8436-aef8eba0b7d9/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "37a89f881f58"
+     ],
+     "found": "2026-12-03T20:45:13+03:00"
     },
     {
      "key": "81ce8620d027",
@@ -13563,6 +13664,30 @@
       "ed957212b4bd"
      ],
      "found": "2026-11-17T20:45:01+03:00"
+    },
+    {
+     "key": "aabc4856fa2c",
+     "title": "Снежный маркет и своп «Под Ёлку»",
+     "date": "2026-12-20",
+     "time": "11:30",
+     "place": "Москва, ул. Ташкентская, д. 9, Галерея Выхино",
+     "price": "бесплатно",
+     "link": "https://galereya-vykhino.timepad.ru/event/4341288/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://galereya-vykhino.timepad.ru/event/4341288/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Галерея Выхино",
+     "author_url": "https://galereya-vykhino.timepad.ru/",
+     "image": "https://ucare.timepad.ru/6bc0dec8-2716-4673-926b-cd03f0c51b87/-/crop/3000x1688/0,144/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "aabc4856fa2c"
+     ],
+     "found": "2026-12-03T20:45:13+03:00"
     },
     {
      "key": "46b478f53732",
@@ -14186,6 +14311,30 @@
       "506e98decc0f"
      ],
      "found": "2026-11-23T20:45:06+03:00"
+    },
+    {
+     "key": "662a61273a80",
+     "title": "Мастер-класс «Роспись винила»",
+     "date": "2026-12-24",
+     "time": "18:00",
+     "place": "Москва, Пресненская набережная, 10, фудхолл «Дружба-Сити»",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-city.timepad.ru/event/4340172/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-city.timepad.ru/event/4340172/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Сити\"",
+     "author_url": "https://fudkholl-druzhba-city.timepad.ru/",
+     "image": "https://ucare.timepad.ru/e752db84-36c7-487c-830a-d9243a28476d/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "662a61273a80"
+     ],
+     "found": "2026-12-03T20:45:13+03:00"
     },
     {
      "key": "096933f79a4d",
@@ -15643,8 +15792,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-03T16:45:15+03:00",
-     "events": 229
+     "last_post": "2026-12-03T20:45:13+03:00",
+     "events": 236
     },
     {
      "title": "Контактная Импровизация в Москве",
@@ -15661,13 +15810,6 @@
      "events": 10
     },
     {
-     "title": "Уютное пространство",
-     "username": "uyutnoeprostranstvoo",
-     "kind": "extra",
-     "last_post": "2026-12-03T13:57:41+03:00",
-     "events": 9
-    },
-    {
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
@@ -15679,6 +15821,13 @@
      "username": "sram_sram18",
      "kind": "folder",
      "last_post": "2026-12-02T14:51:01+03:00",
+     "events": 7
+    },
+    {
+     "title": "Уютное пространство",
+     "username": "uyutnoeprostranstvoo",
+     "kind": "extra",
+     "last_post": "2026-12-03T13:57:41+03:00",
      "events": 7
     },
     {
@@ -15696,18 +15845,18 @@
      "events": 3
     },
     {
-     "title": "Пространство Нора",
-     "username": "LoftNora",
-     "kind": "folder",
-     "last_post": "2026-12-01T07:18:58+03:00",
-     "events": 2
-    },
-    {
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-01T16:22:51+03:00",
-     "events": 1
+     "last_post": "2026-12-03T18:29:18+03:00",
+     "events": 2
+    },
+    {
+     "title": "Пространство Нора",
+     "username": "LoftNora",
+     "kind": "folder",
+     "last_post": "2026-12-03T19:19:01+03:00",
+     "events": 2
     },
     {
      "title": "ПБ•Клуб — Знакомства в Москве.",
@@ -15741,7 +15890,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-03T15:50:00+03:00",
+     "last_post": "2026-12-03T17:33:18+03:00",
      "events": 1
     },
     {
@@ -15818,7 +15967,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-02T18:15:38+03:00",
+     "last_post": "2026-12-03T18:01:38+03:00",
      "events": 0
     },
     {
