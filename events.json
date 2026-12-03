@@ -1,5 +1,5 @@
 {
- "today": "2026-12-02",
+ "today": "2026-12-03",
  "city": "spb",
  "cats": [
   {
@@ -55,284 +55,6 @@
   "spb": {
    "name": "Петербург",
    "events": [
-    {
-     "key": "73ceb8bbfad2",
-     "title": "Мастер-класс «Этюдный метод»",
-     "date": "2026-12-02",
-     "time": "18:00",
-     "place": "Театралка, наб. Адмиралтейского канала 27",
-     "price": "бесплатно",
-     "link": "https://teatralka-tsentr-stsenich.timepad.ru/event/4299893/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://teatralka-tsentr-stsenich.timepad.ru/event/4299893/",
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Центр сценического искусства ТЕАТРАЛКА",
-     "author_url": "https://teatralka-tsentr-stsenich.timepad.ru/",
-     "image": "https://ucare.timepad.ru/9e3c1e5f-cc1c-4400-805c-0a664fd939ed/-/crop/1919x1078/1,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "73ceb8bbfad2"
-     ],
-     "found": "2026-11-15T20:30:01+03:00"
-    },
-    {
-     "key": "d4cf30a4b5ab",
-     "title": "Сессия совместного письма",
-     "date": "2026-12-02",
-     "time": "18:00",
-     "place": "Открытая гостиная",
-     "price": null,
-     "link": "https://t.me/open_living/3244",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "circles",
-      "craft"
-     ],
-     "adult": false,
-     "author": "Гостиная: открыто",
-     "author_url": "https://t.me/open_living",
-     "image": "https://cdn4.telesco.pe/file/gGlzlY0Ym4Cv36HtlrVIX1amL0PzVvO2nAqygzBT9rfSEVkNn9AQOPXYCE8T9PSCjLi0rKfGOzuodEu4YKPtbF01OKZCzm5VGW60UjQuM6AbYLjiwdk-rPEc50yLWIy-NA8NgxGmKB-wELJQJjucDpxjJAjHCdqkfYI2tXxWsJiKNhs3ZLiJRtrOknNerRKVXYHkmoj89yQCepL20gPr9N3mKpqVx_eNhL9kYnAK1F9Q7JeGIbsC6yJAdCtngzNQicCQhZrI9-1QvGeEWVvIgIyNuMUU09GcoxMGcwB8LgUajeDGYYvm-VmMwibHsPBNBK_U5ae1WhD6kZRShiKP7w",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "d4cf30a4b5ab"
-     ],
-     "found": "2026-11-29T20:30:03+03:00"
-    },
-    {
-     "key": "b1858960f394",
-     "title": "Мастер-класс по коллажному календарю на 2027",
-     "date": "2026-12-02",
-     "time": "18:30",
-     "place": "ПМК «Наш Этаж», ул. Бабушкина, 42к1",
-     "price": "бесплатно",
-     "link": "https://pmk-nash-etazh.timepad.ru/event/4330087/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://pmk-nash-etazh.timepad.ru/event/4330087/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "ПМК «Наш Этаж»",
-     "author_url": "https://pmk-nash-etazh.timepad.ru/",
-     "image": "https://ucare.timepad.ru/857503ad-aec7-4be2-8adf-ac914c2a9a33/-/crop/2026x1140/147,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "b1858960f394"
-     ],
-     "found": "2026-11-29T16:30:00+03:00"
-    },
-    {
-     "key": "ee0655b0e057",
-     "title": "Групповая медитация Випассаны",
-     "date": "2026-12-02",
-     "time": "18:55",
-     "place": "ул. Радищева 30, второй этаж",
-     "price": "бесплатно, пожертвование",
-     "link": "https://t.me/spb_vipassana/1354",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm"
-     ],
-     "adult": false,
-     "author": "Випассана СПб",
-     "author_url": "https://t.me/spb_vipassana",
-     "image": "https://cdn4.telesco.pe/file/Wu_eS3-3KPeceRXQQxCtWW9sFvYQSM17-KaJmBo5MCAdfOXi2ywCjaTm3GzSZuAqrSG2iH6R9VY5W2T6Z2LNJlRcxvclndPMNHOPknZ_eKIisI4PYSP_iiAwAy3QqjTG2kd5t-FqzDa_5VK3ut-YxqWMnu_evqqCJIGKSJrIMDL1kpWG3MbckalbEgc2HAIe1uIL2WQBqiT4_XXT83Cbs1Ggy0ptgx-LQYuxrt0d76p5NONhdQSglJFCWUNzsqrglrOOuyKBh-os5POE1fEwDvivFg0gWeT6FJsyktq9o1hUTwL2IqaPls-sMoxoNw9WRAM1Qh1NENZDjG3xITd1Yw.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ee0655b0e057"
-     ],
-     "found": "2026-11-30T20:30:13+03:00"
-    },
-    {
-     "key": "9574e7bc500c",
-     "title": "Вечер галантного массажа",
-     "date": "2026-12-02",
-     "time": "19:00",
-     "place": "SensCafe",
-     "price": "по тарифу + донат по сердцу",
-     "link": "https://t.me/sensmassagemasters/1932",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "circles"
-     ],
-     "adult": true,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensmassagemasters",
-     "image": "https://cdn4.telesco.pe/file/BoInP84EhVKh0tZZG5eHVmJKnOYKHpwJYKZT4U3WQyb-BuZeqle-n0RPBTFSNHOetcoAcAVyXiDD9sk2nucZi43UhfNcGMWtne30og1fRfU7zvAZfNbR-4eypNpA9--acG2aX6FRJ5lwpp8D-h6Yo3YtPTH6Rif-Z9fMcqg1WixO7J2-eM_WYNqBCvaNUYq1Vjzv1dngoaFz8FE14PChKKcJiDNqgsNAFa-S5Xg5v6NV0Uw6eojpMir_DVh62yRbCzhMGTQEvYahy4N-gZG1rLkEYKqv-CZjhf48NZZbPJA3Xk4SWBS6B9r7k0EbYfRxWmJAmgZi7HLrLRJhMeIWSQ.jpg",
-     "hot": true,
-     "hot_reason": "разовый тематический вечер",
-     "keys": [
-      "9574e7bc500c",
-      "84c24a441321",
-      "8e2758e89884",
-      "ea19b8231490",
-      "11aae30203ac",
-      "1ffb5fb0e976"
-     ],
-     "found": "2026-11-25T08:30:00+03:00"
-    },
-    {
-     "key": "e4c72817e457",
-     "title": "Кинопоказ «Гарри Поттер и философский камень»",
-     "date": "2026-12-02",
-     "time": "19:00",
-     "place": "Каледонский Лес, звёздный зал",
-     "price": "донейшн",
-     "link": "https://t.me/kl_les/5496",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Каледонский Лес",
-     "author_url": "https://t.me/kl_les",
-     "image": "https://cdn4.telesco.pe/file/EaXaj1MnULKsntlhLsEzowNGmJh7xhq4JmSGMjQ0KeozQ2P9U5vhPVoG0GJ29IdaUnl07dsZfRBaEGgzdPenrEiyK2PVABpOT5Nylo0fBi0xXv5cudy0x6GxicvTmQqNg0lGsIeHfW7WY-Z8S5SLkzCIeEYE2qh1QMszH1xmPisdG3ed4JIxxMcnvUXPhgheqPahSZyRBGOx21MdIIWVGlA8Ihf0n0pk0XpNscYwj3NaN9aEF7KvbhkD6bYaJwE63AZ6M227lOz6-ajw3okiDvDUQ3WVateT5eniGWdCunUH1ocV6_ruLG6PMmWUDqf5y52eJfRHICrlqZIV3YMvjA.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "e4c72817e457",
-      "c7c3eda04b99"
-     ],
-     "found": "2026-11-30T08:30:07+03:00"
-    },
-    {
-     "key": "dc46248c71ae",
-     "title": "Лекция-практикум по сказкотерапии: архетип «Помощник»",
-     "date": "2026-12-02",
-     "time": "19:00",
-     "place": "пр. Тореза 98к1, зал «Четыре угла»",
-     "price": "500 ₽",
-     "link": "https://eto-raduga.timepad.ru/event/4332878/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://eto-raduga.timepad.ru/event/4332878/",
-     "cats": [
-      "circles",
-      "watch"
-     ],
-     "adult": false,
-     "author": "ЭТО Радуга",
-     "author_url": "https://eto-raduga.timepad.ru/",
-     "image": "https://ucare.timepad.ru/992b4b9f-90d1-49cd-8c0e-b9edaaa30776/-/crop/1365x768/6,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "dc46248c71ae"
-     ],
-     "found": "2026-11-30T16:30:01+03:00"
-    },
-    {
-     "key": "973610155bd5",
-     "title": "Обнимательная встреча Obni(me)",
-     "date": "2026-12-02",
-     "time": "19:00",
-     "place": "10 минут от м. Гостиный двор",
-     "price": "2900 ₽",
-     "link": "https://t.me/cuddlepiter/5573",
-     "source": "Пост в канале",
-     "signup_url": "https://t.me/cuddlepiter/5525",
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://cdn4.telesco.pe/file/SzhpnBErNfETlKrmwyv8JPjSTV2hb-y6ZRQXyF608cPG943xfLizETt3y4rBiKlW1QbS1GlRfZgtNeSts8BCckbIKzd9C_xUAATCJz6HtNq-hW3cZdNnDGZNBIQkxtQnLmps96YYTYWXnUH8P9aT2LGVuc4Rp3O9e2zBadu-Eiy55C-vyI9ZCJ3b98vQqG0yZmSHa41ROV7TCOhPenDRze4RUxujYCBLqJhJQEDxdy4lv_4sPZH2zS2OxhffQd2_EXwLETbiCpMdHOAxq10Qih_8viGTBIrE7tVHIgy714bFSWmwxcypSnpe7u_sQCsj-aMv8fxXituQCzIEkUHvNQ",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "973610155bd5",
-      "6f9c76bc3197",
-      "280b3c9fe6c9",
-      "82c691b60a31"
-     ],
-     "found": "2026-11-25T16:30:12+03:00"
-    },
-    {
-     "key": "ef990253cd5e",
-     "title": "Среда Гильдии автостопа: лекция о географии",
-     "date": "2026-12-02",
-     "time": "19:30",
-     "place": "6-я линия В.О., д.39, кв.17",
-     "price": null,
-     "link": "https://t.me/gmautostop/1255",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Гильдия Мастеров Автостопа",
-     "author_url": "https://t.me/gmautostop",
-     "image": "https://cdn4.telesco.pe/file/DlvHGlHhPptQJcKaAo1PGWa6H1mjqVRs2YFOD3J111MZcOVCy693taXIiliZGyfLhsNYuMAOgksaDXgdea7WgAhkb8d4F8MLFS7sxg8KJrRP0jeAlXNaUJsX2pmjX9VOY4DOw6Q2kLZuI4xwK7PwsSAxmrURrDS6Pq9EzzgHyRelJbjPjRwFIQOj4S-x1oMwqw_i08fQ-S9_vNhfaZ9HwY5WQ6hq_5kMSLilPH7nva_JxHAAu_GQwp1HLjcq5OX0QYnc2QhAG1zRPuycwzcdCkolS6cWvTL0wGggDEid87KzZT-AcLGuwdA-BIdL6VzDlPbwzjaw_oMWfVBcXd_9Mg.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ef990253cd5e"
-     ],
-     "found": "2026-12-01T08:30:13+03:00"
-    },
-    {
-     "key": "736712734892",
-     "title": "Джем контактной импровизации по средам",
-     "date": "2026-12-02",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cischoolspb/57",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Школа КИ и Перфоманса СПБ",
-     "author_url": "https://t.me/cischoolspb",
-     "image": "https://cdn4.telesco.pe/file/TN9VpmcX4b11mLkQsnZT3NGDutXCy0dpJQo0TKLKwps6ZYFW-jDddjpfvJbt3XZYG5rXRbQ0MhYa_k2Z3DH1QckLFIoFl5sPG5SZtKG5GnjJ230zu33ol82sPOLAtYLnlv-yqDonCO85qPNKcySkCEvjVdeR6J3taVadci7jfHqEtj-ghUqAX6NEzaF-W02_tMBavFP8VLNCJzRGOrneO2Lsy6oWtGF99c36WuqHfjUVSUoQ0r1vsFBSjz3fwxcY8ZBI5VqXORsIisb-oYoyLmFiu-JI7gqceALDY0pt2PLicWgBlEPt3pfRqr0_fWLbeEaZ_VoI-2AU1NE95ChbHA",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "736712734892"
-     ],
-     "found": "2026-11-18T08:30:00+03:00"
-    },
-    {
-     "key": "7651fa748d58",
-     "title": "Шоу «Среднячок»",
-     "date": "2026-12-02",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/shamina_sharit/3795",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Шамина шарит — дайджест импрова",
-     "author_url": "https://t.me/shamina_sharit",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "7651fa748d58"
-     ],
-     "found": "2026-12-01T16:30:00+03:00"
-    },
     {
      "key": "721f52be0e79",
      "title": "Мастер-класс «Этюд акрилом»",
@@ -431,6 +153,55 @@
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
+     "key": "184a4f92aaab",
+     "title": "Йога в арт-коворкинге",
+     "date": "2026-12-03",
+     "time": "18:30",
+     "place": "Кронверкский пр., д.49, ауд. 1407",
+     "price": null,
+     "link": "https://t.me/momentitmo/1860",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "calm",
+      "body"
+     ],
+     "adult": false,
+     "author": "ИТМОМЕНТ",
+     "author_url": "https://t.me/momentitmo",
+     "image": "https://cdn4.telesco.pe/file/lrw04JTtIwceR4W98uqCUP7veg2nIRbq3T5bBdoxcEFns5cYS5vNwbEdYUtE537qHbP1qDx5ry0qL-wI8gKBLQHuYrL-nAmIXbyJcmm4Jg3e_JtWs0E0z5y1jNAyHZIvSh_juIXKLegfyi4J2Zvn6DR1nvRKwNGW_ltqyjM2uxL6vCaF2M_pseEnsYj1zzb3fVHTk7XrVxImMZ4uClZluPKzI-iy1qcILHi1x6B6b2KNsdAf2XcEBqFEZoknVU3knNXDQxuoDL429ZelfVYe8XWq5Ls6luv-AjSA20MYpIoJZIWsUKfodt1bONoFjzEyCh0QQOvLAHKfBKseW23ZHg.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "184a4f92aaab"
+     ],
+     "found": "2026-12-03T08:30:00+03:00"
+    },
+    {
+     "key": "9d87d6d728db",
+     "title": "Cover Dance «ATEEZ — Drip»",
+     "date": "2026-12-03",
+     "time": "19:00",
+     "place": "СК «Вяземский», Вяземский пер., д.5-7, фитнес-зал",
+     "price": null,
+     "link": "https://t.me/momentitmo/1860",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "ИТМОМЕНТ",
+     "author_url": "https://t.me/momentitmo",
+     "image": "https://cdn4.telesco.pe/file/lrw04JTtIwceR4W98uqCUP7veg2nIRbq3T5bBdoxcEFns5cYS5vNwbEdYUtE537qHbP1qDx5ry0qL-wI8gKBLQHuYrL-nAmIXbyJcmm4Jg3e_JtWs0E0z5y1jNAyHZIvSh_juIXKLegfyi4J2Zvn6DR1nvRKwNGW_ltqyjM2uxL6vCaF2M_pseEnsYj1zzb3fVHTk7XrVxImMZ4uClZluPKzI-iy1qcILHi1x6B6b2KNsdAf2XcEBqFEZoknVU3knNXDQxuoDL429ZelfVYe8XWq5Ls6luv-AjSA20MYpIoJZIWsUKfodt1bONoFjzEyCh0QQOvLAHKfBKseW23ZHg.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9d87d6d728db"
+     ],
+     "found": "2026-12-03T08:30:00+03:00"
+    },
+    {
      "key": "9327e3b2a67a",
      "title": "Граффити: дискуссия и первый скетч",
      "date": "2026-12-03",
@@ -477,7 +248,8 @@
      "hot_reason": "лимит 20 мест",
      "keys": [
       "9ff552a9f139",
-      "6953ab06fc65"
+      "6953ab06fc65",
+      "0847368a44b6"
      ],
      "found": "2026-11-27T16:30:03+03:00"
     },
@@ -1257,6 +1029,31 @@
       "86dd3d7e70e1"
      ],
      "found": "2026-11-25T16:30:12+03:00"
+    },
+    {
+     "key": "4d2d8d3fb4db",
+     "title": "Спектакль «Золушка»",
+     "date": "2026-12-04",
+     "time": "20:30",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/momentitmo/1860",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "ИТМОМЕНТ",
+     "author_url": "https://t.me/momentitmo",
+     "image": "https://cdn4.telesco.pe/file/lrw04JTtIwceR4W98uqCUP7veg2nIRbq3T5bBdoxcEFns5cYS5vNwbEdYUtE537qHbP1qDx5ry0qL-wI8gKBLQHuYrL-nAmIXbyJcmm4Jg3e_JtWs0E0z5y1jNAyHZIvSh_juIXKLegfyi4J2Zvn6DR1nvRKwNGW_ltqyjM2uxL6vCaF2M_pseEnsYj1zzb3fVHTk7XrVxImMZ4uClZluPKzI-iy1qcILHi1x6B6b2KNsdAf2XcEBqFEZoknVU3knNXDQxuoDL429ZelfVYe8XWq5Ls6luv-AjSA20MYpIoJZIWsUKfodt1bONoFjzEyCh0QQOvLAHKfBKseW23ZHg.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4d2d8d3fb4db"
+     ],
+     "found": "2026-12-03T08:30:00+03:00"
     },
     {
      "key": "6aae39336f8a",
@@ -2814,7 +2611,8 @@
       "bbe095780f7a",
       "dfaedfa8e0d0",
       "66d314f11191",
-      "c6d2d2d725bf"
+      "c6d2d2d725bf",
+      "e41924ae4029"
      ],
      "found": "2026-11-24T08:30:14+03:00"
     },
@@ -3046,32 +2844,6 @@
       "d34f5fc34ed8"
      ],
      "found": "2026-11-23T08:30:26+03:00"
-    },
-    {
-     "key": "e41924ae4029",
-     "title": "Экстатик с гонг-медитацией",
-     "date": "2026-12-06",
-     "time": null,
-     "place": "Ecstatic Dance Spb",
-     "price": null,
-     "link": "https://t.me/ecstaticdancespb/2410",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "calm",
-      "music"
-     ],
-     "adult": false,
-     "author": "Ecstatic Dance Spb",
-     "author_url": "https://t.me/ecstaticdancespb",
-     "image": "https://cdn4.telesco.pe/file/hH-QT7XreEF0uDbmxoNHEF2pXFleXwWcMUGCl6BFZFEGVytBHKtoyBDOjcuVKgeJhqWBEYQapasgFMxTdpUUVoGmrCTmKgIcf33XJTMuRPBzXgGlLLNo3yrn-cJgXH3b_iOehQIuVRqX9AWakZhoFIGfhylbHhG6fOYUtZ7ZODXZnYt8PNeGkJaQ5V-t9OEpXi3hJzNLegiuK3zD4_MmCWI2jZJAWDGkBbEWlYG06TjTBeIBkaLXRZ_i3DUBXNhOUfCZAx8zP9qhMN5NTN-FZu41Ba7u3G1X_jyX79frEKkXl7iiv9G920G0yTpPqMVIT7T82xpSKetqMhq0UUViQA.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "e41924ae4029"
-     ],
-     "found": "2026-12-02T16:30:03+03:00"
     },
     {
      "key": "88d0f56d35a0",
@@ -4636,6 +4408,30 @@
       "e6d266e8999c"
      ],
      "found": "2026-11-18T20:30:00+03:00"
+    },
+    {
+     "key": "5f1c43ab4d3d",
+     "title": "Лаборатория перформанса «Игры»",
+     "date": "2026-12-13",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2277",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовое занятие, отбор по видеовизитке",
+     "keys": [
+      "5f1c43ab4d3d"
+     ],
+     "found": "2026-12-03T08:30:00+03:00"
     },
     {
      "key": "c901c484bf71",
@@ -6818,6 +6614,30 @@
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
+     "key": "353fcd59546c",
+     "title": "Лаборатория перформанса «Игры»",
+     "date": "2026-12-27",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2277",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовое занятие, отбор по видеовизитке",
+     "keys": [
+      "353fcd59546c"
+     ],
+     "found": "2026-12-03T08:30:00+03:00"
+    },
+    {
      "key": "7c5bbd31615a",
      "title": "Вечер заботы о мужчинах",
      "date": "2026-12-28",
@@ -7262,6 +7082,31 @@
       "cbf84c382d89"
      ],
      "found": "2026-11-30T08:30:07+03:00"
+    },
+    {
+     "key": "782cf3002fa6",
+     "title": "Дмитрий Бозин «Невидимость»",
+     "date": "2027-01-17",
+     "time": "19:30",
+     "place": "Театральный Центр на Коломенской, ул. Коломенская 43",
+     "price": "2500–5000 ₽",
+     "link": "https://master-class-events.timepad.ru/event/4314188/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://master-class-events.timepad.ru/event/4314188/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Master-Class Events",
+     "author_url": "https://master-class-events.timepad.ru/",
+     "image": "https://ucare.timepad.ru/7a0fe8b4-5a78-404a-9ff1-fdd81710ed40/-/crop/2880x1621/0,150/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "782cf3002fa6"
+     ],
+     "found": "2026-12-03T08:30:00+03:00"
     }
    ],
    "sources": [
@@ -7269,15 +7114,22 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-02T20:30:00+03:00",
-     "events": 159
+     "last_post": "2026-12-03T08:30:00+03:00",
+     "events": 157
     },
     {
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-02T14:01:36+03:00",
+     "last_post": "2026-12-03T08:00:30+03:00",
      "events": 18
+    },
+    {
+     "title": "Дом Радио",
+     "username": "domradio_online",
+     "kind": "folder",
+     "last_post": "2026-12-02T20:58:56+03:00",
+     "events": 14
     },
     {
      "title": "Точка Импро",
@@ -7291,34 +7143,20 @@
      "username": "cuddlepiter",
      "kind": "folder",
      "last_post": "2026-12-01T20:55:51+03:00",
-     "events": 12
-    },
-    {
-     "title": "Дом Радио",
-     "username": "domradio_online",
-     "kind": "folder",
-     "last_post": "2026-12-02T15:10:48+03:00",
-     "events": 12
+     "events": 11
     },
     {
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
      "last_post": "2026-12-02T12:32:01+03:00",
-     "events": 9
+     "events": 8
     },
     {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
      "last_post": "2026-12-02T20:13:10+03:00",
-     "events": 7
-    },
-    {
-     "title": "Школа КИ и Перфоманса СПБ",
-     "username": "cischoolspb",
-     "kind": "extra",
-     "last_post": "2026-12-01T13:32:49+03:00",
      "events": 7
     },
     {
@@ -7339,7 +7177,14 @@
      "title": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
      "username": "improschoolspb",
      "kind": "extra",
-     "last_post": "2026-12-02T15:50:51+03:00",
+     "last_post": "2026-12-02T22:03:02+03:00",
+     "events": 6
+    },
+    {
+     "title": "Школа КИ и Перфоманса СПБ",
+     "username": "cischoolspb",
+     "kind": "extra",
+     "last_post": "2026-12-01T13:32:49+03:00",
      "events": 6
     },
     {
@@ -7357,13 +7202,6 @@
      "events": 4
     },
     {
-     "title": "Ecstatic Dance Spb",
-     "username": "ecstaticdancespb",
-     "kind": "extra",
-     "last_post": "2026-12-02T15:01:46+03:00",
-     "events": 3
-    },
-    {
      "title": "Playground.SPb 18+",
      "username": "playground_spb",
      "kind": "folder",
@@ -7371,17 +7209,24 @@
      "events": 3
     },
     {
+     "title": "ИТМОМЕНТ",
+     "username": "momentitmo",
+     "kind": "folder",
+     "last_post": "2026-12-02T20:48:18+03:00",
+     "events": 3
+    },
+    {
+     "title": "Ecstatic Dance Spb",
+     "username": "ecstaticdancespb",
+     "kind": "extra",
+     "last_post": "2026-12-02T15:01:46+03:00",
+     "events": 2
+    },
+    {
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
      "last_post": "2026-12-02T19:04:15+03:00",
-     "events": 3
-    },
-    {
-     "title": "Випассана СПб",
-     "username": "spb_vipassana",
-     "kind": "folder",
-     "last_post": "2026-12-02T20:27:38+03:00",
      "events": 2
     },
     {
@@ -7399,24 +7244,10 @@
      "events": 2
     },
     {
-     "title": "Шамина шарит — дайджест импрова",
-     "username": "shamina_sharit",
-     "kind": "extra",
-     "last_post": "2026-12-02T20:24:04+03:00",
-     "events": 2
-    },
-    {
      "title": "Improv Life",
      "username": "ImprovLifeblog",
      "kind": "extra",
      "last_post": "2026-11-27T11:51:50+03:00",
-     "events": 1
-    },
-    {
-     "title": "Massage Band",
-     "username": "sensmassagemasters",
-     "kind": "folder",
-     "last_post": "2026-12-01T12:12:02+03:00",
      "events": 1
     },
     {
@@ -7434,10 +7265,10 @@
      "events": 1
     },
     {
-     "title": "Гильдия Мастеров Автостопа",
-     "username": "gmautostop",
+     "title": "Випассана СПб",
+     "username": "spb_vipassana",
      "kind": "folder",
-     "last_post": "2026-11-30T21:05:54+03:00",
+     "last_post": "2026-12-02T20:27:38+03:00",
      "events": 1
     },
     {
@@ -7466,6 +7297,13 @@
      "username": "playback_812",
      "kind": "extra",
      "last_post": "2026-11-25T15:59:10+03:00",
+     "events": 1
+    },
+    {
+     "title": "Шамина шарит — дайджест импрова",
+     "username": "shamina_sharit",
+     "kind": "extra",
+     "last_post": "2026-12-02T20:24:04+03:00",
      "events": 1
     },
     {
@@ -7518,6 +7356,13 @@
      "events": 0
     },
     {
+     "title": "Massage Band",
+     "username": "sensmassagemasters",
+     "kind": "folder",
+     "last_post": "2026-12-01T12:12:02+03:00",
+     "events": 0
+    },
+    {
      "title": "OWG Youth",
      "username": "owgyouth",
      "kind": "folder",
@@ -7529,6 +7374,13 @@
      "username": "primal_events",
      "kind": "folder",
      "last_post": "2026-11-24T17:13:38+03:00",
+     "events": 0
+    },
+    {
+     "title": "Гильдия Мастеров Автостопа",
+     "username": "gmautostop",
+     "kind": "folder",
+     "last_post": "2026-11-30T21:05:54+03:00",
      "events": 0
     },
     {
@@ -7550,13 +7402,6 @@
      "username": "improvplus",
      "kind": "folder",
      "last_post": "2026-11-14T14:43:03+03:00",
-     "events": 0
-    },
-    {
-     "title": "ИТМОМЕНТ",
-     "username": "momentitmo",
-     "kind": "folder",
-     "last_post": "2026-12-01T19:31:53+03:00",
      "events": 0
     },
     {
@@ -7635,464 +7480,12 @@
    "name": "Москва",
    "events": [
     {
-     "key": "99f5d3893f72",
-     "title": "Чайный кабинет",
-     "date": "2026-12-02",
-     "time": "10:00",
-     "place": "Москва, Карманицкий переулок 3",
-     "price": "3500 ₽",
-     "link": "https://tifreym.timepad.ru/event/4324823/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://tifreym.timepad.ru/event/4324823/",
-     "cats": [
-      "calm",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Тифрейм",
-     "author_url": "https://tifreym.timepad.ru/",
-     "image": "https://ucare.timepad.ru/0e1210f6-5046-4779-af64-a9063e74fbd5/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "99f5d3893f72"
-     ],
-     "found": "2026-11-26T12:45:00+03:00"
-    },
-    {
-     "key": "b1d70bd121fa",
-     "title": "Мастер-класс по росписи кулона горячей эмалью",
-     "date": "2026-12-02",
-     "time": "10:15",
-     "place": "Москва, Таганская 15 А, музей «Эмалис»",
-     "price": "2499 ₽",
-     "link": "https://art-rezidentsiya-muzeya-e.timepad.ru/event/4330233/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://art-rezidentsiya-muzeya-e.timepad.ru/event/4330233/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Арт-резиденция Музея эмальерного искусства \"Эмалис\"",
-     "author_url": "https://art-rezidentsiya-muzeya-e.timepad.ru/",
-     "image": "https://ucare.timepad.ru/3ed9c8f1-1529-4579-ac6a-daac350e8628/-/crop/2240x478/0,608/-/preview/-/quality/lightest/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "b1d70bd121fa"
-     ],
-     "found": "2026-11-29T16:45:06+03:00"
-    },
-    {
-     "key": "3fca5b5882ba",
-     "title": "Мастер-класс: макраме-ёлочка и саше",
-     "date": "2026-12-02",
-     "time": "17:00",
-     "place": "Флаувау, Мясницкая 14/2 с.1",
-     "price": "2000 ₽",
-     "link": "https://flauvau.timepad.ru/event/4340647/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://flauvau.timepad.ru/event/4340647/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Флаувау",
-     "author_url": "https://flauvau.timepad.ru/",
-     "image": "https://ucare.timepad.ru/3d44f1e9-39a8-4185-b5e8-c8d4097cc9d0/-/crop/1920x1079/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "3fca5b5882ba"
-     ],
-     "found": "2026-12-02T16:45:13+03:00"
-    },
-    {
-     "key": "fcca5413c4a9",
-     "title": "Мастер-класс: хвойный венчик с гирляндой",
-     "date": "2026-12-02",
-     "time": "17:00",
-     "place": "Флаувау, Мясницкая 14/2 с.1",
-     "price": "3900 ₽",
-     "link": "https://flauvau.timepad.ru/event/4340819/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://flauvau.timepad.ru/event/4340819/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Флаувау",
-     "author_url": "https://flauvau.timepad.ru/",
-     "image": "https://ucare.timepad.ru/09da8837-8a72-4f34-90af-52860eac4120/-/crop/1920x1079/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "fcca5413c4a9"
-     ],
-     "found": "2026-12-02T16:45:13+03:00"
-    },
-    {
-     "key": "dd26fbe38924",
-     "title": "Презентация выставки «Китайское искусство»",
-     "date": "2026-12-02",
-     "time": "18:30",
-     "place": "Николоямская улица, 1",
-     "price": "бесплатно",
-     "link": "https://mediacenter-brics.timepad.ru/event/4317202/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://mediacenter-brics.timepad.ru/event/4317202/",
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Информационно-культурный медиацентр БРИКС+",
-     "author_url": "https://mediacenter-brics.timepad.ru/",
-     "image": "https://ucare.timepad.ru/7007ab38-22e7-4402-a60d-d0b4b017088f/",
-     "hot": true,
-     "hot_reason": "разовая презентация выставки",
-     "keys": [
-      "dd26fbe38924"
-     ],
-     "found": "2026-11-21T16:45:18+03:00"
-    },
-    {
-     "key": "65f849b8cc10",
-     "title": "«НАМ 25» — вечер к 25-летию театра МИРТ",
-     "date": "2026-12-02",
-     "time": "19:00",
-     "place": "Дом Русского Зарубежья, Нижняя Радищевская ул., 2",
-     "price": "бесплатно",
-     "link": "https://teatrmirt.timepad.ru/event/4294940/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://teatrmirt.timepad.ru/event/4294940/",
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Театр \"МИРТ\" Наталии Ораловой (Мастерская Интегрированный Реабилитацио",
-     "author_url": "https://teatrmirt.timepad.ru/",
-     "image": "https://ucare.timepad.ru/31528569-1ee6-4e27-ad90-113f9adc6767/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "65f849b8cc10"
-     ],
-     "found": "2026-11-16T12:45:07+03:00"
-    },
-    {
-     "key": "5697f89b23d5",
-     "title": "Блюз: мастер-класс и практика",
-     "date": "2026-12-02",
-     "time": "19:00",
-     "place": "ГБУ ОКЦ САО, Кронштадтский б-р, 37г",
-     "price": "бесплатно",
-     "link": "https://kyltorg-sao.timepad.ru/event/4312482/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://kyltorg-sao.timepad.ru/event/4312482/",
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Культорг САО",
-     "author_url": "https://kyltorg-sao.timepad.ru/",
-     "image": "https://ucare.timepad.ru/263599ac-e6c4-4748-89cf-d9c8dad6d19f/-/crop/4096x2306/0,391/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "5697f89b23d5"
-     ],
-     "found": "2026-11-18T16:45:01+03:00"
-    },
-    {
-     "key": "d98fc79443da",
-     "title": "Концерт «В поисках предела»",
-     "date": "2026-12-02",
-     "time": "19:00",
-     "place": "Французский институт, Милютинский пер. 10 стр. 1, медиатека",
-     "price": "бесплатно",
-     "link": "https://ifrussiemoscou.timepad.ru/event/4263368/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://ifrussiemoscou.timepad.ru/event/4263368/",
-     "cats": [
-      "watch",
-      "music"
-     ],
-     "adult": false,
-     "author": "Французский институт в Москве",
-     "author_url": "https://ifrussiemoscou.timepad.ru/",
-     "image": "https://ucare.timepad.ru/52aa30a0-4b8a-4faa-8211-bca3dd2015d3/-/crop/4000x2247/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "d98fc79443da"
-     ],
-     "found": "2026-11-18T16:45:01+03:00"
-    },
-    {
-     "key": "63d149fbbb0d",
-     "title": "Обнимательные встречи Obni(me)",
-     "date": "2026-12-02",
-     "time": "19:00",
-     "place": "Москва",
-     "price": "2900 ₽",
-     "link": "https://t.me/cuddle_moscow/4958",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Obni(me) Москва",
-     "author_url": "https://t.me/cuddle_moscow",
-     "image": "https://cdn4.telesco.pe/file/BOWCwrCjU-OVLvPXhGhDoKkv7ioHQsOKzCwC3TKNKF7lpYHfVFGBsmtIOckEEVFBWFKdxdaFx7euT4KRNPUfGXP8Dv8PYNVra3p1JRHdkcBo9nRlYJmU844OWaMlhNn3Ji0WGolTWdNff9TQNRMwNuqnW1OFJ8sY0yMPmn38NLJ3T5jpxkXUaXSIP4K0TufDfwkA21Uz4aQ865W9GwNyzSuq_778jLiJTPyo-qd9bA0ZO1ltTMsEpoobsK3y1ngtcACvcjEkSjY5AAPJGZCn_3r_Bu9vW1facNxIjsREEjoOvtd99hnq6_ayvZ6wR4SqT3Y2FMEKKc_ZTBQBp4Neag",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "63d149fbbb0d",
-      "a9c54587825e",
-      "95c0cff62cac"
-     ],
-     "found": "2026-11-30T12:45:00+03:00"
-    },
-    {
-     "key": "7be49e113acb",
-     "title": "Практикум по шибари от Джинна",
-     "date": "2026-12-02",
-     "time": "19:00",
-     "place": "Уютное пространство",
-     "price": "2500 ₽ соло, 4000 ₽ пара; после 23:00 — 750 ₽ с человека",
-     "link": "https://t.me/uyutnoeprostranstvoo/768",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "craft"
-     ],
-     "adult": true,
-     "author": "Уютное пространство",
-     "author_url": "https://t.me/uyutnoeprostranstvoo",
-     "image": "https://cdn4.telesco.pe/file/NS3fFa1l4SsCalZcIGjyqm-jU5_numBxRIKieMGFsDZa0JHrmwD6cjHqaDTmE1NQ5f2Ssl5kyvoB1zryFRdwzhlXLcuDVVpwBAZDR_kfZ-92cLVckJmMJnqfKfvaJGMLdubfxzeUvRmNVdPE52vX-HFGWGSONnE5neNVTuLvxUcs56J4tiXRD8IrqKgvSx_6m9ZFc7FPwgEwPM6ZJJho1vkvoOi-Db6YPzyDybFNTrmOCkosyJfRwQe_3UcLJmRKibPC5SVsX6PSk_kinpc1_3DsIDhYgoLT2U9NHZmiHstMhV8ARPOho5aVIh0EXPJjhD75aDmqfI7GA4Vv0m9BJQ.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "7be49e113acb",
-      "72bcbb465aa2",
-      "d9492df59051",
-      "e0a1a6f0fbac",
-      "d71834bf5339"
-     ],
-     "found": "2026-11-26T20:45:16+03:00"
-    },
-    {
-     "key": "e0d5fe98b24c",
-     "title": "ИмпроКультура: антикринж и импровизация",
-     "date": "2026-12-02",
-     "time": "19:30",
-     "place": "ул. Сергия Радонежского 15-17с28",
-     "price": "990 ₽",
-     "link": "https://improvhome.timepad.ru/event/3598525/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://improvhome.timepad.ru/event/3598525/",
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "improvhome",
-     "author_url": "https://improvhome.timepad.ru/",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "e0d5fe98b24c"
-     ],
-     "found": "2026-11-15T23:28:44+03:00"
-    },
-    {
-     "key": "1a49867ad62e",
-     "title": "КИ-класс и джем в Центре Рипа",
-     "date": "2026-12-02",
-     "time": "19:30",
-     "place": "Аптекарский пер. 9, Центр Рипа",
-     "price": null,
-     "link": "https://t.me/cimsk/7461",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "body"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://cdn4.telesco.pe/file/m3f5dcYfT0OuK8cZwMOtkAmgRy_xowtsEtxGYkjAip0kePHH4lvQ1rFbIH1WoiWJCq3xpRwBzGHroY-Q_T2azRN6i8valZ5X5hvoWgbhyzrq3akamjwwFRvk6KY97ynm5BiMD7ABT3B3Kx4ua8eNDMmZSOXi4K04C97DWAdyFVStJtDdTfJrLh2LhDFfkdMJrxhb9KTckfMIdFZk6RLbsTbHMzV8F6lo_VT04kIEL5YThTK6efuDvYKtuNlIE5zaj6yp8tqhoEfhmMya6kuZIQTJEOS9zEagIEz8Cw1jwhoh74frdXpPKwDaIrCi2RY-ojduJqsQ3qJuKRWAkRG7iw",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "1a49867ad62e",
-      "2b464456944e",
-      "1c7a6f511cd0",
-      "92962ee36d7b",
-      "fa25177c50b6",
-      "03d331acd3bb",
-      "126ca3f72cd2"
-     ],
-     "found": "2026-11-23T20:45:06+03:00"
-    },
-    {
-     "key": "50f8d5d977d3",
-     "title": "Мастер-класс по уфтюжской росписи",
-     "date": "2026-12-02",
-     "time": "19:30",
-     "place": "Москва, Покровский бульвар, 16-18, стр. 4-4А",
-     "price": "1500 ₽",
-     "link": "https://conservation.timepad.ru/event/4328348/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://conservation.timepad.ru/event/4328348/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Проект \"Консервация\"",
-     "author_url": "https://conservation.timepad.ru/",
-     "image": "https://ucare.timepad.ru/8ffda8d8-c27c-425a-8b73-0ce0c1185c2a/-/crop/1920x1081/0,386/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "50f8d5d977d3"
-     ],
-     "found": "2026-11-28T16:45:01+03:00"
-    },
-    {
-     "key": "b947226084f5",
-     "title": "Новогодний каддл в будни",
-     "date": "2026-12-02",
-     "time": "19:30",
-     "place": "Нора",
-     "price": null,
-     "link": "https://t.me/da_budet_cuddle/1860",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Каддл пати Марии Зобниной и команды",
-     "author_url": "https://t.me/da_budet_cuddle",
-     "image": "https://cdn4.telesco.pe/file/JdCLkaNePyqsP2ubOCuUtKGCVfI8BR4kTP_ajKt5SD5dMoQOEd8aJEV9iyopH520j0HybEw6m1l5Egu3qPgZ7j0UsEOv8ysfoX1Mv0inMwW-XUi8WKu1djTTJfRbZ36QHWxkWJWnGm6w6kG2lkoeVcea8xI3BAxEFDuU1GxeLlzu_0lr7XGhPNThdVatNO1-06wX0WzdslSVR2Y8NG3AeOonWIbZg6KtdU3rNKExJmDRA6upSODnz_37g6WteTuWBJqzP5WGEuEyUKaIc1Q5J6_qSVkG3cssgrX-DaJYvbIloew7yqiDC17-fQOrHj_g4oQuBHzjmqyGg8uE_eFqCg.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "b947226084f5",
-      "b7b13322591d"
-     ],
-     "found": "2026-12-01T08:45:01+03:00"
-    },
-    {
-     "key": "c7ff8126b76e",
-     "title": "Открытые чайные церемонии T.FRAME",
-     "date": "2026-12-02",
-     "time": "20:00",
-     "place": "Карманицкий пер. 3",
-     "price": "849 ₽",
-     "link": "https://tifreym.timepad.ru/event/3071441/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://tifreym.timepad.ru/event/3071441/",
-     "cats": [
-      "calm"
-     ],
-     "adult": false,
-     "author": "Тифрейм",
-     "author_url": "https://tifreym.timepad.ru/",
-     "image": "https://ucare.timepad.ru/1ac1c119-5b9d-4bdf-b2ee-f3ae05bfda76/-/crop/1920x1079/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "c7ff8126b76e"
-     ],
-     "found": "2026-11-15T23:19:36+03:00"
-    },
-    {
-     "key": "20d43a45f870",
-     "title": "Спектакль «Это всего лишь Конец Света»",
-     "date": "2026-12-02",
-     "time": "20:00",
-     "place": "Кузнецкий мост, 19с1, 2 этаж",
-     "price": "1100–1600 ₽",
-     "link": "https://tvorcheskoe-obedinenie-lu.timepad.ru/event/4290505/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://tvorcheskoe-obedinenie-lu.timepad.ru/event/4290505/",
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Творческое Объединение ЛУЖА",
-     "author_url": "https://tvorcheskoe-obedinenie-lu.timepad.ru/",
-     "image": "https://ucare.timepad.ru/572258ff-a927-4aad-aa4a-eeaced76dc96/-/crop/2560x1441/0,185/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "20d43a45f870"
-     ],
-     "found": "2026-11-16T12:45:07+03:00"
-    },
-    {
-     "key": "6df73cfbf4e5",
-     "title": "Контактная импровизация: джем по средам",
-     "date": "2026-12-02",
-     "time": "21:05",
-     "place": "Аптекарский пер., 9, Центр Рипа",
-     "price": null,
-     "link": "https://t.me/cimsk/7465",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://cdn4.telesco.pe/file/eWVaK49SmyQ5wLs0_c2yhFOI0bdMWbEsenYo-kPgUB076MnmcuTS4x08uramoxxtzpzdqMm4vgp9C2mse0A7PTb4J0FwCZftuwOEDwx6pAvEyyzebgt56a9fwxm1JqUyW0gUS5fz7u78X0GPOh91tTdXXP2NpzFy5N3SX5JLvCigwpXlrYIuO45Bw3YneUdAmMbplL9SacEsZtxtcpUSSp8GiOL6QA2RP5gkVOBYyLIxa6nEntcq1_rtcrISg934MA0TyDWtS1Km19VXheHBI7u2xB9Oe1xBgiG68Scs3JFwSVy-QVFAKjbh70neTgEtcPVFTu1UnUVLLPnFE82VjA",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "6df73cfbf4e5"
-     ],
-     "found": "2026-11-30T16:45:00+03:00"
-    },
-    {
-     "key": "bd18b9fc5e5a",
-     "title": "Импро-шоу «Среднячок»",
-     "date": "2026-12-02",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/shamina_sharit/3795",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Шамина шарит — дайджест импрова",
-     "author_url": "https://t.me/shamina_sharit",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "bd18b9fc5e5a"
-     ],
-     "found": "2026-12-01T16:45:18+03:00"
-    },
-    {
      "key": "accd6520e731",
-     "title": "КИ при свете дня + джем в Йогаплатформе",
+     "title": "КИ при свете дня: класс и джем в Йогаплатформе",
      "date": "2026-12-03",
      "time": "11:00",
-     "place": "Йогаплатформа, Спартаковский пер. 2с1",
-     "price": "1600 ₽ класс+джем, 700 ₽ джем",
+     "place": "Спартаковский пер. 2с1, Йогаплатформа",
+     "price": "1600 ₽ класс+джем, 700 ₽ только джем",
      "link": "https://t.me/cimsk/7470",
      "source": "Пост в канале",
      "signup_url": null,
@@ -8101,7 +7494,7 @@
       "body"
      ],
      "adult": false,
-     "author": "Контактная Импровизация в Москве",
+     "author": "Потанцуем полежим ⚪️",
      "author_url": "https://t.me/cimsk",
      "image": "https://cdn4.telesco.pe/file/g8enP3yGABk5Ix2LdQ78jmASPbqH8v783U_i0m8JhDxf6JApUlAu6cyDMQtXUD26F_AlIDKv_m5q50oykiWCfkX37Ytng57IhdOVlLiPiIWrfz0xl3V9ilDQQHBUv-nULqpnP93hN0efPjjE2-DVTHgV-hKYsIg2AsSs8-vytxkVlBnbjsXW8yInhWsxvl7gil6BzxzRvzqtN_A0mFHFI3v1zEO2A_bnDDZgEQ9XsJ5EG8fs0o_zqjKCl_28tAN3TrdGPBeahFxf4Dfj-qOnOIBx-oKN0dlv8Gd5-j0DphA7W1xSklB7wrk9JnjDcT_1L86XuLY9M4bTbGp5j7vtdA.jpg",
      "hot": false,
@@ -8109,7 +7502,8 @@
      "keys": [
       "accd6520e731",
       "f3fb2a43f868",
-      "c59e3da670a5"
+      "c59e3da670a5",
+      "cf6ba11f8d5b"
      ],
      "found": "2026-11-30T08:45:13+03:00"
     },
@@ -8260,11 +7654,11 @@
     },
     {
      "key": "703a9b011e11",
-     "title": "КИ для начинающих в Хроносе",
+     "title": "КИ-класс для начинающих в Хроносе",
      "date": "2026-12-03",
      "time": "19:00",
-     "place": "Хронос, Павелецкая",
-     "price": "1550–2100 ₽",
+     "place": "Хронос, Кожевнический пр. 3, м. Павелецкая",
+     "price": "2100 ₽ в четверг",
      "link": "https://t.me/cimsk/7462",
      "source": "Пост в канале",
      "signup_url": null,
@@ -8281,7 +7675,8 @@
      "keys": [
       "703a9b011e11",
       "16cccb10c607",
-      "8b3c338340e3"
+      "8b3c338340e3",
+      "d7bf826cee76"
      ],
      "found": "2026-11-30T08:45:13+03:00"
     },
@@ -8560,7 +7955,7 @@
      "title": "Вечер практик в Уютном пространстве",
      "date": "2026-12-04",
      "time": "18:30",
-     "place": "м. Бутырская",
+     "place": "Бутырская, Уютное пространство",
      "price": "1500 ₽",
      "link": "https://t.me/uyutnoeprostranstvoo/769",
      "source": "Пост в канале",
@@ -8704,6 +8099,30 @@
       "e810986bd54c"
      ],
      "found": "2026-11-16T20:45:00+03:00"
+    },
+    {
+     "key": "e4c9df46b1cb",
+     "title": "Наброски с натурщиком в Марьиной Роще",
+     "date": "2026-12-04",
+     "time": "19:00",
+     "place": "Октябрьская ул. 58",
+     "price": "бесплатно",
+     "link": "https://artsvao.timepad.ru/event/2996771/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://artsvao.timepad.ru/event/2996771/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "артсвао.ру | Культурный центр \"Марьина роща\"",
+     "author_url": "https://artsvao.timepad.ru/",
+     "image": "https://ucare.timepad.ru/84cfb38d-c306-4c7b-8c18-9ca5ede39f23/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e4c9df46b1cb"
+     ],
+     "found": "2026-12-03T09:00:00+03:00"
     },
     {
      "key": "cc8c3001c1a7",
@@ -9054,6 +8473,30 @@
      "found": "2026-11-18T16:45:01+03:00"
     },
     {
+     "key": "89001aa1c5d1",
+     "title": "Китайская чайная церемония «Погружение в Китай»",
+     "date": "2026-12-05",
+     "time": "15:00",
+     "place": "Лофт Сити холл, Садовническая 78",
+     "price": "2500 ₽",
+     "link": "https://leslove.timepad.ru/event/4254471/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://leslove.timepad.ru/event/4254471/",
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "ЛеСЛоВе",
+     "author_url": "https://leslove.timepad.ru/",
+     "image": "https://ucare.timepad.ru/c6c20354-f469-43e1-95a7-7a74c5bd0c63/-/crop/1577x887/40,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "89001aa1c5d1"
+     ],
+     "found": "2026-12-03T09:00:00+03:00"
+    },
+    {
      "key": "990f73b1eded",
      "title": "Интенсив «Голос, который убеждает»",
      "date": "2026-12-05",
@@ -9299,6 +8742,30 @@
      "found": "2026-11-19T16:45:08+03:00"
     },
     {
+     "key": "9c58f3e84346",
+     "title": "Антикринж и импровизация",
+     "date": "2026-12-05",
+     "time": "18:30",
+     "place": "ул. Сергия Радонежского 15-17с28",
+     "price": "990 ₽",
+     "link": "https://improvhome.timepad.ru/event/3598525/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://improvhome.timepad.ru/event/3598525/",
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "ИмпроКультура",
+     "author_url": "https://improvhome.timepad.ru/",
+     "image": "https://ucare.timepad.ru/38a0a93a-d232-40f5-92b5-7afd39d3fa5b/-/crop/11340x6372/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9c58f3e84346"
+     ],
+     "found": "2026-12-03T09:00:00+03:00"
+    },
+    {
      "key": "25ab49c0f734",
      "title": "Встреча для пар «Контакт без слов»",
      "date": "2026-12-05",
@@ -9452,8 +8919,32 @@
      "found": "2026-11-30T12:45:00+03:00"
     },
     {
+     "key": "1a2aa969ae1b",
+     "title": "Открытые чайные церемонии в T.FRAME",
+     "date": "2026-12-06",
+     "time": "11:00",
+     "place": "Карманицкий пер. 3",
+     "price": "849 ₽",
+     "link": "https://tifreym.timepad.ru/event/3071441/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tifreym.timepad.ru/event/3071441/",
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "Тифрейм",
+     "author_url": "https://tifreym.timepad.ru/",
+     "image": "https://ucare.timepad.ru/1ac1c119-5b9d-4bdf-b2ee-f3ae05bfda76/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1a2aa969ae1b"
+     ],
+     "found": "2026-12-03T09:00:00+03:00"
+    },
+    {
      "key": "faed5b65e973",
-     "title": "Хоротерапия",
+     "title": "Хоротерапия: пение в группе",
      "date": "2026-12-06",
      "time": "11:00",
      "place": "Циферблат на Кузнецком мосту",
@@ -9623,30 +9114,6 @@
      "found": "2026-11-23T16:45:01+03:00"
     },
     {
-     "key": "72501d922e46",
-     "title": "Арома-массаж AromaTouch: практика в парах",
-     "date": "2026-12-06",
-     "time": "15:00",
-     "place": "м. Бауманская",
-     "price": "4000 ₽",
-     "link": "https://praktiki-event.timepad.ru/event/4324427/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://praktiki-event.timepad.ru/event/4324427/",
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Мероприятия",
-     "author_url": "https://praktiki-event.timepad.ru/",
-     "image": "https://ucare.timepad.ru/82676f9b-7644-4cf3-b03d-eee385eb4eb4/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "72501d922e46"
-     ],
-     "found": "2026-11-24T16:45:00+03:00"
-    },
-    {
      "key": "8e79b9056cc5",
      "title": "Лепка ёлочных украшений на Тульской",
      "date": "2026-12-06",
@@ -9669,6 +9136,30 @@
       "8e79b9056cc5"
      ],
      "found": "2026-12-01T16:45:18+03:00"
+    },
+    {
+     "key": "72501d922e46",
+     "title": "Массажная практика с эфирными маслами",
+     "date": "2026-12-06",
+     "time": "15:00",
+     "place": "м. Бауманская",
+     "price": "4000 ₽",
+     "link": "https://praktiki-event.timepad.ru/event/4324427/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://praktiki-event.timepad.ru/event/4324427/",
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Арома встречи",
+     "author_url": "https://praktiki-event.timepad.ru/",
+     "image": "https://ucare.timepad.ru/82676f9b-7644-4cf3-b03d-eee385eb4eb4/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "72501d922e46"
+     ],
+     "found": "2026-11-24T16:45:00+03:00"
     },
     {
      "key": "52fa90bc030c",
@@ -10185,7 +9676,7 @@
     },
     {
      "key": "5b5225b384f9",
-     "title": "Пробное занятие лаборатории FoShoo",
+     "title": "Пробное занятие зимней лаборатории FoShoo",
      "date": "2026-12-08",
      "time": "19:00",
      "place": "м. Белорусская",
@@ -10334,6 +9825,30 @@
       "b69d6a72e99b"
      ],
      "found": "2026-11-28T12:45:03+03:00"
+    },
+    {
+     "key": "2068b037c515",
+     "title": "Блюзовые танцы в ОКЦ САО",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "place": "Кронштадтский б-р 37г",
+     "price": "бесплатно",
+     "link": "https://kyltorg-sao.timepad.ru/event/4312482/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://kyltorg-sao.timepad.ru/event/4312482/",
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Культорг САО",
+     "author_url": "https://kyltorg-sao.timepad.ru/",
+     "image": "https://ucare.timepad.ru/263599ac-e6c4-4748-89cf-d9c8dad6d19f/-/crop/4096x2306/0,391/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2068b037c515"
+     ],
+     "found": "2026-12-03T09:00:00+03:00"
     },
     {
      "key": "c0aad83f4610",
@@ -11048,11 +10563,11 @@
     },
     {
      "key": "fbb9da079acd",
-     "title": "Тренинг «От соматики к акробатике»",
+     "title": "Тренинг КИ «От соматики к акробатике»",
      "date": "2026-12-12",
      "time": "11:00",
-     "place": "Москва",
-     "price": "5900 ₽",
+     "place": "Бауманская, центр Басманов",
+     "price": "6900–7900 ₽",
      "link": "https://t.me/cimsk/7334",
      "source": "Пост в канале",
      "signup_url": null,
@@ -11065,7 +10580,7 @@
      "author_url": "https://t.me/cimsk",
      "image": "https://cdn4.telesco.pe/file/fK3qrNBeSth8-A6K0Eq9ZWOJgieGqMf4WHzSVdG31EQRmQfLZ26_4T7eHdiKFkyL4S_Kel9mFKewR059C8Jz4-KHL0enlWVwDWPJZ5aAg0PO5b8Skt7nze-Zh2igbZp0i1riwSItHu0AYSQFyHYvUEycQ6xpa8xtHRu08-zKwumYPpFwqXzLEdC0cnRkXXeXBQGfehqjWBG7umXS_YIp34ZqRTIWPdYLscc40gBONxz4pnEjJeKK0wEZK6tmbojY9VyiExlsGwkq9UPYratAHoOl4TQxVzxpvK2oQt_o3bS8X2dYl3_-HWBe868vYG4bnVkXIS2hiehRD2sOCv43jg.jpg",
      "hot": true,
-     "hot_reason": "разовый тренинг, мало мест",
+     "hot_reason": "тренинг на день, 4–5 мест",
      "keys": [
       "fbb9da079acd",
       "26cf51cb68ae",
@@ -12653,18 +12168,18 @@
     },
     {
      "key": "78b6cb112804",
-     "title": "Трогательный Практикум (LeMoor)",
+     "title": "Трогательный практикум (LeMoor Cloob)",
      "date": "2026-12-17",
      "time": "19:30",
      "place": "м. Бауманская",
-     "price": "2500 ₽ / 4000 ₽ (пара)",
+     "price": "2500 ₽ соло / 4000 ₽ пара",
      "link": "https://t.me/lemoorcloob/993",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "body"
      ],
-     "adult": false,
+     "adult": true,
      "author": "LeMoor Cloob инфо",
      "author_url": "https://t.me/lemoorcloob",
      "image": null,
@@ -13493,10 +13008,10 @@
     },
     {
      "key": "9f05b57fa0e0",
-     "title": "Новогодний вечер практик",
+     "title": "Новогодний вечер практик в Уютном пространстве",
      "date": "2026-12-20",
      "time": "18:00",
-     "place": "Уютное пространство, Бутырская",
+     "place": "Бутырская, Уютное пространство",
      "price": "2000 ₽",
      "link": "https://t.me/uyutnoeprostranstvoo/774",
      "source": "Пост в канале",
@@ -13505,12 +13020,12 @@
       "body",
       "calm"
      ],
-     "adult": false,
+     "adult": true,
      "author": "Уютное пространство",
      "author_url": "https://t.me/uyutnoeprostranstvoo",
      "image": "https://cdn4.telesco.pe/file/mE_YcsMYBl8LeiLaexwxCaLr3PQlEesIkBOM6zVWk3xF4O2f_wSMIj8UwW-V8K9KInhGDMnTPMGKx9ZVoy-0fmWwKdYvDR68VTUjlR9oTssbmodhpW0u4LQnleZW6IwIJi66kkWH3yH9cfBDGwaGydDxtJykIskcM6wJVNgWQ9zFsh1Fe3kgCZxvCyVCsTBIg7ZNQjXc3K3z6MdKdl-Khp6pcGgAfLFYgy-3iomFFYkMmZ-Zlunnto74trIU4gGXtNp1sr7pns6pmF_-6knfQk7-mkYe0KNAT9hKkqBMUE_JkZx2AdoHPV5IHwCjpYpvtGG9_gXJMFwZE6EvUKWdSg.jpg",
      "hot": true,
-     "hot_reason": "новогодний формат, раз в год",
+     "hot_reason": "новогодний формат раз в год",
      "keys": [
       "9f05b57fa0e0",
       "f055045910b5"
@@ -15350,22 +14865,22 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-02T20:45:23+03:00",
-     "events": 230
+     "last_post": "2026-12-03T08:45:00+03:00",
+     "events": 223
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
      "last_post": "2026-12-02T19:26:54+03:00",
-     "events": 31
+     "events": 29
     },
     {
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-02T15:28:50+03:00",
-     "events": 11
+     "last_post": "2026-12-02T23:56:13+03:00",
+     "events": 10
     },
     {
      "title": "FoShoo — любительский театр",
@@ -15375,17 +14890,17 @@
      "events": 8
     },
     {
-     "title": "Уютное пространство",
-     "username": "uyutnoeprostranstvoo",
-     "kind": "extra",
-     "last_post": "2026-12-02T15:29:09+03:00",
-     "events": 8
-    },
-    {
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
      "last_post": "2026-12-02T14:51:01+03:00",
+     "events": 7
+    },
+    {
+     "title": "Уютное пространство",
+     "username": "uyutnoeprostranstvoo",
+     "kind": "extra",
+     "last_post": "2026-12-02T15:29:09+03:00",
      "events": 7
     },
     {
@@ -15410,24 +14925,10 @@
      "events": 2
     },
     {
-     "title": "Шамина шарит — дайджест импрова",
-     "username": "shamina_sharit",
-     "kind": "extra",
-     "last_post": "2026-12-02T20:24:04+03:00",
-     "events": 2
-    },
-    {
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
      "last_post": "2026-12-01T16:22:51+03:00",
-     "events": 1
-    },
-    {
-     "title": "Каддл пати Марии Зобниной и команды",
-     "username": "da_budet_cuddle",
-     "kind": "extra",
-     "last_post": "2026-12-02T18:23:01+03:00",
      "events": 1
     },
     {
@@ -15449,6 +14950,13 @@
      "username": "feel_family_studio",
      "kind": "folder",
      "last_post": "2026-11-30T11:57:20+03:00",
+     "events": 1
+    },
+    {
+     "title": "Шамина шарит — дайджест импрова",
+     "username": "shamina_sharit",
+     "kind": "extra",
+     "last_post": "2026-12-02T20:24:04+03:00",
      "events": 1
     },
     {
@@ -15491,6 +14999,13 @@
      "username": "UnicornRoad",
      "kind": "extra",
      "last_post": "2026-12-02T19:44:36+03:00",
+     "events": 0
+    },
+    {
+     "title": "Каддл пати Марии Зобниной и команды",
+     "username": "da_budet_cuddle",
+     "kind": "extra",
+     "last_post": "2026-12-02T18:23:01+03:00",
      "events": 0
     },
     {
