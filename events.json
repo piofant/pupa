@@ -9024,7 +9024,7 @@
      "date": "2026-12-05",
      "time": "19:00",
      "place": "Йогаплатформа",
-     "price": null,
+     "price": "1600 ₽ класс + джем, 700 ₽ только джем",
      "link": "https://t.me/cimsk/7461",
      "source": "Пост в канале",
      "signup_url": null,
@@ -9042,6 +9042,7 @@
      "keys": [
       "c0e61d0daacc",
       "cf3ccc02d3fc",
+      "4ace9ddbba3b",
       "79e7c947890e"
      ],
      "found": "2026-11-30T08:45:13+03:00"
@@ -9491,13 +9492,13 @@
      "found": "2026-11-25T20:45:14+03:00"
     },
     {
-     "key": "9e5d199f071a",
-     "title": "«Душа поёт» от ЛеМур клуба",
+     "key": "8429f83b16a6",
+     "title": "«Душа поёт» в LeMoor Cloob",
      "date": "2026-12-06",
      "time": "16:00",
-     "place": "м. Бутырская",
-     "price": "1800 ₽",
-     "link": "https://t.me/lemoorcloob/985",
+     "place": "LeMoor Cloob, м. Бутырская",
+     "price": "1800 ₽ / 3000 ₽ на двоих",
+     "link": "https://t.me/lemoorcloob/999",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -9507,10 +9508,11 @@
      "adult": false,
      "author": "LeMoor Cloob инфо",
      "author_url": "https://t.me/lemoorcloob",
-     "image": null,
+     "image": "https://cdn4.telesco.pe/file/sfkqVzNom9tOVD4TeMTLQbbaSJdYmZe9QiqMTv_CxjWad4gBAQ8FbqNTCJCWFqSxqhHPhFTMzQdhrkpwba97gRwk3_yL3_sqyp8fc-zygMqj0Mp9tlngcZLy0qxMBTGczicwzGUfCSK2YIuremwjtC5OklmQUn0_7hcpeYTjvoqCh5UBovXkjhNoU6OcF05Df7Jx2weas0cL8XQbj2jxCgYrUks5FIsZzKHTmhVqNC8QjEI0lMba_HzU4X-plZzLKw8kJ98NCDzgIKXweQHHkAVPY8SJSgx9IcVRJVN6577jOaPsGQRLLrhiQC2QPViK_EQHc5SI4E179Zjdk-x5pA.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "8429f83b16a6",
       "9e5d199f071a"
      ],
      "found": "2026-11-15T23:28:44+03:00"
@@ -15073,6 +15075,31 @@
      "found": "2026-11-24T16:45:00+03:00"
     },
     {
+     "key": "fb6a906f9f7a",
+     "title": "Карта желаний на 2027 год",
+     "date": "2026-12-27",
+     "time": "18:30",
+     "place": "Москва, Сретенский бульвар, 6/1 ст1, 4 этаж, кабинет 11",
+     "price": "2700 ₽",
+     "link": "https://lektsii-ob-iskusstve-khkh.timepad.ru/event/3734487/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://lektsii-ob-iskusstve-khkh.timepad.ru/event/3734487/",
+     "cats": [
+      "craft",
+      "circles"
+     ],
+     "adult": false,
+     "author": "ПУТЬ ХУДОЖНИКА",
+     "author_url": "https://lektsii-ob-iskusstve-khkh.timepad.ru/",
+     "image": "https://ucare.timepad.ru/c34f7bc1-4fca-48fd-b8c8-94a57006b5e2/-/crop/1280x720/0,67/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fb6a906f9f7a"
+     ],
+     "found": "2026-12-04T20:45:00+03:00"
+    },
+    {
      "key": "47137f25b1ef",
      "title": "Лекция-концерт «Импровизация: свобода проявляться»",
      "date": "2026-12-27",
@@ -15939,14 +15966,14 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-04T16:45:00+03:00",
-     "events": 242
+     "last_post": "2026-12-04T20:45:00+03:00",
+     "events": 243
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-04T00:15:32+03:00",
+     "last_post": "2026-12-04T17:09:56+03:00",
      "events": 27
     },
     {
@@ -15981,7 +16008,7 @@
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
-     "last_post": "2026-12-01T21:38:09+03:00",
+     "last_post": "2026-12-04T20:34:28+03:00",
      "events": 4
     },
     {
@@ -16065,7 +16092,7 @@
      "title": "Postдрама — театр-школа",
      "username": "postdrama",
      "kind": "extra",
-     "last_post": "2026-12-01T10:03:17+03:00",
+     "last_post": "2026-12-04T17:31:32+03:00",
      "events": 0
     },
     {
@@ -16114,7 +16141,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-04T12:01:01+03:00",
+     "last_post": "2026-12-04T19:19:08+03:00",
      "events": 0
     },
     {
