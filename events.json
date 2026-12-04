@@ -1301,6 +1301,30 @@
      "found": "2026-11-29T12:30:01+03:00"
     },
     {
+     "key": "d680bf18a118",
+     "title": "Импров-джем в эМпров театре",
+     "date": "2026-12-05",
+     "time": "17:00",
+     "place": "Малый проспект, 89, 2 этаж (эМпров театр)",
+     "price": "350₽ с бронью, 550₽ без брони, зрителям бесплатно",
+     "link": "https://t.me/mprovtheatre/1620",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "эМпров Театр",
+     "author_url": "https://t.me/mprovtheatre",
+     "image": "https://cdn4.telesco.pe/file/EvObRaxRg8Zo4EpjEz6xMH-wAEK5-wgJYAmMmj_vg-ckPD8y4WGqgm39fUkXMEQrGL2ev0ict85bAvqqXeDqRVfxsKezia438VweDsxcg0uVXubq-P_K5Uvdm_p4UsCIxdzlLDZdlwsyy6BIG6uwNXkHZpZR6mxu4D5WNH4Z22ZrSeOJngVGbMbNrhomfON8icC9pf81YQb5hOUvXrtFmLAEMZHB6oJE16DBprzoVCW_loubPWVs61oc3piOs0RfYVONfo4n3_oUe9U1kgohkBDRkIQXmGKyaw_r9pEhO8sLS1bcn607PKbF7lS_vaDtBb8Btlx1vAYYYa0VGdrr6g.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d680bf18a118"
+     ],
+     "found": "2026-12-04T20:30:03+03:00"
+    },
+    {
      "key": "7deaa28415de",
      "title": "Настольная игра Dungeons & Dragons",
      "date": "2026-12-05",
@@ -2293,7 +2317,8 @@
       "66d314f11191",
       "c6d2d2d725bf",
       "e41924ae4029",
-      "66033f5ffbb3"
+      "66033f5ffbb3",
+      "75be8fe4bfca"
      ],
      "found": "2026-11-24T08:30:14+03:00"
     },
@@ -2428,13 +2453,13 @@
      "found": "2026-11-23T12:00:22+03:00"
     },
     {
-     "key": "c2fd11a86929",
-     "title": "Лекция «Буддийская медитация-2»",
+     "key": "943f2de1611c",
+     "title": "Буддийская медитация-2: лекция и практика",
      "date": "2026-12-06",
      "time": "19:30",
-     "place": "ТОТ йога центр",
+     "place": "ТОТ Йога Центр",
      "price": null,
-     "link": "https://t.me/totyoga/3048",
+     "link": "https://t.me/totyoga/3067",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -2444,10 +2469,11 @@
      "adult": false,
      "author": "ТОТ ЙОГА ЦЕНТР",
      "author_url": "https://t.me/totyoga",
-     "image": "https://cdn4.telesco.pe/file/L9ZqdhTF7HoE0zcvaDsnEPJhspOJnnWIVZLyv_Lq0cWt_cHaaPrjcS7q--iN8AvfOetxwXDp6kf5TnlEbuGElTp_R5ckyFxvVmcLQutqYeVYaeIzZDchA-wx42GPkhv_z8z3ltplixLLmQtUg4I3wLCNWLehTV0B4GeBkyaH-E5OI32RPTWdK8lvKdZZApKUZ2pwoJCUjX6dJ6WQ84gKLHTbb23cyGf9GTtdnYRkL_Fk0HFwm4X0-yIagQbVNlzcoB8buNnRSdiU4XJPcvyrSjfGjYFqrEibTX-XZbyjxX0Vv_t0FoMDFDzyHzlVlJfQ8kId7wHNxzXLrv4VYgH9zg.jpg",
+     "image": "https://cdn4.telesco.pe/file/uwL3mB3Ey7ehQxFzdabt_p_0M7rcG6LgW_RoBkzmrp6pS8eMNpFDGB2_wkuXh5rv4IbNnKhTAsg8BXQVg9_lsnwb8aQgjuIzcr98HVDmoZlHcehlPNyrriVvcxREz6cXx-NftP4zrNUdrm9FHEOr3Q1l63hDdNJWvuKkl4gEobfLFgdzEnzItiLF1ik-u_C3Ka94mSLzZ574EbdIYFMrKs5sfLA6pZsmRuEHa8IfFk_UJNtASzlQJvxVWkVxEFKKfvV_2WeTfRXjeSFlIBdNjhrmU-2o2fbULCzoTz6HwAFdGse-C_EsZIrfJatcamQD_F5YsY_TjAywbriPJBn4Eg.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "943f2de1611c",
       "c2fd11a86929"
      ],
      "found": "2026-11-18T16:30:01+03:00"
@@ -3565,6 +3591,31 @@
      "found": "2026-12-01T12:30:00+03:00"
     },
     {
+     "key": "670c713fa440",
+     "title": "Лекция-перформанс Азата Гайфуллина о Колтрейне",
+     "date": "2026-12-11",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2279",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": "https://cdn4.telesco.pe/file/vU4HCzrVjghr81BeTgLyI4e6wXul8RXRRNg38PfeOgviJePtXe_xiATJ0HOUekpTMHIlIUWczEtUb6y0OmcSi3F97tq6NwOQqFVC-mwMfa2dlyAQK2q6qyEbV3_ORHQfsrw-_sE4g873_NOcf_FgRpM8UFjUi-KhG4tGlDEJhMGGqOmPmnkcv6c1VC5P94cvm94U0tmvENe1NoSf5Nk-KaVeHHl5YRJ3pFe4yvubZNY0XzLCoDBknADb1k32xaTd9K5_B0yWKugDKJnLc4Y3_zXH3NOrX8ebWJqGjrnkS-4AeKa8pIcZDA-CFyWwlr_YGVNyffuXtxUJIprSlildzA.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "670c713fa440"
+     ],
+     "found": "2026-12-04T20:30:03+03:00"
+    },
+    {
      "key": "29a72abff310",
      "title": "Школа КИ и перформанса: модуль 3, день 1",
      "date": "2026-12-12",
@@ -3711,6 +3762,30 @@
       "7d5adef8de33"
      ],
      "found": "2026-11-26T12:30:00+03:00"
+    },
+    {
+     "key": "9ef2776e9f9c",
+     "title": "Школа начинающей домины: практический тренинг",
+     "date": "2026-12-12",
+     "time": "14:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/sensualcafe/8864",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": "https://cdn4.telesco.pe/file/UKcXireGBVCzj1b88D7ivROxoEzcTjYyx-su2_TTD8SpdXkv-PLGHz1wZIFhrcRSO20f-1mIYKe8XOtpX3t0rAZv42FBFDXn96NfVvWCGb71y1uu1SHDJvs8xFmvahrvyyUrJ6U1fWFRlByDT1-ZA_ZSjEAWe9xOSxyxZJGCamablfLlsL-FAQ5lW0zPQqdPiN5ajur42jPwhVg98dRwVkMDiPZj0KZEuUIloIMwl-_g1m8QOzpwuuYSwetWxiYRqwV5FuS0VLhM4uFB13DZ3CwYuh9dMPxVa8mKmNjKwtaCQjX9p2xtIfJDgL1P4wRF1XiLhL6RYbkPc92iBfxHYA.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9ef2776e9f9c"
+     ],
+     "found": "2026-12-04T20:30:03+03:00"
     },
     {
      "key": "ba15285a83f4",
@@ -5598,6 +5673,30 @@
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
+     "key": "ed6fdf22eb90",
+     "title": "Вечеринка «Алиса в стране чудес» от AYR",
+     "date": "2026-12-19",
+     "time": "22:00",
+     "place": "СПб, юго-запад (локация не указана)",
+     "price": null,
+     "link": "https://t.me/playground_spb/4402",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Playground.SPb 18+",
+     "author_url": "https://t.me/playground_spb",
+     "image": "https://cdn4.telesco.pe/file/WRPiS-iS7Eb-bwrEeRJzmXExfE5P1iviTulg13IclXA-ceUYs-E63zq5mAzV73pxFfjY6QKmWBQ2-SYP2LCQ-XBk5DfUFnNt9ShS3uDLNQONa5CydIPNPDyYWmICYWJev8JwlJL9tCNS8MMtD9sBQ49MpAmmUx0bHziKiM-TA-H58Ukp8rgjjI9R1E7aN6H5JSC2iTqvcVA8JC2tnAD1GfBnvqBEpzp91WAixFaYtV9-C_nsRYs-i9GulBdJUwPAMA_MpmFOvVZnsHNirj504-hvUmjjmcvnQA0BOFovQRaEsVXNbPyyQMwdky5j0Kl9km4JW1GD6BSplez0scvmKA.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ed6fdf22eb90"
+     ],
+     "found": "2026-12-04T20:30:03+03:00"
+    },
+    {
      "key": "cf40c2331fcd",
      "title": "Волшебная ночь гонга на солнцестояние",
      "date": "2026-12-19",
@@ -5818,13 +5917,13 @@
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
-     "key": "3e84ca92bb00",
-     "title": "Shadow Ecstatic Dance: время танцует нами",
+     "key": "8d83a95bfbce",
+     "title": "Shadow Ecstatic Dance",
      "date": "2026-12-20",
      "time": "17:30",
      "place": "OSHO-Centr, ул. Чапаева 17",
      "price": "1500 ₽ (первые 10 билетов)",
-     "link": "https://t.me/shadow_ecstatic/447",
+     "link": "https://t.me/shadow_ecstatic/449",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -5834,10 +5933,11 @@
      "adult": false,
      "author": "SHADOW ECSTATIC DANCE SPB",
      "author_url": "https://t.me/shadow_ecstatic",
-     "image": "https://cdn4.telesco.pe/file/Rphzl2k3DPL26Ntisc2ivtqT0nDRL9C0yFph2fJdsF7ghS6jWQFxIEr_HIDSd94kU-MBK0GJO47kZwdAx-fZMTp3bytOnuFgbDTJFP_5tbCv6rJaz1Da4WB9VwTXRP5Dv9qx1cNSnyoDqKLJ00zIKPncJ0HX4foQzEmkjQfjbTAN0HGih7nyazpgekJ_YweFdRuDVqUwCHU6Dq2znp6TCu5huTXq3re3wmw0xZlRihntuNagY3e2tdNrbiDgsNeF-aP2PuzoKXWWtEj0lTwBwajKn7BZLp_2ESCsJdaWkXkHsx4lgRBULBmDeJlv-E6nQ8or-1UmcN6J3NEJUq3SDg.jpg",
+     "image": "https://cdn4.telesco.pe/file/Sla2E3hcZONNFtdtCDcrj7m9nGaZoG5SM9u4oxaiOQQk0me1nHs3jnFLlJWCAzUQchjD5oY8hth98C9hoFWmejV3ybk0hraxI_NSPgCoICgED4s-qw14pR4BTkjgjl9d1Lx4oa5IDD-TRzUC349BioSlQXEaGmOwvjK6-vyugKRUcPFY3buvQ36B4fx1N9J4FuIAGEG1X20c1v-CApheuV9G376_qx99oy5D6WTSe6qMsODVtqiDS9OhPOjXKKYNC0onulqGW8qFMPore_lOh_kvvMIo2zlmJmamvv7_LLOIYfStWed6h_TtVS658uz9_JenB5IunX2eq3-KVpFHhA",
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "8d83a95bfbce",
       "3e84ca92bb00"
      ],
      "found": "2026-12-03T16:30:08+03:00"
@@ -7565,22 +7665,22 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-04T16:30:00+03:00",
+     "last_post": "2026-12-04T20:30:03+03:00",
      "events": 171
     },
     {
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-04T14:01:21+03:00",
-     "events": 19
+     "last_post": "2026-12-04T18:47:56+03:00",
+     "events": 20
     },
     {
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-02T20:58:56+03:00",
-     "events": 13
+     "last_post": "2026-12-04T17:10:15+03:00",
+     "events": 14
     },
     {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
@@ -7593,7 +7693,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-04T16:02:15+03:00",
+     "last_post": "2026-12-04T20:10:31+03:00",
      "events": 11
     },
     {
@@ -7614,7 +7714,7 @@
      "title": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
      "username": "improschoolspb",
      "kind": "extra",
-     "last_post": "2026-12-04T12:46:41+03:00",
+     "last_post": "2026-12-04T20:14:05+03:00",
      "events": 8
     },
     {
@@ -7642,7 +7742,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-03T13:29:40+03:00",
+     "last_post": "2026-12-04T17:36:50+03:00",
      "events": 5
     },
     {
@@ -7651,6 +7751,13 @@
      "kind": "folder",
      "last_post": "2026-12-04T13:32:51+03:00",
      "events": 4
+    },
+    {
+     "title": "Playground.SPb 18+",
+     "username": "playground_spb",
+     "kind": "folder",
+     "last_post": "2026-12-04T19:44:54+03:00",
+     "events": 3
     },
     {
      "title": "Випассана СПб",
@@ -7663,21 +7770,14 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-03T17:40:36+03:00",
-     "events": 2
-    },
-    {
-     "title": "Playground.SPb 18+",
-     "username": "playground_spb",
-     "kind": "folder",
-     "last_post": "2026-12-02T13:28:26+03:00",
+     "last_post": "2026-12-04T18:04:57+03:00",
      "events": 2
     },
     {
      "title": "SHADOW ECSTATIC DANCE SPB",
      "username": "shadow_ecstatic",
      "kind": "extra",
-     "last_post": "2026-12-03T12:57:26+03:00",
+     "last_post": "2026-12-04T17:18:37+03:00",
      "events": 2
     },
     {
@@ -7691,7 +7791,14 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-03T19:03:51+03:00",
+     "last_post": "2026-12-04T19:02:33+03:00",
+     "events": 2
+    },
+    {
+     "title": "эМпров Театр",
+     "username": "mprovtheatre",
+     "kind": "extra",
+     "last_post": "2026-12-04T18:03:53+03:00",
      "events": 2
     },
     {
@@ -7719,7 +7826,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-03T19:41:01+03:00",
+     "last_post": "2026-12-04T19:26:01+03:00",
      "events": 1
     },
     {
@@ -7765,13 +7872,6 @@
      "events": 1
     },
     {
-     "title": "эМпров Театр",
-     "username": "mprovtheatre",
-     "kind": "extra",
-     "last_post": "2026-12-03T12:00:10+03:00",
-     "events": 1
-    },
-    {
      "title": "aleksun_days (Тропа)",
      "username": "aleksun_days",
      "kind": "folder",
@@ -7789,7 +7889,7 @@
      "title": "BRIF — фестиваль импровизации",
      "username": "BRIF_improv",
      "kind": "extra",
-     "last_post": "2026-11-30T20:09:40+03:00",
+     "last_post": "2026-12-04T17:41:33+03:00",
      "events": 0
     },
     {
@@ -7824,7 +7924,7 @@
      "title": "Massage Band",
      "username": "sensmassagemasters",
      "kind": "folder",
-     "last_post": "2026-12-01T12:12:02+03:00",
+     "last_post": "2026-12-04T19:03:05+03:00",
      "events": 0
     },
     {
