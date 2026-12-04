@@ -1054,6 +1054,30 @@
      "found": "2026-12-01T12:30:00+03:00"
     },
     {
+     "key": "94f552442560",
+     "title": "Мастер-класс по трафаретным открыткам",
+     "date": "2026-12-05",
+     "time": "15:00",
+     "place": "ПМК «Наш Этаж», Октябрьская наб., 98 к. 3",
+     "price": "бесплатно",
+     "link": "https://podrostkovo-molodezhnyy-t.timepad.ru/event/4341439/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://podrostkovo-molodezhnyy-t.timepad.ru/event/4341439/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Подростково-молодежный центр \"Невский\"",
+     "author_url": "https://podrostkovo-molodezhnyy-t.timepad.ru/",
+     "image": "https://ucare.timepad.ru/17cbe131-ad23-498d-9189-ef518c7df2c7/-/crop/1500x844/0,93/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "94f552442560"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
+    },
+    {
      "key": "154813a780c9",
      "title": "Мастер-класс: новогодний венок",
      "date": "2026-12-05",
@@ -1222,6 +1246,7 @@
      "keys": [
       "7823070c2380",
       "ad74c32a6e91",
+      "4c319c13db5c",
       "4a163797c02b"
      ],
      "found": "2026-11-27T12:30:00+03:00"
@@ -1531,6 +1556,31 @@
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
+     "key": "6c8d4160c81d",
+     "title": "Открытый мастер-класс «Театр для жизни»",
+     "date": "2026-12-05",
+     "time": "19:00",
+     "place": "Кирочная улица, 1",
+     "price": "бесплатно",
+     "link": "https://teatralnaya-studiya-f6.timepad.ru/event/4341474/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatralnaya-studiya-f6.timepad.ru/event/4341474/",
+     "cats": [
+      "theatre",
+      "body"
+     ],
+     "adult": false,
+     "author": "Театральная студия \"Театр для жизни\"",
+     "author_url": "https://teatralnaya-studiya-f6.timepad.ru/",
+     "image": "https://ucare.timepad.ru/b9f8e6b7-fc7f-42a0-9012-9b9aa5186705/-/crop/1920x1080/0,644/-/preview/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6c8d4160c81d"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
+    },
+    {
      "key": "d062ade2e676",
      "title": "Пси-доминирование в БДСМ: разговорный вечер",
      "date": "2026-12-05",
@@ -1580,7 +1630,8 @@
      "keys": [
       "cd558c5b82d9",
       "f6798f8e144c",
-      "a4ac7b0d1714"
+      "a4ac7b0d1714",
+      "3ee694fd0779"
      ],
      "found": "2026-11-16T02:48:51+03:00"
     },
@@ -1767,13 +1818,39 @@
      "found": "2026-11-15T19:53:57+03:00"
     },
     {
-     "key": "da57643f6cc7",
-     "title": "Антизатуп с Женей Гольц",
+     "key": "863429668fde",
+     "title": "«Разгоны о важном» с Валей Самохваловой",
      "date": "2026-12-06",
      "time": "12:00",
-     "place": "Мира, 3",
-     "price": "3000 ₽ до 5 декабря, потом 3500 ₽",
-     "link": "https://t.me/tochkabest/5493",
+     "place": "Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5504",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": "https://cdn4.telesco.pe/file/Cu8iNEu3lyBOidU9aNvTmj5Y83YEZvYb-XNoubo5wI6uFRQbvTDEUIASsM2-wl_CchXRNfw5PScAynH_KbhciwMukboEq3INLA8kh9gH9i0TWpZDiPvu8wsclXqBIAklU-hlG3sutoLN2__FgvU6Hj-Qjf3FFSm3VCHv2ZZtHRlsUNpfmwIfZBAjjVhRUQveds53Oi1-No9BgSX07kgN62sR0PVW2tZWgl9dEzAs7gYhV8_x5pmP6IvsD5aU0wX1NHZS-TKFAstCAYrfRgGz0PedFkjucA1w6kROLfnQz0BNd6iyAoYwPPqNEXDu9IQqUXNp5RFstgizv3OO15v53w.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "863429668fde",
+      "87f2353d5212"
+     ],
+     "found": "2026-11-30T12:30:13+03:00"
+    },
+    {
+     "key": "0bbd37d73d43",
+     "title": "Воркшоп «АнтиЗатуп» с Евгенией Гольц",
+     "date": "2026-12-06",
+     "time": "12:00",
+     "place": "БлэкБокс, Мира, 3",
+     "price": "3000 ₽ (с 5 декабря 3500 ₽)",
+     "link": "https://t.me/tochkabest/5503",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -1782,10 +1859,11 @@
      "adult": false,
      "author": "Точка Импро",
      "author_url": "https://t.me/tochkabest",
-     "image": "https://cdn4.telesco.pe/file/WqlwmOCwGaMTquVxj2lCFPcHEkxd-vjJ1dKlV6WBysJwvlBVPXLPHUYCKeca67sLhcS0BiKJ0cPL8e0upISA9TcWkJsIx-Sb0l_DQeYwbFWzkfAY9OUmx_RbLsPmW_v4YNJ_Ab3wYqZ1xtSQhCZN0nEHhARj4pyZezkA5-d0ubH506nzPknNnXvfY-vuh1bQ04jFe-y_M3hHLdkUP_slh_IN-p9PH68wyFPS-3IbolcV0RxBYTh9BfLTvL6csuhhMbfDCdPbXj3wyrO27CDG3ngf8Eav9zP7qkwLyDuLrH9YbIFdjab-W_eGLIa2-Yzy7XtJrcmUv3zcI-REeUDsWQ.jpg",
+     "image": "https://cdn4.telesco.pe/file/LVjOhiOC39kj3QtqnD2pWpO3zf9LR1ZuW80v5naBzcFlNq1Nbmecd_1LfRCoUBR39pI7q3YGKwspb0gjUYgCfESOxlQnNYkiDlGJA0rL37CHI0-7NWs-tYpXzdxhwliNh5sxpK75g9TvJeuJnROLgkE_Xb3pj1NTSYHvytT4tFY0lLUJSItb23dg3CmPDiFNll6lRP0CvCAp8ZsF35luH6kJsugIPhy3mi7_axH6aR5yLKLtBYyIzY3m03k0OQK9XEwaX_HjRQ8m3kLEPqwjDaYgVt25bij3h6dTD7_E7CmhKtBX0bWB1xFM-wcVE4bIhOnNw0BfWBEG2-KOtshrnQ.jpg",
      "hot": true,
-     "hot_reason": "разовый выпуск, места ограничены",
+     "hot_reason": "спецвыпуск с гостевой ведущей",
      "keys": [
+      "0bbd37d73d43",
       "da57643f6cc7"
      ],
      "found": "2026-12-02T20:30:00+03:00"
@@ -1860,30 +1938,6 @@
      "hot_reason": "",
      "keys": [
       "d49446b53414"
-     ],
-     "found": "2026-11-30T12:30:13+03:00"
-    },
-    {
-     "key": "87f2353d5212",
-     "title": "Разгоны с Валентиной Самохваловой",
-     "date": "2026-12-06",
-     "time": "12:00",
-     "place": "Большая Посадская, 24/2",
-     "price": null,
-     "link": "https://t.me/tochkabest/5476",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Точка Импро",
-     "author_url": "https://t.me/tochkabest",
-     "image": "https://cdn4.telesco.pe/file/pHn2z0cMNms0tBkmFnUYwbcLLF6r1xjc_eBkRFag_fVTI72mFxG3MURDTwFqssRZhpXJAGB-H4P7AW1rcg3arlLs-n6nuVd2bPPJ6YJD7f7MFAcwbP-jaSRv4O3JPfMivXXqU_1_dR6BL8T-DpBh3DXLStEPO7YFgOcU8ZYEIF24zFUbz2Af3GKYcxIoiMey3PiQYzrZZhsaXo9PwLCueh3Sc5eqY62vnv9ujcbp-d8Nx3wjRcv4StAVlnPVJ1Oe0qmLNnSalzCwKp_VNTxg-sSrr2MPPsqTxxoxkgF5zF285Ty_sIKp4BOra3NjbbwgBGlE-L6BkppZDivzQHKSBQ.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "87f2353d5212"
      ],
      "found": "2026-11-30T12:30:13+03:00"
     },
@@ -2170,7 +2224,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles"
+      "circles",
+      "calm"
      ],
      "adult": false,
      "author": "ГОВОРИ",
@@ -2180,7 +2235,8 @@
      "hot_reason": "",
      "keys": [
       "77ec48ae430c",
-      "8a2c52ab5000"
+      "8a2c52ab5000",
+      "167acdc15fc5"
      ],
      "found": "2026-11-17T20:30:01+03:00"
     },
@@ -2395,6 +2451,31 @@
       "c2fd11a86929"
      ],
      "found": "2026-11-18T16:30:01+03:00"
+    },
+    {
+     "key": "c4a8888ca65c",
+     "title": "Новогодний спектакль импровизации «Вангоги»",
+     "date": "2026-12-06",
+     "time": "19:30",
+     "place": "Дом журналиста, Невский пр., 70",
+     "price": null,
+     "link": "https://t.me/improschoolspb/7734",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
+     "author_url": "https://t.me/improschoolspb",
+     "image": "https://cdn4.telesco.pe/file/d8ZqYxgyj8fb9xMyeS9bk3Fuka-jpB2tq9MGxFuPMW-ShMlly3bK-Q_3KLw9TU5fh26qjguNrssTg-zAaaMTJC8fCHepiGcQ93v4KDqR-QG2b2GGGcRsK1Uccn16wvvcARFRkqyxzArH1hYYnyab3Xh7wGvDe2kE9qHeQAelbd9noahk0VrpMomjXGYFdVCISzsEP4H3e_IRoqiQ4PY_tm23ElagQit4l94vDRNBVi5Yn7k_7TmrZcLR-cW0vlFqkMGlr4-VN3oME_Wpy6h88ZffzhACWVRBO5ejoijdaqPXcXd_LHp_N4jDbdeOlPraQaGtUS-0JILfQSa-7jYDNw.jpg",
+     "hot": true,
+     "hot_reason": "новогодний выпуск, больше не повторится",
+     "keys": [
+      "c4a8888ca65c"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
     },
     {
      "key": "25962b1ffdd2",
@@ -3141,6 +3222,30 @@
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
+     "key": "dfcf735e4bff",
+     "title": "Лекция «История парфюма»",
+     "date": "2026-12-10",
+     "time": "19:00",
+     "place": "Библиотека «Полка», Санкт-Петербург",
+     "price": "бесплатно",
+     "link": "https://bibliotekapolka.timepad.ru/event/4342281/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://bibliotekapolka.timepad.ru/event/4342281/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Библиотека \"Полка\"",
+     "author_url": "https://bibliotekapolka.timepad.ru/",
+     "image": "https://ucare.timepad.ru/5bace385-9156-4e50-a367-799403722375/-/crop/10667x5993/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "dfcf735e4bff"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
+    },
+    {
      "key": "a00415b365bb",
      "title": "Обнимательная встреча для 18–25 лет",
      "date": "2026-12-10",
@@ -3163,6 +3268,55 @@
       "a00415b365bb"
      ],
      "found": "2026-11-25T16:30:12+03:00"
+    },
+    {
+     "key": "797737f7d6a9",
+     "title": "Психология БДСМ: разговорный вечер",
+     "date": "2026-12-10",
+     "time": "19:00",
+     "place": "SensCafe",
+     "price": "по тарифу тайм-кафе",
+     "link": "https://t.me/sensualcafe/8863",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": "https://cdn4.telesco.pe/file/ajHUa-z_Qwqx5fvxtcY97pzIC8Y9q1Y44slqPbQf4G6yUJtMsJcQ5wk61JJQPBdqKD34Ppj4fxCA9cRzAG8QR__wMeb22_sLQqkUZma0waOucR-OzZAZBYpzxwfbMHo9CW4dVpbDgbz3P8q1DRN6Io3bjQiHn9nA7_91MGfUIbnD2ZfniD7kBolnSkPtmif9HH87dWctOLmjtnZE_XGbAiPZ-ifE73njnd0VcMP1JyBHBDaRZSHZ7Sn6qQJ-OwU2C2NrVohBvYDudC8wDHAmkdd4O8M_UGAlhz027lmRXpm7Y3Sltd_YFHUdXj_x0GOwfan7-2k94vaiwPbxNv16pA.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "797737f7d6a9"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
+    },
+    {
+     "key": "efbb42fc2f6b",
+     "title": "Ёлочные игрушки в технике чеканки",
+     "date": "2026-12-11",
+     "time": "18:00",
+     "place": "Библиотека им. Пушкина, Большой пр. П. С., 73/76",
+     "price": "бесплатно",
+     "link": "https://okp-petr.timepad.ru/event/4342176/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://okp-petr.timepad.ru/event/4342176/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Отдел Культурных Программ ЦБС Петроградского района",
+     "author_url": "https://okp-petr.timepad.ru/",
+     "image": "https://ucare.timepad.ru/c2814c13-b363-46b3-ab6b-ac0bf942fc1b/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "efbb42fc2f6b"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
     },
     {
      "key": "7d2cdc741951",
@@ -3633,6 +3787,31 @@
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
+     "key": "32ca76bd3011",
+     "title": "«Свет и тень»: арт-терапия",
+     "date": "2026-12-12",
+     "time": "16:00",
+     "place": "Библиотека №9, Богатырский пр., 36 к. 1",
+     "price": "бесплатно",
+     "link": "https://biblioteka9prim.timepad.ru/event/4341857/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka9prim.timepad.ru/event/4341857/",
+     "cats": [
+      "craft",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Библиотека №9 Приморского района",
+     "author_url": "https://biblioteka9prim.timepad.ru/",
+     "image": "https://ucare.timepad.ru/b72f68cb-9747-4460-9a78-2746b634e607/-/crop/1767x994/0,1155/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "32ca76bd3011"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
+    },
+    {
      "key": "510d0399631b",
      "title": "Антикризисная опора",
      "date": "2026-12-12",
@@ -3743,7 +3922,8 @@
      "signup_url": null,
      "cats": [
       "dance",
-      "calm"
+      "calm",
+      "body"
      ],
      "adult": false,
      "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -3755,7 +3935,8 @@
       "cbcf54ce6e7e",
       "f678ae3d5b87",
       "3809a8f40a00",
-      "ffd182f735cd"
+      "ffd182f735cd",
+      "cc2d0400ddd3"
      ],
      "found": "2026-12-01T12:30:00+03:00"
     },
@@ -3857,6 +4038,30 @@
       "caccd620e453"
      ],
      "found": "2026-11-28T16:30:00+03:00"
+    },
+    {
+     "key": "10d9b23373c3",
+     "title": "Презентация книги «Северный код»",
+     "date": "2026-12-12",
+     "time": "18:00",
+     "place": "Библиотека «Малоохтинская», Новочеркасский пр., 49/20",
+     "price": "бесплатно",
+     "link": "https://biblioteka-malookhtinskay.timepad.ru/event/4314357/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-malookhtinskay.timepad.ru/event/4314357/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Библиотека «Малоохтинская»",
+     "author_url": "https://biblioteka-malookhtinskay.timepad.ru/",
+     "image": "https://ucare.timepad.ru/d4eace95-2f6b-4902-9389-5db12ef8e22c/-/crop/2048x1152/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "10d9b23373c3"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
     },
     {
      "key": "8510c3a535c5",
@@ -4184,6 +4389,31 @@
       "83dd4bb4c1b7"
      ],
      "found": "2026-11-30T20:30:13+03:00"
+    },
+    {
+     "key": "42bd64c797c5",
+     "title": "Диалог для постоянных участников",
+     "date": "2026-12-13",
+     "time": "17:00",
+     "place": "Лиговский пр., 83Г",
+     "price": "1000 ₽",
+     "link": "https://t.me/dialogboma/110",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "calm"
+     ],
+     "adult": false,
+     "author": "ГОВОРИ",
+     "author_url": "https://t.me/dialogboma",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "42bd64c797c5"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
     },
     {
      "key": "977e235e7b4a",
@@ -5563,6 +5793,31 @@
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
+     "key": "9b19f18e018c",
+     "title": "Неклассическая расстановка «Театр жизни»",
+     "date": "2026-12-20",
+     "time": "17:00",
+     "place": "студия Nord Stars, ул. Мебельная, 35/2",
+     "price": "3000 ₽",
+     "link": "https://rozhdenie-sverkhnovoy.timepad.ru/event/4343891/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://rozhdenie-sverkhnovoy.timepad.ru/event/4343891/",
+     "cats": [
+      "circles",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Женское объединение «Рождение СверхНовой»",
+     "author_url": "https://rozhdenie-sverkhnovoy.timepad.ru/",
+     "image": "https://ucare.timepad.ru/fc7f1ad7-70ea-4ed8-a24a-95f81a196422/-/crop/3541x1995/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9b19f18e018c"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
+    },
+    {
      "key": "3e84ca92bb00",
      "title": "Shadow Ecstatic Dance: время танцует нами",
      "date": "2026-12-20",
@@ -6320,6 +6575,30 @@
       "6c5253abe999"
      ],
      "found": "2026-11-28T16:30:00+03:00"
+    },
+    {
+     "key": "04653df18642",
+     "title": "Новогодняя игрушка из фетра",
+     "date": "2026-12-26",
+     "time": "14:00",
+     "place": "Библиотека «На Морской», Морская наб., 17",
+     "price": "бесплатно",
+     "link": "https://biblioteka-na-morskoy.timepad.ru/event/4342375/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-na-morskoy.timepad.ru/event/4342375/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека \"На Морской\"",
+     "author_url": "https://biblioteka-na-morskoy.timepad.ru/",
+     "image": "https://ucare.timepad.ru/88bf057a-f06c-4c24-8f03-c610c997d5ff/-/crop/2228x1252/0,208/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "04653df18642"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
     },
     {
      "key": "6d51598c6f64",
@@ -7182,6 +7461,30 @@
      "found": "2026-12-01T20:30:01+03:00"
     },
     {
+     "key": "b275344efc70",
+     "title": "Лекция о страхах в любви и прошлом опыте",
+     "date": "2027-01-14",
+     "time": "18:30",
+     "place": "Библиотека «Азарт», Б. Сампсониевский, 77",
+     "price": "бесплатно",
+     "link": "https://azart-book.timepad.ru/event/4342106/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://azart-book.timepad.ru/event/4342106/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "БИБЛИОТЕКА «АЗАРТ»",
+     "author_url": "https://azart-book.timepad.ru/",
+     "image": "https://ucare.timepad.ru/54c1c13e-bb96-489c-a90f-efb1b31d2164/-/crop/1344x756/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b275344efc70"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
+    },
+    {
      "key": "cbf84c382d89",
      "title": "Моноспектакль «Стихи в темноте»",
      "date": "2027-01-14",
@@ -7205,6 +7508,31 @@
       "cbf84c382d89"
      ],
      "found": "2026-11-30T08:30:07+03:00"
+    },
+    {
+     "key": "b081826732c4",
+     "title": "Неклассическая расстановка «Театр жизни»",
+     "date": "2027-01-16",
+     "time": "17:00",
+     "place": "студия Nord Stars, ул. Мебельная, 35/2",
+     "price": "3000 ₽",
+     "link": "https://rozhdenie-sverkhnovoy.timepad.ru/event/4343891/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://rozhdenie-sverkhnovoy.timepad.ru/event/4343891/",
+     "cats": [
+      "circles",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Женское объединение «Рождение СверхНовой»",
+     "author_url": "https://rozhdenie-sverkhnovoy.timepad.ru/",
+     "image": "https://ucare.timepad.ru/fc7f1ad7-70ea-4ed8-a24a-95f81a196422/-/crop/3541x1995/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b081826732c4"
+     ],
+     "found": "2026-12-04T16:30:00+03:00"
     },
     {
      "key": "782cf3002fa6",
@@ -7237,15 +7565,15 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-04T12:30:00+03:00",
-     "events": 161
+     "last_post": "2026-12-04T16:30:00+03:00",
+     "events": 171
     },
     {
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-04T11:32:01+03:00",
-     "events": 18
+     "last_post": "2026-12-04T14:01:21+03:00",
+     "events": 19
     },
     {
      "title": "Дом Радио",
@@ -7265,14 +7593,14 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-03T17:36:18+03:00",
+     "last_post": "2026-12-04T16:02:15+03:00",
      "events": 11
     },
     {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-03T15:16:41+03:00",
+     "last_post": "2026-12-04T13:59:57+03:00",
      "events": 9
     },
     {
@@ -7286,14 +7614,14 @@
      "title": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
      "username": "improschoolspb",
      "kind": "extra",
-     "last_post": "2026-12-03T17:21:04+03:00",
-     "events": 7
+     "last_post": "2026-12-04T12:46:41+03:00",
+     "events": 8
     },
     {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-03T13:13:15+03:00",
+     "last_post": "2026-12-04T12:56:33+03:00",
      "events": 6
     },
     {
@@ -7321,7 +7649,7 @@
      "title": "Play.Event - общение и саморазвитие",
      "username": "play_events",
      "kind": "folder",
-     "last_post": "2026-12-02T19:55:20+03:00",
+     "last_post": "2026-12-04T13:32:51+03:00",
      "events": 4
     },
     {
@@ -7353,6 +7681,13 @@
      "events": 2
     },
     {
+     "title": "ГОВОРИ",
+     "username": "dialogboma",
+     "kind": "extra",
+     "last_post": "2026-12-04T13:55:52+03:00",
+     "events": 2
+    },
+    {
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
@@ -7378,13 +7713,6 @@
      "username": "gmautostop",
      "kind": "folder",
      "last_post": "2026-12-03T21:32:26+03:00",
-     "events": 1
-    },
-    {
-     "title": "ГОВОРИ",
-     "username": "dialogboma",
-     "kind": "extra",
-     "last_post": "2026-11-23T17:31:34+03:00",
      "events": 1
     },
     {
@@ -7433,7 +7761,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-04T10:44:32+03:00",
+     "last_post": "2026-12-04T12:31:40+03:00",
      "events": 1
     },
     {
@@ -7468,7 +7796,7 @@
      "title": "Ecstatic Events SPb",
      "username": "ecstaticeventsspb",
      "kind": "extra",
-     "last_post": "2026-12-03T13:28:18+03:00",
+     "last_post": "2026-12-04T15:13:39+03:00",
      "events": 0
     },
     {
