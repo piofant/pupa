@@ -545,30 +545,6 @@
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
-     "key": "3927444bbbc9",
-     "title": "Практикум по юмору и импровизации с Аней Захаровой",
-     "date": "2026-12-05",
-     "time": "15:00",
-     "place": "Школа «СРАЗУ»",
-     "price": "800 ₽ / 1500 ₽",
-     "link": "https://t.me/improschoolspb/7726",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
-     "author_url": "https://t.me/improschoolspb",
-     "image": "https://cdn4.telesco.pe/file/i-sZSVnrYWrGXTv8_khphd1Iemt4W_4Gvnxua-MJiNCL-I3C0jccDfYmlnOa4drJj16ZU2FPj4QtWGsUQk76S0h_sB5JDF6dSH38HarNy_u7iixooHzxCNuJA5HTvrqk-Rx9rHsygJEqOG1dgUtJNtMaSZMxZhouovpLJyqXpdRxTdBOZhB0LVHWXgAsp-SOLRJUJPe1oA_sZSCFIWUDKbBD_y1RixNac2hPO106eyaQ6QIKEHHDxTCfnKxFqZcavaO1n8Nhk7NXwTGFQPzi3YRXdNUMjYsDaNTiwCoZv4gFFAo4ZLZznfPFyhqIl-T6a6Oy3teF-HEh1tcigDTbEQ.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "3927444bbbc9"
-     ],
-     "found": "2026-11-30T20:30:13+03:00"
-    },
-    {
      "key": "889658d66675",
      "title": "Субботний практикум по импровизации",
      "date": "2026-12-05",
@@ -588,9 +564,10 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "889658d66675"
+      "889658d66675",
+      "3927444bbbc9"
      ],
-     "found": "2026-12-03T12:30:13+03:00"
+     "found": "2026-11-30T20:30:13+03:00"
     },
     {
      "key": "ff3c15a08460",
@@ -1774,13 +1751,13 @@
      "found": "2026-11-30T08:30:07+03:00"
     },
     {
-     "key": "e2ad6b59b372",
-     "title": "Лекция об истории супергероики",
+     "key": "9d0286d63083",
+     "title": "Лекция «Люди Икс: Первый класс»",
      "date": "2026-12-06",
      "time": "19:00",
-     "place": "Каледонский Лес, звёздный зал",
+     "place": "Каледонский Лес",
      "price": "вход и donation свободные",
-     "link": "https://t.me/kl_les/5490",
+     "link": "https://t.me/kl_les/5508",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -1789,10 +1766,11 @@
      "adult": false,
      "author": "Каледонский Лес",
      "author_url": "https://t.me/kl_les",
-     "image": "https://cdn4.telesco.pe/file/K6ca-TETOCQ2eKmMSWrAIlZKNPDyvrDtoarHH4OZC6E2T6LKY-vBoDKzIiH5BgNWsPyzhk-kpvIj9gWRQGP8qEM0xtiQuBGt0EE3EqbnN9S24VDwzDl4nVyMMpDSTOmljVQH1sAKtzttIuUuUz6N2AdJjshreZAgN_FFkO7Zil9SLUqCPSWvSff8s4XpAy5wy6mMmp-cBrQ5hOF17GVBzJuYwpTy9vUJ0WdxaQB1wkC91XYk7vNb3wNQWJDFScH07alLJ7Q-aM9CNo-vxHnlQvUN8vJbFHJalw7BT0n3_orwP5EBuXQtazJ6v4BWUqMFXvciTUFY3wm-qLoD95he-A.jpg",
+     "image": "https://cdn4.telesco.pe/file/cvX7rIW3Ki7s0oEAu__6sD3sV5LoPLKNUSqNtUU_f5O9AK41ze_Cb_Sezpp96VUcq5gpcp4YYOvblsD6X3LPmQsSqe1BN08BpON63kxNRYoqvlpdaO4K5uBrHu9LsrrmZdyIP3p1jTx1Q_fkNaKmKb2N7YncWXAW4ULVZnx-0Lm2KZJAZEiaxnqosL2TINwAjyP57WoDiunK5drYiSWt7vOD94gtRSUxpeStWh4DozSJ4CnjLNP-xgJtvNRITCT7yAhnKXHftpAq1WvZrBnHShZIl9ZPLIdg2dpkvKGVInwF5gX4TTB9Mf-2V5mX5o3pwleuK2kpqKnDD6xaiFgtew.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "9d0286d63083",
       "e2ad6b59b372"
      ],
      "found": "2026-11-30T08:30:07+03:00"
@@ -2056,6 +2034,30 @@
      "found": "2026-11-27T20:30:00+03:00"
     },
     {
+     "key": "60cfc731bf62",
+     "title": "Бачата в Obnime",
+     "date": "2026-12-07",
+     "time": "19:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cuddlepiter/5586",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": "https://cdn4.telesco.pe/file/m86IqR0zD0suPNeaVivlnT_ITDlCSCKxAFsXwZekXGUP0Ur-AOqFwyA2Y09lbV8YEZNsi6MhBcr7yU4Tl0Wyr4ZiSXLunb2fGNs4mvFnKKAml6UZbD_KxMm7dyK5yNzh3T3fPfryE-TEchHzgAlTCwkh8foAo8rL4yQoAcI4ZXo8ORUv4ZZaOJJHj3zWWQP5KtU-ULDdW8fC_-OTAdgDQOMnWGb1NmWbL9uNBp5cF4iBm_d0nmiAj4ijacBimycWxcPArUESex8m-QDd1dJ-jBQTHDNMnpTW-RTPCEpC8wGXCiTO_Gzx03HhaOGxi_f1hBpva18UcYTgAnYyXjfJ-Q",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "60cfc731bf62"
+     ],
+     "found": "2026-12-05T20:30:00+03:00"
+    },
+    {
      "key": "5f49fc8f57c2",
      "title": "Магия тупрова: курс парной импровизации",
      "date": "2026-12-07",
@@ -2079,6 +2081,30 @@
       "5f49fc8f57c2"
      ],
      "found": "2026-11-16T02:48:51+03:00"
+    },
+    {
+     "key": "b219bbae2553",
+     "title": "Мета Театр: лаборатория личного запроса",
+     "date": "2026-12-07",
+     "time": "19:00",
+     "place": "5 мин от м. Чернышевская",
+     "price": "3000 ₽ занятие, оба — 5000 ₽",
+     "link": "https://t.me/metatheatre/251",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "МЕТАТЕАТР",
+     "author_url": "https://t.me/metatheatre",
+     "image": "https://cdn4.telesco.pe/file/rV1M6w_x6PCF6Ri-D_ih4gFtP7gAwV9fs_7WtpJ_uWV6XDvRz1otccV4MFfTLnbS0E4g5UzFnTEq3y4JIeiqWxpNB02Ph9a5fNC9BcffqeD1J2ev4TpjaRZZpoi6ez-DldMpSobggOeU0K0ZSheHLHPbliQG2_jLRMsty-shSLgiMkXS1dstI9MswnZH5i0suJquICAtp6kMR_zSmUD-EuqX7HnR106hSO6RfvxD742VfsxDA2gFqGrmgUbJbvDyOzkZJ496U5wkTUTIACmAZvFbka0YsZHC8P-aCaAOFhVkRm2riEH2tnNPRWeHkRmrRPezfeuiNJWn6sHKlBNCbg.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b219bbae2553"
+     ],
+     "found": "2026-12-05T20:30:00+03:00"
     },
     {
      "key": "5fa705347ff6",
@@ -2747,6 +2773,30 @@
       "dfcf735e4bff"
      ],
      "found": "2026-12-04T16:30:00+03:00"
+    },
+    {
+     "key": "8d1b863d0907",
+     "title": "Мета Театр: лаборатория личного запроса",
+     "date": "2026-12-10",
+     "time": "19:00",
+     "place": "5 мин от м. Чернышевская",
+     "price": "3000 ₽ занятие, оба — 5000 ₽",
+     "link": "https://t.me/metatheatre/251",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "МЕТАТЕАТР",
+     "author_url": "https://t.me/metatheatre",
+     "image": "https://cdn4.telesco.pe/file/rV1M6w_x6PCF6Ri-D_ih4gFtP7gAwV9fs_7WtpJ_uWV6XDvRz1otccV4MFfTLnbS0E4g5UzFnTEq3y4JIeiqWxpNB02Ph9a5fNC9BcffqeD1J2ev4TpjaRZZpoi6ez-DldMpSobggOeU0K0ZSheHLHPbliQG2_jLRMsty-shSLgiMkXS1dstI9MswnZH5i0suJquICAtp6kMR_zSmUD-EuqX7HnR106hSO6RfvxD742VfsxDA2gFqGrmgUbJbvDyOzkZJ496U5wkTUTIACmAZvFbka0YsZHC8P-aCaAOFhVkRm2riEH2tnNPRWeHkRmrRPezfeuiNJWn6sHKlBNCbg.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8d1b863d0907"
+     ],
+     "found": "2026-12-05T20:30:00+03:00"
     },
     {
      "key": "a00415b365bb",
@@ -4442,6 +4492,30 @@
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
+     "key": "83d8d37fb18c",
+     "title": "Зимний вечерний дейтинг",
+     "date": "2026-12-16",
+     "time": "19:20",
+     "place": null,
+     "price": "1600 ₽, на двоих 2800 ₽",
+     "link": "https://t.me/play_events/1638",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Play.Event - общение и саморазвитие",
+     "author_url": "https://t.me/play_events",
+     "image": "https://cdn4.telesco.pe/file/aaU1Z6aGJGDhrDZ2aHihUj6bEaZwoVFP1CLpAtHa1C_S3eFYjv4p6djOb1gi6ury65eKLGpvOZkRC17Os7wZXdfWD01RvfX8XOS1CXdhjwp5hNaBWUBdyPvCXUPzz8HsP_UM3VeXboQHso2jreHAnXMv3FVM4e32LjKZRZIGyoUWEiNDm3oBv-K0n1fA7TQ6OEomCa9LEnYj_qr-jVy9FumQWno4fH0VUB7HkoJ3jPIBeXhvskJm2m8Coerm9Ov6lAacbk34sTHe9FUEnbEzQajbBvYRChhQ4jwfh5C_q-4naopkoESr29HUEGwtZPrAI-0XIPpmLPXrR3ySLsT0BA.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "83d8d37fb18c"
+     ],
+     "found": "2026-12-05T20:30:00+03:00"
+    },
+    {
      "key": "83e33eb627a5",
      "title": "Джем контактной импровизации по средам",
      "date": "2026-12-16",
@@ -4560,6 +4634,30 @@
       "6aece16690d9"
      ],
      "found": "2026-11-30T16:30:01+03:00"
+    },
+    {
+     "key": "beb84194ed5a",
+     "title": "Ораторский клуб в «Измайловском»",
+     "date": "2026-12-17",
+     "time": "19:00",
+     "place": "Измайловский пр., 2 / наб. Фонтанки, 120",
+     "price": "1200 ₽",
+     "link": "https://trening-centr-izmaylovsky.timepad.ru/event/4343835/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://trening-centr-izmaylovsky.timepad.ru/event/4343835/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Тренинг центр Измайловский",
+     "author_url": "https://trening-centr-izmaylovsky.timepad.ru/",
+     "image": "https://ucare.timepad.ru/246a255b-c62d-45df-ad92-74d9b2c79b55/-/crop/1536x865/0,12/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "beb84194ed5a"
+     ],
+     "found": "2026-12-05T20:30:00+03:00"
     },
     {
      "key": "8d7255004fe7",
@@ -7436,8 +7534,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-05T16:30:02+03:00",
-     "events": 174
+     "last_post": "2026-12-05T20:30:00+03:00",
+     "events": 175
     },
     {
      "title": "SensCafe 18+",
@@ -7450,21 +7548,21 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-04T17:10:15+03:00",
+     "last_post": "2026-12-05T17:44:30+03:00",
      "events": 12
     },
     {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-05T15:21:25+03:00",
-     "events": 10
+     "last_post": "2026-12-05T19:02:24+03:00",
+     "events": 11
     },
     {
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-05T09:05:21+03:00",
+     "last_post": "2026-12-05T20:21:51+03:00",
      "events": 10
     },
     {
@@ -7475,17 +7573,17 @@
      "events": 9
     },
     {
-     "title": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
-     "username": "improschoolspb",
-     "kind": "extra",
-     "last_post": "2026-12-05T15:40:59+03:00",
-     "events": 9
-    },
-    {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
      "last_post": "2026-12-04T13:59:57+03:00",
+     "events": 8
+    },
+    {
+     "title": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
+     "username": "improschoolspb",
+     "kind": "extra",
+     "last_post": "2026-12-05T15:40:59+03:00",
      "events": 8
     },
     {
@@ -7503,6 +7601,13 @@
      "events": 5
     },
     {
+     "title": "Play.Event - общение и саморазвитие",
+     "username": "play_events",
+     "kind": "folder",
+     "last_post": "2026-12-05T19:32:01+03:00",
+     "events": 5
+    },
+    {
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
@@ -7517,17 +7622,17 @@
      "events": 5
     },
     {
-     "title": "Play.Event - общение и саморазвитие",
-     "username": "play_events",
-     "kind": "folder",
-     "last_post": "2026-12-04T13:32:51+03:00",
-     "events": 4
-    },
-    {
      "title": "Playground.SPb 18+",
      "username": "playground_spb",
      "kind": "folder",
      "last_post": "2026-12-04T19:44:54+03:00",
+     "events": 3
+    },
+    {
+     "title": "МЕТАТЕАТР",
+     "username": "metatheatre",
+     "kind": "extra",
+     "last_post": "2026-12-05T17:39:27+03:00",
      "events": 3
     },
     {
@@ -7583,7 +7688,7 @@
      "title": "Kris | Тантра | Психотерапия",
      "username": "AradhanaPrema",
      "kind": "extra",
-     "last_post": "2026-12-05T15:52:40+03:00",
+     "last_post": "2026-12-05T20:26:50+03:00",
      "events": 1
     },
     {
@@ -7604,7 +7709,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-04T19:02:33+03:00",
+     "last_post": "2026-12-05T19:01:46+03:00",
      "events": 1
     },
     {
@@ -7612,13 +7717,6 @@
      "username": "meditatespb",
      "kind": "extra",
      "last_post": "2026-12-05T13:13:10+03:00",
-     "events": 1
-    },
-    {
-     "title": "МЕТАТЕАТР",
-     "username": "metatheatre",
-     "kind": "extra",
-     "last_post": "2026-12-04T09:25:24+03:00",
      "events": 1
     },
     {
@@ -7688,7 +7786,7 @@
      "title": "OWG Youth",
      "username": "owgyouth",
      "kind": "folder",
-     "last_post": "2026-12-05T13:07:04+03:00",
+     "last_post": "2026-12-05T17:10:45+03:00",
      "events": 0
     },
     {
@@ -7723,7 +7821,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-04T19:26:01+03:00",
+     "last_post": "2026-12-05T19:33:17+03:00",
      "events": 0
     },
     {
