@@ -9563,6 +9563,30 @@
      "found": "2026-12-03T20:45:13+03:00"
     },
     {
+     "key": "d770269ef152",
+     "title": "Бодиворк с Мариам",
+     "date": "2026-12-07",
+     "time": "19:00",
+     "place": "Нора",
+     "price": null,
+     "link": "https://t.me/LoftNora/1613",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Пространство Нора",
+     "author_url": "https://t.me/LoftNora",
+     "image": "https://cdn4.telesco.pe/file/trsax8d_vSNOHaOr78Ij0P0yC8vKhUOQXaRfViLUg4F5pL9zkEpr7b5LxEBMCW_niR5c7yxAs-1rcz6H8Udsp3kqcRc117AMd9qGWyHsZGtLGOk6h45Xq1WCvVW3d9oayvHaMlanXswUSlY5lWwEGdA3kRKKQ9XJkkNxtR03XIp5geYWnoSDspyEw_VnRlt5dUOQ0fbJBaaLBcukggJC8buM2c3yQOPkNaAWzHMvplQCuEbHFn0aqR1JqTCdK62zotvOp8AVCogNHDW914q-H62K_7hxTsyUnJcgxVuXge9DTqNuysTsdMN8jMmK6NkvVbt_k7_wiaihU2h7bTM6CQ.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d770269ef152"
+     ],
+     "found": "2026-12-05T20:45:23+03:00"
+    },
+    {
      "key": "f4e8d220eb30",
      "title": "Джем Московского Клуба Сторителлинга",
      "date": "2026-12-07",
@@ -9615,6 +9639,34 @@
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
+     "key": "b4f825a5c7b3",
+     "title": "Поэтический вечер в Норе",
+     "date": "2026-12-08",
+     "time": "19:00",
+     "place": "Нора",
+     "price": null,
+     "link": "https://t.me/LoftNora/1613",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Пространство Нора",
+     "author_url": "https://t.me/LoftNora",
+     "image": "https://cdn4.telesco.pe/file/trsax8d_vSNOHaOr78Ij0P0yC8vKhUOQXaRfViLUg4F5pL9zkEpr7b5LxEBMCW_niR5c7yxAs-1rcz6H8Udsp3kqcRc117AMd9qGWyHsZGtLGOk6h45Xq1WCvVW3d9oayvHaMlanXswUSlY5lWwEGdA3kRKKQ9XJkkNxtR03XIp5geYWnoSDspyEw_VnRlt5dUOQ0fbJBaaLBcukggJC8buM2c3yQOPkNaAWzHMvplQCuEbHFn0aqR1JqTCdK62zotvOp8AVCogNHDW914q-H62K_7hxTsyUnJcgxVuXge9DTqNuysTsdMN8jMmK6NkvVbt_k7_wiaihU2h7bTM6CQ.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b4f825a5c7b3",
+      "3b88d9407d9b",
+      "b69d6a72e99b"
+     ],
+     "found": "2026-11-28T12:45:03+03:00"
+    },
+    {
      "key": "5b5225b384f9",
      "title": "Пробное занятие зимней лаборатории FoShoo",
      "date": "2026-12-08",
@@ -9631,10 +9683,11 @@
      "author": "FoShoo — любительский театр",
      "author_url": "https://t.me/fo_shoo",
      "image": "https://cdn4.telesco.pe/file/iTVhfdVxrkEsRAEfFEWFsz-0iXXVkkaw2OaytmXF_Jyv8B_fmZf3nufwjCPJkJq-WlnPKZpwj2XM_Zx2BX9GHlUmL6pfs4ifFOSy9G7g_-3UZH3_tGVAWiJqyAG3kHkZIA-6gsHxBgYYXaVy5lHmSzhgJaOdu6jiVCzHlm2iwu8C5BbwAYYywHWf9DqsCfiYmrfKR8qOyWi2qH7S_6GEAveOd5LGOPassrZlcdTlOzjbp3POOJkak_VLlf2yzcc2wXLyw9w5OBu5IUvUCs-MyBGv9QDaUC1Ot8qWFK7WY8OTj5xv0HGF0R6ztQQdm8i1TVol50xDGN7VAEHhoVYU3w",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "пробное занятие, разовое",
      "keys": [
-      "5b5225b384f9"
+      "5b5225b384f9",
+      "ca5ab346dbcf"
      ],
      "found": "2026-12-02T08:45:00+03:00"
     },
@@ -9863,31 +9916,28 @@
      "found": "2026-12-04T16:45:00+03:00"
     },
     {
-     "key": "3b88d9407d9b",
-     "title": "Поэтический вечер в Норе",
+     "key": "015bfd27d29e",
+     "title": "Шибари-вечеринка с играми в сотки",
      "date": "2026-12-08",
      "time": null,
-     "place": "Нора",
+     "place": null,
      "price": null,
-     "link": "https://t.me/LoftNora/1595",
+     "link": "https://t.me/shibarish/4968",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles",
-      "music",
-      "theatre"
+      "body"
      ],
-     "adult": false,
-     "author": "Пространство Нора",
-     "author_url": "https://t.me/LoftNora",
-     "image": "https://cdn4.telesco.pe/file/JZsZ77a2XLGJ3VgajqMis4FfFmk4kAUyj6KRHNOIOfMAJpK09V2TrfexCjXUTvCRKYcYWG4uWyZ1Wa91AxZWt0PNk6f-sd6x10F3daNGlfCzQGBrvNq-jzYlUCAH-YfD3YL2BZ7EXcsEjHxImnnj_kll_1KVktiFcoqyP69L8kB5XEY-r_na9rWrtwBOwhzFaKmnqubd1qkHiGL6_gx2hYu_AAFf9p_zpmJnZUJZE8huga4jcY1YzPAdJLyYtc2brOlv7HnO-hvCkPkc7KNY3Dzr3ysFlakH-Pvxm6NzJcv0y7tX9jOVB52YO7Y0dV2DUaDYqPlXTKIjSTHxJ6UmEg.jpg",
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": "https://cdn4.telesco.pe/file/AtpDF47S7cTwmBout7tBYsrZAvo9mqSRekmHP0mLgAhIE6qIR0YZ9MbAPjzwxp5KOU9DezM5ue2SzTpNdj-vpMeF9bFD2EQ3O93EeE2sPVLPc-mW-iNeWFGn-DaD2EtqkolMlOCtoR7CE_ez8V19fSJseF3CZGdgVcvgYo4qZf6Boou0ZoHYah72gcahpYeTiomY0BTRabDYSSOJkWpwCpFRxlGIiYqW1KwslJwq4_HqajyP_zxPQXtEDtqJCjkkylVDibMz_3Z7h-pH6cr5ie2MphbSIJSCxFJHEnRHlQCOBDZBgSd8hIjFbWjKGlaAI2tqdG_2PYQWCCAKXszT2g.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "3b88d9407d9b",
-      "b69d6a72e99b"
+      "015bfd27d29e"
      ],
-     "found": "2026-11-28T12:45:03+03:00"
+     "found": "2026-12-05T20:45:23+03:00"
     },
     {
      "key": "15daaef9ce97",
@@ -14978,6 +15028,31 @@
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
+     "key": "650b5d5e7e20",
+     "title": "Каддл-утренник в Норе",
+     "date": "2026-12-27",
+     "time": "17:00",
+     "place": "Нора (LoftNora)",
+     "price": "6500 ₽",
+     "link": "https://t.me/da_budet_cuddle/1864",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "music"
+     ],
+     "adult": false,
+     "author": "Каддл пати Марии Зобниной и команды",
+     "author_url": "https://t.me/da_budet_cuddle",
+     "image": "https://cdn4.telesco.pe/file/JAeLOMcnqDo8lkdTNcclH-9cFVJREgheNNDk9Wl71kaV4PQ0GAZ4radfwrF9sOIbC-hoxFhhfgb0Zwn6StGYnxD18XBzHLyThZbbTQgdNtCRHN7-VpKHqyyvUAwR63qxmiWzupL5SEORJ4OKtTYippvHmiFpz8GkBV6HAYAb9myg6Mh_q0XOkylIqRwX4BR131lmQmXZRVXPsztpUCcH69t7VmJJB94mzJLc1O6cwtHjPmSPQHHkpq4WBx2c7-vugNub8wXWrDRJ1cbvJqyLlcUGh7Vn9MTvnq2lPvStQ10LEGLQZQvKpwdtgshDWvtgCr3PxLGPMSiXgi2iMHROIg.jpg",
+     "hot": true,
+     "hot_reason": "новогодний каддл раз в год",
+     "keys": [
+      "650b5d5e7e20"
+     ],
+     "found": "2026-12-05T20:45:23+03:00"
+    },
+    {
      "key": "c50a6e0208d6",
      "title": "Мюзикл-фарс «13-й стул»",
      "date": "2026-12-27",
@@ -15422,6 +15497,31 @@
       "b65cdfca4e6e"
      ],
      "found": "2026-11-29T16:45:06+03:00"
+    },
+    {
+     "key": "68d266d56415",
+     "title": "Спектакль «Ретро» в СДТ",
+     "date": "2026-12-29",
+     "time": "19:00",
+     "place": "СДТ, ул. Большие Каменщики, 9, стр. Б",
+     "price": "1300 ₽",
+     "link": "https://sdt-org.timepad.ru/event/4344240/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://sdt-org.timepad.ru/event/4344240/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "СДТ",
+     "author_url": "https://sdt-org.timepad.ru/",
+     "image": "https://ucare.timepad.ru/3ead58d1-7ff9-4d08-b50e-3754d550c990/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "68d266d56415"
+     ],
+     "found": "2026-12-05T20:45:23+03:00"
     },
     {
      "key": "853d6c2b6345",
@@ -15919,14 +16019,14 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-05T16:45:00+03:00",
-     "events": 247
+     "last_post": "2026-12-05T20:45:23+03:00",
+     "events": 248
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-05T16:02:12+03:00",
+     "last_post": "2026-12-05T19:04:00+03:00",
      "events": 28
     },
     {
@@ -15940,7 +16040,7 @@
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-04T14:42:24+03:00",
+     "last_post": "2026-12-05T17:08:58+03:00",
      "events": 8
     },
     {
@@ -15954,8 +16054,15 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-04T10:01:45+03:00",
+     "last_post": "2026-12-05T17:09:33+03:00",
      "events": 7
+    },
+    {
+     "title": "18+ Канал Шибаришной",
+     "username": "shibarish",
+     "kind": "folder",
+     "last_post": "2026-12-05T18:10:27+03:00",
+     "events": 4
     },
     {
      "title": "LeMoor Cloob инфо",
@@ -15963,13 +16070,6 @@
      "kind": "folder",
      "last_post": "2026-12-04T20:34:28+03:00",
      "events": 4
-    },
-    {
-     "title": "18+ Канал Шибаришной",
-     "username": "shibarish",
-     "kind": "folder",
-     "last_post": "2026-12-04T15:02:59+03:00",
-     "events": 3
     },
     {
      "title": "Sense Cuddle Канал",
@@ -15982,8 +16082,15 @@
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2026-12-04T12:52:23+03:00",
-     "events": 1
+     "last_post": "2026-12-05T18:22:01+03:00",
+     "events": 2
+    },
+    {
+     "title": "Пространство Нора",
+     "username": "LoftNora",
+     "kind": "folder",
+     "last_post": "2026-12-05T18:58:58+03:00",
+     "events": 2
     },
     {
      "title": "ПБ•Клуб — Знакомства в Москве.",
@@ -16000,17 +16107,10 @@
      "events": 1
     },
     {
-     "title": "Пространство Нора",
-     "username": "LoftNora",
-     "kind": "folder",
-     "last_post": "2026-12-03T19:19:01+03:00",
-     "events": 1
-    },
-    {
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-05T15:22:07+03:00",
+     "last_post": "2026-12-05T20:29:12+03:00",
      "events": 1
     },
     {
@@ -16066,7 +16166,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-05T12:50:41+03:00",
+     "last_post": "2026-12-05T18:04:09+03:00",
      "events": 0
     },
     {
@@ -16094,7 +16194,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-04T19:19:08+03:00",
+     "last_post": "2026-12-05T20:20:02+03:00",
      "events": 0
     },
     {
