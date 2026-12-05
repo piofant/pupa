@@ -192,6 +192,44 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
   .side{position:sticky;top:112px;max-height:calc(100vh - 124px);overflow:auto;padding:0 4px 12px}
 }
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---------- истории (прототип, ?stories=1) ---------- */
+.stories{display:flex;gap:12px;overflow-x:auto;padding:10px 4px 4px;margin:0 -4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.stories::-webkit-scrollbar{display:none}
+.st{flex:none;width:72px;border:0;background:none;padding:0;display:flex;flex-direction:column;align-items:center;gap:5px}
+.st-ring{width:68px;height:68px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,#c5f02a,#e8702a,#ff6f91,#c5f02a)}
+.st.seen .st-ring{background:#d9d7d2}
+.st-in{width:100%;height:100%;border-radius:50%;border:2.5px solid #fff;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:28px;background:var(--lime-soft)}
+.st-in img{width:100%;height:100%;object-fit:cover}
+.st span{font-size:12px;line-height:1.2;color:var(--fg);max-width:72px;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st:focus-visible .st-ring{outline:2px solid var(--accent);outline-offset:2px}
+.sv{position:fixed;inset:0;z-index:30;background:#111;display:flex;align-items:center;justify-content:center;touch-action:none;user-select:none;-webkit-user-select:none}
+.sv-box{position:relative;width:100%;height:100%;overflow:hidden;background:#222;color:#fff}
+@media (min-width:600px){.sv-box{width:min(420px,calc(88vh * 9 / 16));height:min(88vh,746px);border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.5)}}
+.sv-track{position:absolute;inset:0;transition:transform .28s ease}
+.sv-slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end}
+.sv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background-size:cover;background-position:center}
+.sv-bg.blur{filter:blur(22px) brightness(.7);transform:scale(1.15)}
+.sv-img{position:absolute;left:0;right:0;top:64px;bottom:42%;display:flex;align-items:center;justify-content:center;padding:0 14px}
+.sv-img img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.sv-emo{position:absolute;left:0;right:0;top:22%;text-align:center;font-size:96px}
+.sv-text{position:relative;padding:24px 18px calc(18px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(0,0,0,.78) 26%)}
+.sv-when{font-size:14px;font-weight:700;color:#d9f97a}
+.sv-text h3{font-size:22px;line-height:1.2;margin:4px 0 6px;word-break:break-word}
+.sv-sub{font-size:14px;opacity:.85;word-break:break-word}
+.sv-why{font-size:15px;margin-top:8px;line-height:1.35}
+.sv-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.sv-acts button{border:0;border-radius:999px;padding:9px 14px;min-height:40px;font-weight:600;background:rgba(255,255,255,.18);color:#fff}
+.sv-acts button.pri{background:#c5f02a;color:#2f3d00}
+.sv-top{position:absolute;left:0;right:0;top:0;z-index:2;padding:calc(8px + env(safe-area-inset-top)) 10px 8px;background:linear-gradient(rgba(0,0,0,.45),transparent)}
+.sv-bars{display:flex;gap:4px}
+.sv-bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden}
+.sv-bars i b{display:block;height:100%;width:0;background:#fff}
+.sv-head{display:flex;align-items:center;gap:8px;margin-top:9px;font-weight:700;font-size:14px}
+.sv-head .n{font-weight:400;opacity:.75}
+.sv-x{margin-left:auto;width:36px;height:36px;border:0;border-radius:18px;background:rgba(0,0,0,.3);color:#fff;font-size:18px}
+.sv-tap{position:absolute;top:64px;bottom:150px;width:35%;z-index:1}
+.sv-tap.l{left:0}.sv-tap.r{right:0}
 </style>
 </head>
 <body>
@@ -229,7 +267,7 @@ try { S.pw = localStorage.getItem('afisha_pw') || ''; } catch (_) {}
 // мини-приложение в боте: ссылка с #k=<ключ> — личная версия (me.enc.json), действия уходят сообщением в чат с ботом
 const HASH = new URLSearchParams(location.hash.slice(1));
 const APP_KEY = PUBLIC ? HASH.get('k') : null;
-const BOT = document.documentElement.dataset.bot || 'puppa_luppa_bot';
+const BOT = document.documentElement.dataset.bot || 'pupa_agent';
 const CAN_ACT = !PUBLIC || !!APP_KEY;
 if (APP_KEY) document.querySelectorAll('.mine').forEach(a => a.remove());
 if (PUBLIC && !LOCKED && !APP_KEY) { const t = document.querySelector('.tab[data-tab="src"]'); if (t) t.textContent = 'О пупе'; }
@@ -771,7 +809,7 @@ function ago(s) {
 }
 // ---------- открытая пупа: «О пупе» и подвал ----------
 const MAKER = 'https://piofant.github.io/';
-const BOT_URL = 'https://t.me/puppa_luppa_bot';
+const BOT_URL = 'https://t.me/pupa_agent';
 const AUTHOR_URL = 'https://t.me/piofant';
 function footer(about) {
   return h('footer', { class: 'foot' },
@@ -839,6 +877,154 @@ function renderFeed() {
   return [chips, list.length ? list.map(e => card(e, true)) : h('div', { class: 'state' }, PUPA ? PUPA_EMPTY : EMPTY[S.filter])];
 }
 
+
+// ---------- истории (прототип: ?stories=1) ----------
+const STORIES = new URLSearchParams(location.search).get('stories') === '1';
+const ST_SLIDE_MS = 5000, ST_MAX = 6;
+const stSeen = () => { try { return JSON.parse(localStorage.getItem('pupa_stories_seen') || '{}'); } catch (_) { return {}; } };
+const stSig = st => st.events.map(e => e.key).sort().join(',');  // порядок зависит от битых картинок — не в счёт
+function stRank(a, b) {  // редкое и с картинкой — первыми, дальше по времени
+  const sc = e => (e.hot ? 2 : 0) + (e.image && !S.badImg.has(e.image) ? 1 : 0);
+  return sc(b) - sc(a) || (a.date + (a.time || '99:99')).localeCompare(b.date + (b.time || '99:99'));
+}
+function buildStories() {
+  const { today, events } = S.data;
+  const up = events.filter(e => e.date >= today && !(e.date === today && e.time && e.time < new Date().toTimeString().slice(0, 5)));
+  const d = pd(today), add = n => { const x = new Date(d); x.setDate(x.getDate() + n); return iso(x); };
+  const wd = d.getDay();  // 0 — вс
+  const sat = wd === 6 ? today : wd === 0 ? add(-1) : add(6 - wd), sun = wd === 0 ? today : add(wd === 6 ? 1 : 7 - wd);
+  const week = add(6), out = [];
+  const push = (id, title, emoji, list) => {
+    list = list.slice().sort(stRank).slice(0, ST_MAX);
+    if (list.length) out.push({ id, title, emoji, events: list });
+  };
+  if (wd !== 5 && wd !== 6) push('tomorrow', 'Завтра', '🌅', up.filter(e => e.date === add(1)));  // в пт и сб завтра — уже «Выходные»
+  push('weekend', 'Выходные', '🎉', up.filter(e => e.date >= (wd === 6 || wd === 0 ? today : sat) && e.date <= sun));
+  const inWeek = up.filter(e => e.date <= week);
+  const cats = (S.data.cats || []).map(c => ({ c, n: inWeek.filter(e => (e.cats || []).includes(c.id)).length }))
+    .filter(x => x.n).sort((a, b) => (S.interests.has(b.c.id) - S.interests.has(a.c.id)) || b.n - a.n).slice(0, 3);
+  for (const { c } of cats) push('cat:' + c.id, c.title || c.id, c.emoji || '✨', inWeek.filter(e => (e.cats || []).includes(c.id)));
+  return out;
+}
+const stImg = e => e && e.image && /^https:\/\//.test(e.image) && !S.badImg.has(e.image) ? e.image : null;
+function storiesBar() {
+  if (!STORIES || !S.data) return null;
+  const list = buildStories();
+  if (!list.length) return null;
+  const seen = stSeen();
+  S.stories = list;
+  return h('div', { class: 'stories', role: 'list', 'aria-label': 'Истории' }, list.map((st, i) => {
+    const cover = st.id.startsWith('cat:') ? null : stImg(st.events.find(stImg));
+    return h('button', { class: 'st' + (seen[st.id] === stSig(st) ? ' seen' : ''), type: 'button', role: 'listitem',
+      'data-f': 'st:' + st.id, onclick: () => openStory(i, 0) },
+      h('div', { class: 'st-ring' }, h('div', { class: 'st-in' }, cover
+        ? h('img', { src: cover, alt: '', referrerpolicy: 'no-referrer', onerror: ev => { S.badImg.add(cover); ev.target.replaceWith(st.emoji); } })
+        : st.emoji)),
+      h('span', null, st.title));
+  }));
+}
+const SV = { el: null, si: 0, ei: 0, t0: 0, paused: false, raf: 0, held: 0 };
+function openStory(si, ei) {
+  closeStory(true);
+  SV.list = S.stories; SV.si = si; SV.ei = ei; SV.paused = false;  // снимок: перерисовка страницы список не подменит
+  if (document.activeElement) document.activeElement.blur();
+  SV.el = h('div', { class: 'sv', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'История',
+    onclick: ev => { if (ev.target === SV.el) closeStory(); } });  // клик мимо истории (десктоп) — закрыть
+  document.body.append(SV.el);
+  document.body.style.overflow = 'hidden';
+  drawStory(0);
+  SV.raf = requestAnimationFrame(tickStory);
+}
+function closeStory(quiet) {
+  cancelAnimationFrame(SV.raf);
+  if (SV.el) { SV.el.remove(); SV.el = null; document.body.style.overflow = ''; if (!quiet) render(); }
+}
+function drawStory(dir) {
+  const st = SV.list[SV.si], e = st.events[SV.ei];
+  const seen = stSeen(); seen[st.id] = stSig(st);
+  try { localStorage.setItem('pupa_stories_seen', JSON.stringify(seen)); } catch (_) {}
+  const img = stImg(e);
+  const slide = h('div', { class: 'sv-slide' },
+    img ? h('img', { class: 'sv-bg blur', src: img, alt: '', referrerpolicy: 'no-referrer' }) : h('div', { class: 'sv-bg', style: `background:${stColor(st, e)}` }),
+    img ? h('div', { class: 'sv-img' }, h('img', { src: img, alt: '', referrerpolicy: 'no-referrer', onerror: () => { S.badImg.add(img); if (SV.el && stImg(SV.list[SV.si].events[SV.ei]) === null && SV.list[SV.si].events[SV.ei] === e) drawStory(0); } }))
+      : h('div', { class: 'sv-emo' }, stEmoji(st, e)),
+    h('div', { class: 'sv-text' },
+      h('div', { class: 'sv-when' }, when(e)),
+      h('h3', null, e.title || 'Без названия'),
+      e.place ? h('div', { class: 'sv-sub' }, e.place) : null,
+      e.price ? h('div', { class: 'sv-sub' }, e.price) : null,
+      e.why ? h('div', { class: 'sv-why' }, e.why) : null,
+      h('div', { class: 'sv-acts' },
+        e.signup_url ? h('button', { class: 'pri', type: 'button', onclick: () => openUrl(e.signup_url) }, 'Записаться') : null,
+        e.link ? h('button', { class: e.signup_url ? '' : 'pri', type: 'button', onclick: () => openUrl(e.link) }, 'Источник') : null,
+        h('button', { type: 'button', onclick: () => { closeStory(true); jump(e); } }, 'В календарь'))));
+  const box = h('div', { class: 'sv-box' },
+    h('div', { class: 'sv-track', style: dir ? `transform:translateX(${dir * 100}%)` : '' }, slide),
+    h('div', { class: 'sv-top' },
+      h('div', { class: 'sv-bars' }, st.events.map((_, i) => h('i', null, h('b', { style: i < SV.ei ? 'width:100%' : '' })))),
+      h('div', { class: 'sv-head' }, st.emoji, ' ', st.title, h('span', { class: 'n' }, `${SV.ei + 1}/${st.events.length}`),
+        h('button', { class: 'sv-x', type: 'button', 'aria-label': 'Закрыть', onclick: () => closeStory() }, '✕'))),
+    h('div', { class: 'sv-tap l', 'aria-hidden': 'true' }), h('div', { class: 'sv-tap r', 'aria-hidden': 'true' }));
+  SV.el.replaceChildren(box);
+  if (dir) requestAnimationFrame(() => requestAnimationFrame(() => { box.querySelector('.sv-track').style.transform = 'translateX(0)'; }));
+  SV.t0 = performance.now(); SV.done = 0;
+  bindStory(box);
+  const x = box.querySelector('.sv-x'); if (x) x.focus({ preventScroll: true });
+}
+// без картинки — эмодзи и цвет первой категории события, чтобы слайды не были одинаковыми
+const ST_COLORS = { body: '#ff8fa3', dance: '#ff9e3d', theatre: '#a889d6', music: '#8fa8ff', craft: '#e0a96d',
+  art: '#5cc8c2', calm: '#7fb7a4', circles: '#e86a92', watch: '#6f8fc9' };
+const stCat = e => (S.data.cats || []).find(c => (e.cats || []).includes(c.id));
+const stEmoji = (st, e) => (stCat(e) || {}).emoji || st.emoji;
+function stColor(st, e) { const c = stCat(e); return `linear-gradient(160deg,${(c && ST_COLORS[c.id]) || '#e8702a'},#262626 78%)`; }
+function stepStory(n) {
+  const st = SV.list[SV.si];
+  if (SV.ei + n >= 0 && SV.ei + n < st.events.length) { SV.ei += n; return drawStory(0); }
+  jumpStory(n > 0 ? 1 : -1, n < 0);
+}
+function jumpStory(d, toEnd) {
+  const si = SV.si + d;
+  if (si < 0) { SV.ei = 0; return drawStory(0); }
+  if (si >= SV.list.length) return closeStory();
+  SV.si = si; SV.ei = toEnd ? SV.list[si].events.length - 1 : 0;
+  drawStory(d);
+}
+function tickStory(now) {
+  if (!SV.el) return;
+  if (SV.paused) SV.t0 += now - (SV.last || now);
+  SV.last = now;
+  const p = Math.min(1, (now - SV.t0) / ST_SLIDE_MS);
+  const bar = SV.el.querySelectorAll('.sv-bars b')[SV.ei];
+  if (bar) bar.style.width = (p * 100) + '%';
+  if (p >= 1 && !SV.paused) stepStory(1);
+  SV.raf = requestAnimationFrame(tickStory);
+}
+function bindStory(box) {  // тап слева/справа, удержание — пауза, свайп вбок — соседняя история, вниз — закрыть
+  let x0 = 0, y0 = 0, t = 0, side = 0;
+  box.onpointerdown = ev => {
+    if (ev.target.closest('button')) return;
+    x0 = ev.clientX; y0 = ev.clientY; t = Date.now(); SV.paused = true;
+    side = ev.target.classList.contains('sv-tap') ? (ev.target.classList.contains('l') ? -1 : 1) : 0;
+  };
+  box.onpointerup = ev => {
+    if (!t) return;
+    const dx = ev.clientX - x0, dy = ev.clientY - y0, long = Date.now() - t > 350;
+    t = 0; SV.paused = false;
+    if (dy > 80 && Math.abs(dy) > Math.abs(dx)) return closeStory();
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) return jumpStory(dx < 0 ? 1 : -1);
+    if (!long && side) stepStory(side);
+  };
+  box.onpointercancel = () => { t = 0; SV.paused = false; };
+}
+document.addEventListener('keydown', ev => {
+  if (!SV.el) return;
+  if (ev.key === 'Escape') closeStory();
+  else if (ev.key === 'ArrowRight') stepStory(1);
+  else if (ev.key === 'ArrowLeft') stepStory(-1);
+  else return;
+  ev.preventDefault(); ev.stopImmediatePropagation();
+}, true);
+
 function render(focusKey) {
   const $city = document.getElementById('city');
   if (S.cities && S.cities.length > 1) {
@@ -855,8 +1041,8 @@ function render(focusKey) {
       : h('div', { class: 'state' }, 'Загружаю…');
   } else kids = S.tab === 'about' ? h('div', { class: 'feed' }, renderAbout())
     : S.tab === 'src' ? h('div', { class: 'feed' }, PUPA ? renderAbout() : renderSources())
-    : S.tab === 'cal' ? [summary(), renderCal()]
-    : h('div', { class: 'feed' }, summary(), renderFeed());  // в ленте сводка — в той же колонке, что и карточки
+    : S.tab === 'cal' ? [storiesBar(), summary(), renderCal()]
+    : h('div', { class: 'feed' }, storiesBar(), summary(), renderFeed());  // в ленте сводка — в той же колонке, что и карточки
   const a = document.activeElement, fk = focusKey || (a && a.dataset && a.dataset.f); // keep keyboard focus across re-renders
   if (PUPA && S.data) {  // подвал — в той же колонке, что и содержимое вкладки
     const about = S.tab === 'src' || S.tab === 'about';
