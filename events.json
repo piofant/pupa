@@ -1288,7 +1288,8 @@
      "hot_reason": "спецвыпуск с гостевой ведущей",
      "keys": [
       "0bbd37d73d43",
-      "da57643f6cc7"
+      "da57643f6cc7",
+      "48dfbb6533c4"
      ],
      "found": "2026-12-02T20:30:00+03:00"
     },
@@ -1848,7 +1849,8 @@
       "8b499bcea2a1",
       "877fb871cf7e",
       "5a6931d528e6",
-      "f47bbb6d41ed"
+      "f47bbb6d41ed",
+      "c5fbef044616"
      ],
      "found": "2026-11-23T12:00:22+03:00"
     },
@@ -2916,25 +2918,27 @@
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
-     "key": "de8728f30077",
-     "title": "Тантрический Праймал в SensCafe",
+     "key": "c7f7eabc89ff",
+     "title": "Тантрическое погружение: праймал и тактильный танец",
      "date": "2026-12-11",
      "time": "19:00",
      "place": "SensCafe",
-     "price": "1600/2900 ₽",
-     "link": "https://t.me/sensualcafe/8793",
+     "price": "соло 1700 ₽, дуэт 3000 ₽",
+     "link": "https://t.me/sensualcafe/8876",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "dance"
      ],
      "adult": true,
      "author": "SensCafe 18+",
      "author_url": "https://t.me/sensualcafe",
-     "image": "https://cdn4.telesco.pe/file/GkI1bsipY-vkR5emk_0jOzWcwIO11yo54WTilJRwy3LP9VI86Y0FOq_fVK7IGw9w5lNg5x5-WGCA9-RYS7-xd5ezQwNjk2M6sNH9TDlc99lbgr0CsUmdhjefR7034rJn-zkoS_pQ03zec5z_P7BmYo33XYS8rUk1a0ox5sfQVln4dCGLKfQjLynwSx2f2mx4f1boeWn0m0jm7Ga9MpzCP0xtyvljU4pX7cSvpFAPhs8eQLBcxv7dMWtiOq-oFvE5IkwIYp8Xoff5Bxp9A1qbUkQVzRD0BK2R_KEqSsqPEfkyXG4heVrWTfh2AHsAJRlWq7oimZJ8HbZzZnv7AY-EAQ.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "image": "https://cdn4.telesco.pe/file/A6CRwYq44t_KOI4aB2Bm34MHyWMzp0B7yOVCryl5tszKkiDW9s9VvuAV0Ho6CZ7LyBPq3tjTtZmVAyOZj8Ppc_Y5FF84PIFUVbwUJT9EQQeW9hJSV99xaiS0A2dtrIJhUsYAms6rTCHKglGAsjdjRBa1khly72g2Rw-aD_Fwc1sdDKAA2KKUNk6FziFKQDSPX7SNbcdnLhyQjWpXf-yc0FZwM11Q9Ktu2hnCebh6fEDeiAiemQnv_zjX9ZSGz4xA6NVT8-X9e70uSNJNVaIhLVQMuK16SIOQhLY_4bM_xuLQ9sDgQgz44H8oOb_xFaFW7P32vX2eo1q1yFWoG0IuCA.jpg",
+     "hot": true,
+     "hot_reason": "разовый формат, лимит 30 мест",
      "keys": [
+      "c7f7eabc89ff",
       "de8728f30077"
      ],
      "found": "2026-11-19T20:30:00+03:00"
@@ -5317,6 +5321,31 @@
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
+     "key": "bf343f3a70b2",
+     "title": "Операция «Возрождение»: спектакль Театра «Два Мира»",
+     "date": "2026-12-20",
+     "time": "17:00",
+     "place": "Санкт-Петербург, улица Уральская, 1, корпус 2, литера Б, БЦ UROK",
+     "price": "850 ₽",
+     "link": "https://uchebnyy-teatr-dva-mira.timepad.ru/event/4341988/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://uchebnyy-teatr-dva-mira.timepad.ru/event/4341988/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр «Два Мира»",
+     "author_url": "https://uchebnyy-teatr-dva-mira.timepad.ru/",
+     "image": "https://ucare.timepad.ru/eb9df0d4-ffe8-4211-8307-b46c81445626/-/crop/1365x768/6,0/-/resize/1920x1080/",
+     "hot": true,
+     "hot_reason": "премьера спектакля",
+     "keys": [
+      "bf343f3a70b2"
+     ],
+     "found": "2026-12-05T12:30:03+03:00"
+    },
+    {
      "key": "8d83a95bfbce",
      "title": "Shadow Ecstatic Dance",
      "date": "2026-12-20",
@@ -7065,14 +7094,14 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-05T08:30:00+03:00",
-     "events": 161
+     "last_post": "2026-12-05T12:30:03+03:00",
+     "events": 162
     },
     {
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-05T08:02:38+03:00",
+     "last_post": "2026-12-05T12:07:34+03:00",
      "events": 16
     },
     {
@@ -7093,7 +7122,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-04T23:21:18+03:00",
+     "last_post": "2026-12-05T09:05:21+03:00",
      "events": 10
     },
     {
@@ -7128,7 +7157,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-04T12:56:33+03:00",
+     "last_post": "2026-12-05T10:56:12+03:00",
      "events": 5
     },
     {
