@@ -7505,6 +7505,30 @@
      "found": "2026-11-30T12:45:00+03:00"
     },
     {
+     "key": "c7910127659b",
+     "title": "Чайная церемония в медиацентре БРИКС+",
+     "date": "2026-12-05",
+     "time": "12:00",
+     "place": "Николоямская ул., 1",
+     "price": "бесплатно",
+     "link": "https://mediacenter-brics.timepad.ru/event/4324639/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mediacenter-brics.timepad.ru/event/4324639/",
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "Информационно-культурный медиацентр БРИКС+",
+     "author_url": "https://mediacenter-brics.timepad.ru/",
+     "image": "https://ucare.timepad.ru/83c1e9fb-efac-4e4a-90c8-d97b59f9618d/-/crop/6000x3377/0,57/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c7910127659b"
+     ],
+     "found": "2026-12-05T10:00:00+03:00"
+    },
+    {
      "key": "ef2fbc7c2cab",
      "title": "Голос сфер жизни: игра и телесно-голосовая практика",
      "date": "2026-12-05",
@@ -7679,13 +7703,14 @@
      "title": "Энергодыхание под музыку",
      "date": "2026-12-05",
      "time": "13:00",
-     "place": "Калашный переулок 10с3",
+     "place": "Калашный пер. 10с3",
      "price": "4500 ₽",
      "link": "https://gerdmitry.timepad.ru/event/4195101/",
      "source": "Страница на Таймпаде",
      "signup_url": "https://gerdmitry.timepad.ru/event/4195101/",
      "cats": [
-      "calm"
+      "calm",
+      "body"
      ],
      "adult": false,
      "author": "ИП Герасименко Д.В.",
@@ -7731,7 +7756,7 @@
      "title": "Китайская чайная церемония «Погружение в Китай»",
      "date": "2026-12-05",
      "time": "15:00",
-     "place": "лофт Сити холл, Садовническая 78",
+     "place": "Лофт Сити холл, Садовническая 78, стр. 5",
      "price": "2500 ₽",
      "link": "https://leslove.timepad.ru/event/4254471/",
      "source": "Страница на Таймпаде",
@@ -7749,6 +7774,31 @@
       "89001aa1c5d1"
      ],
      "found": "2026-12-03T09:00:00+03:00"
+    },
+    {
+     "key": "2109c8acaa5e",
+     "title": "«Проявление»: голос и актёрская психофизика",
+     "date": "2026-12-05",
+     "time": "16:00",
+     "place": "Ленинский пр. 15",
+     "price": "1800 ₽ пробное",
+     "link": "https://tri-muzy.timepad.ru/event/3861382/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tri-muzy.timepad.ru/event/3861382/",
+     "cats": [
+      "theatre",
+      "music"
+     ],
+     "adult": false,
+     "author": "Три Музы",
+     "author_url": "https://tri-muzy.timepad.ru/",
+     "image": "https://ucare.timepad.ru/cb13e522-931e-4d74-beac-70481d2832ed/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2109c8acaa5e"
+     ],
+     "found": "2026-12-05T10:00:00+03:00"
     },
     {
      "key": "990f73b1eded",
@@ -7824,12 +7874,37 @@
      "found": "2026-11-19T16:45:08+03:00"
     },
     {
+     "key": "6540adbd0f6a",
+     "title": "Публичный кринж",
+     "date": "2026-12-05",
+     "time": "16:00",
+     "place": "Циферблат, 1-я Тверская-Ямская 16/23",
+     "price": "бесплатно",
+     "link": "https://darya-morkovka.timepad.ru/event/4187882/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://darya-morkovka.timepad.ru/event/4187882/",
+     "cats": [
+      "theatre",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Морковка спереди",
+     "author_url": "https://darya-morkovka.timepad.ru/",
+     "image": "https://ucare.timepad.ru/978abbfb-9265-4c72-afd3-679bdcecc582/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6540adbd0f6a"
+     ],
+     "found": "2026-12-05T10:00:00+03:00"
+    },
+    {
      "key": "54232560e9c7",
      "title": "Тактильный ретрит «Телесные ритмы»",
      "date": "2026-12-05",
      "time": "16:00",
      "place": "Москва, ЦАО (адрес после покупки билета)",
-     "price": "5000 ₽ с персоны, пара 6000 ₽",
+     "price": "5К персона, 6К пара (первая волна)",
      "link": "https://t.me/sram_sram18/3029",
      "source": "Пост в канале",
      "signup_url": null,
@@ -7841,7 +7916,7 @@
      "author_url": "https://t.me/sram_sram18",
      "image": "https://cdn4.telesco.pe/file/kESk5LOeDdWlfoWPavzJptyPUWEeS7SkWWFp_ZiNX-BJ1Qz7Mc4Krab5yAiWy-1NL9kOoYr8sx5byWTYBzhDsuVvutotKpm8Ph3BjsoNwzQ7PpMmgegGqjqunz0ylHr7eZg-D6kwL74yfdawkThS6GjUyDNauHKnruhTs5Dp78-LfLqZYxTAEGoDjqlzSgHw2Cs_rKokIBSq3ioxx_YOziZSRKv5AGqG46NLooIoz20o47sNKDNysI0Ltf9oilMrOszwWx_Suk1dHetgXlAGZj9Lmi3dnrd5sa0agx7ULHtebISxMuUFGoCvL-DpBNdP3f4wFoVSVCyF5uHuycbauQ",
      "hot": true,
-     "hot_reason": "ретрит до 30 человек, гендерный баланс",
+     "hot_reason": "ретрит до 30 человек, нечастый",
      "keys": [
       "54232560e9c7",
       "7a3d8132e099",
@@ -7923,30 +7998,6 @@
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
-     "key": "ce00c386ff35",
-     "title": "12 дней уходящего года",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "place": "Москва, Свободный проспект, 24",
-     "price": "бесплатно",
-     "link": "https://teatrblol.timepad.ru/event/4327544/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://teatrblol.timepad.ru/event/4327544/",
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Театр \"БЫ\"",
-     "author_url": "https://teatrblol.timepad.ru/",
-     "image": "https://ucare.timepad.ru/5669255b-df30-4954-ba53-de4dffcecdf8/-/crop/2560x1441/0,63/-/resize/1920x1080/",
-     "hot": true,
-     "hot_reason": "разовый спектакль в декабре",
-     "keys": [
-      "ce00c386ff35"
-     ],
-     "found": "2026-11-27T16:45:00+03:00"
-    },
-    {
      "key": "c28148af1bf2",
      "title": "Групповое занятие по ханг-драму",
      "date": "2026-12-05",
@@ -8021,6 +8072,30 @@
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
+     "key": "ce00c386ff35",
+     "title": "Спектакль «12 дней уходящего года»",
+     "date": "2026-12-05",
+     "time": "18:00",
+     "place": "Театр «БЫ», Свободный пр. 24",
+     "price": "бесплатно",
+     "link": "https://teatrblol.timepad.ru/event/4327544/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatrblol.timepad.ru/event/4327544/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Театр \"БЫ\"",
+     "author_url": "https://teatrblol.timepad.ru/",
+     "image": "https://ucare.timepad.ru/5669255b-df30-4954-ba53-de4dffcecdf8/-/crop/2560x1441/0,63/-/resize/1920x1080/",
+     "hot": true,
+     "hot_reason": "разовый спектакль в декабре",
+     "keys": [
+      "ce00c386ff35"
+     ],
+     "found": "2026-11-27T16:45:00+03:00"
+    },
+    {
      "key": "9c58f3e84346",
      "title": "Антикринж + импровизация",
      "date": "2026-12-05",
@@ -8040,7 +8115,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "9c58f3e84346"
+      "9c58f3e84346",
+      "7b436b8a5af3"
      ],
      "found": "2026-12-03T09:00:00+03:00"
     },
@@ -8070,11 +8146,11 @@
     },
     {
      "key": "c0e61d0daacc",
-     "title": "КИ: класс «Совместность в движении» и джем",
+     "title": "КИ-класс и джем «Совместность в движении»",
      "date": "2026-12-05",
      "time": "19:00",
      "place": "Yogaplatform, Спартаковский пер., 2, стр. 1, м. Бауманская",
-     "price": "1600 ₽ класс + джем, 700 ₽ джем",
+     "price": "1600 ₽ класс+джем, 700 ₽ джем",
      "link": "https://t.me/cimsk/7461",
      "source": "Пост в канале",
      "signup_url": null,
@@ -8094,7 +8170,8 @@
       "cf3ccc02d3fc",
       "4ace9ddbba3b",
       "79e7c947890e",
-      "6682ccf5fa69"
+      "6682ccf5fa69",
+      "4207d07172f5"
      ],
      "found": "2026-11-30T08:45:13+03:00"
     },
@@ -8180,7 +8257,7 @@
      "title": "Тактильная чайная в Тактильном Доме",
      "date": "2026-12-05",
      "time": null,
-     "place": null,
+     "place": "Тактильный Дом",
      "price": null,
      "link": "https://t.me/feel_family_studio/1069",
      "source": "Пост в канале",
@@ -8205,10 +8282,10 @@
     },
     {
      "key": "1a2aa969ae1b",
-     "title": "Открытая чайная церемония T.FRAME",
+     "title": "Открытая чайная церемония в T.FRAME",
      "date": "2026-12-06",
      "time": "11:00",
-     "place": "Москва, Карманицкий переулок 3",
+     "place": "Карманицкий пер. 3",
      "price": "849 ₽",
      "link": "https://tifreym.timepad.ru/event/3071441/",
      "source": "Страница на Таймпаде",
@@ -8229,11 +8306,11 @@
     },
     {
      "key": "faed5b65e973",
-     "title": "Хоротерапия: пение без сцены",
+     "title": "Хоротерапия",
      "date": "2026-12-06",
      "time": "11:00",
      "place": "Циферблат на Кузнецком мосту",
-     "price": "1200 ₽",
+     "price": "1200 ₽ + тариф циферблата",
      "link": "https://sonya-brusnika.timepad.ru/event/4038373/",
      "source": "Страница на Таймпаде",
      "signup_url": "https://sonya-brusnika.timepad.ru/event/4038373/",
@@ -8544,11 +8621,11 @@
     },
     {
      "key": "8429f83b16a6",
-     "title": "«Душа поёт» в LeMoor Cloob",
+     "title": "«Душа поёт» в ЛеМур клубе",
      "date": "2026-12-06",
      "time": "16:00",
      "place": "м. Бутырская",
-     "price": "1800 ₽ / 3000 ₽ для пары",
+     "price": "1800 ₽ / 3000 ₽ пара",
      "link": "https://t.me/lemoorcloob/999",
      "source": "Пост в канале",
      "signup_url": null,
@@ -8691,10 +8768,10 @@
     },
     {
      "key": "177eca59c2c1",
-     "title": "Каддл в Норе",
+     "title": "Каддл в Норе у Лены",
      "date": "2026-12-06",
      "time": "17:30",
-     "place": "Пространство Нора",
+     "place": "Нора (м. Комсомольская/Бауманская)",
      "price": null,
      "link": "https://t.me/da_budet_cuddle/1863",
      "source": "Пост в канале",
@@ -8710,7 +8787,8 @@
      "hot_reason": "",
      "keys": [
       "177eca59c2c1",
-      "7957fe7dd908"
+      "7957fe7dd908",
+      "95a46cfce862"
      ],
      "found": "2026-12-04T16:45:00+03:00"
     },
@@ -8764,10 +8842,10 @@
     },
     {
      "key": "1d60dfdb64cd",
-     "title": "Бодиворк про тонус: класс и КИ-джем",
+     "title": "Бодиворк про тонус и КИ-джем",
      "date": "2026-12-06",
      "time": "19:00",
-     "place": "Доброслободская 3, Басманово",
+     "place": "Басманов, Доброслободская 3",
      "price": null,
      "link": "https://t.me/cimsk/7480",
      "source": "Пост в канале",
@@ -8840,7 +8918,7 @@
     },
     {
      "key": "b2812e70446a",
-     "title": "Караоке-вечер в Добролюбов Арт",
+     "title": "Караоке в Добролюбов Арт",
      "date": "2026-12-06",
      "time": "20:30",
      "place": "Добролюбов Арт, м. Бутырская",
@@ -15070,7 +15148,7 @@
      "username": null,
      "kind": "timepad",
      "last_post": "2026-12-05T08:45:00+03:00",
-     "events": 233
+     "events": 236
     },
     {
      "title": "Контактная Импровизация в Москве",
