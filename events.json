@@ -1,17 +1,17 @@
 {
- "today": "2026-12-05",
+ "today": "2026-12-06",
  "city": "spb",
  "cats": [
   {
    "id": "body",
    "emoji": "🫂",
-   "title": "Телесное и тактильное",
+   "title": "Тактильное",
    "hint": "каддлы, тактильные практики, массажные вечера"
   },
   {
    "id": "dance",
    "emoji": "💃",
-   "title": "Танец и движение",
+   "title": "Движение",
    "hint": "экстатик, контактная импровизация, свободный танец"
   },
   {
@@ -23,1147 +23,44 @@
   {
    "id": "music",
    "emoji": "🎶",
-   "title": "Музыка и голос",
-   "hint": "квартирники, вокальные практики, мантры, звуковые медитации"
+   "title": "Джемы",
+   "hint": "джемы и квартирники, где играешь или поёшь сам"
   },
   {
    "id": "craft",
    "emoji": "🎨",
-   "title": "Руки и творчество",
+   "title": "Творчество",
    "hint": "наброски, мастерские, керамика, рисование"
+  },
+  {
+   "id": "art",
+   "emoji": "🖼",
+   "title": "Выставки",
+   "hint": "вернисажи, открытия, галереи, музейные выставки"
   },
   {
    "id": "calm",
    "emoji": "🧘",
-   "title": "Тишина и практики",
+   "title": "Тишина",
    "hint": "медитации, чайные церемонии, дыхание, бани"
   },
   {
    "id": "circles",
    "emoji": "💬",
-   "title": "Разговоры и круги",
+   "title": "Разговоры",
    "hint": "круги, Диалог Бома, Death Cafe, клубы историй, поэтические вечера"
   },
   {
    "id": "watch",
    "emoji": "🎓",
-   "title": "Лекции и показы",
-   "hint": "лекции, спектакли, перформансы, концерты, кинопоказы"
+   "title": "Лекции",
+   "hint": "лекции и лекции-беседы"
   }
  ],
  "cities": {
   "spb": {
    "name": "Петербург",
    "events": [
-    {
-     "key": "d1c57be0a48b",
-     "title": "Групповая медитация Випассаны для старых студентов",
-     "date": "2026-12-05",
-     "time": "10:00",
-     "place": "Пространство «Древо смыслов», ул. Ломоносова, 1",
-     "price": "бесплатно, пожертвование",
-     "link": "https://t.me/spb_vipassana/1356",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm"
-     ],
-     "adult": false,
-     "author": "Випассана СПб",
-     "author_url": "https://t.me/spb_vipassana",
-     "image": "https://cdn4.telesco.pe/file/qdMF3iq4Ym4rXnaWwlhHj-13yk8tEQ26VcFd1F0FPMSKIw21N9Doqk02NJF2XePuKglcTv0ErU-FilWEFZBj5XBzz6nNNGThq7Jo0AK6HmEgk23fYz5PccaRheG4Qi9748Gv_DTQQns9_8bGKItz2IbZPsvvtTwUdoPhPuOHjJC-ft4G3xv0r-mpH2JCE9sGk6ChoxjJrs1tLJcMOlaMpEhFALVNJjOnqgqGFeUsrHhbhxFh3yqAAm_wGBbkCbUu6sQAocScbk5hgoUPMpbtS0VqLJEPmtZvIOBl4c5SvYL3iryV15XT01xfLxqTIhkvm01ZhDkqCyQYyW-ZfjBwXQ.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "d1c57be0a48b"
-     ],
-     "found": "2026-12-04T12:30:00+03:00"
-    },
-    {
-     "key": "2e8646fdf065",
-     "title": "Мастер-класс «Дыхание Арктики»",
-     "date": "2026-12-05",
-     "time": "11:30",
-     "place": "ул. Губина, 5",
-     "price": "бесплатно",
-     "link": "https://mpsever.timepad.ru/event/4327166/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://mpsever.timepad.ru/event/4327166/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Молодежное пространство «Север»",
-     "author_url": "https://mpsever.timepad.ru/",
-     "image": "https://ucare.timepad.ru/8aa144af-effd-4098-8a74-015bbaaf203e/-/crop/1280x719/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "2e8646fdf065"
-     ],
-     "found": "2026-11-27T16:30:03+03:00"
-    },
-    {
-     "key": "9ddcd8f73062",
-     "title": "«Мастерская чудес»: ёлочные игрушки-конфеты",
-     "date": "2026-12-05",
-     "time": "12:00",
-     "place": "Молодежный клуб «Ленинец», Ленинский пр., 137",
-     "price": "бесплатно",
-     "link": "https://pmk-leninets.timepad.ru/event/4328788/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://pmk-leninets.timepad.ru/event/4328788/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Молодежный клуб «Ленинец»",
-     "author_url": "https://pmk-leninets.timepad.ru/",
-     "image": "https://ucare.timepad.ru/bc40dbc8-c878-42d0-a03b-03f863d7fed8/-/crop/2042x1148/0,415/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "9ddcd8f73062"
-     ],
-     "found": "2026-11-29T16:30:00+03:00"
-    },
-    {
-     "key": "958a26e2ceff",
-     "title": "Игра «100 свиданий»",
-     "date": "2026-12-05",
-     "time": "12:00",
-     "place": "Санкт-Петербург, Льва Толстого 7",
-     "price": "5000 ₽",
-     "link": "https://irina-grigoreva-psy.timepad.ru/event/3263794/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://irina-grigoreva-psy.timepad.ru/event/3263794/",
-     "cats": [
-      "circles"
-     ],
-     "adult": false,
-     "author": "Ирина Григорьева | Психолог | Игры, тренинги, группы по коммуникациям",
-     "author_url": "https://irina-grigoreva-psy.timepad.ru/",
-     "image": "https://ucare.timepad.ru/a3bc083c-bc71-4a45-9cb1-9892dfd519df/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "958a26e2ceff"
-     ],
-     "found": "2026-11-23T16:30:05+03:00"
-    },
-    {
-     "key": "93b85eef9ea1",
-     "title": "Интенсив «Ткачество на бердо»",
-     "date": "2026-12-05",
-     "time": "12:00",
-     "place": "Каменностровский 64Ф",
-     "price": "бесплатно",
-     "link": "https://palata-remesel.timepad.ru/event/4328337/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://palata-remesel.timepad.ru/event/4328337/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Молодёжное пространство \"Палата ремёсел\"",
-     "author_url": "https://palata-remesel.timepad.ru/",
-     "image": "https://ucare.timepad.ru/8e74aab9-e107-4840-b617-eb7dc63d2c70/-/crop/2559x1440/0,134/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "93b85eef9ea1"
-     ],
-     "found": "2026-11-28T16:30:00+03:00"
-    },
-    {
-     "key": "e86b036de1a7",
-     "title": "Пробный урок стендапа",
-     "date": "2026-12-05",
-     "time": "12:00",
-     "place": "Большая Посадская, 24/2",
-     "price": null,
-     "link": "https://t.me/tochkabest/5421",
-     "source": "Пост в канале",
-     "signup_url": "https://impro-event.timepad.ru/event/2897594/",
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Точка Импро",
-     "author_url": "https://t.me/tochkabest",
-     "image": "https://cdn4.telesco.pe/file/kXkfG_L6qH5Dl04zPM_e0GMWpoggcRSUbE0UX917nk76TeK4zLV9XIIjS388TunEXyR1UBlz2HavvtPQfKfdMdiYpqwLLvqWea3GD8yiMziaN70AuVin5HxKfEiJ3MMWTxVeReNLbkRNyH9PjV3QKOximZWuQa--h7D5B7MVuHzlBcukH8Bnf_QgZvW8xeHBw8735iJfsqT2CxW6YQbQTboya7nTO7S38Fe2jXhtTayWENcLQS2bqo5z5mYBPzUFYOmLMTzujjkAnTU_FK-G9cJMSXE41RqJuXcfOMHY6RzwtmsgurHx5mFr57s8l59uy49fZpWuAHtO-FEW7IZlSQ.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "e86b036de1a7",
-      "e6cc0990f972",
-      "afedb75e52bf",
-      "ae49e57f0624"
-     ],
-     "found": "2026-11-15T20:30:01+03:00"
-    },
-    {
-     "key": "3d58e575cc0c",
-     "title": "Флористика: мастер-класс в школе Терра",
-     "date": "2026-12-05",
-     "time": "12:00",
-     "place": "Санкт-Петербург, ул. Газовая 10Н",
-     "price": "2900 ₽",
-     "link": "https://terra-school.timepad.ru/event/4019043/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://terra-school.timepad.ru/event/4019043/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Terra School",
-     "author_url": "https://terra-school.timepad.ru/",
-     "image": "https://ucare.timepad.ru/4046b944-dd9b-44ff-9333-c6c13d0cc43b/-/crop/1280x721/0,389/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "3d58e575cc0c"
-     ],
-     "found": "2026-11-23T16:30:05+03:00"
-    },
-    {
-     "key": "e7678d04ea97",
-     "title": "«Тамбовская казначейша»",
-     "date": "2026-12-05",
-     "time": "13:00",
-     "place": "Александровский Дом культуры, Волхонское шоссе, 52 лит. А, посёлок Александровская, Пушкин",
-     "price": "бесплатно",
-     "link": "https://aleksandrovskiy-dk.timepad.ru/event/4325705/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://aleksandrovskiy-dk.timepad.ru/event/4325705/",
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Александровский Дом культуры",
-     "author_url": "https://aleksandrovskiy-dk.timepad.ru/",
-     "image": "https://ucare.timepad.ru/4773bfe6-8cf3-48a5-b93b-b710ddbd7a25/-/crop/1280x721/0,52/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "e7678d04ea97"
-     ],
-     "found": "2026-11-26T16:30:08+03:00"
-    },
-    {
-     "key": "f370c7d10fca",
-     "title": "Мастер-класс: ангел из бумаги",
-     "date": "2026-12-05",
-     "time": "13:00",
-     "place": "Библиотека «Ржевская», Индустриальный пр., 35к1",
-     "price": "бесплатно",
-     "link": "https://biblioteka-rzhevskaya.timepad.ru/event/4329166/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://biblioteka-rzhevskaya.timepad.ru/event/4329166/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Библиотека «Ржевская»",
-     "author_url": "https://biblioteka-rzhevskaya.timepad.ru/",
-     "image": "https://ucare.timepad.ru/c062889d-b125-4617-b9cd-6c21e0bc9e67/-/crop/1920x1079/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "f370c7d10fca"
-     ],
-     "found": "2026-11-28T20:30:00+03:00"
-    },
-    {
-     "key": "44198ef38305",
-     "title": "Сакральные практики: лингам- и йони-массаж",
-     "date": "2026-12-05",
-     "time": "13:00",
-     "place": "Спб, м. Лиговский проспект",
-     "price": null,
-     "link": "https://t.me/tantratime_spb/1868",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "TANTRA🤍TIME | Санкт-Петербург",
-     "author_url": "https://t.me/tantratime_spb",
-     "image": "https://cdn4.telesco.pe/file/JmPKoSYt3QdlcrbCmrfK6BnCtL3pirOmUb4bYOHR-LWxkg1k0uYG-pANpfV8fmxGCr8BTXS7GxPqL7yIcII5q6YFavQyndqfXMUS89y-TNcceAxKO-Kua1xqzucqSQwxD9MGrBhey0YVzwgiitMSe0J8CgBxQAQ2ePa2b4HMVSFRZ5CxJK6X01MaKLNcQG-xIYH6m2XT5ERynGw7f3_xbL-SWG3qQTBuS5zRF9BLs1MVdWYYwqzPpWFCPkst6Fcsu4KNYyMagvfDrGXDYWRz6gwy2c0fzCGwfhOxTrj5sRcVOlTKMUTX0Qeyv1fNK5y7gNsnc6OaeWw4UEZZQVqHxg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "44198ef38305"
-     ],
-     "found": "2026-12-01T20:30:01+03:00"
-    },
-    {
-     "key": "156e1a21a1fc",
-     "title": "Баня с кело, озером и чаем",
-     "date": "2026-12-05",
-     "time": "14:00",
-     "place": "юг от города, кело у озера",
-     "price": "5000 ₽",
-     "link": "https://t.me/jf_festival/1247",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm"
-     ],
-     "adult": false,
-     "author": "Канал Just Friends коммьюнити",
-     "author_url": "https://t.me/jf_festival",
-     "image": "https://cdn4.telesco.pe/file/M5t7CpBUzMi_K3ksKgJCvvMT_XxiwaoVnwLPgYbdsaRr6BeO9A2kjLehKuC1_hd3y_ltokyhyTpQbnXdhA12o5p6hwNDwAr2avztMq0pSSzplQZntKOMK7jce72R1u8zyzKLV7HCX8uwSZvmAYVtvuNYaFA3pRQWjAeyPOyW86kQb8PDPWTggaPwKvRQrtyvkBCD60PJft5-CD7KMtPQHY_ThCEUC-Oy-uErL480rzAXLuzrzqUHklf0egRX97LQJkqGdHqputyI1VR9dcK0DwzEJM5AOmvEaYd9Hnf2vqQs2e3qeRJXWqxXwOyid-3cvgk_MNhqkgZvmf4NXZltEg.jpg",
-     "hot": true,
-     "hot_reason": "малая группа, банный день раз в месяц",
-     "keys": [
-      "156e1a21a1fc",
-      "c857c851dd8f"
-     ],
-     "found": "2026-11-24T20:30:11+03:00"
-    },
-    {
-     "key": "5dc3d2d56bfb",
-     "title": "Лекция «Роберт Шекли. Поздние рассказы», часть 4",
-     "date": "2026-12-05",
-     "time": "14:00",
-     "place": "Открытая гостиная",
-     "price": null,
-     "link": "https://t.me/open_living/3244",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Гостиная: открыто",
-     "author_url": "https://t.me/open_living",
-     "image": "https://cdn4.telesco.pe/file/gGlzlY0Ym4Cv36HtlrVIX1amL0PzVvO2nAqygzBT9rfSEVkNn9AQOPXYCE8T9PSCjLi0rKfGOzuodEu4YKPtbF01OKZCzm5VGW60UjQuM6AbYLjiwdk-rPEc50yLWIy-NA8NgxGmKB-wELJQJjucDpxjJAjHCdqkfYI2tXxWsJiKNhs3ZLiJRtrOknNerRKVXYHkmoj89yQCepL20gPr9N3mKpqVx_eNhL9kYnAK1F9Q7JeGIbsC6yJAdCtngzNQicCQhZrI9-1QvGeEWVvIgIyNuMUU09GcoxMGcwB8LgUajeDGYYvm-VmMwibHsPBNBK_U5ae1WhD6kZRShiKP7w",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "5dc3d2d56bfb",
-      "938f35db6f6c"
-     ],
-     "found": "2026-11-27T20:30:00+03:00"
-    },
-    {
-     "key": "36a037b2fef9",
-     "title": "Сказка как путь к себе",
-     "date": "2026-12-05",
-     "time": "14:00",
-     "place": "Санкт-Петербург, ул. Шкапина, 6",
-     "price": "бесплатно",
-     "link": "https://timiryazevka.timepad.ru/event/4317776/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://timiryazevka.timepad.ru/event/4317776/",
-     "cats": [
-      "circles"
-     ],
-     "adult": false,
-     "author": "Библиотека им. К.А. Тимирязева",
-     "author_url": "https://timiryazevka.timepad.ru/",
-     "image": "https://ucare.timepad.ru/d40a5b37-fa81-4fa3-a995-bfcfbb631e57/-/crop/1280x720/0,0/-/resize/1920x1080/",
-     "hot": true,
-     "hot_reason": "разовый групповой тренинг",
-     "keys": [
-      "36a037b2fef9"
-     ],
-     "found": "2026-11-21T20:30:00+03:00"
-    },
-    {
-     "key": "fdb47820f214",
-     "title": "Человек напротив",
-     "date": "2026-12-05",
-     "time": "14:00",
-     "place": "Санкт-Петербург, Кадетская линия, 5, корп. 2Д, лофт «Кода»",
-     "price": "2000 ₽",
-     "link": "https://rightpeopleunion.timepad.ru/event/4313890/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://rightpeopleunion.timepad.ru/event/4313890/",
-     "cats": [
-      "circles"
-     ],
-     "adult": false,
-     "author": "rightpeopleunion",
-     "author_url": "https://rightpeopleunion.timepad.ru/",
-     "image": "https://ucare.timepad.ru/2f64554c-f15d-4208-80fe-c450737a633d/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "fdb47820f214"
-     ],
-     "found": "2026-11-26T16:30:08+03:00"
-    },
-    {
-     "key": "f9473588ac66",
-     "title": "Абстрактная каллиграфия",
-     "date": "2026-12-05",
-     "time": "14:45",
-     "place": "Библиотека «Малоохтинская», Новочеркасский пр. 49/20",
-     "price": "бесплатно",
-     "link": "https://biblioteka-malookhtinskay.timepad.ru/event/4329197/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://biblioteka-malookhtinskay.timepad.ru/event/4329197/",
-     "cats": [
-      "craft",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Библиотека «Малоохтинская»",
-     "author_url": "https://biblioteka-malookhtinskay.timepad.ru/",
-     "image": "https://ucare.timepad.ru/eb44a5e3-ca25-4fe3-89b8-718a9bc8a1be/-/crop/2048x1152/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "f9473588ac66"
-     ],
-     "found": "2026-12-01T16:30:00+03:00"
-    },
-    {
-     "key": "67d07f226d28",
-     "title": "Лекция-практикум «Допустимые сексуальные практики как исследовательский опыт»",
-     "date": "2026-12-05",
-     "time": "15:00",
-     "place": "ВСмысле, Гороховая, 47Б, пространство SENO",
-     "price": null,
-     "link": "https://t.me/tantratime_spb/1858",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "watch",
-      "circles"
-     ],
-     "adult": true,
-     "author": "TANTRA🤍TIME | Санкт-Петербург",
-     "author_url": "https://t.me/tantratime_spb",
-     "image": "https://cdn4.telesco.pe/file/OQQw7f1YwFs4MM4C1HFAsxihSlSJCqDaBgXeK3p4OOYizp-1vqgGaQAUT7F3x_X09_Cri6pH3dFVv1evKhV7HPEg8Z15hcAhW5HCQCw9Asf9dspnOreeKPe4iuEp_9OFBmbFPAfHBtS-w0HPQ6jStG1tqPmINEcWs-8VXAF9syULBkXrFBb-7BTL5ZXIaHUHq4Doo8rgXpE_KqW4ZYyawyHk0cEYwt_FvTV1DJ2M7BY01GXGpPTvrzPZHb-ckW83yNcp4FztzK5f9s1U6G9DJuKj2FrpIBh2i2820_RUnoriE2cXzwptZIXM3W8zn5Dh0A1dOQVlxoRmgl4Wq2cjig.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "67d07f226d28"
-     ],
-     "found": "2026-12-01T12:30:00+03:00"
-    },
-    {
-     "key": "94f552442560",
-     "title": "Мастер-класс по трафаретным открыткам",
-     "date": "2026-12-05",
-     "time": "15:00",
-     "place": "ПМК «Наш Этаж», Октябрьская наб., 98 к. 3",
-     "price": "бесплатно",
-     "link": "https://podrostkovo-molodezhnyy-t.timepad.ru/event/4341439/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://podrostkovo-molodezhnyy-t.timepad.ru/event/4341439/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Подростково-молодежный центр \"Невский\"",
-     "author_url": "https://podrostkovo-molodezhnyy-t.timepad.ru/",
-     "image": "https://ucare.timepad.ru/17cbe131-ad23-498d-9189-ef518c7df2c7/-/crop/1500x844/0,93/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "94f552442560"
-     ],
-     "found": "2026-12-04T16:30:00+03:00"
-    },
-    {
-     "key": "154813a780c9",
-     "title": "Мастер-класс: новогодний венок",
-     "date": "2026-12-05",
-     "time": "15:00",
-     "place": "Terra School, Газовая 10Н",
-     "price": "6000 ₽",
-     "link": "https://terra-school.timepad.ru/event/4322762/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://terra-school.timepad.ru/event/4322762/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Terra School",
-     "author_url": "https://terra-school.timepad.ru/",
-     "image": "https://ucare.timepad.ru/1fa09f8f-46a4-4ee4-a8b2-0438963d37dd/-/crop/5152x2895/0,3483/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "154813a780c9"
-     ],
-     "found": "2026-11-24T12:30:00+03:00"
-    },
-    {
-     "key": "23da31be2a7c",
-     "title": "Медитация на Владимирской",
-     "date": "2026-12-05",
-     "time": "15:00",
-     "place": "м. Владимирская",
-     "price": null,
-     "link": "https://t.me/meditatespb/740",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm"
-     ],
-     "adult": false,
-     "author": "Медитация в Санкт-Петербурге [ meditate.spb ]",
-     "author_url": "https://t.me/meditatespb",
-     "image": "https://cdn4.telesco.pe/file/VSjGVWmhZ0tjjaqIi1KxsGYpJsAaCbSRlHBKska-1YF0UHQfGUBLFxW4j_jCuQJaOyIftRkkBURzNBQLHaIhM9qdyLd4ATT2Gr97Fqxv4nK5zZb_wXOfIgKR6f7wdzX5uwAatJWWkGwn3GJUUHzOP1Mr-qEY6hvsJGpep2ntcUvhi65uE--WundRFWrClasKLEkTPQf-YgjzATV1PCdn37xvpIUIXO7ZyHPJvKrEzWaHxKdIknvmU_z95yK21h8fVi_0dPownET32Mf1SlotNrIK2VFJk1QTFXQkDA6NCz4pUoCDrnVB0XESx7sstkmtZZRjZOImyfngLXGR_aUWog.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "23da31be2a7c"
-     ],
-     "found": "2026-12-02T16:30:03+03:00"
-    },
-    {
-     "key": "c096e56d79d4",
-     "title": "Новогоднее караоке под рояль",
-     "date": "2026-12-05",
-     "time": "15:00",
-     "place": "Кожевенная линия, 36, 2 этаж",
-     "price": "1000 ₽",
-     "link": "https://pianoprokofievaclass.timepad.ru/event/4337831/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://pianoprokofievaclass.timepad.ru/event/4337831/",
-     "cats": [
-      "music"
-     ],
-     "adult": false,
-     "author": "pianoprokofievaclass",
-     "author_url": "https://pianoprokofievaclass.timepad.ru/",
-     "image": "https://ucare.timepad.ru/95ffc7d9-e271-4a1f-8757-e65dfe02c39e/-/crop/1284x723/0,1028/-/resize/1920x1080/",
-     "hot": true,
-     "hot_reason": "всего 6 мест",
-     "keys": [
-      "c096e56d79d4"
-     ],
-     "found": "2026-12-02T16:30:03+03:00"
-    },
-    {
-     "key": "889658d66675",
-     "title": "Субботний практикум по импровизации",
-     "date": "2026-12-05",
-     "time": "15:00",
-     "place": "ДК «Железнодорожников», Тамбовская ул., 63",
-     "price": "1500 ₽ (800 ₽ для учеников школы)",
-     "link": "https://t.me/improschoolspb/7731",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
-     "author_url": "https://t.me/improschoolspb",
-     "image": "https://cdn4.telesco.pe/file/jiYEe2n8QNyhZ5aU7TzSmRVbtVjhBs_lqQhPOKFx4arGmiboMTYhjp-4-wIeI5js9eTRrMz8ZFNKepOZ0ptQz2TzfuteCnssnpuVUAitHb91Y-vhjl4D9nxA-Mq2S1Gq59roi3BpMIT7G4LGnr1VcYimEqVNQIANONd_fbwyAmfwUvVx_R_1hSKyT4P-dKkGv0TKqiby8UMymDFjXEBgYtAMxj5QQ3iQWPlx2aghDa9R9xDgAuj6sIl_Qo_HHtXouCO8CSJrENmhS4muMUrsC7GlSVHOMlZ_vx0cJp-_XFDYIxehvm98-oryjstrGzMw0NKdLrbibyMNt6_UbiNt7w.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "889658d66675",
-      "3927444bbbc9"
-     ],
-     "found": "2026-11-30T20:30:13+03:00"
-    },
-    {
-     "key": "ff3c15a08460",
-     "title": "Чувственный бондаж: практический тренинг",
-     "date": "2026-12-05",
-     "time": "15:00",
-     "place": "SensCafe",
-     "price": "соло 3000 ₽, пара 5000 ₽",
-     "link": "https://t.me/sensualcafe/8847",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "craft"
-     ],
-     "adult": true,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensualcafe",
-     "image": "https://cdn4.telesco.pe/file/eRVhnVYHGNSJcRw9h7nDajekgxHZurRIvG4SOq7f7SzWLFBAq9zcxVh_QEeQEGhboST9NE1ER_7Nei-V2T7Sl1YGtd0KOR_2cfkrYmsevLrtwIuc5Y8auXHemzhfodaKkKl8c50V0Ojfa5h0r-n895SdoxBNaBGChskyPWN4oMcWUEYWWkVGXg6fI3mTB9BOHtW2Drjae5jhq-gv75ppdjt86rWVTYDAyT0AIXAK8XFYH0x98E3fw3s47yUzqxb5E3e61c1L1DxCE82SLi4uq-S4lGnTP-AvTznfi5TjqRHUyWbB2xqW88XKojLaoOFRhJ9MnrkmFxB_1xSJFCELtg.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ff3c15a08460",
-      "bb1c9fe438b6",
-      "635021c0f7af",
-      "8c1255fb312b"
-     ],
-     "found": "2026-11-29T20:30:03+03:00"
-    },
-    {
-     "key": "7823070c2380",
-     "title": "Джем сборной «Стихийный Альянс»",
-     "date": "2026-12-05",
-     "time": "16:00",
-     "place": "Большая Посадская, 24/2",
-     "price": null,
-     "link": "https://t.me/tochkabest/5476",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Точка Импро",
-     "author_url": "https://t.me/tochkabest",
-     "image": "https://cdn4.telesco.pe/file/pHn2z0cMNms0tBkmFnUYwbcLLF6r1xjc_eBkRFag_fVTI72mFxG3MURDTwFqssRZhpXJAGB-H4P7AW1rcg3arlLs-n6nuVd2bPPJ6YJD7f7MFAcwbP-jaSRv4O3JPfMivXXqU_1_dR6BL8T-DpBh3DXLStEPO7YFgOcU8ZYEIF24zFUbz2Af3GKYcxIoiMey3PiQYzrZZhsaXo9PwLCueh3Sc5eqY62vnv9ujcbp-d8Nx3wjRcv4StAVlnPVJ1Oe0qmLNnSalzCwKp_VNTxg-sSrr2MPPsqTxxoxkgF5zF285Ty_sIKp4BOra3NjbbwgBGlE-L6BkppZDivzQHKSBQ.jpg",
-     "hot": true,
-     "hot_reason": "разовый джем сборной",
-     "keys": [
-      "7823070c2380",
-      "ad74c32a6e91",
-      "4c319c13db5c",
-      "4a163797c02b"
-     ],
-     "found": "2026-11-27T12:30:00+03:00"
-    },
-    {
-     "key": "6c59d8ea4e6c",
-     "title": "Магия круга: рисуем мандалу",
-     "date": "2026-12-05",
-     "time": "16:00",
-     "place": "Библиотека «Малоохтинская», Новочеркасский пр. 49/20",
-     "price": "бесплатно",
-     "link": "https://biblioteka-malookhtinskay.timepad.ru/event/4316841/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://biblioteka-malookhtinskay.timepad.ru/event/4316841/",
-     "cats": [
-      "craft",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Библиотека «Малоохтинская»",
-     "author_url": "https://biblioteka-malookhtinskay.timepad.ru/",
-     "image": "https://ucare.timepad.ru/88ea83c0-2e4c-461c-acc4-650919a7857a/-/crop/1920x1080/128,72/-/preview/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "6c59d8ea4e6c"
-     ],
-     "found": "2026-12-01T16:30:00+03:00"
-    },
-    {
-     "key": "dfa6a2bca4fe",
-     "title": "Роспись новогодней игрушки",
-     "date": "2026-12-05",
-     "time": "16:00",
-     "place": "Каменоостровский пр., 44Б, подъезд 4",
-     "price": "2500 ₽",
-     "link": "https://2dvor.timepad.ru/event/4325290/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://2dvor.timepad.ru/event/4325290/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Второй Двор",
-     "author_url": "https://2dvor.timepad.ru/",
-     "image": "https://ucare.timepad.ru/83067baa-0855-4da2-b491-2c49a2c8c0d0/-/crop/1920x1079/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "dfa6a2bca4fe"
-     ],
-     "found": "2026-11-29T12:30:01+03:00"
-    },
-    {
-     "key": "d680bf18a118",
-     "title": "Импров-джем в эМпров театре",
-     "date": "2026-12-05",
-     "time": "17:00",
-     "place": "Малый проспект, 89, 2 этаж (эМпров театр)",
-     "price": "350₽ с бронью, 550₽ без брони, зрителям бесплатно",
-     "link": "https://t.me/mprovtheatre/1620",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "эМпров Театр",
-     "author_url": "https://t.me/mprovtheatre",
-     "image": "https://cdn4.telesco.pe/file/EvObRaxRg8Zo4EpjEz6xMH-wAEK5-wgJYAmMmj_vg-ckPD8y4WGqgm39fUkXMEQrGL2ev0ict85bAvqqXeDqRVfxsKezia438VweDsxcg0uVXubq-P_K5Uvdm_p4UsCIxdzlLDZdlwsyy6BIG6uwNXkHZpZR6mxu4D5WNH4Z22ZrSeOJngVGbMbNrhomfON8icC9pf81YQb5hOUvXrtFmLAEMZHB6oJE16DBprzoVCW_loubPWVs61oc3piOs0RfYVONfo4n3_oUe9U1kgohkBDRkIQXmGKyaw_r9pEhO8sLS1bcn607PKbF7lS_vaDtBb8Btlx1vAYYYa0VGdrr6g.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "d680bf18a118"
-     ],
-     "found": "2026-12-04T20:30:03+03:00"
-    },
-    {
-     "key": "7deaa28415de",
-     "title": "Настольная игра Dungeons & Dragons",
-     "date": "2026-12-05",
-     "time": "17:00",
-     "place": null,
-     "price": "1500 ₽",
-     "link": "https://t.me/improschoolspb/7727",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
-     "author_url": "https://t.me/improschoolspb",
-     "image": "https://cdn4.telesco.pe/file/pLEAx1-KQilpkQWLZ8357I5ntFZkZnh9-PQH0FbV4SG6LC5Mex1LoTZiGQY4EBFs-aU0fHEqzUw86b-iYIuU0VNf5Sn2MnsRGYVGSS055f9bpXUcWC9yJeJw2DEA1mwReccl8vCw1VNsESzu2sNUnif-A_0_NfxlPJ8eAvsc4XWgl9yXNXyH4GM-IPPUMat3eejTVUNG-9pCsNIhe1t8vyglbvoUi_XxwoiU37GORY9ClmZyRwpH1jXghvM0kJbpVVOdozYrjwwfnVaX3f2rAc60L2GFbnRo1Ivm-LWj7Y-bSiUXUndHjSPY5VpRaTXzSMNvq0ErbSPcn1zK5OeLMg.jpg",
-     "hot": true,
-     "hot_reason": "всего 5 мест",
-     "keys": [
-      "7deaa28415de"
-     ],
-     "found": "2026-12-02T08:30:00+03:00"
-    },
-    {
-     "key": "d5773d2f9c98",
-     "title": "Обнимательная встреча Obni(me), суббота",
-     "date": "2026-12-05",
-     "time": "17:00",
-     "place": "10 минут от м. Гостиный двор",
-     "price": "2900 ₽",
-     "link": "https://t.me/cuddlepiter/5573",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://cdn4.telesco.pe/file/SzhpnBErNfETlKrmwyv8JPjSTV2hb-y6ZRQXyF608cPG943xfLizETt3y4rBiKlW1QbS1GlRfZgtNeSts8BCckbIKzd9C_xUAATCJz6HtNq-hW3cZdNnDGZNBIQkxtQnLmps96YYTYWXnUH8P9aT2LGVuc4Rp3O9e2zBadu-Eiy55C-vyI9ZCJ3b98vQqG0yZmSHa41ROV7TCOhPenDRze4RUxujYCBLqJhJQEDxdy4lv_4sPZH2zS2OxhffQd2_EXwLETbiCpMdHOAxq10Qih_8viGTBIrE7tVHIgy714bFSWmwxcypSnpe7u_sQCsj-aMv8fxXituQCzIEkUHvNQ",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "d5773d2f9c98",
-      "1351cefc67a5",
-      "fc8ed35bee45",
-      "563d53a3133a",
-      "056e65012b02"
-     ],
-     "found": "2026-11-25T16:30:12+03:00"
-    },
-    {
-     "key": "16d416fae1ac",
-     "title": "Ecstatic Dance с Ivan Suvorov",
-     "date": "2026-12-05",
-     "time": "17:30",
-     "place": "Пространство LiveBody, Кузнечный пер., 6",
-     "price": "от 2400 ₽",
-     "link": "https://t.me/tantratime_spb/1872",
-     "source": "Пост в канале",
-     "signup_url": "https://tantrapolice.ru/ecstaticdance",
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "TANTRA🤍TIME | Санкт-Петербург",
-     "author_url": "https://t.me/tantratime_spb",
-     "image": "https://cdn4.telesco.pe/file/dfornKhkXLFe2C5uYnlq00XFyuNNWwxaJ9LpcIcMTmVgsYcJqJSMXb8TB1VBYihfLNlgyS-S79q68t2sdLXSn-XNRwEvOKk33DxhayU_1RvexI4_Msxls2pqxoiIp7sTuPz_B4_mqE3klVycXVrqU3yhqtYoBN36v9hcMOGfmTXIBaPsA1KOTcRiezdjmje_5vdt1ytoF07zclvauzhBAngdyr-f7WEjfBclbKhuHvbCmagcbrbN2sTyEFoFmgjJRlDR83LkaBqvmKtqnurJD0R7QuIQgsXZsv9dflh9WBY0CWLGXndY5Hx23RvgtHo2IQw3flol5NMmtIrIkZux5Q.jpg",
-     "hot": true,
-     "hot_reason": "приезжий диджей, цена растёт 23.11",
-     "keys": [
-      "16d416fae1ac",
-      "e5af6d487a6f",
-      "1d9cf4775d03"
-     ],
-     "found": "2026-11-15T19:53:57+03:00"
-    },
-    {
-     "key": "164c409a9aae",
-     "title": "Бал Хогвартса от Just Friends",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "place": "Севкабель Порт",
-     "price": "3000 ₽",
-     "link": "https://t.me/jf_festival/1260",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Канал Just Friends коммьюнити",
-     "author_url": "https://t.me/jf_festival",
-     "image": "https://cdn4.telesco.pe/file/a_GiU6sRg5fHyX57T7Sm1b4-RIh0CYGNrvZawlogwLbFVk81GYd2qM803cJSvyxeRqJ76DLFCt2XCGK0mohuw4bNFVXYEKPnDFHoHhtgWaWX2YNUadm4If-h5eBqLk3tYxKYDjfe8PKB4-GEnyiZWpnID0ic8Ji50T-_RMd1uadyeSAzzclfnSAcEiKQ_CE3WH9M809Hy8BTMfXP2vATCLGNjStE0nAkAjGIPoF3WB34fLWPe0MEuKmzZrIUqWOzFlY6ldd_Ox2jlJXdoQwPMC3P1ZS0ODvNw75VZlqpRadxz05P4owKn2CnQrdRa6mXps0Y7N7gL1i40Cb57KV7dQ.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "164c409a9aae",
-      "b2e518a4f2dc",
-      "bcb970fcfd0d",
-      "4f0d8806d6fc"
-     ],
-     "found": "2026-11-15T19:53:57+03:00"
-    },
-    {
-     "key": "6f5fc4846b37",
-     "title": "Импровизация: как стать интересным рассказчиком",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "place": "Фонтанка 120, БЦ Измайловский",
-     "price": "бесплатно",
-     "link": "https://est-che-skazat.timepad.ru/event/4342491/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://est-che-skazat.timepad.ru/event/4342491/",
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Есть Чё сказать",
-     "author_url": "https://est-che-skazat.timepad.ru/",
-     "image": "https://ucare.timepad.ru/4c74a4d0-9970-4e90-b501-1b34ceff98df/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "6f5fc4846b37"
-     ],
-     "found": "2026-12-05T16:30:02+03:00"
-    },
-    {
-     "key": "ae1d8fec45a8",
-     "title": "Лекция на РЖЯ о цунами",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "place": "Шушары, ул. Окуловская, 18, стр. 1",
-     "price": "бесплатно",
-     "link": "https://spb-gbu-ttsbs-pushk-event.timepad.ru/event/4330865/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://spb-gbu-ttsbs-pushk-event.timepad.ru/event/4330865/",
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "СПб ГБУ \"ТЦБС Пушкинского района\" филиал № 12 \"Притяжение\"",
-     "author_url": "https://spb-gbu-ttsbs-pushk-event.timepad.ru/",
-     "image": "https://ucare.timepad.ru/f46ef818-6b8b-45c8-b5f4-63264ca5e857/-/crop/11472x2451/0,1074/-/resize/2240x478/-/quality/lightest/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ae1d8fec45a8"
-     ],
-     "found": "2026-11-29T20:30:03+03:00"
-    },
-    {
-     "key": "779f31d9d272",
-     "title": "Практика присутствия",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "place": "Санкт-Петербург, Полтавский проезд, 2",
-     "price": "1500 рублей",
-     "link": "https://t.me/rabbitholelab/694",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre",
-      "body"
-     ],
-     "adult": false,
-     "author": "Путь театра | Андрей Черепанов",
-     "author_url": "https://t.me/rabbitholelab",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "779f31d9d272"
-     ],
-     "found": "2026-11-27T08:30:15+03:00"
-    },
-    {
-     "key": "5d65d52cb58b",
-     "title": "Human Animal: мастер-класс «Живое тело»",
-     "date": "2026-12-05",
-     "time": "18:30",
-     "place": "ТОТ Коломенская",
-     "price": null,
-     "link": "https://t.me/totyoga/3061",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "dance"
-     ],
-     "adult": false,
-     "author": "ТОТ ЙОГА ЦЕНТР",
-     "author_url": "https://t.me/totyoga",
-     "image": "https://cdn4.telesco.pe/file/tJLRiRUvx-9t4IUR5w71s9pRda0oPSTejvbLGCNqxcZ_vczGs3B47n6HA-5HKI2PerL3MM1aMjDnmdLyQTeLppMm0RSDfMKeUlPJV3-v2OZNjLSrLuUj8ovdYt-Nb7URjofihwJ78Iro9m8nxWQn4Xn0wF08lU3Y6ui6BRHMFSahfI7UoU0wXzSHVSwmugt0XSWTIfMxkGxVIV-6rFOyc47bj33p3fYvCYkFdy_pHrrm2KEzH_vc7wwlqeDSvytThs4c88Ms-q4GTT36Mh5-5ICVTgMqo5m9cvOLZTn8s6B-1X8ODoRuNB69wQyVqsygdy59GSe5kbL-RHRFmEYOow.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "5d65d52cb58b"
-     ],
-     "found": "2026-11-29T16:30:00+03:00"
-    },
-    {
-     "key": "24abfebfafcc",
-     "title": "Режиссёрский клуб: режиссёрские акции",
-     "date": "2026-12-05",
-     "time": "18:30",
-     "place": "Дворец «Олимпия», Литейный пр., 14, Санкт-Петербург",
-     "price": "бесплатно",
-     "link": "https://shklyarskiiexperience.timepad.ru/event/4325384/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://shklyarskiiexperience.timepad.ru/event/4325384/",
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Шклярский.Experience",
-     "author_url": "https://shklyarskiiexperience.timepad.ru/",
-     "image": "https://ucare.timepad.ru/9aaeb0d7-6b4d-415b-81fd-15f121a058f5/-/crop/3840x820/0,1444/-/resize/2240x478/-/quality/lightest/",
-     "hot": true,
-     "hot_reason": "первый вечер нового формата",
-     "keys": [
-      "24abfebfafcc"
-     ],
-     "found": "2026-11-26T16:30:08+03:00"
-    },
-    {
-     "key": "d412de163279",
-     "title": "Диалог гонгов",
-     "date": "2026-12-05",
-     "time": "19:00",
-     "place": "ТК Великан Парк, Александровский парк 4/3",
-     "price": "2500 ₽ по предоплате, 3000 ₽ в день",
-     "link": "https://t.me/tantratime_spb/1856",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm",
-      "music"
-     ],
-     "adult": false,
-     "author": "TANTRA🤍TIME | Санкт-Петербург",
-     "author_url": "https://t.me/tantratime_spb",
-     "image": "https://cdn4.telesco.pe/file/MvjjEI2uhH-AChWVnure2DKIwMVC7gI3q2EMp-w4DOtAmzvxiHKX-Fxao-EXpYcI30eZYZCDEej1Tl576L0rtGfsTXdTubit0SPSa21jAcVxvrteZ5yVEm2KEoDmOafUdfNw3EzYSpsb6MlEzJQwnJ_vfx1G7kVwTItMaaSwWDOKc4N81gaGTPuX7zX3tlLSE-nf5XRd3aMWgNQnj_PHMIoQpGchRPe8esswMXPQzJYoAMg-felVftNYZxUogVQCW6MG0rlKkvm485bTkgItsjCWK1PuvkJhkSbD5ArhntBjAM_1ff139Q0y6D6LqKhH9Npq8iWVqJyqjzvW6SzOYw.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "d412de163279"
-     ],
-     "found": "2026-11-30T12:30:13+03:00"
-    },
-    {
-     "key": "4534fdf12f34",
-     "title": "Музыкальный спектакль «Высоцкий. Наследие»",
-     "date": "2026-12-05",
-     "time": "19:00",
-     "place": "Московский проспект, 216А",
-     "price": "бесплатно",
-     "link": "https://molodezhnyy-teatr-respect.timepad.ru/event/4327254/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://molodezhnyy-teatr-respect.timepad.ru/event/4327254/",
-     "cats": [
-      "watch",
-      "theatre",
-      "music"
-     ],
-     "adult": false,
-     "author": "Молодежный театр-студия РеСпект",
-     "author_url": "https://molodezhnyy-teatr-respect.timepad.ru/",
-     "image": "https://ucare.timepad.ru/7e9ac8ce-8c32-4af0-8fda-78680a19997e/-/crop/2560x1440/0,135/-/resize/1920x1080/",
-     "hot": true,
-     "hot_reason": "новый музыкальный спектакль",
-     "keys": [
-      "4534fdf12f34"
-     ],
-     "found": "2026-11-27T16:30:03+03:00"
-    },
-    {
-     "key": "6c8d4160c81d",
-     "title": "Открытый мастер-класс «Театр для жизни»",
-     "date": "2026-12-05",
-     "time": "19:00",
-     "place": "Кирочная улица, 1",
-     "price": "бесплатно",
-     "link": "https://teatralnaya-studiya-f6.timepad.ru/event/4341474/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://teatralnaya-studiya-f6.timepad.ru/event/4341474/",
-     "cats": [
-      "theatre",
-      "body"
-     ],
-     "adult": false,
-     "author": "Театральная студия \"Театр для жизни\"",
-     "author_url": "https://teatralnaya-studiya-f6.timepad.ru/",
-     "image": "https://ucare.timepad.ru/b9f8e6b7-fc7f-42a0-9012-9b9aa5186705/-/crop/1920x1080/0,644/-/preview/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "6c8d4160c81d"
-     ],
-     "found": "2026-12-04T16:30:00+03:00"
-    },
-    {
-     "key": "d062ade2e676",
-     "title": "Пси-доминирование в БДСМ: разговорный вечер",
-     "date": "2026-12-05",
-     "time": "19:00",
-     "place": "SensCafe",
-     "price": "2000 ₽ участник, 4000 ₽ пара",
-     "link": "https://t.me/sensualcafe/8843",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "circles"
-     ],
-     "adult": true,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensualcafe",
-     "image": "https://cdn4.telesco.pe/file/SJv0TlraVDDHLHHLjjZqe0rzBpYQdlxpLZgBqb4-lwkvWr4XNZGwytBgcDSb77Op7c7uDEOLGEqc_172R63-56Ib4pLB1RuzNQ3XYusJAXxGhie1R4ba9vtiqbKA3h4VMSR5q-c-_7Y7jic54gl5lltAFWewVtdEC6G_s4POcXjeDfVXRRAr7v3xRIp_lYustyKK7QQdt_NnL8a5ehHV0L3ClxLxMb9fUkQRGRSdMKua2gopOUAiddwXNky15Ao_n47_-rQrgTukRau_8jpHeNZrwtM4EsIdFtBbUzeq2sQikFuW09Ydi2wyrSsJkWzK-BDf-UAhlVnPtPdla8P5uQ.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "d062ade2e676",
-      "9bd6c7da9fa5",
-      "2c731f5add33",
-      "85e0d6e7488e"
-     ],
-     "found": "2026-11-29T16:30:00+03:00"
-    },
-    {
-     "key": "cd558c5b82d9",
-     "title": "ПроАм: шоу длинной формы",
-     "date": "2026-12-05",
-     "time": "19:30",
-     "place": "Блэкбокс, Мира 3",
-     "price": "500 ₽",
-     "link": "https://t.me/tochkabest/5476",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Точка Импро",
-     "author_url": "https://t.me/tochkabest",
-     "image": "https://cdn4.telesco.pe/file/pHn2z0cMNms0tBkmFnUYwbcLLF6r1xjc_eBkRFag_fVTI72mFxG3MURDTwFqssRZhpXJAGB-H4P7AW1rcg3arlLs-n6nuVd2bPPJ6YJD7f7MFAcwbP-jaSRv4O3JPfMivXXqU_1_dR6BL8T-DpBh3DXLStEPO7YFgOcU8ZYEIF24zFUbz2Af3GKYcxIoiMey3PiQYzrZZhsaXo9PwLCueh3Sc5eqY62vnv9ujcbp-d8Nx3wjRcv4StAVlnPVJ1Oe0qmLNnSalzCwKp_VNTxg-sSrr2MPPsqTxxoxkgF5zF285Ty_sIKp4BOra3NjbbwgBGlE-L6BkppZDivzQHKSBQ.jpg",
-     "hot": true,
-     "hot_reason": "проект возвращается нечасто",
-     "keys": [
-      "cd558c5b82d9",
-      "f6798f8e144c",
-      "a4ac7b0d1714",
-      "3ee694fd0779"
-     ],
-     "found": "2026-11-16T02:48:51+03:00"
-    },
-    {
-     "key": "3deeed0692c0",
-     "title": "Sensual Party «Dream World»",
-     "date": "2026-12-05",
-     "time": "23:00",
-     "place": "особняк в 30 минутах от севера города",
-     "price": "5000 ₽ один / 9000 ₽ пара",
-     "link": "https://t.me/sensualparty/2153",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "dance"
-     ],
-     "adult": true,
-     "author": "Sensual Party 5 декабря",
-     "author_url": "https://t.me/sensualparty",
-     "image": "https://cdn4.telesco.pe/file/gadYY_MKVzrlfOxC81mFNl-8LI5ilC8yAOWUltJUUqxYY1Mhu-ltF7ddYpEp9Xn9k3K3iJX-FBJldCI0819j2Ea_FMceYDd0htgbTbayvxrK_h3G73TsxlcRY-eInBv7UbaneKYApWZeQvHCL_ZQcfMV85r1zzDNhkHE56Brz5-GspS7RESHQYeFRF6tQPyWjWGRTO5PWT9oPGsc42zQjBuQx4eAecrvMm41NApKwOGjJraZJRr7Xv2PSM5V-QgQMWAXKuUDIt2-kP6ToReOEJwmNzVEG_ot8U-Qam2aqwF7Xwnnj691EeefGCol3bG5KhfVQ_dvkOGgcfsOGw1ENA.jpg",
-     "hot": true,
-     "hot_reason": "закрытая ночь с отбором по анкете",
-     "keys": [
-      "3deeed0692c0",
-      "28062ea8a143",
-      "6922d2bcc650"
-     ],
-     "found": "2026-11-15T19:53:57+03:00"
-    },
-    {
-     "key": "6724b7afa6d9",
-     "title": "Горячая ночь",
-     "date": "2026-12-05",
-     "time": "23:00",
-     "place": "SensCafe",
-     "price": "соло девушка 3000 ₽, соло мужчина 5500 ₽, пара 6500 ₽; в де…",
-     "link": "https://t.me/sensualcafe/8829",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "circles"
-     ],
-     "adult": true,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensualcafe",
-     "image": "https://cdn4.telesco.pe/file/Nc7MDZlfD0uKPRP77-QLgwrdf7b2t6U-XQw5FXC_PCGjeFlNfoouoAFsQZ-gHOhWC0uYUjtRpZUQMoqJFFgc2Vy8t1kw-ES1LeVB0fG66NpKAtSCuzdFavNJGDyX1ocEIjgMYisMdvZFOqtznCsdQXO4kjr_exZGwKaSQIR_bVCQFx8lZd86uMDk32dSYeVy_v8dvTcXNeFf5e7MCgJ7yfpMujA7SxNWZpjvHo5yigmYti1DaJ-0AfeH9Z9iF3rYNu2Z4VkglLqvMYZaNdX5xrzDFgCsqnjDSr0kAVyDK8WbW9XX4kLIfJSm6adjWKDgyPowNlkJ2qVHf7vIVDJNKw.jpg",
-     "hot": true,
-     "hot_reason": "ночной формат с практиками",
-     "keys": [
-      "6724b7afa6d9",
-      "7a1be945693c",
-      "556b764450a0",
-      "f8b1b96231fd"
-     ],
-     "found": "2026-11-26T20:30:01+03:00"
-    },
-    {
-     "key": "e7c01ecb2c84",
-     "title": "«Пляс»: танцевальные встречи",
-     "date": "2026-12-05",
-     "time": null,
-     "place": "Дом Радио",
-     "price": null,
-     "link": "https://t.me/domradio_online/2257",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Дом Радио",
-     "author_url": "https://t.me/domradio_online",
-     "image": "https://cdn4.telesco.pe/file/tbCpm2V0Y5f4Ky1QoOH-sSOuVGOOnZPESQAn174ln9UGHb5KRH90ZLcQCG687qAy8NqhWIYHvjwnJts_RXCrT_rDaw29gCAn6pfFyIfJmEKRI3kIMpLmCVgrJhVlopeOqtbeVhohh5CkJy-ShS7gggdbuM_qUSV66I3-XJAf62hm3MP6wx4oMttnK6KA4ZuiDnF5xH8gB1LMERMhuHBDwDRnD2dBMoFx6cpXw_0aHk9cYBamLinrJJHZ9ieXKYeAohrZJy428-8c8o9pXukwQWQ3A37RWE4NCS1HpdBtO8l_kjdrKEdkEmEaO_nXhkXqoZ6x7eZZtpcDcvQjQXiGDA",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "e7c01ecb2c84"
-     ],
-     "found": "2026-11-30T12:30:13+03:00"
-    },
-    {
-     "key": "5290f92bf760",
-     "title": "Концерт «Башня из слоновой кости X»",
-     "date": "2026-12-05",
-     "time": null,
-     "place": "Дом Радио",
-     "price": null,
-     "link": "https://t.me/domradio_online/2257",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "music"
-     ],
-     "adult": false,
-     "author": "Дом Радио",
-     "author_url": "https://t.me/domradio_online",
-     "image": "https://cdn4.telesco.pe/file/tbCpm2V0Y5f4Ky1QoOH-sSOuVGOOnZPESQAn174ln9UGHb5KRH90ZLcQCG687qAy8NqhWIYHvjwnJts_RXCrT_rDaw29gCAn6pfFyIfJmEKRI3kIMpLmCVgrJhVlopeOqtbeVhohh5CkJy-ShS7gggdbuM_qUSV66I3-XJAf62hm3MP6wx4oMttnK6KA4ZuiDnF5xH8gB1LMERMhuHBDwDRnD2dBMoFx6cpXw_0aHk9cYBamLinrJJHZ9ieXKYeAohrZJy428-8c8o9pXukwQWQ3A37RWE4NCS1HpdBtO8l_kjdrKEdkEmEaO_nXhkXqoZ6x7eZZtpcDcvQjQXiGDA",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "5290f92bf760",
-      "581819d8fcc5",
-      "4cd834fd2736",
-      "15db98140763"
-     ],
-     "found": "2026-11-20T20:30:01+03:00"
-    },
     {
      "key": "664f3add82ea",
      "title": "Групповая медитация Випассаны для старых студентов",
@@ -1200,8 +97,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "calm"
+      "body"
      ],
      "adult": true,
      "author": "TANTRA🤍TIME | Санкт-Петербург",
@@ -1228,8 +124,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "calm",
-      "circles"
+      "calm"
      ],
      "adult": false,
      "author": "aleksun_days (Тропа)",
@@ -1353,8 +248,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://sdvig-events.timepad.ru/event/4331587/",
      "cats": [
-      "dance",
-      "watch"
+      "dance"
      ],
      "adult": false,
      "author": "Студия Сдвиг",
@@ -1429,8 +323,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "theatre"
+      "body"
      ],
      "adult": true,
      "author": "SensCafe 18+",
@@ -1625,8 +518,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://kafedralnyy-sobor-svyatoy.timepad.ru/event/4317908/",
      "cats": [
-      "watch",
-      "music"
+      "other"
      ],
      "adult": false,
      "author": "Кафедральный Собор святой Марии",
@@ -1650,8 +542,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles",
-      "calm"
+      "circles"
      ],
      "adult": false,
      "author": "ГОВОРИ",
@@ -1702,8 +593,7 @@
      "signup_url": null,
      "cats": [
       "dance",
-      "calm",
-      "music"
+      "calm"
      ],
      "adult": false,
      "author": "Ecstatic Dance Spb",
@@ -1736,8 +626,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "music"
+      "dance"
      ],
      "adult": false,
      "author": "SHADOW ECSTATIC DANCE SPB",
@@ -1786,8 +675,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://detskiy-tvorcheskiy-event.timepad.ru/event/4334399/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Детский творческий центр \"Театральная Семья\"",
@@ -1811,8 +699,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Точка Импро",
@@ -1836,8 +723,7 @@
      "source": "Пост в канале",
      "signup_url": "https://cbiletom.ru/event.php?event=15790&utm_source=tg",
      "cats": [
-      "dance",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -1894,8 +780,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
@@ -1919,8 +804,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://festival-eve-2019.timepad.ru/event/4337919/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр студия \"Дом-А\"",
@@ -1944,8 +828,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "music"
+      "other"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -1995,8 +878,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Шамина шарит — дайджест импрова",
@@ -2068,7 +950,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "theatre",
+      "dance",
       "body"
      ],
      "adult": false,
@@ -2117,8 +999,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://impro-banda.timepad.ru/event/4310436/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Импро-банда",
@@ -2190,8 +1071,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://libkarpovka.timepad.ru/event/4307632/",
      "cats": [
-      "watch",
-      "circles"
+      "watch"
      ],
      "adult": false,
      "author": "Библиотека на Карповке (Лавренёва)",
@@ -2287,8 +1167,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://kira-bergman.timepad.ru/event/4323523/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Kira Bergman",
@@ -2339,7 +1218,6 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
       "theatre"
      ],
      "adult": false,
@@ -2364,9 +1242,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
       "music",
-      "calm"
+      "calm",
+      "dance"
      ],
      "adult": false,
      "author": "Гостиная: открыто",
@@ -2414,8 +1292,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://masterskaya-ss-pronina.timepad.ru/event/4280783/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Мастерская С.С. Пронина",
@@ -2488,8 +1365,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://gbu-dmvo.timepad.ru/event/4322956/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "ГБУ ДМВО",
@@ -2514,8 +1390,7 @@
      "signup_url": null,
      "cats": [
       "body",
-      "circles",
-      "watch"
+      "circles"
      ],
      "adult": true,
      "author": "SensCafe 18+",
@@ -2564,8 +1439,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "circles"
+      "watch"
      ],
      "adult": false,
      "author": "Гильдия Мастеров Автостопа",
@@ -2589,10 +1463,9 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://andrey-chubatov.timepad.ru/event/4343066/",
      "cats": [
-      "circles",
       "body"
      ],
-     "adult": false,
+     "adult": true,
      "author": "Андрей Чубатов",
      "author_url": "https://andrey-chubatov.timepad.ru/",
      "image": "https://ucare.timepad.ru/28fbc077-52e9-44d0-9d27-80c8244215b0/",
@@ -2686,9 +1559,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://libkarpovka.timepad.ru/event/4251166/",
      "cats": [
-      "watch",
-      "music",
-      "calm"
+      "watch"
      ],
      "adult": false,
      "author": "libkarpovka",
@@ -3002,6 +1873,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://otkrytaya-gostinaya.timepad.ru/event/4324778/",
      "cats": [
+      "watch",
       "craft"
      ],
      "adult": false,
@@ -3027,8 +1899,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka-ekateringofska.timepad.ru/event/4331012/",
      "cats": [
-      "watch",
-      "dance"
+      "watch"
      ],
      "adult": false,
      "author": "Библиотека \"Екатерингофская\"",
@@ -3103,7 +1974,6 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
       "body"
      ],
      "adult": true,
@@ -3154,8 +2024,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "music"
+      "watch"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -3179,8 +2048,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "theatre"
+      "dance"
      ],
      "adult": false,
      "author": "Школа КИ и Перфоманса СПБ",
@@ -3278,8 +2146,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "theatre"
+      "watch"
      ],
      "adult": false,
      "author": "Точка Импро",
@@ -3351,7 +2218,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "watch"
      ],
      "adult": true,
      "author": "SensCafe 18+",
@@ -3376,7 +2244,7 @@
      "signup_url": "https://meditatsiya-yoga.timepad.ru/event/4333092/",
      "cats": [
       "craft",
-      "body"
+      "calm"
      ],
      "adult": false,
      "author": "Молодежный психологический центр \"Квартира.ru\"",
@@ -3449,8 +2317,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka9prim.timepad.ru/event/4341857/",
      "cats": [
-      "craft",
-      "circles"
+      "circles",
+      "craft"
      ],
      "adult": false,
      "author": "Библиотека №9 Приморского района",
@@ -3474,8 +2342,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://galina-cherkasova.timepad.ru/event/4325359/",
      "cats": [
-      "body",
-      "calm"
+      "calm",
+      "body"
      ],
      "adult": false,
      "author": "Галина Черкасова",
@@ -3500,8 +2368,8 @@
      "signup_url": "https://centersis.timepad.ru/event/4317421/",
      "cats": [
       "body",
-      "craft",
-      "watch"
+      "art",
+      "circles"
      ],
      "adult": false,
      "author": "Центр стратегического менторинга СИС",
@@ -3573,9 +2441,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "calm",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -3651,7 +2517,6 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://studiya-tdom.timepad.ru/event/4338971/",
      "cats": [
-      "watch",
       "theatre"
      ],
      "adult": false,
@@ -3676,8 +2541,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka-v-pozharke.timepad.ru/event/4343458/",
      "cats": [
-      "watch",
-      "music"
+      "circles"
      ],
      "adult": false,
      "author": "Библиотека в пожарной части",
@@ -3701,9 +2565,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://ammasters.timepad.ru/event/4328301/",
      "cats": [
-      "watch",
-      "theatre",
-      "music"
+      "music",
+      "theatre"
      ],
      "adult": false,
      "author": "Мастерская Анастасии Масловой (М.А.М)",
@@ -3751,8 +2614,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "calm"
+      "dance"
      ],
      "adult": false,
      "author": "ТОТ ЙОГА ЦЕНТР",
@@ -3777,9 +2639,7 @@
      "source": "Пост в канале",
      "signup_url": "https://playback-teatr-nota-bene.timepad.ru/event/4309588/",
      "cats": [
-      "theatre",
-      "watch",
-      "circles"
+      "theatre"
      ],
      "adult": false,
      "author": "НОТАБЕНЕ — плейбэк-театр",
@@ -3810,7 +2670,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles"
+      "circles",
+      "calm"
      ],
      "adult": false,
      "author": "Play.Event - общение и саморазвитие",
@@ -3836,7 +2697,7 @@
      "signup_url": "https://boris-riger-market.timepad.ru/event/4292489/",
      "cats": [
       "body",
-      "craft"
+      "watch"
      ],
      "adult": false,
      "author": "Борис Ригер Маркет",
@@ -3933,8 +2794,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka-4-prokofeva.timepad.ru/event/4338179/",
      "cats": [
-      "watch",
-      "theatre"
+      "circles",
+      "watch"
      ],
      "adult": false,
      "author": "Библиотека № 4 им. А. А. Прокофьева",
@@ -3958,7 +2819,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "craft"
+      "craft",
+      "circles"
      ],
      "adult": false,
      "author": "Канал Just Friends коммьюнити",
@@ -4078,8 +2940,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles",
-      "calm"
+      "circles"
      ],
      "adult": false,
      "author": "ГОВОРИ",
@@ -4103,9 +2964,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
+      "dance",
       "calm",
-      "dance"
+      "body"
      ],
      "adult": false,
      "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
@@ -4129,8 +2990,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://dnevnik-detstva.timepad.ru/event/4339710/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Спектакль «Дневник детства» (невыдуманные истории)",
@@ -4154,8 +3014,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://festival-eve-2019.timepad.ru/event/4337918/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр студия \"Дом-А\"",
@@ -4179,7 +3038,6 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://vinci-teatre.timepad.ru/event/4341437/",
      "cats": [
-      "watch",
       "theatre"
      ],
      "adult": false,
@@ -4254,8 +3112,8 @@
      "signup_url": null,
      "cats": [
       "body",
-      "music",
-      "dance"
+      "calm",
+      "music"
      ],
      "adult": true,
      "author": "TANTRA🤍TIME | Санкт-Петербург",
@@ -4279,9 +3137,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "calm",
       "dance",
-      "body"
+      "calm"
      ],
      "adult": false,
      "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -4306,8 +3163,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://hand-cover-band.timepad.ru/event/4313941/",
      "cats": [
-      "watch",
-      "music"
+      "other"
      ],
      "adult": false,
      "author": "Музыкально-жестовая кавер-группа Хиты:Эхо наших душ (ХЭНД)",
@@ -4331,7 +3187,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://comix-library.timepad.ru/event/4330402/",
      "cats": [
-      "circles"
+      "circles",
+      "watch"
      ],
      "adult": false,
      "author": "Библиотека Комиксов",
@@ -4427,8 +3284,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://domradio.timepad.ru/event/4334959/",
      "cats": [
-      "watch",
-      "dance"
+      "watch"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -4502,7 +3358,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles"
+      "circles",
+      "body"
      ],
      "adult": false,
      "author": "Play.Event - общение и саморазвитие",
@@ -4646,7 +3503,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://trening-centr-izmaylovsky.timepad.ru/event/4343835/",
      "cats": [
-      "circles"
+      "circles",
+      "theatre"
      ],
      "adult": false,
      "author": "Тренинг центр Измайловский",
@@ -4670,7 +3528,6 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://glyptic-dance-company.timepad.ru/event/4331685/",
      "cats": [
-      "watch",
       "dance"
      ],
      "adult": false,
@@ -4744,8 +3601,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatrkumkuat.timepad.ru/event/3413069/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр-студия \"Кумкуат\"",
@@ -4842,8 +3698,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka-na-gavanskoy.timepad.ru/event/4339148/",
      "cats": [
-      "watch",
-      "theatre"
+      "watch"
      ],
      "adult": false,
      "author": "Библиотека На Гаванской (Библиотека № 4 ЦБС Василеостровского района)",
@@ -4916,7 +3771,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
      "cats": [
-      "craft"
+      "craft",
+      "circles"
      ],
      "adult": false,
      "author": "\"Юность\" в Купчино",
@@ -4964,8 +3820,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://masterskaya-bakanova-dv.timepad.ru/event/4342994/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Мастерская Д. В. Баканова",
@@ -5037,8 +3892,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://phil-theatre.timepad.ru/event/4331676/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Камерный театр «На Первой линии»",
@@ -5062,8 +3916,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
@@ -5087,8 +3940,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://timepad.ru/event/2318396/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Арт-группа \"Доллгауз\"",
@@ -5208,8 +4060,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://galina-cherkasova.timepad.ru/event/4326059/",
      "cats": [
-      "body",
-      "calm"
+      "circles",
+      "body"
      ],
      "adult": false,
      "author": "Галина Черкасова",
@@ -5257,9 +4109,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://metamorfozy-event.timepad.ru/event/4310668/",
      "cats": [
-      "theatre",
       "watch",
-      "circles"
+      "theatre"
      ],
      "adult": false,
      "author": "Метаморфозы",
@@ -5284,7 +4135,7 @@
      "signup_url": null,
      "cats": [
       "theatre",
-      "watch"
+      "music"
      ],
      "adult": false,
      "author": "эМпров Театр",
@@ -5429,8 +4280,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://ptj.timepad.ru/event/4337158/",
      "cats": [
-      "watch",
-      "theatre"
+      "circles",
+      "watch"
      ],
      "adult": false,
      "author": "Петербургский театральный журнал",
@@ -5478,8 +4329,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "calm",
-      "music"
+      "calm"
      ],
      "adult": false,
      "author": "TANTRA🤍TIME | Санкт-Петербург",
@@ -5527,8 +4377,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "dance"
+      "circles"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -5552,7 +4401,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://stsdb-im-as-pushkina-bibl.timepad.ru/event/4339992/",
      "cats": [
-      "craft"
+      "craft",
+      "circles"
      ],
      "adult": false,
      "author": "СЦДБ им. А.С. Пушкина, библиотека \"Семья и книга\"",
@@ -5600,8 +4450,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://festival-eve-2019.timepad.ru/event/4326821/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр студия \"Дом-А\"",
@@ -5698,8 +4547,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://uchebnyy-teatr-dva-mira.timepad.ru/event/4341988/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр «Два Мира»",
@@ -5723,8 +4571,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "circles"
+      "dance"
      ],
      "adult": false,
      "author": "SHADOW ECSTATIC DANCE SPB",
@@ -5773,8 +4620,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://brutalimprov.timepad.ru/event/4324361/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Brutal.improv",
@@ -5798,8 +4644,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://festival-eve-2019.timepad.ru/event/4337920/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр студия \"Дом-А\"",
@@ -5871,8 +4716,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://libkarpovka.timepad.ru/event/4307637/",
      "cats": [
-      "circles",
-      "craft"
+      "craft",
+      "circles"
      ],
      "adult": false,
      "author": "Библиотека на Карповке (Лавренёва)",
@@ -5896,7 +4741,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://otkrytaya-gostinaya.timepad.ru/event/4309301/",
      "cats": [
-      "craft"
+      "craft",
+      "circles"
      ],
      "adult": false,
      "author": "Открытая Гостиная",
@@ -5993,8 +4839,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://timepad.ru/event/2318396/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Арт-группа \"Доллгауз\"",
@@ -6042,7 +4887,6 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
       "circles"
      ],
      "adult": false,
@@ -6187,8 +5031,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatralka-tsentr-stsenich.timepad.ru/event/4325887/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Центр сценического искусства ТЕАТРАЛКА",
@@ -6236,7 +5079,6 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
       "circles"
      ],
      "adult": false,
@@ -6333,7 +5175,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
      "cats": [
-      "craft"
+      "craft",
+      "circles"
      ],
      "adult": false,
      "author": "\"Юность\" в Купчино",
@@ -6357,8 +5200,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka-lenina.timepad.ru/event/4329423/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Библиотека Ленина",
@@ -6382,8 +5224,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-tdi.timepad.ru/event/4337555/",
      "cats": [
-      "watch",
-      "music"
+      "other"
      ],
      "adult": false,
      "author": "Театр Драматических Импровизаций",
@@ -6407,7 +5248,6 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
       "theatre"
      ],
      "adult": false,
@@ -6434,7 +5274,7 @@
      "signup_url": null,
      "cats": [
       "body",
-      "circles"
+      "calm"
      ],
      "adult": true,
      "author": "Kris | Тантра | Психотерапия",
@@ -6458,8 +5298,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "music"
+      "other"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -6629,7 +5468,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://galina-cherkasova.timepad.ru/event/4326086/",
      "cats": [
-      "body"
+      "body",
+      "circles"
      ],
      "adult": false,
      "author": "Галина Черкасова",
@@ -6751,7 +5591,6 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://glyptic-dance-company.timepad.ru/event/4338239/",
      "cats": [
-      "watch",
       "dance"
      ],
      "adult": false,
@@ -6800,7 +5639,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "other"
      ],
      "adult": false,
      "author": "Канал Just Friends коммьюнити",
@@ -6824,8 +5663,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "music"
+      "other"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -6945,8 +5783,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://timepad.ru/event/2318396/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Арт-группа \"Доллгауз\"",
@@ -6970,8 +5807,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://festival-eve-2019.timepad.ru/event/4337922/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр студия \"Дом-А\"",
@@ -7238,7 +6074,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "circles"
      ],
      "adult": true,
      "author": "SensCafe 18+",
@@ -7263,9 +6100,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "music",
-      "calm"
+      "dance"
      ],
      "adult": false,
      "author": "Ecstatic Dance Spb",
@@ -7291,8 +6126,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "calm"
+      "body"
      ],
      "adult": false,
      "author": "ТОТ ЙОГА ЦЕНТР",
@@ -7415,8 +6249,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles",
-      "watch"
+      "circles"
      ],
      "adult": false,
      "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -7464,8 +6297,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://fond-poeziya-ulits.timepad.ru/event/1913398/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Фонд \"Поэзия улиц\"",
@@ -7489,8 +6321,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://rozhdenie-sverkhnovoy.timepad.ru/event/4343891/",
      "cats": [
-      "circles",
-      "theatre"
+      "theatre",
+      "circles"
      ],
      "adult": false,
      "author": "Женское объединение «Рождение СверхНовой»",
@@ -7514,8 +6346,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://master-class-events.timepad.ru/event/4314188/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Master-Class Events",
@@ -7535,34 +6366,27 @@
      "username": null,
      "kind": "timepad",
      "last_post": "2026-12-05T20:30:00+03:00",
-     "events": 175
+     "events": 155
     },
     {
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
      "last_post": "2026-12-05T12:07:34+03:00",
-     "events": 16
-    },
-    {
-     "title": "Дом Радио",
-     "username": "domradio_online",
-     "kind": "folder",
-     "last_post": "2026-12-05T17:44:30+03:00",
-     "events": 12
+     "events": 13
     },
     {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
      "last_post": "2026-12-05T19:02:24+03:00",
-     "events": 11
+     "events": 10
     },
     {
-     "title": "Точка Импро",
-     "username": "tochkaBest",
-     "kind": "extra",
-     "last_post": "2026-12-05T20:21:51+03:00",
+     "title": "Дом Радио",
+     "username": "domradio_online",
+     "kind": "folder",
+     "last_post": "2026-12-05T17:44:30+03:00",
      "events": 10
     },
     {
@@ -7570,21 +6394,21 @@
      "username": "jf_festival",
      "kind": "folder",
      "last_post": "2026-12-03T16:32:52+03:00",
-     "events": 9
+     "events": 7
     },
     {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
+     "title": "Точка Импро",
+     "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-04T13:59:57+03:00",
-     "events": 8
+     "last_post": "2026-12-05T20:21:51+03:00",
+     "events": 7
     },
     {
      "title": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
      "username": "improschoolspb",
      "kind": "extra",
      "last_post": "2026-12-05T15:40:59+03:00",
-     "events": 8
+     "events": 6
     },
     {
      "title": "Школа КИ и Перфоманса СПБ",
@@ -7608,18 +6432,25 @@
      "events": 5
     },
     {
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
+     "kind": "extra",
+     "last_post": "2026-12-04T13:59:57+03:00",
+     "events": 4
+    },
+    {
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
      "last_post": "2026-12-02T12:32:01+03:00",
-     "events": 5
+     "events": 4
     },
     {
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
      "last_post": "2026-12-04T17:36:50+03:00",
-     "events": 5
+     "events": 4
     },
     {
      "title": "Playground.SPb 18+",
@@ -7650,24 +6481,10 @@
      "events": 2
     },
     {
-     "title": "Випассана СПб",
-     "username": "spb_vipassana",
-     "kind": "folder",
-     "last_post": "2026-12-04T11:01:59+03:00",
-     "events": 2
-    },
-    {
      "title": "ГОВОРИ",
      "username": "dialogboma",
      "kind": "extra",
      "last_post": "2026-12-04T13:55:52+03:00",
-     "events": 2
-    },
-    {
-     "title": "эМпров Театр",
-     "username": "mprovtheatre",
-     "kind": "extra",
-     "last_post": "2026-12-04T18:03:53+03:00",
      "events": 2
     },
     {
@@ -7692,10 +6509,10 @@
      "events": 1
     },
     {
-     "title": "Sensual Party 5 декабря",
-     "username": "sensualparty",
+     "title": "Випассана СПб",
+     "username": "spb_vipassana",
      "kind": "folder",
-     "last_post": "2026-11-29T14:40:56+03:00",
+     "last_post": "2026-12-04T11:01:59+03:00",
      "events": 1
     },
     {
@@ -7713,13 +6530,6 @@
      "events": 1
     },
     {
-     "title": "Медитация в Санкт-Петербурге [ meditate.spb ]",
-     "username": "meditatespb",
-     "kind": "extra",
-     "last_post": "2026-12-05T13:13:10+03:00",
-     "events": 1
-    },
-    {
      "title": "НОТАБЕНЕ — плейбэк-театр",
      "username": "playback_notabene",
      "kind": "extra",
@@ -7727,17 +6537,17 @@
      "events": 1
     },
     {
-     "title": "Путь театра | Андрей Черепанов",
-     "username": "rabbitholelab",
-     "kind": "folder",
-     "last_post": "2026-12-03T11:58:21+03:00",
-     "events": 1
-    },
-    {
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
      "last_post": "2026-12-05T16:24:01+03:00",
+     "events": 1
+    },
+    {
+     "title": "эМпров Театр",
+     "username": "mprovtheatre",
+     "kind": "extra",
+     "last_post": "2026-12-04T18:03:53+03:00",
      "events": 1
     },
     {
@@ -7797,6 +6607,13 @@
      "events": 0
     },
     {
+     "title": "Sensual Party 5 декабря",
+     "username": "sensualparty",
+     "kind": "folder",
+     "last_post": "2026-11-29T14:40:56+03:00",
+     "events": 0
+    },
+    {
      "title": "Дом Сердца",
      "username": "manery_heart",
      "kind": "folder",
@@ -7832,6 +6649,13 @@
      "events": 0
     },
     {
+     "title": "Медитация в Санкт-Петербурге [ meditate.spb ]",
+     "username": "meditatespb",
+     "kind": "extra",
+     "last_post": "2026-12-05T13:13:10+03:00",
+     "events": 0
+    },
+    {
      "title": "Нормальное место (нормальный канал)",
      "username": "mestonormtg",
      "kind": "folder",
@@ -7843,6 +6667,13 @@
      "username": "playback_812",
      "kind": "extra",
      "last_post": "2026-11-25T15:59:10+03:00",
+     "events": 0
+    },
+    {
+     "title": "Путь театра | Андрей Черепанов",
+     "username": "rabbitholelab",
+     "kind": "folder",
+     "last_post": "2026-12-03T11:58:21+03:00",
      "events": 0
     },
     {
@@ -7899,906 +6730,6 @@
   "msk": {
    "name": "Москва",
    "events": [
-    {
-     "key": "039eb6def2b8",
-     "title": "Мастер-класс по йоге: суставная разминка",
-     "date": "2026-12-05",
-     "time": "10:30",
-     "place": "Москва, ул. Новаторов, 4 к 5 (ОКЦ ЮЗАО Обручевский)",
-     "price": "бесплатно",
-     "link": "https://obrythevskiiuzao.timepad.ru/event/4319111/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://obrythevskiiuzao.timepad.ru/event/4319111/",
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "author": "ОКЦ ЮЗАО Обручевский",
-     "author_url": "https://obrythevskiiuzao.timepad.ru/",
-     "image": "https://ucare.timepad.ru/28efedab-b985-4744-8268-f1143a06f7c0/-/crop/3508x1973/0,584/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "039eb6def2b8"
-     ],
-     "found": "2026-11-22T20:45:04+03:00"
-    },
-    {
-     "key": "335cef079a32",
-     "title": "Мастер-класс живописи по мотивам Пикассо",
-     "date": "2026-12-05",
-     "time": "12:00",
-     "place": "Москва, Гороховский, 19",
-     "price": "2700 ₽",
-     "link": "https://tvorcheskielyudii.timepad.ru/event/3286143/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://tvorcheskielyudii.timepad.ru/event/3286143/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Творческие Люди",
-     "author_url": "https://tvorcheskielyudii.timepad.ru/",
-     "image": "https://ucare.timepad.ru/e1312442-d52f-488f-858c-e3df58d1a73e/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "335cef079a32"
-     ],
-     "found": "2026-12-04T12:45:03+03:00"
-    },
-    {
-     "key": "40ce95aad97f",
-     "title": "Практика «Добаюкивание» в гамаках",
-     "date": "2026-12-05",
-     "time": "12:00",
-     "place": "м. Алексеевская",
-     "price": "0–13000 ₽",
-     "link": "https://elena-kulikova-org.timepad.ru/event/4331154/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://arkhitektura-otnosheniy.timepad.ru/event/4306830/",
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Архитектура отношений",
-     "author_url": "https://elena-kulikova-org.timepad.ru/",
-     "image": "https://ucare.timepad.ru/db428f18-301f-4b13-9804-abfecd5185ce/-/crop/1640x922/34,0/-/resize/1920x1080/",
-     "hot": true,
-     "hot_reason": "редкая шестичасовая практика",
-     "keys": [
-      "40ce95aad97f"
-     ],
-     "found": "2026-11-30T12:45:00+03:00"
-    },
-    {
-     "key": "c7910127659b",
-     "title": "Чайная церемония в медиацентре БРИКС+",
-     "date": "2026-12-05",
-     "time": "12:00",
-     "place": "Николоямская ул., 1",
-     "price": "бесплатно",
-     "link": "https://mediacenter-brics.timepad.ru/event/4324639/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://mediacenter-brics.timepad.ru/event/4324639/",
-     "cats": [
-      "calm"
-     ],
-     "adult": false,
-     "author": "Информационно-культурный медиацентр БРИКС+",
-     "author_url": "https://mediacenter-brics.timepad.ru/",
-     "image": "https://ucare.timepad.ru/83c1e9fb-efac-4e4a-90c8-d97b59f9618d/-/crop/6000x3377/0,57/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "c7910127659b"
-     ],
-     "found": "2026-12-05T10:00:00+03:00"
-    },
-    {
-     "key": "ef2fbc7c2cab",
-     "title": "Голос сфер жизни: игра и телесно-голосовая практика",
-     "date": "2026-12-05",
-     "time": "12:30",
-     "place": "Москва, 2-й Лесной пер., 10, Творческий центр «Любовь»",
-     "price": "3500 ₽",
-     "link": "https://dialog-s-podsoznaniem-ney.timepad.ru/event/4292722/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://dialog-s-podsoznaniem-ney.timepad.ru/event/4292722/",
-     "cats": [
-      "music",
-      "body",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Надежда Панева",
-     "author_url": "https://dialog-s-podsoznaniem-ney.timepad.ru/",
-     "image": "https://ucare.timepad.ru/62b7b774-54e4-429f-bc1b-73e7ba817cc4/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ef2fbc7c2cab"
-     ],
-     "found": "2026-11-16T08:45:01+03:00"
-    },
-    {
-     "key": "48d4647ef67d",
-     "title": "Лекция о символике деревьев в китайской поэзии",
-     "date": "2026-12-05",
-     "time": "13:00",
-     "place": "Москва, Николоямская ул., 1",
-     "price": "бесплатно",
-     "link": "https://mediacenter-brics.timepad.ru/event/4321847/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://mediacenter-brics.timepad.ru/event/4321847/",
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Информационно-культурный медиацентр БРИКС+",
-     "author_url": "https://mediacenter-brics.timepad.ru/",
-     "image": "https://ucare.timepad.ru/240b750c-af1d-40e1-b070-3a90e1bfaf1f/-/crop/1500x844/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "48d4647ef67d"
-     ],
-     "found": "2026-11-23T16:45:01+03:00"
-    },
-    {
-     "key": "9a0e337b318b",
-     "title": "Мастер-класс «Рождественские венки»",
-     "date": "2026-12-05",
-     "time": "13:00",
-     "place": "Пелегрина, Народная 12 стр 2",
-     "price": "6000 ₽",
-     "link": "https://pelegrina.timepad.ru/event/4337729/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://pelegrina.timepad.ru/event/4337729/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Пелегрина",
-     "author_url": "https://pelegrina.timepad.ru/",
-     "image": "https://ucare.timepad.ru/5cbd6de1-e674-43b3-b2ab-e314127f10de/-/crop/1641x924/0,499/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "9a0e337b318b"
-     ],
-     "found": "2026-12-02T16:45:13+03:00"
-    },
-    {
-     "key": "8152a8af7f16",
-     "title": "Мастер-класс по китайскому народному танцу",
-     "date": "2026-12-05",
-     "time": "13:00",
-     "place": "Москва, Николоямская ул., 1",
-     "price": "бесплатно",
-     "link": "https://mediacenter-brics.timepad.ru/event/4322255/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://mediacenter-brics.timepad.ru/event/4322255/",
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Информационно-культурный медиацентр БРИКС+",
-     "author_url": "https://mediacenter-brics.timepad.ru/",
-     "image": "https://ucare.timepad.ru/d8c350c6-2af5-42bd-aa76-f4747df9313d/-/crop/9504x5350/0,665/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "8152a8af7f16"
-     ],
-     "found": "2026-11-24T12:45:02+03:00"
-    },
-    {
-     "key": "23b95802a6c5",
-     "title": "Мастер-класс по созданию новогоднего венка",
-     "date": "2026-12-05",
-     "time": "13:00",
-     "place": "Москва, ул. Мясницкая, 14/2 с. 1",
-     "price": "3900 ₽",
-     "link": "https://flauvau.timepad.ru/event/4318514/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://flauvau.timepad.ru/event/4318514/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Флаувау",
-     "author_url": "https://flauvau.timepad.ru/",
-     "image": "https://ucare.timepad.ru/8e74d5e9-6179-4a9a-9f3d-eef81dfaaec6/-/crop/1920x1079/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "23b95802a6c5"
-     ],
-     "found": "2026-11-21T12:45:21+03:00"
-    },
-    {
-     "key": "b8a3fca36951",
-     "title": "Мастерская подарков",
-     "date": "2026-12-05",
-     "time": "13:00",
-     "place": "Партизанская улица, 23",
-     "price": "бесплатно",
-     "link": "https://cc-zodchie.timepad.ru/event/4317049/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://cc-zodchie.timepad.ru/event/4317049/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Культурное пространство «Зодчие»",
-     "author_url": "https://cc-zodchie.timepad.ru/",
-     "image": "https://ucare.timepad.ru/6ae43ee7-f2c1-4365-8442-bfe9b8bf7614/-/crop/1707x960/107,0/-/resize/1920x1080/",
-     "hot": true,
-     "hot_reason": "разовая новогодняя мастерская",
-     "keys": [
-      "b8a3fca36951"
-     ],
-     "found": "2026-11-21T16:45:18+03:00"
-    },
-    {
-     "key": "e2c7955e9562",
-     "title": "Полуночный экодень: апсайкл и текстиль",
-     "date": "2026-12-05",
-     "time": "13:00",
-     "place": "Мастерская фонда «Второе дыхание», ул. Годовикова, 6",
-     "price": "бесплатно",
-     "link": "https://vtd-masterskaya.timepad.ru/event/4323460/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://vtd-masterskaya.timepad.ru/event/4323460/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Мастерская фонда \"Второе дыхание\"",
-     "author_url": "https://vtd-masterskaya.timepad.ru/",
-     "image": "https://ucare.timepad.ru/7ead13af-5058-44b6-b17f-fb7c8c422389/-/crop/2560x1438/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "e2c7955e9562"
-     ],
-     "found": "2026-11-24T16:45:00+03:00"
-    },
-    {
-     "key": "ae86bdc263aa",
-     "title": "Энергодыхание под музыку",
-     "date": "2026-12-05",
-     "time": "13:00",
-     "place": "Калашный пер. 10с3",
-     "price": "4500 ₽",
-     "link": "https://gerdmitry.timepad.ru/event/4195101/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://gerdmitry.timepad.ru/event/4195101/",
-     "cats": [
-      "calm",
-      "body"
-     ],
-     "adult": false,
-     "author": "ИП Герасименко Д.В.",
-     "author_url": "https://gerdmitry.timepad.ru/",
-     "image": "https://ucare.timepad.ru/5be46812-78d5-493e-9f0e-5cefd606a6c2/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ae86bdc263aa"
-     ],
-     "found": "2026-12-03T19:00:01+03:00"
-    },
-    {
-     "key": "10b7329d56d1",
-     "title": "Мастер-класс «Не надо стесняться»",
-     "date": "2026-12-05",
-     "time": "13:30",
-     "place": "Лофт-театр Лес",
-     "price": "2550 ₽",
-     "link": "https://t.me/pb_dating/5252",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre",
-      "circles",
-      "body"
-     ],
-     "adult": false,
-     "author": "ПБ•Клуб — Знакомства в Москве.",
-     "author_url": "https://t.me/pb_dating",
-     "image": "https://cdn4.telesco.pe/file/iT9lTppU8MUXNqzNphDF5sSo4BQeiLLCZkb3rT5d2F_jc9kqevUN1O1Vf-mLDH4JUmpBXw4yjHHR4wJjJ_yY4ZSPLnjoonOjznuE485ZAWQWukwO6IA1xJ7TeHREfxzahAeVr6KFUB7RafWY70-jIif3Ad2p6lrszpBcNlN34lWAD_bLSc7doc9ACPjYcmjBpe-q0IHOmu3tSc1ysjUZBp_kxSELawW-txer41ixxbn64MPN6DaP7LmRMNb0k-Kvfc0acSiuhDJK-etkMsAB_y3MTx2tDbeBRCZwO0ycjwhMM486F1dLE9e0JZ9u6fd5obkzndQyrSSr-qHnSlws4g.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "10b7329d56d1",
-      "e05af8dc3102",
-      "d50a68e110a5"
-     ],
-     "found": "2026-11-18T16:45:01+03:00"
-    },
-    {
-     "key": "89001aa1c5d1",
-     "title": "Китайская чайная церемония «Погружение в Китай»",
-     "date": "2026-12-05",
-     "time": "15:00",
-     "place": "Лофт Сити холл, Садовническая 78, стр. 5",
-     "price": "2500 ₽",
-     "link": "https://leslove.timepad.ru/event/4254471/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://leslove.timepad.ru/event/4254471/",
-     "cats": [
-      "calm"
-     ],
-     "adult": false,
-     "author": "ЛеСЛоВе",
-     "author_url": "https://leslove.timepad.ru/",
-     "image": "https://ucare.timepad.ru/c6c20354-f469-43e1-95a7-7a74c5bd0c63/-/crop/1577x887/40,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "89001aa1c5d1"
-     ],
-     "found": "2026-12-03T09:00:00+03:00"
-    },
-    {
-     "key": "2109c8acaa5e",
-     "title": "«Проявление»: голос и актёрская психофизика",
-     "date": "2026-12-05",
-     "time": "16:00",
-     "place": "Ленинский пр. 15",
-     "price": "1800 ₽ пробное",
-     "link": "https://tri-muzy.timepad.ru/event/3861382/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://tri-muzy.timepad.ru/event/3861382/",
-     "cats": [
-      "theatre",
-      "music"
-     ],
-     "adult": false,
-     "author": "Три Музы",
-     "author_url": "https://tri-muzy.timepad.ru/",
-     "image": "https://ucare.timepad.ru/cb13e522-931e-4d74-beac-70481d2832ed/-/crop/1920x1079/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "2109c8acaa5e"
-     ],
-     "found": "2026-12-05T10:00:00+03:00"
-    },
-    {
-     "key": "990f73b1eded",
-     "title": "Интенсив «Голос, который убеждает»",
-     "date": "2026-12-05",
-     "time": "16:00",
-     "place": "Москва, Дербеневская наб., 11, БЦ Полларс",
-     "price": "3000 ₽",
-     "link": "https://moscowbusinessacademy.timepad.ru/event/4221044/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://moscowbusinessacademy.timepad.ru/event/4221044/",
-     "cats": [
-      "music",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Автономная некоммерческая организация дополнительного профессиональног",
-     "author_url": "https://moscowbusinessacademy.timepad.ru/",
-     "image": "https://ucare.timepad.ru/6b34e1ba-b385-470e-8297-1a43e1a08f82/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "990f73b1eded"
-     ],
-     "found": "2026-11-16T08:45:01+03:00"
-    },
-    {
-     "key": "c722f3a360f6",
-     "title": "Картина с гипсовыми цветами и ягодами",
-     "date": "2026-12-05",
-     "time": "16:00",
-     "place": "Москва, Станиславского, 15",
-     "price": "3500 ₽",
-     "link": "https://tvorcheskielyudii.timepad.ru/event/4303178/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://tvorcheskielyudii.timepad.ru/event/4303178/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Творческие Люди",
-     "author_url": "https://tvorcheskielyudii.timepad.ru/",
-     "image": "https://ucare.timepad.ru/ab44b920-db22-470c-ad7b-9d06aedae41f/-/crop/2326x1307/0,6/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "c722f3a360f6"
-     ],
-     "found": "2026-11-16T08:45:01+03:00"
-    },
-    {
-     "key": "5c4c7526752e",
-     "title": "Лекция «Цвет как язык Поднебесной»",
-     "date": "2026-12-05",
-     "time": "16:00",
-     "place": "Москва, Николоямская ул., 1",
-     "price": "бесплатно",
-     "link": "https://mediacenter-brics.timepad.ru/event/4313699/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://mediacenter-brics.timepad.ru/event/4313699/",
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Информационно-культурный медиацентр БРИКС+",
-     "author_url": "https://mediacenter-brics.timepad.ru/",
-     "image": "https://ucare.timepad.ru/e7e58455-6328-4b30-b399-c37217bc50af/-/crop/1280x719/0,396/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "5c4c7526752e"
-     ],
-     "found": "2026-11-19T16:45:08+03:00"
-    },
-    {
-     "key": "6540adbd0f6a",
-     "title": "Публичный кринж",
-     "date": "2026-12-05",
-     "time": "16:00",
-     "place": "Циферблат, 1-я Тверская-Ямская 16/23",
-     "price": "бесплатно",
-     "link": "https://darya-morkovka.timepad.ru/event/4187882/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://darya-morkovka.timepad.ru/event/4187882/",
-     "cats": [
-      "theatre",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Морковка спереди",
-     "author_url": "https://darya-morkovka.timepad.ru/",
-     "image": "https://ucare.timepad.ru/978abbfb-9265-4c72-afd3-679bdcecc582/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "6540adbd0f6a"
-     ],
-     "found": "2026-12-05T10:00:00+03:00"
-    },
-    {
-     "key": "54232560e9c7",
-     "title": "Тактильный ретрит «Телесные ритмы»",
-     "date": "2026-12-05",
-     "time": "16:00",
-     "place": "Москва, ЦАО (адрес после покупки билета)",
-     "price": "5К персона, 6К пара (первая волна)",
-     "link": "https://t.me/sram_sram18/3029",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "Срамота 18+",
-     "author_url": "https://t.me/sram_sram18",
-     "image": "https://cdn4.telesco.pe/file/kESk5LOeDdWlfoWPavzJptyPUWEeS7SkWWFp_ZiNX-BJ1Qz7Mc4Krab5yAiWy-1NL9kOoYr8sx5byWTYBzhDsuVvutotKpm8Ph3BjsoNwzQ7PpMmgegGqjqunz0ylHr7eZg-D6kwL74yfdawkThS6GjUyDNauHKnruhTs5Dp78-LfLqZYxTAEGoDjqlzSgHw2Cs_rKokIBSq3ioxx_YOziZSRKv5AGqG46NLooIoz20o47sNKDNysI0Ltf9oilMrOszwWx_Suk1dHetgXlAGZj9Lmi3dnrd5sa0agx7ULHtebISxMuUFGoCvL-DpBNdP3f4wFoVSVCyF5uHuycbauQ",
-     "hot": true,
-     "hot_reason": "ретрит до 30 человек, нечастый",
-     "keys": [
-      "54232560e9c7",
-      "7a3d8132e099",
-      "9835cadfb535"
-     ],
-     "found": "2026-11-29T12:45:00+03:00"
-    },
-    {
-     "key": "0e69309884e2",
-     "title": "Ленинский проспект — витрина «оттепельной» Москвы",
-     "date": "2026-12-05",
-     "time": "17:00",
-     "place": "Москва, Вернадского проспект 25",
-     "price": "1500 ₽",
-     "link": "https://barcelonadesign.timepad.ru/event/4316173/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://barcelonadesign.timepad.ru/event/4316173/",
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Barcelona Design",
-     "author_url": "https://barcelonadesign.timepad.ru/",
-     "image": "https://ucare.timepad.ru/a15dc760-93c0-4c06-a106-608d50f79220/-/crop/1280x720/0,29/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "0e69309884e2"
-     ],
-     "found": "2026-11-22T12:45:19+03:00"
-    },
-    {
-     "key": "c9d5636b2e43",
-     "title": "Неловкий разговор: презентация сборника «Это мое тело»",
-     "date": "2026-12-05",
-     "time": "17:00",
-     "place": "Москва, Хохловский переулок, 10с7, книжный «Белой вороны»",
-     "price": "бесплатно",
-     "link": "https://albus-corvus.timepad.ru/event/4315929/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://albus-corvus.timepad.ru/event/4315929/",
-     "cats": [
-      "circles",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Издательство «Белая ворона»",
-     "author_url": "https://albus-corvus.timepad.ru/",
-     "image": "https://ucare.timepad.ru/a6c5cf19-69b8-4ab8-bcc4-ab2108bc2497/-/crop/4552x2558/543,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "c9d5636b2e43"
-     ],
-     "found": "2026-11-23T16:45:01+03:00"
-    },
-    {
-     "key": "c05c673ce501",
-     "title": "Презентация книг Буржской и Териной",
-     "date": "2026-12-05",
-     "time": "17:30",
-     "place": "Библиотека на Газетном, Газетный пер. 3–5, стр. 1, 5 этаж",
-     "price": "бесплатно",
-     "link": "https://iep2.timepad.ru/event/4335732/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://iep2.timepad.ru/event/4335732/",
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Институт Гайдара",
-     "author_url": "https://iep2.timepad.ru/",
-     "image": "https://ucare.timepad.ru/ba983d86-5718-433a-a5a5-0a05d81380b1/-/crop/2880x1618/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "c05c673ce501"
-     ],
-     "found": "2026-12-01T16:45:18+03:00"
-    },
-    {
-     "key": "c28148af1bf2",
-     "title": "Групповое занятие по ханг-драму",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "place": "Олимпийский проспект 22",
-     "price": "2000 ₽",
-     "link": "https://nhoc-handpans.timepad.ru/event/3431219/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://nhoc-handpans.timepad.ru/event/3431219/",
-     "cats": [
-      "music"
-     ],
-     "adult": false,
-     "author": "Саундхил",
-     "author_url": "https://nhoc-handpans.timepad.ru/",
-     "image": "https://ucare.timepad.ru/0a76645a-856a-4685-a439-1b0d8dfaa465/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "c28148af1bf2"
-     ],
-     "found": "2026-12-02T09:00:02+03:00"
-    },
-    {
-     "key": "2e95de47c484",
-     "title": "Йога под рэп",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "place": "Студия Lisabon, Кировоградская 11 к1",
-     "price": "2500 ₽",
-     "link": "https://fysm-yoga.timepad.ru/event/4312892/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://fysm-yoga.timepad.ru/event/4312892/",
-     "cats": [
-      "body",
-      "dance"
-     ],
-     "adult": false,
-     "author": "FYSM йога",
-     "author_url": "https://fysm-yoga.timepad.ru/",
-     "image": "https://ucare.timepad.ru/d6f9e2c3-9968-4ee6-ac0e-e54f5ba4eb6c/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "2e95de47c484"
-     ],
-     "found": "2026-11-19T16:45:08+03:00"
-    },
-    {
-     "key": "4dcbf7497c81",
-     "title": "Кентервильское привидение",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "place": "Антифон театр, Ленинградский проспект, 26к1",
-     "price": "500 ₽",
-     "link": "https://antifon-teatr-event.timepad.ru/event/4340055/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340055/",
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Антифон театр",
-     "author_url": "https://antifon-teatr-event.timepad.ru/",
-     "image": "https://ucare.timepad.ru/a2ace41c-18d1-4b11-bfa1-9ada5a96d13a/-/crop/1672x940/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "4dcbf7497c81"
-     ],
-     "found": "2026-12-04T12:45:03+03:00"
-    },
-    {
-     "key": "ce00c386ff35",
-     "title": "Спектакль «12 дней уходящего года»",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "place": "Театр «БЫ», Свободный пр. 24",
-     "price": "бесплатно",
-     "link": "https://teatrblol.timepad.ru/event/4327544/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://teatrblol.timepad.ru/event/4327544/",
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Театр \"БЫ\"",
-     "author_url": "https://teatrblol.timepad.ru/",
-     "image": "https://ucare.timepad.ru/5669255b-df30-4954-ba53-de4dffcecdf8/-/crop/2560x1441/0,63/-/resize/1920x1080/",
-     "hot": true,
-     "hot_reason": "разовый спектакль в декабре",
-     "keys": [
-      "ce00c386ff35"
-     ],
-     "found": "2026-11-27T16:45:00+03:00"
-    },
-    {
-     "key": "9c58f3e84346",
-     "title": "Антикринж + импровизация",
-     "date": "2026-12-05",
-     "time": "18:30",
-     "place": "ул. Сергия Радонежского 15-17с28",
-     "price": "990 ₽",
-     "link": "https://improvhome.timepad.ru/event/3598525/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://improvhome.timepad.ru/event/3598525/",
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "ИмпроКультура",
-     "author_url": "https://improvhome.timepad.ru/",
-     "image": "https://ucare.timepad.ru/38a0a93a-d232-40f5-92b5-7afd39d3fa5b/-/crop/11340x6372/0,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "9c58f3e84346",
-      "7b436b8a5af3"
-     ],
-     "found": "2026-12-03T09:00:00+03:00"
-    },
-    {
-     "key": "25ab49c0f734",
-     "title": "Встреча для пар «Контакт без слов»",
-     "date": "2026-12-05",
-     "time": "19:00",
-     "place": "м. Улица 1905 года",
-     "price": "бесплатно",
-     "link": "https://by-mahadev.timepad.ru/event/4113873/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://by-mahadev.timepad.ru/event/4113873/",
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Максим Баранов",
-     "author_url": "https://by-mahadev.timepad.ru/",
-     "image": "https://ucare.timepad.ru/773fd5bb-1258-4682-b547-ad09084413a1/-/crop/2144x1206/0,368/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "25ab49c0f734"
-     ],
-     "found": "2026-11-16T12:45:07+03:00"
-    },
-    {
-     "key": "c0e61d0daacc",
-     "title": "КИ-класс и джем «Совместность в движении»",
-     "date": "2026-12-05",
-     "time": "19:00",
-     "place": "Yogaplatform, Спартаковский пер., 2, стр. 1, м. Бауманская",
-     "price": "1600 ₽ класс+джем, 700 ₽ джем",
-     "link": "https://t.me/cimsk/7461",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "body",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://cdn4.telesco.pe/file/qjnxx9i5iVnQYLDKWaLquWw_HFW2Q8gftYXZLmEtcAmGMLeQjItMYVK7ccNcLRe3ptTdWAZiPYiJvDrrSmDN1lNPz-rKq38zpbBqRdr8FWYdlFEHQTF3cLtA9-uEJbsrUUoWXPjeYdjIPOpfrfnUpmVWZNxaBCAzMQUHHePXJ57B7Tb_MferFhsi5wQ0zwOKlSlWyv12w3U1NJisMrwyBBIfr4wIT8vJhqB5PJb5im15csAmLFoAGmX3RY-G-7u9Rz1L2hAarV0hljOxeAwKQXmlURRgGELO9HvqkQx8sRDnUWVBMfIG1NXktalJgPM_zsjYEDoJhiBKqwI86Gn0Mw",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "c0e61d0daacc",
-      "cf3ccc02d3fc",
-      "4ace9ddbba3b",
-      "79e7c947890e",
-      "6682ccf5fa69",
-      "4207d07172f5"
-     ],
-     "found": "2026-11-30T08:45:13+03:00"
-    },
-    {
-     "key": "88056b687f54",
-     "title": "Показ базовой группы и тренинг в Сиянии",
-     "date": "2026-12-05",
-     "time": "19:00",
-     "place": "Москва, улица Советской армии 8",
-     "price": "бесплатно",
-     "link": "https://art-prostranstvo-siyanie.timepad.ru/event/4342486/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://art-prostranstvo-siyanie.timepad.ru/event/4342486/",
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Арт-пространство \"Сияние\"",
-     "author_url": "https://art-prostranstvo-siyanie.timepad.ru/",
-     "image": "https://ucare.timepad.ru/348c93ea-3649-4a54-a281-ad14b06a2c8e/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "88056b687f54"
-     ],
-     "found": "2026-12-05T16:45:00+03:00"
-    },
-    {
-     "key": "10a993f9cf00",
-     "title": "Спектакль «Прикасаемые 3.0»",
-     "date": "2026-12-05",
-     "time": "19:00",
-     "place": "Новое Пространство Театра Наций, Страстной б-р, 12/2",
-     "price": "бесплатно",
-     "link": "https://inclusion.timepad.ru/event/4317013/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://inclusion.timepad.ru/event/4317013/",
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "АНО \"Инклюзион\"",
-     "author_url": "https://inclusion.timepad.ru/",
-     "image": "https://ucare.timepad.ru/0f00bf53-b9d0-45cc-8151-5348d8e1c718/-/crop/1280x720/0,18/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "10a993f9cf00"
-     ],
-     "found": "2026-11-22T08:45:00+03:00"
-    },
-    {
-     "key": "8d5dc31317ec",
-     "title": "Лекция «Майкл Джексон: может ли музыка изменить мир?»",
-     "date": "2026-12-05",
-     "time": "19:30",
-     "place": "Москва",
-     "price": "1500–2600 ₽",
-     "link": "https://daria-niko-iskusstvo-i-sm.timepad.ru/event/4324692/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://daria-niko-iskusstvo-i-sm.timepad.ru/event/4324692/",
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Дарья Нико | Искусство и смыслы",
-     "author_url": "https://daria-niko-iskusstvo-i-sm.timepad.ru/",
-     "image": "https://ucare.timepad.ru/f3a4b659-3b8b-4f90-9fb7-5e534fd2619b/-/crop/2171x1220/3,0/-/resize/1920x1080/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "8d5dc31317ec"
-     ],
-     "found": "2026-11-29T12:45:00+03:00"
-    },
-    {
-     "key": "4b8af3a2577e",
-     "title": "Bizarrewood в клубе Bizarre",
-     "date": "2026-12-05",
-     "time": "22:30",
-     "place": "Москва, Ленинская Слобода 19к2, клуб Bizarre",
-     "price": null,
-     "link": "https://t.me/bizarreclubmsk/8726",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "dance"
-     ],
-     "adult": true,
-     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "author_url": "https://t.me/bizarreclubmsk",
-     "image": "https://cdn4.telesco.pe/file/DOA2A5-iuPkB9Ese1JJ9dhXMLH7J5s27DKGpoTkUENfvIyew1Lcr0t27ahCOLfNh19fJMtrZQAnN5V1Wosu7yIBt6hbXHgAl_HG5dbHoQ9I83sKTNN-Nv2WFVycdi3C0UovE3MFkDqfmGiisUmhd4MJxVwivcAIl8T9148e3I3Hr1ltACtNpA2x6x_ryh9M-PXhc3_ssDGal3Uet70y22JGx5WEIQaj5VHy5FhaGQMyYSezSxjVCsGUbs7w4D4KBljxRRgmtUm2ENw5XgwYLdZvks7pGHWmkCexssKdHTlZTYhloJ4fYILlUSBnaJfZmsF2xv7IPnFTwapKV6szOQg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "4b8af3a2577e"
-     ],
-     "found": "2026-12-05T12:45:23+03:00"
-    },
-    {
-     "key": "a35ca7da67e5",
-     "title": "Спектакль «Любовь Громова» в FoShoo",
-     "date": "2026-12-05",
-     "time": null,
-     "place": "Театр-студия FoShoo",
-     "price": null,
-     "link": "https://t.me/fo_shoo/1420",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "FoShoo — любительский театр",
-     "author_url": "https://t.me/fo_shoo",
-     "image": "https://cdn4.telesco.pe/file/ulrbj2N1eo5Iq95_f27L7i398EYEYHZFAMG-S_BwIpirc3ja-jegH-s_Nv7zo90Qvr8HEi1Phb-yJkBgsBwk1AZoQP2FgjFpJ1sGk3s0DWbvXZgTfpQtBA3w9PHQ356CSjCMCI7oHEubJXWdvMFxetYTTPPIiuIXolH7seU7583VciijfJhAo30ioqgnjPM1qhany9BQQXCOuYmMNYjrSo2ndeRCEjqA0eE-pRX-LKs0P1jicRqUnTBmtEf-xh67suLaInRQuZ4BilPFkYCRwHNSt3iAPuF7K0FXLKS2N22XE5hRHf98qU8zBLXCgJA6PdxbzxluzfQp1Kf83U90-g.jpg",
-     "hot": true,
-     "hot_reason": "показ спектакля 5 декабря",
-     "keys": [
-      "a35ca7da67e5",
-      "6727e41e883c",
-      "b4ae1af28002",
-      "7a9ac6a4e93e"
-     ],
-     "found": "2026-11-17T08:45:00+03:00"
-    },
-    {
-     "key": "2d2b8b0069ad",
-     "title": "Тактильная чайная в Тактильном Доме",
-     "date": "2026-12-05",
-     "time": null,
-     "place": "Тактильный Дом",
-     "price": null,
-     "link": "https://t.me/feel_family_studio/1069",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm",
-      "body",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Тактильный Дом (пространство чувственного опыта)",
-     "author_url": "https://t.me/feel_family_studio",
-     "image": "https://cdn4.telesco.pe/file/UgYpk4Zml6WIkqL3ouClXF-eik97WAf5HPmME4rfgb_oSIW9CRt8ysX9CmrRAQ-wjcKN00jqgxGkUN8egZHjmUSK05whdmARx6Jx2H0ERP0cqFvmqcTtsu4pEmNsT1qAAB7SPxmUIXEyEhaLsba4qsObzrKq2puwk8iOjBG4CdFm5aNb2Jh8KsNC6GAbebY7xGhrGaqve_WvUTQR64q0s8_dE75qv242Bq47PY4tViifPaISJBA1oxJJiKGfJILNS8hzC7P9EKBWyJ2Ve74l8DaBe5_jngDXS4PJnWZhCkuOTF0E7kYHu9RuBsnc5uY_VBpcGwwNJKLQgJS1cYoiSw",
-     "hot": true,
-     "hot_reason": "отдельный формат, редко проходит",
-     "keys": [
-      "2d2b8b0069ad",
-      "846f34f6b66a",
-      "3ec082aa35ec"
-     ],
-     "found": "2026-11-30T12:45:00+03:00"
-    },
     {
      "key": "1a2aa969ae1b",
      "title": "Открытая чайная церемония в T.FRAME",
@@ -8858,8 +6789,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://conservation.timepad.ru/event/4319012/",
      "cats": [
-      "calm",
-      "craft"
+      "craft",
+      "calm"
      ],
      "adult": false,
      "author": "Проект \"Консервация\"",
@@ -9004,8 +6935,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://tatyana-yablochkova.timepad.ru/event/4320233/",
      "cats": [
-      "watch",
-      "dance"
+      "other"
      ],
      "adult": false,
      "author": "Татьяна Яблочкова",
@@ -9149,8 +7079,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "music",
-      "circles"
+      "music"
      ],
      "adult": false,
      "author": "LeMoor Cloob инфо",
@@ -9271,8 +7200,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://ty---ne-ty.timepad.ru/event/4276774/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр Мистики \"Порог\"",
@@ -9296,7 +7224,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "calm"
      ],
      "adult": false,
      "author": "Каддл пати Марии Зобниной и команды",
@@ -9371,8 +7300,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "body"
+      "body",
+      "dance"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -9398,8 +7327,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://iep2.timepad.ru/event/4330501/",
      "cats": [
-      "watch",
-      "circles"
+      "watch"
      ],
      "adult": false,
      "author": "Институт Гайдара",
@@ -9423,8 +7351,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://familytheatremsc.timepad.ru/event/4062561/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "\"Мастерская О. Морозовой\"",
@@ -9474,7 +7401,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "FoShoo — любительский театр",
@@ -9498,8 +7425,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Шамина шарит — дайджест импрова",
@@ -9547,8 +7473,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://kult-center-ripa-event.timepad.ru/event/4341372/",
      "cats": [
-      "dance",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "Культурный центр Рипа",
@@ -9597,8 +7522,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://moscow-club-storytell.timepad.ru/event/4325500/",
      "cats": [
-      "circles",
-      "theatre"
+      "circles"
      ],
      "adult": false,
      "author": "Московский Клуб Сторителлинга",
@@ -9622,9 +7546,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "circles",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -9649,9 +7571,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles",
-      "watch",
-      "music"
+      "circles"
      ],
      "adult": false,
      "author": "Пространство Нора",
@@ -9726,8 +7646,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://tsentralnyy-dom-akt.timepad.ru/event/4343851/",
      "cats": [
-      "watch",
-      "theatre"
+      "circles"
      ],
      "adult": false,
      "author": "Центральный Дом Актера им.А.А.Яблочкиной",
@@ -9799,7 +7718,6 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
       "body"
      ],
      "adult": true,
@@ -9827,8 +7745,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://rusrech.timepad.ru/event/4316733/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театральный центр \"Русская речь\"",
@@ -9852,8 +7769,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-postskriptum-event.timepad.ru/event/4343048/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр \"Постскриптум\"",
@@ -9877,8 +7793,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "watch"
+      "body"
      ],
      "adult": true,
      "author": "18+ Канал Шибаришной",
@@ -9950,8 +7865,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://drobyshevcy.timepad.ru/event/4338158/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Актерская мастерская Елены Витальевны Дробышевой",
@@ -9975,7 +7889,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://fudkholl-druzhba-city.timepad.ru/event/4340076/",
      "cats": [
-      "craft"
+      "craft",
+      "calm"
      ],
      "adult": false,
      "author": "Фудхолл \"Дружба-Сити\"",
@@ -10023,8 +7938,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://treningi-2026.timepad.ru/event/4333600/",
      "cats": [
-      "music",
-      "calm"
+      "calm",
+      "body"
      ],
      "adult": false,
      "author": "Тренинги",
@@ -10120,7 +8035,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://skyfolkmusic.timepad.ru/event/4337283/",
      "cats": [
-      "craft"
+      "craft",
+      "calm"
      ],
      "adult": false,
      "author": "продюссерский центр \"Sky Folk Music\"",
@@ -10144,8 +8060,6 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://lektorij-vdnh.timepad.ru/event/4337094/",
      "cats": [
-      "watch",
-      "theatre",
       "circles"
      ],
      "adult": false,
@@ -10195,9 +8109,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://moskovskiy-teatr-pleybek.timepad.ru/event/4279750/",
      "cats": [
-      "theatre",
-      "watch",
-      "circles"
+      "theatre"
      ],
      "adult": false,
      "author": "Хамовнический - 28 центр театра плейбэк",
@@ -10222,7 +8134,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://stendap-tsekh.timepad.ru/event/4337924/",
      "cats": [
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "Стендап Цех",
@@ -10246,7 +8158,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatrblol.timepad.ru/event/4327562/",
      "cats": [
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "Театр \"БЫ\"",
@@ -10270,8 +8182,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://rusrech.timepad.ru/event/4318352/",
      "cats": [
-      "watch",
-      "theatre"
+      "dance"
      ],
      "adult": false,
      "author": "Театральный центр \"Русская речь\"",
@@ -10320,8 +8231,7 @@
      "signup_url": null,
      "cats": [
       "dance",
-      "music",
-      "body"
+      "music"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -10539,8 +8449,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://gotonight.timepad.ru/event/4329168/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театральный ужин \"Каменный гость\"",
@@ -10636,7 +8545,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://m-emotion.timepad.ru/event/4322514/",
      "cats": [
-      "circles"
+      "circles",
+      "calm"
      ],
      "adult": false,
      "author": "Мастерская эмоций",
@@ -10684,6 +8594,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://tochka-opory-a4.timepad.ru/event/4316205/",
      "cats": [
+      "circles",
       "music",
       "calm"
      ],
@@ -10709,8 +8620,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://viktoriya-emelyanova.timepad.ru/event/4337091/",
      "cats": [
-      "calm",
-      "music"
+      "calm"
      ],
      "adult": false,
      "author": "Виктория Емельянова",
@@ -10807,8 +8717,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://mezhdunarodnyy-inst-2026.timepad.ru/event/4271173/",
      "cats": [
-      "body",
-      "circles"
+      "body"
      ],
      "adult": false,
      "author": "Международный институт практической психологии и психотерапии \"Интегра",
@@ -10832,8 +8741,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://theatre-olimpik.timepad.ru/event/4314412/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр \"ОЛИМПиК\"",
@@ -10881,8 +8789,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -10987,9 +8894,9 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://psikholog-alena-bedoeva.timepad.ru/event/4343052/",
      "cats": [
-      "body",
-      "calm",
-      "craft"
+      "dance",
+      "craft",
+      "calm"
      ],
      "adult": false,
      "author": "Психолог Алена Бедоева",
@@ -11013,8 +8920,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://nitkatea.timepad.ru/event/4325430/",
      "cats": [
-      "craft",
-      "calm"
+      "craft"
      ],
      "adult": false,
      "author": "Нитка",
@@ -11231,7 +9137,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://p2p-teatr.timepad.ru/event/4319677/",
      "cats": [
-      "theatre"
+      "theatre",
+      "circles"
      ],
      "adult": false,
      "author": "P2P Театр",
@@ -11255,8 +9162,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://gerdmitry.timepad.ru/event/4239338/",
      "cats": [
-      "calm",
-      "music"
+      "calm"
      ],
      "adult": false,
      "author": "ИП Герасименко Д.В.",
@@ -11280,9 +9186,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-svoimi-glazami.timepad.ru/event/4321595/",
      "cats": [
-      "theatre",
-      "circles",
-      "watch"
+      "theatre"
      ],
      "adult": false,
      "author": "Театр \"Своими глазами\"",
@@ -11307,7 +9211,6 @@
      "signup_url": "https://playback-brusnika.timepad.ru/event/4323093/",
      "cats": [
       "theatre",
-      "watch",
       "circles"
      ],
      "adult": false,
@@ -11380,8 +9283,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340049/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -11405,8 +9307,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://mcmc.timepad.ru/event/4303377/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Московский многофункциональный культурный центр",
@@ -11625,8 +9526,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://studiya-5o5.timepad.ru/event/4330548/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "студия 505",
@@ -11848,7 +9748,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://artklaster.timepad.ru/event/4316838/",
      "cats": [
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "ГБУК г. Москвы «ОКЦ ВАО» ОСП «ЦКС „Восток“",
@@ -11873,7 +9773,7 @@
      "signup_url": "https://playback-teplo.timepad.ru/event/4300068/",
      "cats": [
       "theatre",
-      "watch"
+      "circles"
      ],
      "adult": false,
      "author": "Плейбек-театр «Тепло»",
@@ -11921,7 +9821,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://ano-muzyka-prizvanie-i-sl.timepad.ru/event/4327242/",
      "cats": [
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "АНО \"Музыка. Призвание и Служение\"",
@@ -11969,8 +9869,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -11994,8 +9893,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://sdt-org.timepad.ru/event/4314834/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "СДТ",
@@ -12019,7 +9917,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://stendap-tsekh.timepad.ru/event/4337925/",
      "cats": [
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "Стендап Цех",
@@ -12044,7 +9942,8 @@
      "signup_url": "https://school-seasons.timepad.ru/event/4318638/",
      "cats": [
       "craft",
-      "body"
+      "dance",
+      "circles"
      ],
      "adult": false,
      "author": "Школа Seasons",
@@ -12068,8 +9967,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -12093,8 +9991,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "FoShoo — любительский театр",
@@ -12144,8 +10041,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://moscow-club-storytell.timepad.ru/event/4325500/",
      "cats": [
-      "circles",
-      "theatre"
+      "circles"
      ],
      "adult": false,
      "author": "Московский Клуб Сторителлинга",
@@ -12169,6 +10065,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://prostranstvo-favor.timepad.ru/event/4335042/",
      "cats": [
+      "circles",
       "watch"
      ],
      "adult": false,
@@ -12193,8 +10090,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4339996/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -12219,8 +10115,7 @@
      "signup_url": null,
      "cats": [
       "dance",
-      "circles",
-      "body"
+      "circles"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -12245,8 +10140,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://kladova-shtokman.timepad.ru/event/4295522/",
      "cats": [
-      "watch",
-      "music"
+      "other"
      ],
      "adult": false,
      "author": "Мария Кладова-Штокман",
@@ -12270,8 +10164,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://sdt-org.timepad.ru/event/4314834/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "СДТ",
@@ -12440,8 +10333,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://playback-teatr-novyy-jazz.timepad.ru/event/4342685/",
      "cats": [
-      "theatre",
-      "watch"
+      "theatre"
      ],
      "adult": false,
      "author": "Плейбэк театр \"Новый Джаз\"",
@@ -12465,8 +10357,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://familytheatremsc.timepad.ru/event/3913901/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "\"Мастерская О. Морозовой\"",
@@ -12490,7 +10381,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatrblol.timepad.ru/event/4327556/",
      "cats": [
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "Театр \"БЫ\"",
@@ -12514,9 +10405,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "body",
-      "circles"
+      "dance"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -12567,8 +10456,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://zigma-art.timepad.ru/event/4331683/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Зигма Арт",
@@ -12738,8 +10626,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://kontsert-71.timepad.ru/event/4324377/",
      "cats": [
-      "watch",
-      "music"
+      "other"
      ],
      "adult": false,
      "author": "Академия имени Маймонида",
@@ -12763,7 +10650,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://mipinstitute.timepad.ru/event/4328820/",
      "cats": [
-      "circles"
+      "circles",
+      "theatre"
      ],
      "adult": false,
      "author": "Московский институт психологии",
@@ -12787,8 +10675,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://suvenirdance.timepad.ru/event/4306829/",
      "cats": [
-      "watch",
-      "dance"
+      "other"
      ],
      "adult": false,
      "author": "Школа танцев \"Сувенир\"",
@@ -12812,8 +10699,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://luchshe-prezhnego.timepad.ru/event/4328322/",
      "cats": [
-      "circles",
-      "watch"
+      "circles"
      ],
      "adult": false,
      "author": "Лучше прежнего",
@@ -12838,8 +10724,7 @@
      "signup_url": "https://marina-pishet-v-more.timepad.ru/event/4295682/",
      "cats": [
       "craft",
-      "circles",
-      "calm"
+      "circles"
      ],
      "adult": false,
      "author": "Марина пишет в море",
@@ -12887,8 +10772,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340176/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -12912,8 +10796,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://d-scene.timepad.ru/event/4320063/",
      "cats": [
-      "theatre",
-      "watch"
+      "theatre"
      ],
      "adult": false,
      "author": "Другая Сцена плейбэк-театр",
@@ -12937,8 +10820,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "music",
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "Уютное пространство",
@@ -13013,7 +10895,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://galereya-vykhino.timepad.ru/event/4341288/",
      "cats": [
-      "craft"
+      "other"
      ],
      "adult": false,
      "author": "Галерея Выхино",
@@ -13061,7 +10943,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://zverevateam.timepad.ru/event/4308636/",
      "cats": [
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "«Мастерская Ю. Зверевой»",
@@ -13257,8 +11139,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://treningi-2026.timepad.ru/event/4338139/",
      "cats": [
-      "music",
-      "calm"
+      "calm",
+      "craft"
      ],
      "adult": false,
      "author": "Тренинги",
@@ -13306,7 +11188,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://lena-kononenko.timepad.ru/event/4326793/",
      "cats": [
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "Лена Кононенко",
@@ -13355,8 +11237,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://artklaster.timepad.ru/event/4293187/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "ГБУК г. Москвы «ОКЦ ВАО» ОСП «ЦКС „Восток“",
@@ -13380,8 +11261,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-na-doskakh.timepad.ru/event/4339086/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр \"На досках\"",
@@ -13453,8 +11333,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "watch"
+      "body"
      ],
      "adult": false,
      "author": "Sense Cuddle Канал",
@@ -13482,8 +11361,7 @@
      "signup_url": null,
      "cats": [
       "body",
-      "watch",
-      "circles"
+      "watch"
      ],
      "adult": true,
      "author": "Уютное пространство",
@@ -13507,8 +11385,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "FoShoo — любительский театр",
@@ -13534,7 +11411,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://galereya-vykhino.timepad.ru/event/4341288/",
      "cats": [
-      "craft"
+      "other"
      ],
      "adult": false,
      "author": "Галерея Выхино",
@@ -13582,7 +11459,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://zverevateam.timepad.ru/event/4308636/",
      "cats": [
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "«Мастерская Ю. Зверевой»",
@@ -13678,7 +11555,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://nafm.timepad.ru/event/4103244/",
      "cats": [
-      "circles"
+      "circles",
+      "theatre"
      ],
      "adult": false,
      "author": "Национальная ассоциация семейных медиаторов",
@@ -13726,7 +11604,6 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://artklaster.timepad.ru/event/4322488/",
      "cats": [
-      "watch",
       "theatre"
      ],
      "adult": false,
@@ -13775,8 +11652,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-na-doskakh.timepad.ru/event/4339086/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Театр \"На досках\"",
@@ -13825,10 +11701,10 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "body"
+      "body",
+      "dance"
      ],
-     "adult": false,
+     "adult": true,
      "author": "Потанцуем полежим ⚪️",
      "author_url": "https://t.me/mariamtanec",
      "image": "https://cdn4.telesco.pe/file/gbQLhc21lgRPYnbBPU9k9yjS7yUWy-Y3tO7PXxzresc8gV0y0D9c4fzLjY-nFdOGyO6tPR2xSr_w0-VAshXVjaHcun3t_lAHD6PCKbldpu2WNsifJH1ivbFy6tIpn_lGQS6gaCaP8n0GhwvUR_1VQgRVIbR1_laVns4ivJKOVUEMjNFuErtTSzyuLr9bR__B4f-nh82de1_t_L45Ox0nv5TUQrmQjWm1aC8Zd37exVWiPQrWuHQgR6LZ8Gdh6_mDCwHkRK9Z7uXgMBwfhiVWz5q225-0nR0l_B7PO_M41VGkK4RclPGE0BJlx-8wf1V9k3iKFDWpaWHJ8g0AXqbGXg",
@@ -13877,8 +11753,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "FoShoo — любительский театр",
@@ -13905,8 +11780,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://moscow-club-storytell.timepad.ru/event/4325500/",
      "cats": [
-      "circles",
-      "theatre"
+      "circles"
      ],
      "adult": false,
      "author": "Московский Клуб Сторителлинга",
@@ -13930,8 +11804,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-ostrov.timepad.ru/event/4331185/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "театр ОСТРОВ",
@@ -13979,8 +11852,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://semeinyi-sud.timepad.ru/event/3707147/",
      "cats": [
-      "watch",
-      "music"
+      "other"
      ],
      "adult": false,
      "author": "Театральная компания Maximum",
@@ -14005,8 +11877,7 @@
      "signup_url": null,
      "cats": [
       "dance",
-      "circles",
-      "body"
+      "circles"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -14031,8 +11902,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340055/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -14105,10 +11975,10 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-na-doskakh.timepad.ru/event/3768115/",
      "cats": [
-      "theatre",
-      "watch"
+      "body",
+      "theatre"
      ],
-     "adult": false,
+     "adult": true,
      "author": "Театр \"На досках\"",
      "author_url": "https://teatr-na-doskakh.timepad.ru/",
      "image": "https://ucare.timepad.ru/2e539e86-5b15-4674-831a-e772c762ec58/-/crop/1280x720/0,56/-/resize/1920x1080/",
@@ -14178,8 +12048,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://familytheatremsc.timepad.ru/event/3913901/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "\"Мастерская О. Морозовой\"",
@@ -14203,8 +12072,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -14254,8 +12122,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340176/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -14303,8 +12170,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://peter-and-wolf.timepad.ru/event/4338598/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Peter and Wolf",
@@ -14352,8 +12218,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://viktoriya-emelyanova.timepad.ru/event/4337091/",
      "cats": [
-      "calm",
-      "music"
+      "calm"
      ],
      "adult": false,
      "author": "Виктория Емельянова",
@@ -14523,8 +12388,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://treningi-2026.timepad.ru/event/4338139/",
      "cats": [
-      "music",
-      "calm"
+      "calm",
+      "body"
      ],
      "adult": false,
      "author": "Тренинги",
@@ -14548,8 +12413,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://gerdmitry.timepad.ru/event/4239338/",
      "cats": [
-      "calm",
-      "music"
+      "calm"
      ],
      "adult": false,
      "author": "gerdmitry",
@@ -14693,8 +12557,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340049/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -14718,8 +12581,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://peter-and-wolf.timepad.ru/event/4338594/",
      "cats": [
-      "watch",
-      "theatre"
+      "watch"
      ],
      "adult": false,
      "author": "Peter and Wolf",
@@ -14815,8 +12677,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "calm"
+      "body"
      ],
      "adult": false,
      "author": "Sense Cuddle Канал",
@@ -14840,7 +12701,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "FoShoo — любительский театр",
@@ -14864,8 +12725,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -15063,8 +12923,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://artklaster.timepad.ru/event/4324220/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "ГБУК г. Москвы «ОКЦ ВАО» ОСП «ЦКС „Восток“",
@@ -15088,8 +12947,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://lektsii-ob-iskusstve-khkh.timepad.ru/event/3734487/",
      "cats": [
-      "craft",
-      "circles"
+      "craft"
      ],
      "adult": false,
      "author": "ПУТЬ ХУДОЖНИКА",
@@ -15138,8 +12996,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://e-x-p-e-r-i-e-n-c-e.timepad.ru/event/4296143/",
      "cats": [
-      "music",
-      "dance"
+      "music"
      ],
      "adult": false,
      "author": "опыты",
@@ -15163,8 +13020,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://e-x-p-e-r-i-e-n-c-e.timepad.ru/event/4342706/",
      "cats": [
-      "theatre",
-      "watch"
+      "theatre"
      ],
      "adult": false,
      "author": "опыты",
@@ -15236,8 +13092,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -15287,8 +13142,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://moscow-club-storytell.timepad.ru/event/4325500/",
      "cats": [
-      "circles",
-      "theatre"
+      "circles"
      ],
      "adult": false,
      "author": "Московский Клуб Сторителлинга",
@@ -15337,8 +13191,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://prostranstvo-favor.timepad.ru/event/4314485/",
      "cats": [
-      "music",
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "Культурный центр «Фавор»",
@@ -15386,7 +13239,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://gosfilmofond-org.timepad.ru/event/4314607/",
      "cats": [
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "Госфильмофонд РФ / Кинотеатр «Иллюзион»",
@@ -15434,8 +13287,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4339996/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -15484,8 +13336,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://prostranstvo-favor.timepad.ru/event/4330639/",
      "cats": [
-      "watch",
-      "music"
+      "other"
      ],
      "adult": false,
      "author": "Культурный центр «Фавор»",
@@ -15509,8 +13360,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://sdt-org.timepad.ru/event/4344240/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "СДТ",
@@ -15606,8 +13456,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://familytheatremsc.timepad.ru/event/4062561/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "\"Мастерская О. Морозовой\"",
@@ -15703,8 +13552,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
-      "watch"
+      "dance"
      ],
      "adult": false,
      "author": "Контактные Каникулы — фестиваль КИ (чат)",
@@ -15731,8 +13579,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://playback-teplo.timepad.ru/event/4300108/",
      "cats": [
-      "theatre",
-      "watch"
+      "other"
      ],
      "adult": false,
      "author": "Плейбек-театр «Тепло»",
@@ -15828,8 +13675,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles",
-      "calm"
+      "calm",
+      "circles"
      ],
      "adult": false,
      "author": "LeMoor Cloob инфо",
@@ -15853,8 +13700,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://master-class-events.timepad.ru/event/4308611/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "Master-Class Events",
@@ -15902,8 +13748,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://ladies-of-burlesque.timepad.ru/event/4330685/",
      "cats": [
-      "watch",
-      "theatre"
+      "other"
      ],
      "adult": false,
      "author": "School of Burlesque",
@@ -15999,7 +13844,6 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://svetlovka.timepad.ru/event/4322911/",
      "cats": [
-      "watch",
       "circles"
      ],
      "adult": false,
@@ -16020,14 +13864,14 @@
      "username": null,
      "kind": "timepad",
      "last_post": "2026-12-05T20:45:23+03:00",
-     "events": 248
+     "events": 218
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
      "last_post": "2026-12-05T19:04:00+03:00",
-     "events": 28
+     "events": 27
     },
     {
      "title": "Obni(me) Москва",
@@ -16041,13 +13885,6 @@
      "username": "fo_shoo",
      "kind": "extra",
      "last_post": "2026-12-05T17:08:58+03:00",
-     "events": 8
-    },
-    {
-     "title": "Срамота 18+",
-     "username": "sram_sram18",
-     "kind": "folder",
-     "last_post": "2026-12-02T14:51:01+03:00",
      "events": 7
     },
     {
@@ -16056,6 +13893,13 @@
      "kind": "extra",
      "last_post": "2026-12-05T17:09:33+03:00",
      "events": 7
+    },
+    {
+     "title": "Срамота 18+",
+     "username": "sram_sram18",
+     "kind": "folder",
+     "last_post": "2026-12-02T14:51:01+03:00",
+     "events": 6
     },
     {
      "title": "18+ Канал Шибаришной",
@@ -16093,31 +13937,10 @@
      "events": 2
     },
     {
-     "title": "ПБ•Клуб — Знакомства в Москве.",
-     "username": "pb_dating",
-     "kind": "folder",
-     "last_post": "2026-12-05T15:40:11+03:00",
-     "events": 1
-    },
-    {
      "title": "Потанцуем полежим ⚪️",
      "username": "mariamtanec",
      "kind": "folder",
      "last_post": "2026-12-02T16:04:38+03:00",
-     "events": 1
-    },
-    {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-12-05T20:29:12+03:00",
-     "events": 1
-    },
-    {
-     "title": "Тактильный Дом (пространство чувственного опыта)",
-     "username": "feel_family_studio",
-     "kind": "folder",
-     "last_post": "2026-12-03T14:56:34+03:00",
      "events": 1
     },
     {
@@ -16184,6 +14007,13 @@
      "events": 0
     },
     {
+     "title": "ПБ•Клуб — Знакомства в Москве.",
+     "username": "pb_dating",
+     "kind": "folder",
+     "last_post": "2026-12-05T15:40:11+03:00",
+     "events": 0
+    },
+    {
      "title": "Пятая Пятница",
      "username": "fifth_friday",
      "kind": "folder",
@@ -16195,6 +14025,20 @@
      "username": "random_culture",
      "kind": "extra",
      "last_post": "2026-12-05T20:20:02+03:00",
+     "events": 0
+    },
+    {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-12-05T20:29:12+03:00",
+     "events": 0
+    },
+    {
+     "title": "Тактильный Дом (пространство чувственного опыта)",
+     "username": "feel_family_studio",
+     "kind": "folder",
+     "last_post": "2026-12-03T14:56:34+03:00",
      "events": 0
     },
     {
