@@ -207,7 +207,9 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .card.tp .thumb{opacity:.7;filter:grayscale(.4)}
 .card.tp .btn{color:#77756f}
 .ev.tp{background:#f3f2ef;color:#8d8b85}
-.known{color:var(--accent);font-weight:700;margin-left:5px;font-size:.95em;white-space:nowrap;cursor:help}
+.tip{position:fixed;z-index:40;max-width:260px;padding:7px 10px;border-radius:9px;background:#1d1d1f;color:#fff;font-size:13px;font-weight:400;line-height:1.35;pointer-events:none;opacity:0;transition:opacity .08s;left:-999px;top:-999px}
+.tip.show{opacity:1}
+.known{color:var(--accent);font-weight:700;margin-left:5px;font-size:.95em;white-space:nowrap;cursor:default}
 .ev .known{margin-left:3px}
 .sv-text .known{color:#ffb27a}
 /* ---------- истории (прототип, ?stories=1) ---------- */
@@ -321,9 +323,23 @@ function saveInterests() { try { localStorage.setItem('pupa_interests', JSON.str
 // проверенные места (Вова там был, places.py) — выше в дне и с маленьким значком
 const KNOWN_MARK = '❁';  // Вова 06.12: вариант 10, после названия
 // подсказка — при наведении; на телефоне наведения нет, поэтому по нажатию — короткая плашка
-const knownTip = e => `Вова ходил сюда — ${e.known}. Не обязательно на это событие, но площадку знает`;
-const known = e => e.known ? h('span', { class: 'known', title: knownTip(e), 'aria-label': knownTip(e), role: 'note',
-  onclick: ev => { ev.stopPropagation(); toast(knownTip(e)); } }, KNOWN_MARK) : null;
+const knownTip = e => `Вова ходил сюда: ${e.known}. Не обязательно на это событие, но площадку знает`;
+// своя подсказка вместо title: всплывает сразу при наведении (у title задержка и курсор-вопросик)
+const TIP = document.createElement('div');
+TIP.className = 'tip'; TIP.setAttribute('role', 'tooltip');
+document.body.append(TIP);
+function showTip(el, text) {
+  TIP.textContent = text; TIP.classList.add('show');
+  const r = el.getBoundingClientRect(), w = TIP.offsetWidth, hh = TIP.offsetHeight;
+  const x = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2));
+  const y = r.bottom + 6 + hh > innerHeight ? r.top - hh - 6 : r.bottom + 6;
+  TIP.style.left = x + 'px'; TIP.style.top = y + 'px';
+}
+const hideTip = () => TIP.classList.remove('show');
+addEventListener('scroll', hideTip, { passive: true });
+const known = e => e.known ? h('span', { class: 'known', 'aria-label': knownTip(e), role: 'note',
+  onmouseenter: ev => showTip(ev.currentTarget, knownTip(e)), onmouseleave: hideTip,
+  onclick: ev => { ev.stopPropagation(); showTip(ev.currentTarget, knownTip(e)); setTimeout(hideTip, 3000); } }, KNOWN_MARK) : null;
 // картинка: https или своя с сайта (img/<sha>.jpg — их кладёт publish из media.py)
 const IMG_OK = u => /^https:\/\//.test(u) || /^img\/[0-9a-f]{16}\.jpg$/.test(u);
 const isTp = e => /(^|\.)timepad\.ru\//i.test(String(e.link || '').replace(/^https?:\/\//, ''));
@@ -869,8 +885,8 @@ const AUTHOR_URL = 'https://t.me/piofant';
 function footer(about) {
   return h('footer', { class: 'foot' },
     about ? null : h('a', { class: 'tglink', href: BOT_URL, onclick: ev => { ev.preventDefault(); openUrl(BOT_URL); } }, 'Телеграм-бот пупы'),
-    h('div', { class: 'foot-lead' }, 'Народная афиша по рекомендациям: сюда попадают места, которые посоветовали свои, а не рекламодатели. Знаешь хорошее — присылай.'),
-    h('div', null, 'Сделал Вова — ',
+    h('div', { class: 'foot-lead' }, 'Народная афиша по рекомендациям: сюда попадают места, которые посоветовали свои, а не рекламодатели. Знаешь хорошее? Присылай.'),
+    h('div', null, 'Сделал Вова, ',
       h('a', { href: AUTHOR_URL, onclick: ev => { ev.preventDefault(); openUrl(AUTHOR_URL); } }, 'piofant'),
       ', пиши идеи, вопросы и свои места.'),
     h('div', null, 'Некоммерческая штука: без рекламы и платных размещений.'),
@@ -1095,6 +1111,7 @@ document.addEventListener('keydown', ev => {
 }, true);
 
 function render(focusKey) {
+  hideTip();  // значок под подсказкой мог исчезнуть при перерисовке
   const $city = document.getElementById('city');
   if (S.cities && S.cities.length > 1) {
     $city.className = 'cities';
