@@ -4706,6 +4706,30 @@
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
+     "key": "4ba64f874dc4",
+     "title": "Психологическая игра «Изобилие»",
+     "date": "2026-12-22",
+     "time": "18:00",
+     "place": "Творческий кластер Газовая, 10Н, 4 этаж, пом. 417, пространство «Восьмерка»",
+     "price": "3000 ₽",
+     "link": "https://fullscreen-agency.timepad.ru/event/3872260/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fullscreen-agency.timepad.ru/event/3872260/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Пространство \"8. Восьмерка\"",
+     "author_url": "https://fullscreen-agency.timepad.ru/",
+     "image": "https://ucare.timepad.ru/f55292b4-bce7-4de9-87a4-6d20c0a4561a/-/crop/2000x1125/0,6/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4ba64f874dc4"
+     ],
+     "found": "2026-12-06T08:30:00+03:00"
+    },
+    {
      "key": "668306882c1d",
      "title": "Тренинг «Мой 2026 год»",
      "date": "2026-12-22",
@@ -6365,8 +6389,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-05T20:30:00+03:00",
-     "events": 155
+     "last_post": "2026-12-06T08:30:00+03:00",
+     "events": 156
     },
     {
      "title": "SensCafe 18+",
@@ -6379,7 +6403,7 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-05T19:02:24+03:00",
+     "last_post": "2026-12-05T22:03:00+03:00",
      "events": 10
     },
     {
@@ -6505,7 +6529,7 @@
      "title": "Kris | Тантра | Психотерапия",
      "username": "AradhanaPrema",
      "kind": "extra",
-     "last_post": "2026-12-05T20:26:50+03:00",
+     "last_post": "2026-12-05T23:05:32+03:00",
      "events": 1
     },
     {
@@ -6540,7 +6564,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-05T16:24:01+03:00",
+     "last_post": "2026-12-05T21:01:20+03:00",
      "events": 1
     },
     {
@@ -7386,7 +7410,8 @@
      "keys": [
       "b2812e70446a",
       "34992fb122f4",
-      "972171fcfa8c"
+      "972171fcfa8c",
+      "5e9e22998972"
      ],
      "found": "2026-12-02T16:45:13+03:00"
     },
@@ -7585,31 +7610,6 @@
       "b69d6a72e99b"
      ],
      "found": "2026-11-28T12:45:03+03:00"
-    },
-    {
-     "key": "5b5225b384f9",
-     "title": "Пробное занятие зимней лаборатории FoShoo",
-     "date": "2026-12-08",
-     "time": "19:00",
-     "place": "м. Белорусская",
-     "price": "1000 ₽",
-     "link": "https://t.me/fo_shoo/1422",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "FoShoo — любительский театр",
-     "author_url": "https://t.me/fo_shoo",
-     "image": "https://cdn4.telesco.pe/file/iTVhfdVxrkEsRAEfFEWFsz-0iXXVkkaw2OaytmXF_Jyv8B_fmZf3nufwjCPJkJq-WlnPKZpwj2XM_Zx2BX9GHlUmL6pfs4ifFOSy9G7g_-3UZH3_tGVAWiJqyAG3kHkZIA-6gsHxBgYYXaVy5lHmSzhgJaOdu6jiVCzHlm2iwu8C5BbwAYYywHWf9DqsCfiYmrfKR8qOyWi2qH7S_6GEAveOd5LGOPassrZlcdTlOzjbp3POOJkak_VLlf2yzcc2wXLyw9w5OBu5IUvUCs-MyBGv9QDaUC1Ot8qWFK7WY8OTj5xv0HGF0R6ztQQdm8i1TVol50xDGN7VAEHhoVYU3w",
-     "hot": true,
-     "hot_reason": "пробное занятие, разовое",
-     "keys": [
-      "5b5225b384f9",
-      "ca5ab346dbcf"
-     ],
-     "found": "2026-12-02T08:45:00+03:00"
     },
     {
      "key": "cedc5ac89486",
@@ -7829,6 +7829,31 @@
       "94d9c4a30d80"
      ],
      "found": "2026-12-04T16:45:00+03:00"
+    },
+    {
+     "key": "5b5225b384f9",
+     "title": "Пробное занятие актёрской лаборатории FoShoo",
+     "date": "2026-12-08",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/fo_shoo/1422",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "FoShoo — любительский театр",
+     "author_url": "https://t.me/fo_shoo",
+     "image": "https://cdn4.telesco.pe/file/iTVhfdVxrkEsRAEfFEWFsz-0iXXVkkaw2OaytmXF_Jyv8B_fmZf3nufwjCPJkJq-WlnPKZpwj2XM_Zx2BX9GHlUmL6pfs4ifFOSy9G7g_-3UZH3_tGVAWiJqyAG3kHkZIA-6gsHxBgYYXaVy5lHmSzhgJaOdu6jiVCzHlm2iwu8C5BbwAYYywHWf9DqsCfiYmrfKR8qOyWi2qH7S_6GEAveOd5LGOPassrZlcdTlOzjbp3POOJkak_VLlf2yzcc2wXLyw9w5OBu5IUvUCs-MyBGv9QDaUC1Ot8qWFK7WY8OTj5xv0HGF0R6ztQQdm8i1TVol50xDGN7VAEHhoVYU3w",
+     "hot": true,
+     "hot_reason": "пробное занятие, разовое",
+     "keys": [
+      "5b5225b384f9",
+      "ca5ab346dbcf"
+     ],
+     "found": "2026-12-02T08:45:00+03:00"
     },
     {
      "key": "015bfd27d29e",
@@ -8097,6 +8122,31 @@
       "c4030946d2d6"
      ],
      "found": "2026-11-15T23:28:44+03:00"
+    },
+    {
+     "key": "952bfa3fb21f",
+     "title": "Бодиворк с Мариам в Норе",
+     "date": "2026-12-09",
+     "time": "19:30",
+     "place": "Пространство Нора",
+     "price": null,
+     "link": "https://t.me/LoftNora/1616",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": false,
+     "author": "Пространство Нора",
+     "author_url": "https://t.me/LoftNora",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "952bfa3fb21f"
+     ],
+     "found": "2026-12-06T09:00:00+03:00"
     },
     {
      "key": "c36414aa546e",
@@ -8614,7 +8664,7 @@
      "title": "Гонг-медитация",
      "date": "2026-12-11",
      "time": "19:00",
-     "place": "Москва, Пятницкая улица, 7с2, «Пространство Мистерия»",
+     "place": "«Пространство Мистерия», Пятницкая 7с2",
      "price": "3500 ₽",
      "link": "https://viktoriya-emelyanova.timepad.ru/event/4337091/",
      "source": "Страница на Таймпаде",
@@ -9393,6 +9443,30 @@
       "6806f791952b"
      ],
      "found": "2026-11-17T20:45:01+03:00"
+    },
+    {
+     "key": "25e0ff0dae63",
+     "title": "КИ-выходные в Басманове: тренинг и класс",
+     "date": "2026-12-12",
+     "time": null,
+     "place": "Басманов, м. Бауманская",
+     "price": null,
+     "link": "https://t.me/cimsk/7494",
+     "source": "Пост в канале",
+     "signup_url": "https://www.contactimprovisation.ru/events/ot-somatiki-k-akrobatike/",
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": true,
+     "hot_reason": "мини-фестиваль КИ, скидка на оба дня",
+     "keys": [
+      "25e0ff0dae63"
+     ],
+     "found": "2026-12-06T09:00:00+03:00"
     },
     {
      "key": "ec1544cdddbe",
@@ -10324,10 +10398,10 @@
     },
     {
      "key": "1e4e26929a4a",
-     "title": "Новогодний балаган плейбэк-театра «Новый Джаз»",
+     "title": "Новогодний балаган плейбэк-театра",
      "date": "2026-12-16",
      "time": "20:00",
-     "place": "Москва, «Лествица», Большая Грузинская 40к1",
+     "place": "«Лествица», Большая Грузинская 40к1",
      "price": "2200 ₽",
      "link": "https://playback-teatr-novyy-jazz.timepad.ru/event/4342685/",
      "source": "Страница на Таймпаде",
@@ -12306,10 +12380,10 @@
     },
     {
      "key": "e55be744f429",
-     "title": "Новогоднее русское чаепитие",
+     "title": "Новогодняя лекция о русском чаепитии",
      "date": "2026-12-26",
      "time": "12:00",
-     "place": "Москва, Гоголевский бульвар, 11",
+     "place": "«Нитка», Гоголевский бульвар 11",
      "price": "5000 ₽",
      "link": "https://nitkatea.timepad.ru/event/4325456/",
      "source": "Страница на Таймпаде",
@@ -12321,7 +12395,7 @@
      "adult": false,
      "author": "Нитка",
      "author_url": "https://nitkatea.timepad.ru/",
-     "image": "https://ucare.timepad.ru/d83d35c6-8fe4-43e0-a6d1-d3ad15a40fd6/-/crop/1800x1013/0,55/-/resize/1920x1080/",
+     "image": "https://ucare.timepad.ru/c20b692a-c144-42f2-8e97-eaebe76a5a24/-/crop/3840x2158/0,0/-/resize/1920x1080/",
      "hot": true,
      "hot_reason": "разовая новогодняя встреча",
      "keys": [
@@ -12612,7 +12686,7 @@
      "author_url": "https://t.me/cimsk",
      "image": "https://cdn4.telesco.pe/file/r_5XCuL6G8LX6-ynpSYukqS9onZObKcHp689YfyNUeuie5L6SPyI-SjOkQyjPz62j7LNr7z6wouEMuGMDYq4z8PmHNpouaEbK6xrkxEMO9vTBgJuv5f9tC46zrZXZMqKGspyRAH8Jqcunnm7KzQB1tgOaRpJWTG215dGlmVEf-PK1VZjba1fCICegcW56SrkHVcdioDb3hCEnVFxzZy_wZ14kW6pXk0fDyuXYM0v0ZbR8L1tFL3DaSlxU8L8Er-KkMzUBgqavlmOGrToO9Imb4kWBcBaO-T1zeKAWdaFLOPvk8scbZc2WtD3jIEGfzm72zxEcCWyPGpSiIRtVXkKpA",
      "hot": true,
-     "hot_reason": "выпускной Школы КИ раз в сезон",
+     "hot_reason": "выпускной раз в сезон",
      "keys": [
       "89ce910c1bc1"
      ],
@@ -12892,7 +12966,7 @@
      "title": "Каддл-утренник в Норе",
      "date": "2026-12-27",
      "time": "17:00",
-     "place": "Нора (LoftNora)",
+     "place": "Пространство Нора",
      "price": "6500 ₽",
      "link": "https://t.me/da_budet_cuddle/1864",
      "source": "Пост в канале",
@@ -12987,10 +13061,10 @@
     },
     {
      "key": "2e89e27c9aad",
-     "title": "Киберхор: поём новогоднее",
+     "title": "Киберхоор: поём новогоднее",
      "date": "2026-12-27",
      "time": "19:45",
-     "place": "Бар «Мунк», Нижняя Сыромятническая, 1/4с11",
+     "place": "Бар «Мунк», Нижняя Сыромятническая 1/4с11",
      "price": "2600 ₽",
      "link": "https://e-x-p-e-r-i-e-n-c-e.timepad.ru/event/4296143/",
      "source": "Страница на Таймпаде",
@@ -13014,7 +13088,7 @@
      "title": "Иммерсивный спектакль «Репетиция Нового года»",
      "date": "2026-12-27",
      "time": "21:00",
-     "place": "Москва, Смоленская 10, театр Куклаб",
+     "place": "Театр Куклаб, Смоленская 10",
      "price": "6000 ₽",
      "link": "https://e-x-p-e-r-i-e-n-c-e.timepad.ru/event/4342706/",
      "source": "Страница на Таймпаде",
@@ -13856,6 +13930,30 @@
       "6a82463ae1fc"
      ],
      "found": "2026-12-01T08:45:01+03:00"
+    },
+    {
+     "key": "f7b07396c070",
+     "title": "Праздник праздников: спектакль-застолье",
+     "date": "2027-01-20",
+     "time": "19:00",
+     "place": "Куклаб, Смоленская улица, 10, Москва",
+     "price": "6000 ₽",
+     "link": "https://e-x-p-e-r-i-e-n-c-e.timepad.ru/event/4311795/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://e-x-p-e-r-i-e-n-c-e.timepad.ru/event/4311795/",
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "опыты",
+     "author_url": "https://e-x-p-e-r-i-e-n-c-e.timepad.ru/",
+     "image": "https://ucare.timepad.ru/9f6b72e0-b258-45a4-9e4e-861bac68f818/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f7b07396c070"
+     ],
+     "found": "2026-12-06T08:45:00+03:00"
     }
    ],
    "sources": [
@@ -13863,15 +13961,15 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-05T20:45:23+03:00",
-     "events": 218
+     "last_post": "2026-12-06T08:45:00+03:00",
+     "events": 219
     },
     {
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
      "last_post": "2026-12-05T19:04:00+03:00",
-     "events": 27
+     "events": 28
     },
     {
      "title": "Obni(me) Москва",
@@ -13891,7 +13989,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-05T17:09:33+03:00",
+     "last_post": "2026-12-05T21:50:47+03:00",
      "events": 7
     },
     {
@@ -13923,17 +14021,17 @@
      "events": 3
     },
     {
+     "title": "Пространство Нора",
+     "username": "LoftNora",
+     "kind": "folder",
+     "last_post": "2026-12-06T04:47:31+03:00",
+     "events": 3
+    },
+    {
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
      "last_post": "2026-12-05T18:22:01+03:00",
-     "events": 2
-    },
-    {
-     "title": "Пространство Нора",
-     "username": "LoftNora",
-     "kind": "folder",
-     "last_post": "2026-12-05T18:58:58+03:00",
      "events": 2
     },
     {
@@ -13947,7 +14045,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-05T16:24:01+03:00",
+     "last_post": "2026-12-05T21:01:20+03:00",
      "events": 1
     },
     {
@@ -13996,7 +14094,7 @@
      "title": "Клуб «Быть РАзным»",
      "username": "be_various",
      "kind": "extra",
-     "last_post": "2026-12-01T14:26:55+03:00",
+     "last_post": "2026-12-05T23:07:59+03:00",
      "events": 0
     },
     {
@@ -14052,7 +14150,7 @@
      "title": "ТЕНЬ",
      "username": "tenloca",
      "kind": "folder",
-     "last_post": "2026-11-27T20:16:29+03:00",
+     "last_post": "2026-12-06T08:38:38+03:00",
      "events": 0
     },
     {
