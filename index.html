@@ -193,6 +193,9 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 }
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
+.known{color:var(--accent);font-weight:700;margin-right:5px;font-size:.95em}
+.ev .known{margin-right:3px}
+.sv-text .known{color:#ffb27a}
 /* ---------- истории (прототип, ?stories=1) ---------- */
 .stories{display:flex;gap:12px;overflow-x:auto;padding:10px 4px 4px;margin:0 -4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .stories::-webkit-scrollbar{display:none}
@@ -301,6 +304,9 @@ if (PUPA) {
 function saveInterests() { try { localStorage.setItem('pupa_interests', JSON.stringify([...S.interests])); } catch (_) {} }
 // «Бесплатно»: по строке цены (свободный вход, донат, 0 ₽); цены нет — не знаем, не показываем как бесплатное
 // Таймпад — самый низкий приоритет (Вова 06.12): в дне, ленте и историях всегда в конце
+// проверенные места (Вова там был, places.py) — выше в дне и с маленьким значком
+const KNOWN_MARK = '✻';
+const known = e => e.known ? h('span', { class: 'known', title: `Проверенное место: ${e.known}`, 'aria-label': 'проверенное место' }, KNOWN_MARK) : null;
 const isTp = e => /(^|\.)timepad\.ru\//i.test(String(e.link || '').replace(/^https?:\/\//, ''));
 const isFree = e => /бесплат|free|свободн\S* вход|вход свободн|донат|donat|по желанию|^\s*0\s*(₽|руб)/i.test(e.price || '');
 S.free = (() => { try { return localStorage.getItem('pupa_free') === '1'; } catch (_) { return false; } })();
@@ -500,7 +506,7 @@ function setData(d) {
   const cur = cities[S.city] || {};
   const events = (Array.isArray(cur.events) ? cur.events : [])
     .filter(e => e && e.key && isDate(e.date))
-    .sort((a, b) => a.date.localeCompare(b.date) || isTp(a) - isTp(b) || (a.time || '').localeCompare(b.time || ''));
+    .sort((a, b) => a.date.localeCompare(b.date) || isTp(a) - isTp(b) || !a.known - !b.known || (a.time || '').localeCompare(b.time || ''));
   if (APP_KEY) {  // свои нажатия — поверх данных, пока их не выложили (published_at) и не дольше LOCAL_TTL
     const m = localMarks(), pub = Number(d && d.published_at) || 0;
     for (const [k, x] of Object.entries(m)) if (!x || x.at < pub || Date.now() - x.at > LOCAL_TTL) delete m[k];
@@ -576,7 +582,7 @@ function card(e, inFeed) {
         onerror: ev => { S.badImg.add(e.image); ev.target.remove(); } }) : null;
   return h('article', { class: 'card' + (past ? ' past' : '') }, thumb,
     h('div', { class: 'ch' },
-      h('h3', null, e.title || 'Без названия'),
+      h('h3', null, known(e), e.title || 'Без названия'),
       fit || e.adult ? h('span', { class: 'ch-right' },
         e.adult ? h('span', { class: 'badge a18', title: 'для взрослых' }, '18+') : null,
         fit ? h('span', { class: 'fit', title: `подходит на ${fit} из 5`, 'aria-label': `подходит на ${fit} из 5` },
@@ -622,7 +628,7 @@ function monthGrid(y, m, by, today) {
       title: evs.length ? evs.map(line).join('\n') : null, onclick: () => { S.sel = ds; render(); } },
       h('span', null, d),
       evs.length ? h('span', { class: 'mk' + (going ? ' go' : '') + (evs.length === 1 ? ' dot' : '') }, evs.length > 1 ? evs.length : '') : null,
-      mqWide.matches ? evs.slice(0, shown).map(e => h('span', { class: 'ev' + (e.plan === 'going' ? ' go' : '') }, line(e))) : null,
+      mqWide.matches ? evs.slice(0, shown).map(e => h('span', { class: 'ev' + (e.plan === 'going' ? ' go' : '') }, known(e), line(e))) : null,
       mqWide.matches && evs.length > shown ? h('span', { class: 'more' }, `+${evs.length - shown}`) : null));
   }
   return h('section', { class: 'month' }, h('h2', null, `${MN[m]} ${y}`), g);
@@ -872,7 +878,7 @@ function renderFeed() {
   let list = events.filter(e => e.date >= today);
   if (S.filter === 'fit') list = list.filter(e => (Number(e.fit) || 0) >= 4);
   if (S.filter === 'going') list = list.filter(e => e.plan === 'going');
-  list = list.slice().sort((a, b) => isTp(a) - isTp(b) || ts(b.found) - ts(a.found));
+  list = list.slice().sort((a, b) => isTp(a) - isTp(b) || !a.known - !b.known || ts(b.found) - ts(a.found));
   const chips = !CAN_ACT ? null : h('div', { class: 'chips' }, FILTERS.map(([k, t]) =>
     h('button', { class: 'chip' + (S.filter === k ? ' on' : ''), type: 'button', 'aria-pressed': String(S.filter === k), 'data-f': 'chip:' + k,
       onclick: () => { S.filter = k; render(); } }, t)));
@@ -887,7 +893,7 @@ const stSeen = () => { try { return JSON.parse(localStorage.getItem('pupa_storie
 const stSig = st => st.events.map(e => e.key).sort().join(',');  // порядок зависит от битых картинок — не в счёт
 function stRank(a, b) {  // редкое и с картинкой — первыми, дальше по времени
   const sc = e => (e.hot ? 2 : 0) + (e.image && !S.badImg.has(e.image) ? 1 : 0);
-  return isTp(a) - isTp(b) || sc(b) - sc(a) || (a.date + (a.time || '99:99')).localeCompare(b.date + (b.time || '99:99'));
+  return isTp(a) - isTp(b) || !a.known - !b.known || sc(b) - sc(a) || (a.date + (a.time || '99:99')).localeCompare(b.date + (b.time || '99:99'));
 }
 function buildStories() {
   const { today, events } = S.data;
@@ -952,7 +958,7 @@ function drawStory(dir) {
       : h('div', { class: 'sv-emo' }, stEmoji(st, e)),
     h('div', { class: 'sv-text' },
       h('div', { class: 'sv-when' }, when(e)),
-      h('h3', null, e.title || 'Без названия'),
+      h('h3', null, known(e), e.title || 'Без названия'),
       e.place ? h('div', { class: 'sv-sub' }, e.place) : null,
       e.price ? h('div', { class: 'sv-sub' }, e.price) : null,
       e.why ? h('div', { class: 'sv-why' }, e.why) : null,

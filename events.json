@@ -62,6 +62,39 @@
    "name": "Петербург",
    "events": [
     {
+     "key": "8770683424a8",
+     "title": "Ecstatic Lab: вечер свободного движения",
+     "date": "2026-12-06",
+     "time": "19:30",
+     "place": "Пространство «Манеры», Тележная 8-10, 2 этаж",
+     "price": "2500–3500 ₽",
+     "link": "https://t.me/lifeisecstatic/5688",
+     "source": "Пост в канале",
+     "signup_url": "https://cbiletom.ru/event.php?event=15790&utm_source=tg",
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
+     "author_url": "https://t.me/lifeisecstatic",
+     "image": "https://cdn4.telesco.pe/file/IqQlFMu5e7fsBXgZKS3CTgTaSoomqDbM989rLu3oiipuFOKfvP2wTzQCNCy_0MSwx56i9ozq5F1ikAhKUx7VVS_tU7RzJi0DSeas5mHjWdu9VSFjMYzFO1XW3UN5sl6RY3VqUsLLPc87n5ip17-JkrTf4yOuSoEGpj0hrNgbYiuXjoOGeuD9z__FESpgQ7TUH1jcIjisQbzOeU02LppgfeGedietOmRuQEGxw5fphONcjVEreIpEH_YPsCzALtam1FY0-O7kGedgoGKhqRAAWAbiFAEnr6e3F_yE_Eb4GV5q3qBtWRP_p6w7ObxIrGeaTY3oyiRL-HJB-TCFPzol5Q.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8770683424a8",
+      "3f484e8db253",
+      "be6d1a28ed27",
+      "8b499bcea2a1",
+      "877fb871cf7e",
+      "5a6931d528e6",
+      "f47bbb6d41ed",
+      "c5fbef044616"
+     ],
+     "known": "Манеры",
+     "found": "2026-11-23T12:00:22+03:00"
+    },
+    {
      "key": "664f3add82ea",
      "title": "Групповая медитация Випассаны для старых студентов",
      "date": "2026-12-06",
@@ -84,6 +117,7 @@
       "664f3add82ea",
       "63c8c27dc88a"
      ],
+     "known": null,
      "found": "2026-11-15T19:53:57+03:00"
     },
     {
@@ -112,6 +146,7 @@
       "fec9153ba1cb",
       "3706b1441bd8"
      ],
+     "known": null,
      "found": "2026-11-15T19:53:57+03:00"
     },
     {
@@ -137,6 +172,7 @@
      "keys": [
       "aa69e30072ac"
      ],
+     "known": null,
      "found": "2026-12-05T08:30:00+03:00"
     },
     {
@@ -163,6 +199,7 @@
       "863429668fde",
       "87f2353d5212"
      ],
+     "known": null,
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
@@ -189,6 +226,7 @@
       "da57643f6cc7",
       "48dfbb6533c4"
      ],
+     "known": null,
      "found": "2026-12-02T20:30:00+03:00"
     },
     {
@@ -213,6 +251,7 @@
      "keys": [
       "b4f2a34ce87b"
      ],
+     "known": null,
      "found": "2026-12-03T20:30:06+03:00"
     },
     {
@@ -240,6 +279,7 @@
       "9b1544059447",
       "996db535b300"
      ],
+     "known": null,
      "found": "2026-11-16T02:48:51+03:00"
     },
     {
@@ -267,6 +307,7 @@
       "f8d797aae3a5",
       "6a62a26d9edf"
      ],
+     "known": null,
      "found": "2026-11-15T20:30:01+03:00"
     },
     {
@@ -291,6 +332,7 @@
      "keys": [
       "ae1e2fb19b4d"
      ],
+     "known": null,
      "found": "2026-11-30T20:30:13+03:00"
     },
     {
@@ -315,6 +357,7 @@
      "keys": [
       "f526499d44ae"
      ],
+     "known": null,
      "found": "2026-11-30T20:30:13+03:00"
     },
     {
@@ -340,6 +383,7 @@
       "bdff4862439b",
       "0b10329a467f"
      ],
+     "known": null,
      "found": "2026-11-30T20:30:13+03:00"
     },
     {
@@ -364,6 +408,7 @@
      "keys": [
       "f7b6f8d9eba7"
      ],
+     "known": null,
      "found": "2026-11-28T16:30:00+03:00"
     },
     {
@@ -391,6 +436,7 @@
       "8a2c52ab5000",
       "167acdc15fc5"
      ],
+     "known": null,
      "found": "2026-11-17T20:30:01+03:00"
     },
     {
@@ -415,6 +461,7 @@
      "keys": [
       "5e474cd47d5a"
      ],
+     "known": null,
      "found": "2026-11-30T16:30:01+03:00"
     },
     {
@@ -450,6 +497,7 @@
       "75be8fe4bfca",
       "96d00a72ba29"
      ],
+     "known": null,
      "found": "2026-11-24T08:30:14+03:00"
     },
     {
@@ -475,6 +523,7 @@
      "keys": [
       "d4fbe644cbd2"
      ],
+     "known": null,
      "found": "2026-11-30T08:30:07+03:00"
     },
     {
@@ -500,6 +549,7 @@
       "9d0286d63083",
       "e2ad6b59b372"
      ],
+     "known": null,
      "found": "2026-11-30T08:30:07+03:00"
     },
     {
@@ -525,39 +575,8 @@
      "keys": [
       "bcf6ecdfa4bc"
      ],
+     "known": null,
      "found": "2026-11-30T12:30:13+03:00"
-    },
-    {
-     "key": "8770683424a8",
-     "title": "Ecstatic Lab: вечер свободного движения",
-     "date": "2026-12-06",
-     "time": "19:30",
-     "place": "Пространство «Манеры», Тележная 8-10, 2 этаж",
-     "price": "2500–3500 ₽",
-     "link": "https://t.me/lifeisecstatic/5688",
-     "source": "Пост в канале",
-     "signup_url": "https://cbiletom.ru/event.php?event=15790&utm_source=tg",
-     "cats": [
-      "dance",
-      "body"
-     ],
-     "adult": false,
-     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
-     "author_url": "https://t.me/lifeisecstatic",
-     "image": "https://cdn4.telesco.pe/file/IqQlFMu5e7fsBXgZKS3CTgTaSoomqDbM989rLu3oiipuFOKfvP2wTzQCNCy_0MSwx56i9ozq5F1ikAhKUx7VVS_tU7RzJi0DSeas5mHjWdu9VSFjMYzFO1XW3UN5sl6RY3VqUsLLPc87n5ip17-JkrTf4yOuSoEGpj0hrNgbYiuXjoOGeuD9z__FESpgQ7TUH1jcIjisQbzOeU02LppgfeGedietOmRuQEGxw5fphONcjVEreIpEH_YPsCzALtam1FY0-O7kGedgoGKhqRAAWAbiFAEnr6e3F_yE_Eb4GV5q3qBtWRP_p6w7ObxIrGeaTY3oyiRL-HJB-TCFPzol5Q.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "8770683424a8",
-      "3f484e8db253",
-      "be6d1a28ed27",
-      "8b499bcea2a1",
-      "877fb871cf7e",
-      "5a6931d528e6",
-      "f47bbb6d41ed",
-      "c5fbef044616"
-     ],
-     "found": "2026-11-23T12:00:22+03:00"
     },
     {
      "key": "943f2de1611c",
@@ -583,6 +602,7 @@
       "943f2de1611c",
       "c2fd11a86929"
      ],
+     "known": null,
      "found": "2026-11-18T16:30:01+03:00"
     },
     {
@@ -608,6 +628,7 @@
      "keys": [
       "c4a8888ca65c"
      ],
+     "known": null,
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
@@ -634,6 +655,7 @@
       "26fa2f39201d",
       "910d7a65ec86"
      ],
+     "known": null,
      "found": "2026-11-19T20:30:00+03:00"
     },
     {
@@ -659,6 +681,7 @@
      "keys": [
       "064a7bdf6ad2"
      ],
+     "known": null,
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
@@ -684,6 +707,7 @@
      "keys": [
       "d34f5fc34ed8"
      ],
+     "known": null,
      "found": "2026-11-23T08:30:26+03:00"
     },
     {
@@ -708,6 +732,7 @@
      "keys": [
       "64092b3e9508"
      ],
+     "known": null,
      "found": "2026-11-23T16:30:05+03:00"
     },
     {
@@ -733,6 +758,7 @@
      "keys": [
       "d49446b53414"
      ],
+     "known": null,
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
@@ -757,6 +783,7 @@
      "keys": [
       "04d3ea112761"
      ],
+     "known": null,
      "found": "2026-11-30T16:30:01+03:00"
     },
     {
@@ -781,6 +808,7 @@
      "keys": [
       "714602d0255a"
      ],
+     "known": null,
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
@@ -805,6 +833,7 @@
      "keys": [
       "0113afcc9a24"
      ],
+     "known": null,
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
@@ -829,6 +858,7 @@
      "keys": [
       "e3f41d615c20"
      ],
+     "known": null,
      "found": "2026-11-30T20:30:13+03:00"
     },
     {
@@ -854,6 +884,7 @@
      "keys": [
       "0f3f3c3425c1"
      ],
+     "known": null,
      "found": "2026-11-24T12:30:00+03:00"
     },
     {
@@ -879,6 +910,7 @@
      "keys": [
       "6d5eecec2111"
      ],
+     "known": null,
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
@@ -904,6 +936,7 @@
      "keys": [
       "25962b1ffdd2"
      ],
+     "known": null,
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
@@ -928,6 +961,7 @@
      "keys": [
       "88d0f56d35a0"
      ],
+     "known": null,
      "found": "2026-11-27T20:30:00+03:00"
     },
     {
@@ -952,6 +986,7 @@
      "keys": [
       "60cfc731bf62"
      ],
+     "known": null,
      "found": "2026-12-05T20:30:00+03:00"
     },
     {
@@ -977,6 +1012,7 @@
      "keys": [
       "5f49fc8f57c2"
      ],
+     "known": null,
      "found": "2026-11-16T02:48:51+03:00"
     },
     {
@@ -1001,6 +1037,7 @@
      "keys": [
       "b219bbae2553"
      ],
+     "known": null,
      "found": "2026-12-05T20:30:00+03:00"
     },
     {
@@ -1026,6 +1063,7 @@
      "keys": [
       "5fa705347ff6"
      ],
+     "known": null,
      "found": "2026-11-18T12:30:00+03:00"
     },
     {
@@ -1050,6 +1088,7 @@
      "keys": [
       "bc79a889b010"
      ],
+     "known": null,
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
@@ -1074,6 +1113,7 @@
      "keys": [
       "4934a69a2cf5"
      ],
+     "known": null,
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
@@ -1101,6 +1141,7 @@
       "643d31cf3df8",
       "98c47e179af4"
      ],
+     "known": null,
      "found": "2026-11-16T02:48:51+03:00"
     },
     {
@@ -1126,6 +1167,7 @@
      "keys": [
       "e845a6b85124"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -1150,6 +1192,7 @@
      "keys": [
       "3848b008172e"
      ],
+     "known": null,
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
@@ -1174,6 +1217,7 @@
      "keys": [
       "e4d3be599fb2"
      ],
+     "known": null,
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
@@ -1199,6 +1243,7 @@
      "keys": [
       "61cd83b7307c"
      ],
+     "known": null,
      "found": "2026-11-16T16:30:02+03:00"
     },
     {
@@ -1223,6 +1268,7 @@
      "keys": [
       "2fc8f4d3c70d"
      ],
+     "known": null,
      "found": "2026-11-20T16:30:08+03:00"
     },
     {
@@ -1248,7 +1294,33 @@
      "keys": [
       "07f6265e8be6"
      ],
+     "known": null,
      "found": "2026-11-26T12:30:00+03:00"
+    },
+    {
+     "key": "a6c885739d9b",
+     "title": "Джем контактной импровизации по средам",
+     "date": "2026-12-09",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cischoolspb/57",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Школа КИ и Перфоманса СПБ",
+     "author_url": "https://t.me/cischoolspb",
+     "image": "https://cdn4.telesco.pe/file/TN9VpmcX4b11mLkQsnZT3NGDutXCy0dpJQo0TKLKwps6ZYFW-jDddjpfvJbt3XZYG5rXRbQ0MhYa_k2Z3DH1QckLFIoFl5sPG5SZtKG5GnjJ230zu33ol82sPOLAtYLnlv-yqDonCO85qPNKcySkCEvjVdeR6J3taVadci7jfHqEtj-ghUqAX6NEzaF-W02_tMBavFP8VLNCJzRGOrneO2Lsy6oWtGF99c36WuqHfjUVSUoQ0r1vsFBSjz3fwxcY8ZBI5VqXORsIisb-oYoyLmFiu-JI7gqceALDY0pt2PLicWgBlEPt3pfRqr0_fWLbeEaZ_VoI-2AU1NE95ChbHA",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a6c885739d9b"
+     ],
+     "known": "КИ по средам",
+     "found": "2026-11-18T08:30:00+03:00"
     },
     {
      "key": "4411042bc885",
@@ -1274,6 +1346,7 @@
      "keys": [
       "4411042bc885"
      ],
+     "known": null,
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
@@ -1300,6 +1373,7 @@
      "keys": [
       "34c7d97c3f98"
      ],
+     "known": null,
      "found": "2026-12-03T16:30:08+03:00"
     },
     {
@@ -1325,6 +1399,7 @@
       "a6c1637a2715",
       "5fc3b62a70bf"
      ],
+     "known": null,
      "found": "2026-11-23T12:30:21+03:00"
     },
     {
@@ -1350,31 +1425,8 @@
      "keys": [
       "7bfbec53700c"
      ],
+     "known": null,
      "found": "2026-12-04T08:30:00+03:00"
-    },
-    {
-     "key": "a6c885739d9b",
-     "title": "Джем контактной импровизации по средам",
-     "date": "2026-12-09",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cischoolspb/57",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Школа КИ и Перфоманса СПБ",
-     "author_url": "https://t.me/cischoolspb",
-     "image": "https://cdn4.telesco.pe/file/TN9VpmcX4b11mLkQsnZT3NGDutXCy0dpJQo0TKLKwps6ZYFW-jDddjpfvJbt3XZYG5rXRbQ0MhYa_k2Z3DH1QckLFIoFl5sPG5SZtKG5GnjJ230zu33ol82sPOLAtYLnlv-yqDonCO85qPNKcySkCEvjVdeR6J3taVadci7jfHqEtj-ghUqAX6NEzaF-W02_tMBavFP8VLNCJzRGOrneO2Lsy6oWtGF99c36WuqHfjUVSUoQ0r1vsFBSjz3fwxcY8ZBI5VqXORsIisb-oYoyLmFiu-JI7gqceALDY0pt2PLicWgBlEPt3pfRqr0_fWLbeEaZ_VoI-2AU1NE95ChbHA",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "a6c885739d9b"
-     ],
-     "found": "2026-11-18T08:30:00+03:00"
     },
     {
      "key": "29b15e45131d",
@@ -1398,6 +1450,7 @@
      "keys": [
       "29b15e45131d"
      ],
+     "known": null,
      "found": "2026-12-03T20:30:06+03:00"
     },
     {
@@ -1423,6 +1476,7 @@
      "keys": [
       "e8d6c5b57f17"
      ],
+     "known": null,
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
@@ -1448,6 +1502,7 @@
      "keys": [
       "23b6466a8ca2"
      ],
+     "known": null,
      "found": "2026-11-28T20:30:00+03:00"
     },
     {
@@ -1472,6 +1527,7 @@
      "keys": [
       "702d8090a30f"
      ],
+     "known": null,
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
@@ -1497,6 +1553,7 @@
      "keys": [
       "917edb11c7d9"
      ],
+     "known": null,
      "found": "2026-11-28T16:30:00+03:00"
     },
     {
@@ -1522,6 +1579,7 @@
      "keys": [
       "d91f5378322b"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -1546,6 +1604,7 @@
      "keys": [
       "8d1b863d0907"
      ],
+     "known": null,
      "found": "2026-12-05T20:30:00+03:00"
     },
     {
@@ -1570,6 +1629,7 @@
      "keys": [
       "a00415b365bb"
      ],
+     "known": null,
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
@@ -1595,6 +1655,7 @@
      "keys": [
       "797737f7d6a9"
      ],
+     "known": null,
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
@@ -1619,6 +1680,7 @@
      "keys": [
       "dc5c3c2cf09a"
      ],
+     "known": null,
      "found": "2026-12-03T16:30:08+03:00"
     },
     {
@@ -1643,6 +1705,7 @@
      "keys": [
       "a0aeb13e721e"
      ],
+     "known": null,
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
@@ -1669,6 +1732,7 @@
      "keys": [
       "cb0600290c70"
      ],
+     "known": null,
      "found": "2026-11-15T20:30:01+03:00"
     },
     {
@@ -1694,6 +1758,7 @@
      "keys": [
       "a5f29f871247"
      ],
+     "known": null,
      "found": "2026-11-23T12:30:21+03:00"
     },
     {
@@ -1718,6 +1783,7 @@
      "keys": [
       "735e90635eaa"
      ],
+     "known": null,
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
@@ -1742,6 +1808,7 @@
      "keys": [
       "dfcf735e4bff"
      ],
+     "known": null,
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
@@ -1766,6 +1833,7 @@
      "keys": [
       "ea66fe9ab47c"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -1792,6 +1860,7 @@
       "c7f7eabc89ff",
       "de8728f30077"
      ],
+     "known": null,
      "found": "2026-11-19T20:30:00+03:00"
     },
     {
@@ -1816,6 +1885,7 @@
      "keys": [
       "8fc521c11168"
      ],
+     "known": null,
      "found": "2026-12-06T12:30:01+03:00"
     },
     {
@@ -1843,6 +1913,7 @@
       "bb33adbb0549",
       "b93093176d19"
      ],
+     "known": null,
      "found": "2026-11-15T19:53:57+03:00"
     },
     {
@@ -1867,6 +1938,7 @@
      "keys": [
       "3333fd07613c"
      ],
+     "known": null,
      "found": "2026-12-01T12:30:00+03:00"
     },
     {
@@ -1892,6 +1964,7 @@
      "keys": [
       "670c713fa440"
      ],
+     "known": null,
      "found": "2026-12-04T20:30:03+03:00"
     },
     {
@@ -1916,6 +1989,7 @@
      "keys": [
       "efbb42fc2f6b"
      ],
+     "known": null,
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
@@ -1940,6 +2014,7 @@
      "keys": [
       "7d2cdc741951"
      ],
+     "known": null,
      "found": "2026-12-03T20:30:06+03:00"
     },
     {
@@ -1964,6 +2039,7 @@
      "keys": [
       "ce4bd62ce129"
      ],
+     "known": null,
      "found": "2026-11-29T12:30:01+03:00"
     },
     {
@@ -1988,6 +2064,7 @@
      "keys": [
       "ec95ac006a62"
      ],
+     "known": null,
      "found": "2026-11-29T20:30:03+03:00"
     },
     {
@@ -2012,6 +2089,7 @@
      "keys": [
       "1c05d26d4bb6"
      ],
+     "known": null,
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
@@ -2037,6 +2115,7 @@
       "e070318ecc47",
       "3dd630fe6f86"
      ],
+     "known": null,
      "found": "2026-12-01T20:30:01+03:00"
     },
     {
@@ -2062,6 +2141,7 @@
      "keys": [
       "2ab87d42b378"
      ],
+     "known": null,
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
@@ -2087,6 +2167,7 @@
      "keys": [
       "a3ab0d4e9d6f"
      ],
+     "known": null,
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
@@ -2114,6 +2195,7 @@
       "72c4faf34f2a",
       "b6ed071eabc3"
      ],
+     "known": null,
      "found": "2026-11-15T19:53:57+03:00"
     },
     {
@@ -2139,6 +2221,7 @@
      "keys": [
       "3204fb8e2f89"
      ],
+     "known": null,
      "found": "2026-11-18T16:30:01+03:00"
     },
     {
@@ -2163,6 +2246,7 @@
      "keys": [
       "9ef2776e9f9c"
      ],
+     "known": null,
      "found": "2026-12-04T20:30:03+03:00"
     },
     {
@@ -2188,6 +2272,7 @@
      "keys": [
       "c047d4257fba"
      ],
+     "known": null,
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
@@ -2212,6 +2297,7 @@
      "keys": [
       "216567745fcb"
      ],
+     "known": null,
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
@@ -2242,6 +2328,7 @@
       "ffd182f735cd",
       "cc2d0400ddd3"
      ],
+     "known": null,
      "found": "2026-12-01T12:30:00+03:00"
     },
     {
@@ -2266,6 +2353,7 @@
      "keys": [
       "375cec5cbcad"
      ],
+     "known": null,
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
@@ -2292,6 +2380,7 @@
       "8510c3a535c5",
       "d092999a069b"
      ],
+     "known": null,
      "found": "2026-11-27T09:00:02+03:00"
     },
     {
@@ -2325,6 +2414,7 @@
       "71e725b8e63c",
       "34b4e498bec2"
      ],
+     "known": null,
      "found": "2026-11-16T02:48:51+03:00"
     },
     {
@@ -2351,6 +2441,7 @@
       "9725b7c284ef",
       "8fb4d32687e1"
      ],
+     "known": null,
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
@@ -2375,6 +2466,7 @@
      "keys": [
       "bbb09284ecac"
      ],
+     "known": null,
      "found": "2026-11-21T20:30:00+03:00"
     },
     {
@@ -2399,6 +2491,7 @@
      "keys": [
       "de5ffdeacf6a"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -2423,6 +2516,7 @@
      "keys": [
       "b908c80cce08"
      ],
+     "known": null,
      "found": "2026-11-24T12:30:00+03:00"
     },
     {
@@ -2447,6 +2541,7 @@
      "keys": [
       "cada51ffb56c"
      ],
+     "known": null,
      "found": "2026-11-28T16:30:00+03:00"
     },
     {
@@ -2471,6 +2566,7 @@
      "keys": [
       "7d5adef8de33"
      ],
+     "known": null,
      "found": "2026-11-26T12:30:00+03:00"
     },
     {
@@ -2496,6 +2592,7 @@
      "keys": [
       "ba15285a83f4"
      ],
+     "known": null,
      "found": "2026-11-30T16:30:01+03:00"
     },
     {
@@ -2520,6 +2617,7 @@
      "keys": [
       "ba831182632c"
      ],
+     "known": null,
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
@@ -2545,6 +2643,7 @@
      "keys": [
       "32ca76bd3011"
      ],
+     "known": null,
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
@@ -2570,6 +2669,7 @@
      "keys": [
       "510d0399631b"
      ],
+     "known": null,
      "found": "2026-11-26T16:30:08+03:00"
     },
     {
@@ -2596,6 +2696,7 @@
      "keys": [
       "438ccb9b16bd"
      ],
+     "known": null,
      "found": "2026-11-24T12:30:00+03:00"
     },
     {
@@ -2620,6 +2721,7 @@
      "keys": [
       "9a57cbfb33cb"
      ],
+     "known": null,
      "found": "2026-11-29T12:30:01+03:00"
     },
     {
@@ -2644,6 +2746,7 @@
      "keys": [
       "096655598c87"
      ],
+     "known": null,
      "found": "2026-11-24T12:30:00+03:00"
     },
     {
@@ -2669,6 +2772,7 @@
      "keys": [
       "97fde34fa0e3"
      ],
+     "known": null,
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
@@ -2694,6 +2798,7 @@
      "keys": [
       "b2ae66c622c9"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -2720,6 +2825,7 @@
      "keys": [
       "caccd620e453"
      ],
+     "known": null,
      "found": "2026-11-28T16:30:00+03:00"
     },
     {
@@ -2744,6 +2850,7 @@
      "keys": [
       "10d9b23373c3"
      ],
+     "known": null,
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
@@ -2768,6 +2875,7 @@
      "keys": [
       "9a301a99e1ae"
      ],
+     "known": null,
      "found": "2026-11-18T08:30:00+03:00"
     },
     {
@@ -2792,6 +2900,7 @@
      "keys": [
       "61fc98e86672"
      ],
+     "known": null,
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
@@ -2817,6 +2926,7 @@
      "keys": [
       "42bd64c797c5"
      ],
+     "known": null,
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
@@ -2843,6 +2953,7 @@
      "keys": [
       "977e235e7b4a"
      ],
+     "known": null,
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
@@ -2868,6 +2979,7 @@
      "keys": [
       "e6d266e8999c"
      ],
+     "known": null,
      "found": "2026-11-18T20:30:00+03:00"
     },
     {
@@ -2892,6 +3004,7 @@
      "keys": [
       "5f1c43ab4d3d"
      ],
+     "known": null,
      "found": "2026-12-03T08:30:00+03:00"
     },
     {
@@ -2918,6 +3031,7 @@
      "keys": [
       "c901c484bf71"
      ],
+     "known": null,
      "found": "2026-12-02T20:30:00+03:00"
     },
     {
@@ -2943,6 +3057,7 @@
      "keys": [
       "3e99eb1ec07b"
      ],
+     "known": null,
      "found": "2026-11-15T20:30:01+03:00"
     },
     {
@@ -2967,6 +3082,7 @@
      "keys": [
       "798bbfcadd79"
      ],
+     "known": null,
      "found": "2026-12-01T12:30:00+03:00"
     },
     {
@@ -2992,6 +3108,7 @@
      "keys": [
       "48a49ec33e72"
      ],
+     "known": null,
      "found": "2026-11-24T16:30:26+03:00"
     },
     {
@@ -3017,6 +3134,7 @@
      "keys": [
       "03f38c336457"
      ],
+     "known": null,
      "found": "2026-12-02T20:30:00+03:00"
     },
     {
@@ -3041,6 +3159,7 @@
      "keys": [
       "3fd75a73b95f"
      ],
+     "known": null,
      "found": "2026-12-06T12:30:01+03:00"
     },
     {
@@ -3065,6 +3184,7 @@
      "keys": [
       "b348ab3c2287"
      ],
+     "known": null,
      "found": "2026-11-28T16:30:00+03:00"
     },
     {
@@ -3089,6 +3209,7 @@
      "keys": [
       "9c498fde9029"
      ],
+     "known": null,
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
@@ -3113,6 +3234,7 @@
      "keys": [
       "b479476b3da3"
      ],
+     "known": null,
      "found": "2026-11-20T12:30:10+03:00"
     },
     {
@@ -3137,6 +3259,7 @@
      "keys": [
       "83dd4bb4c1b7"
      ],
+     "known": null,
      "found": "2026-11-30T20:30:13+03:00"
     },
     {
@@ -3162,6 +3285,7 @@
      "keys": [
       "7b6b23db33fa"
      ],
+     "known": null,
      "found": "2026-12-04T12:30:00+03:00"
     },
     {
@@ -3187,6 +3311,7 @@
      "keys": [
       "1e420e2b5913"
      ],
+     "known": null,
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
@@ -3212,6 +3337,7 @@
      "keys": [
       "5b9d3447b7ab"
      ],
+     "known": null,
      "found": "2026-12-04T12:30:00+03:00"
     },
     {
@@ -3239,6 +3365,7 @@
       "644bf5ca9d12",
       "2b903a883915"
      ],
+     "known": null,
      "found": "2026-12-01T20:30:01+03:00"
     },
     {
@@ -3264,6 +3391,7 @@
      "keys": [
       "e9c88ae0dd11"
      ],
+     "known": null,
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
@@ -3288,6 +3416,7 @@
      "keys": [
       "705c022e72ef"
      ],
+     "known": null,
      "found": "2026-11-29T16:30:00+03:00"
     },
     {
@@ -3312,6 +3441,7 @@
      "keys": [
       "dfea496870ec"
      ],
+     "known": null,
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
@@ -3336,6 +3466,7 @@
      "keys": [
       "f62e20ce6468"
      ],
+     "known": null,
      "found": "2026-12-02T20:30:00+03:00"
     },
     {
@@ -3360,6 +3491,7 @@
      "keys": [
       "1a82d1ee0d1d"
      ],
+     "known": null,
      "found": "2026-11-21T20:30:00+03:00"
     },
     {
@@ -3387,7 +3519,33 @@
       "637ac92238c3",
       "7d3aeaf54e14"
      ],
+     "known": null,
      "found": "2026-11-24T08:30:14+03:00"
+    },
+    {
+     "key": "83e33eb627a5",
+     "title": "Джем контактной импровизации по средам",
+     "date": "2026-12-16",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cischoolspb/57",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Школа КИ и Перфоманса СПБ",
+     "author_url": "https://t.me/cischoolspb",
+     "image": "https://cdn4.telesco.pe/file/TN9VpmcX4b11mLkQsnZT3NGDutXCy0dpJQo0TKLKwps6ZYFW-jDddjpfvJbt3XZYG5rXRbQ0MhYa_k2Z3DH1QckLFIoFl5sPG5SZtKG5GnjJ230zu33ol82sPOLAtYLnlv-yqDonCO85qPNKcySkCEvjVdeR6J3taVadci7jfHqEtj-ghUqAX6NEzaF-W02_tMBavFP8VLNCJzRGOrneO2Lsy6oWtGF99c36WuqHfjUVSUoQ0r1vsFBSjz3fwxcY8ZBI5VqXORsIisb-oYoyLmFiu-JI7gqceALDY0pt2PLicWgBlEPt3pfRqr0_fWLbeEaZ_VoI-2AU1NE95ChbHA",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "83e33eb627a5"
+     ],
+     "known": "КИ по средам",
+     "found": "2026-11-18T08:30:00+03:00"
     },
     {
      "key": "bb6ecdef8690",
@@ -3411,6 +3569,7 @@
      "keys": [
       "bb6ecdef8690"
      ],
+     "known": null,
      "found": "2026-11-19T20:30:00+03:00"
     },
     {
@@ -3435,6 +3594,7 @@
      "keys": [
       "1055a64c55e0"
      ],
+     "known": null,
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
@@ -3459,31 +3619,8 @@
      "keys": [
       "83d8d37fb18c"
      ],
+     "known": null,
      "found": "2026-12-05T20:30:00+03:00"
-    },
-    {
-     "key": "83e33eb627a5",
-     "title": "Джем контактной импровизации по средам",
-     "date": "2026-12-16",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cischoolspb/57",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Школа КИ и Перфоманса СПБ",
-     "author_url": "https://t.me/cischoolspb",
-     "image": "https://cdn4.telesco.pe/file/TN9VpmcX4b11mLkQsnZT3NGDutXCy0dpJQo0TKLKwps6ZYFW-jDddjpfvJbt3XZYG5rXRbQ0MhYa_k2Z3DH1QckLFIoFl5sPG5SZtKG5GnjJ230zu33ol82sPOLAtYLnlv-yqDonCO85qPNKcySkCEvjVdeR6J3taVadci7jfHqEtj-ghUqAX6NEzaF-W02_tMBavFP8VLNCJzRGOrneO2Lsy6oWtGF99c36WuqHfjUVSUoQ0r1vsFBSjz3fwxcY8ZBI5VqXORsIisb-oYoyLmFiu-JI7gqceALDY0pt2PLicWgBlEPt3pfRqr0_fWLbeEaZ_VoI-2AU1NE95ChbHA",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "83e33eb627a5"
-     ],
-     "found": "2026-11-18T08:30:00+03:00"
     },
     {
      "key": "21ff5da33a21",
@@ -3508,6 +3645,7 @@
      "keys": [
       "21ff5da33a21"
      ],
+     "known": null,
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
@@ -3532,6 +3670,7 @@
      "keys": [
       "9e74ac164c1a"
      ],
+     "known": null,
      "found": "2026-12-02T20:30:00+03:00"
     },
     {
@@ -3556,6 +3695,7 @@
      "keys": [
       "b7dfcc79bf51"
      ],
+     "known": null,
      "found": "2026-11-21T20:30:00+03:00"
     },
     {
@@ -3580,6 +3720,7 @@
      "keys": [
       "52a3fef3eef4"
      ],
+     "known": null,
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
@@ -3604,6 +3745,7 @@
      "keys": [
       "6aece16690d9"
      ],
+     "known": null,
      "found": "2026-11-30T16:30:01+03:00"
     },
     {
@@ -3628,6 +3770,7 @@
      "keys": [
       "beb84194ed5a"
      ],
+     "known": null,
      "found": "2026-12-05T20:30:00+03:00"
     },
     {
@@ -3653,6 +3796,7 @@
      "keys": [
       "8d7255004fe7"
      ],
+     "known": null,
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
@@ -3677,6 +3821,7 @@
      "keys": [
       "665e1a9ec56e"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -3702,6 +3847,7 @@
      "keys": [
       "41954d9d9b1c"
      ],
+     "known": null,
      "found": "2026-11-22T08:30:15+03:00"
     },
     {
@@ -3727,6 +3873,7 @@
      "keys": [
       "653043713f8f"
      ],
+     "known": null,
      "found": "2026-11-24T12:30:00+03:00"
     },
     {
@@ -3751,6 +3898,7 @@
      "keys": [
       "85343e5ec830"
      ],
+     "known": null,
      "found": "2026-11-19T20:30:00+03:00"
     },
     {
@@ -3776,6 +3924,7 @@
      "keys": [
       "1a45c0e06de4"
      ],
+     "known": null,
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
@@ -3800,6 +3949,7 @@
      "keys": [
       "279f38c15ff5"
      ],
+     "known": null,
      "found": "2026-11-19T20:30:00+03:00"
     },
     {
@@ -3824,6 +3974,7 @@
      "keys": [
       "2a140dd9ba5f"
      ],
+     "known": null,
      "found": "2026-11-21T20:30:00+03:00"
     },
     {
@@ -3848,6 +3999,7 @@
      "keys": [
       "5da9b0296499"
      ],
+     "known": null,
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
@@ -3873,6 +4025,7 @@
      "keys": [
       "da70d0e16fb1"
      ],
+     "known": null,
      "found": "2026-12-02T20:30:00+03:00"
     },
     {
@@ -3898,6 +4051,7 @@
      "keys": [
       "0712bcac04ce"
      ],
+     "known": null,
      "found": "2026-11-23T12:30:21+03:00"
     },
     {
@@ -3922,6 +4076,7 @@
      "keys": [
       "25072dd08aec"
      ],
+     "known": null,
      "found": "2026-11-29T12:30:01+03:00"
     },
     {
@@ -3946,6 +4101,7 @@
      "keys": [
       "fbdd9231281f"
      ],
+     "known": null,
      "found": "2026-11-29T20:30:03+03:00"
     },
     {
@@ -3970,6 +4126,7 @@
      "keys": [
       "3e5bcbcdd653"
      ],
+     "known": null,
      "found": "2026-11-18T16:30:01+03:00"
     },
     {
@@ -3995,6 +4152,7 @@
      "keys": [
       "9a7b855d2090"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -4019,6 +4177,7 @@
      "keys": [
       "adb4fd69bf2f"
      ],
+     "known": null,
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
@@ -4044,6 +4203,7 @@
      "keys": [
       "cff6cf1f1468"
      ],
+     "known": null,
      "found": "2026-11-30T16:30:01+03:00"
     },
     {
@@ -4069,6 +4229,7 @@
      "keys": [
       "145e0bc83cf2"
      ],
+     "known": null,
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
@@ -4094,6 +4255,7 @@
      "keys": [
       "5d6d2cada061"
      ],
+     "known": null,
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
@@ -4119,6 +4281,7 @@
      "keys": [
       "79bea0be962a"
      ],
+     "known": null,
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
@@ -4143,6 +4306,7 @@
      "keys": [
       "ed6fdf22eb90"
      ],
+     "known": null,
      "found": "2026-12-04T20:30:03+03:00"
     },
     {
@@ -4168,6 +4332,7 @@
      "keys": [
       "cf40c2331fcd"
      ],
+     "known": null,
      "found": "2026-12-03T16:30:08+03:00"
     },
     {
@@ -4192,6 +4357,7 @@
      "keys": [
       "cc41c42cf76d"
      ],
+     "known": null,
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
@@ -4217,6 +4383,7 @@
      "keys": [
       "525989766ec8"
      ],
+     "known": null,
      "found": "2026-11-24T08:30:14+03:00"
     },
     {
@@ -4241,6 +4408,7 @@
      "keys": [
       "36b14a36ad3f"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -4265,6 +4433,7 @@
      "keys": [
       "606749d0e0ec"
      ],
+     "known": null,
      "found": "2026-11-24T16:30:26+03:00"
     },
     {
@@ -4289,6 +4458,7 @@
      "keys": [
       "d187053d6cfa"
      ],
+     "known": null,
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
@@ -4314,6 +4484,7 @@
      "keys": [
       "9293cd59c93e"
      ],
+     "known": null,
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
@@ -4338,6 +4509,7 @@
      "keys": [
       "1511233a32f9"
      ],
+     "known": null,
      "found": "2026-11-29T12:30:01+03:00"
     },
     {
@@ -4364,6 +4536,7 @@
      "keys": [
       "73c89b760680"
      ],
+     "known": null,
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
@@ -4388,6 +4561,7 @@
      "keys": [
       "2e9f8f9e8659"
      ],
+     "known": null,
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
@@ -4412,6 +4586,7 @@
      "keys": [
       "6466e059ebd3"
      ],
+     "known": null,
      "found": "2026-12-01T12:30:00+03:00"
     },
     {
@@ -4436,6 +4611,7 @@
      "keys": [
       "254d81c5bd52"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -4460,6 +4636,7 @@
      "keys": [
       "f705ada785d6"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -4485,6 +4662,7 @@
      "keys": [
       "ece94d5a6a2a"
      ],
+     "known": null,
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
@@ -4509,6 +4687,7 @@
      "keys": [
       "fd9e460e9e64"
      ],
+     "known": null,
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
@@ -4535,6 +4714,7 @@
       "8d83a95bfbce",
       "3e84ca92bb00"
      ],
+     "known": null,
      "found": "2026-12-03T16:30:08+03:00"
     },
     {
@@ -4559,6 +4739,7 @@
      "keys": [
       "f975b8f82daa"
      ],
+     "known": null,
      "found": "2026-12-03T20:30:06+03:00"
     },
     {
@@ -4584,6 +4765,7 @@
      "keys": [
       "06f058b39659"
      ],
+     "known": null,
      "found": "2026-11-25T20:30:01+03:00"
     },
     {
@@ -4608,6 +4790,7 @@
      "keys": [
       "2d5f5386f8be"
      ],
+     "known": null,
      "found": "2026-11-30T16:30:01+03:00"
     },
     {
@@ -4632,6 +4815,7 @@
      "keys": [
       "ac034459661a"
      ],
+     "known": null,
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
@@ -4657,6 +4841,7 @@
      "keys": [
       "9b19f18e018c"
      ],
+     "known": null,
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
@@ -4682,6 +4867,7 @@
      "keys": [
       "bf343f3a70b2"
      ],
+     "known": null,
      "found": "2026-12-05T12:30:03+03:00"
     },
     {
@@ -4706,6 +4892,7 @@
      "keys": [
       "0ce5f60636ea"
      ],
+     "known": null,
      "found": "2026-11-23T12:30:21+03:00"
     },
     {
@@ -4731,6 +4918,7 @@
      "keys": [
       "434c932151d4"
      ],
+     "known": null,
      "found": "2026-11-26T12:30:00+03:00"
     },
     {
@@ -4756,6 +4944,7 @@
      "keys": [
       "89fb40ea3bee"
      ],
+     "known": null,
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
@@ -4780,6 +4969,7 @@
      "keys": [
       "e667cfbd76d2"
      ],
+     "known": null,
      "found": "2026-11-21T20:30:00+03:00"
     },
     {
@@ -4804,6 +4994,7 @@
      "keys": [
       "848d47d8f027"
      ],
+     "known": null,
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
@@ -4828,6 +5019,7 @@
      "keys": [
       "4ba64f874dc4"
      ],
+     "known": null,
      "found": "2026-12-06T08:30:00+03:00"
     },
     {
@@ -4853,31 +5045,8 @@
      "keys": [
       "668306882c1d"
      ],
+     "known": null,
      "found": "2026-11-16T16:30:02+03:00"
-    },
-    {
-     "key": "d115c0f6d4a3",
-     "title": "Обнимательная встреча",
-     "date": "2026-12-23",
-     "time": "19:00",
-     "place": null,
-     "price": "2900₽",
-     "link": "https://t.me/cuddlepiter/5561",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://cdn4.telesco.pe/file/SzhpnBErNfETlKrmwyv8JPjSTV2hb-y6ZRQXyF608cPG943xfLizETt3y4rBiKlW1QbS1GlRfZgtNeSts8BCckbIKzd9C_xUAATCJz6HtNq-hW3cZdNnDGZNBIQkxtQnLmps96YYTYWXnUH8P9aT2LGVuc4Rp3O9e2zBadu-Eiy55C-vyI9ZCJ3b98vQqG0yZmSHa41ROV7TCOhPenDRze4RUxujYCBLqJhJQEDxdy4lv_4sPZH2zS2OxhffQd2_EXwLETbiCpMdHOAxq10Qih_8viGTBIrE7tVHIgy714bFSWmwxcypSnpe7u_sQCsj-aMv8fxXituQCzIEkUHvNQ",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "d115c0f6d4a3"
-     ],
-     "found": "2026-11-25T16:30:12+03:00"
     },
     {
      "key": "d7a4c82ce90e",
@@ -4901,7 +5070,33 @@
      "keys": [
       "d7a4c82ce90e"
      ],
+     "known": "КИ по средам",
      "found": "2026-11-18T08:30:00+03:00"
+    },
+    {
+     "key": "d115c0f6d4a3",
+     "title": "Обнимательная встреча",
+     "date": "2026-12-23",
+     "time": "19:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddlepiter/5561",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": "https://cdn4.telesco.pe/file/SzhpnBErNfETlKrmwyv8JPjSTV2hb-y6ZRQXyF608cPG943xfLizETt3y4rBiKlW1QbS1GlRfZgtNeSts8BCckbIKzd9C_xUAATCJz6HtNq-hW3cZdNnDGZNBIQkxtQnLmps96YYTYWXnUH8P9aT2LGVuc4Rp3O9e2zBadu-Eiy55C-vyI9ZCJ3b98vQqG0yZmSHa41ROV7TCOhPenDRze4RUxujYCBLqJhJQEDxdy4lv_4sPZH2zS2OxhffQd2_EXwLETbiCpMdHOAxq10Qih_8viGTBIrE7tVHIgy714bFSWmwxcypSnpe7u_sQCsj-aMv8fxXituQCzIEkUHvNQ",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d115c0f6d4a3"
+     ],
+     "known": null,
+     "found": "2026-11-25T16:30:12+03:00"
     },
     {
      "key": "0ebc281fe77c",
@@ -4926,6 +5121,7 @@
      "keys": [
       "0ebc281fe77c"
      ],
+     "known": null,
      "found": "2026-11-27T08:30:15+03:00"
     },
     {
@@ -4950,6 +5146,7 @@
      "keys": [
       "f9decf2117f2"
      ],
+     "known": null,
      "found": "2026-11-16T20:30:04+03:00"
     },
     {
@@ -4974,6 +5171,7 @@
      "keys": [
       "c668a1f48c2a"
      ],
+     "known": null,
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
@@ -4999,6 +5197,7 @@
      "keys": [
       "190c43e95553"
      ],
+     "known": null,
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
@@ -5024,6 +5223,7 @@
      "keys": [
       "9f4f1d4e1176"
      ],
+     "known": null,
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
@@ -5049,6 +5249,7 @@
      "keys": [
       "d8a3b8cf598e"
      ],
+     "known": null,
      "found": "2026-11-27T08:30:15+03:00"
     },
     {
@@ -5073,6 +5274,7 @@
      "keys": [
       "8f502597f375"
      ],
+     "known": null,
      "found": "2026-11-30T16:30:01+03:00"
     },
     {
@@ -5097,6 +5299,7 @@
      "keys": [
       "ddee73c0f127"
      ],
+     "known": null,
      "found": "2026-11-26T12:30:00+03:00"
     },
     {
@@ -5121,6 +5324,7 @@
      "keys": [
       "7a8fa6098d1f"
      ],
+     "known": null,
      "found": "2026-11-21T20:30:00+03:00"
     },
     {
@@ -5145,6 +5349,7 @@
      "keys": [
       "f11e3d46ac90"
      ],
+     "known": null,
      "found": "2026-11-29T20:30:03+03:00"
     },
     {
@@ -5169,6 +5374,7 @@
      "keys": [
       "a3442e3c0d89"
      ],
+     "known": null,
      "found": "2026-11-24T16:30:26+03:00"
     },
     {
@@ -5194,6 +5400,7 @@
      "keys": [
       "b308372c8645"
      ],
+     "known": null,
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
@@ -5218,6 +5425,7 @@
      "keys": [
       "0754ab7b9e85"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -5244,6 +5452,7 @@
       "d33f194d8503",
       "76dc5bffdd5e"
      ],
+     "known": null,
      "found": "2026-12-02T20:30:00+03:00"
     },
     {
@@ -5269,6 +5478,7 @@
      "keys": [
       "1d674762c946"
      ],
+     "known": null,
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
@@ -5295,6 +5505,7 @@
       "cb99243cdf00",
       "e71d3280c03e"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -5319,6 +5530,7 @@
      "keys": [
       "65eeb0b9142d"
      ],
+     "known": null,
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
@@ -5343,6 +5555,7 @@
      "keys": [
       "3e0b170b4a7b"
      ],
+     "known": null,
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
@@ -5367,6 +5580,7 @@
      "keys": [
       "47c17f08ea53"
      ],
+     "known": null,
      "found": "2026-11-29T12:30:01+03:00"
     },
     {
@@ -5391,6 +5605,7 @@
      "keys": [
       "a9c252af6e77"
      ],
+     "known": null,
      "found": "2026-11-29T20:30:03+03:00"
     },
     {
@@ -5416,6 +5631,7 @@
      "keys": [
       "6dfb69a1cd6d"
      ],
+     "known": null,
      "found": "2026-11-28T20:30:00+03:00"
     },
     {
@@ -5441,6 +5657,7 @@
      "keys": [
       "41b24473388d"
      ],
+     "known": null,
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
@@ -5466,6 +5683,7 @@
      "keys": [
       "60276e8bc814"
      ],
+     "known": null,
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
@@ -5492,6 +5710,7 @@
       "76ae8965de07",
       "9c97833d81cf"
      ],
+     "known": null,
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
@@ -5516,6 +5735,7 @@
      "keys": [
       "a61993c4fe08"
      ],
+     "known": null,
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
@@ -5541,6 +5761,7 @@
      "keys": [
       "c5e408409dcf"
      ],
+     "known": null,
      "found": "2026-11-25T20:30:01+03:00"
     },
     {
@@ -5565,6 +5786,7 @@
      "keys": [
       "92284109b90b"
      ],
+     "known": null,
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
@@ -5590,6 +5812,7 @@
      "keys": [
       "bae0849f6302"
      ],
+     "known": null,
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
@@ -5614,6 +5837,7 @@
      "keys": [
       "6c5253abe999"
      ],
+     "known": null,
      "found": "2026-11-28T16:30:00+03:00"
     },
     {
@@ -5638,6 +5862,7 @@
      "keys": [
       "04653df18642"
      ],
+     "known": null,
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
@@ -5662,6 +5887,7 @@
      "keys": [
       "6d51598c6f64"
      ],
+     "known": null,
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
@@ -5686,6 +5912,7 @@
      "keys": [
       "f6731fc87645"
      ],
+     "known": null,
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
@@ -5710,6 +5937,7 @@
      "keys": [
       "e82c9be62868"
      ],
+     "known": null,
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
@@ -5734,6 +5962,7 @@
      "keys": [
       "7e7962ea36d7"
      ],
+     "known": null,
      "found": "2026-11-29T12:30:01+03:00"
     },
     {
@@ -5758,6 +5987,7 @@
      "keys": [
       "ea7f7b8a194d"
      ],
+     "known": null,
      "found": "2026-11-23T12:30:21+03:00"
     },
     {
@@ -5783,6 +6013,7 @@
      "keys": [
       "d05ee31221f6"
      ],
+     "known": null,
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
@@ -5807,6 +6038,7 @@
      "keys": [
       "b934bd9a671a"
      ],
+     "known": null,
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
@@ -5831,6 +6063,7 @@
      "keys": [
       "353fcd59546c"
      ],
+     "known": null,
      "found": "2026-12-03T08:30:00+03:00"
     },
     {
@@ -5855,6 +6088,7 @@
      "keys": [
       "47cdab565386"
      ],
+     "known": null,
      "found": "2026-11-26T12:30:00+03:00"
     },
     {
@@ -5879,6 +6113,7 @@
      "keys": [
       "01b0ffb6858d"
      ],
+     "known": null,
      "found": "2026-11-23T12:30:21+03:00"
     },
     {
@@ -5903,6 +6138,7 @@
      "keys": [
       "f5d03ecd24ae"
      ],
+     "known": null,
      "found": "2026-11-24T16:30:26+03:00"
     },
     {
@@ -5927,6 +6163,7 @@
      "keys": [
       "276c2d3e0a55"
      ],
+     "known": null,
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
@@ -5952,6 +6189,7 @@
      "keys": [
       "74f3ec1d8665"
      ],
+     "known": null,
      "found": "2026-12-06T12:30:01+03:00"
     },
     {
@@ -5977,6 +6215,7 @@
      "keys": [
       "841756f12a5e"
      ],
+     "known": null,
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
@@ -6002,6 +6241,7 @@
      "keys": [
       "6bba16c917a7"
      ],
+     "known": null,
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
@@ -6026,6 +6266,7 @@
      "keys": [
       "7c5bbd31615a"
      ],
+     "known": null,
      "found": "2026-11-19T20:30:00+03:00"
     },
     {
@@ -6050,6 +6291,7 @@
      "keys": [
       "54b52bf36b88"
      ],
+     "known": null,
      "found": "2026-11-24T12:30:00+03:00"
     },
     {
@@ -6074,6 +6316,7 @@
      "keys": [
       "b447b4b419a2"
      ],
+     "known": null,
      "found": "2026-11-30T16:30:01+03:00"
     },
     {
@@ -6098,7 +6341,33 @@
      "keys": [
       "6d88ae870cee"
      ],
+     "known": null,
      "found": "2026-11-28T12:30:01+03:00"
+    },
+    {
+     "key": "789ef4cdc7e3",
+     "title": "Джем контактной импровизации по средам",
+     "date": "2026-12-30",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cischoolspb/57",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Школа КИ и Перфоманса СПБ",
+     "author_url": "https://t.me/cischoolspb",
+     "image": "https://cdn4.telesco.pe/file/TN9VpmcX4b11mLkQsnZT3NGDutXCy0dpJQo0TKLKwps6ZYFW-jDddjpfvJbt3XZYG5rXRbQ0MhYa_k2Z3DH1QckLFIoFl5sPG5SZtKG5GnjJ230zu33ol82sPOLAtYLnlv-yqDonCO85qPNKcySkCEvjVdeR6J3taVadci7jfHqEtj-ghUqAX6NEzaF-W02_tMBavFP8VLNCJzRGOrneO2Lsy6oWtGF99c36WuqHfjUVSUoQ0r1vsFBSjz3fwxcY8ZBI5VqXORsIisb-oYoyLmFiu-JI7gqceALDY0pt2PLicWgBlEPt3pfRqr0_fWLbeEaZ_VoI-2AU1NE95ChbHA",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "789ef4cdc7e3"
+     ],
+     "known": "КИ по средам",
+     "found": "2026-11-18T08:30:00+03:00"
     },
     {
      "key": "ec84ae39fc7d",
@@ -6122,6 +6391,7 @@
      "keys": [
       "ec84ae39fc7d"
      ],
+     "known": null,
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
@@ -6146,31 +6416,8 @@
      "keys": [
       "1f29f8e5b325"
      ],
+     "known": null,
      "found": "2026-11-25T16:30:12+03:00"
-    },
-    {
-     "key": "789ef4cdc7e3",
-     "title": "Джем контактной импровизации по средам",
-     "date": "2026-12-30",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cischoolspb/57",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Школа КИ и Перфоманса СПБ",
-     "author_url": "https://t.me/cischoolspb",
-     "image": "https://cdn4.telesco.pe/file/TN9VpmcX4b11mLkQsnZT3NGDutXCy0dpJQo0TKLKwps6ZYFW-jDddjpfvJbt3XZYG5rXRbQ0MhYa_k2Z3DH1QckLFIoFl5sPG5SZtKG5GnjJ230zu33ol82sPOLAtYLnlv-yqDonCO85qPNKcySkCEvjVdeR6J3taVadci7jfHqEtj-ghUqAX6NEzaF-W02_tMBavFP8VLNCJzRGOrneO2Lsy6oWtGF99c36WuqHfjUVSUoQ0r1vsFBSjz3fwxcY8ZBI5VqXORsIisb-oYoyLmFiu-JI7gqceALDY0pt2PLicWgBlEPt3pfRqr0_fWLbeEaZ_VoI-2AU1NE95ChbHA",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "789ef4cdc7e3"
-     ],
-     "found": "2026-11-18T08:30:00+03:00"
     },
     {
      "key": "d38cf860426b",
@@ -6194,6 +6441,7 @@
      "keys": [
       "d38cf860426b"
      ],
+     "known": null,
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
@@ -6221,6 +6469,7 @@
       "ad271a7289b4",
       "3fba91347eb7"
      ],
+     "known": null,
      "found": "2026-11-18T16:30:01+03:00"
     },
     {
@@ -6246,6 +6495,7 @@
       "fafdf8ee3b71",
       "055888696f07"
      ],
+     "known": null,
      "found": "2026-11-18T08:30:00+03:00"
     },
     {
@@ -6274,6 +6524,7 @@
       "363c7d73e198",
       "98933b0e37b8"
      ],
+     "known": null,
      "found": "2026-11-17T20:30:01+03:00"
     },
     {
@@ -6299,6 +6550,7 @@
      "keys": [
       "b272aa0e5c56"
      ],
+     "known": null,
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
@@ -6326,6 +6578,7 @@
       "8b1a5c70c34c",
       "9e2a560a67ba"
      ],
+     "known": null,
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
@@ -6350,6 +6603,7 @@
      "keys": [
       "f523d0abfb0f"
      ],
+     "known": null,
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
@@ -6374,6 +6628,7 @@
      "keys": [
       "b3c43c676ad0"
      ],
+     "known": null,
      "found": "2026-11-30T16:30:01+03:00"
     },
     {
@@ -6398,6 +6653,7 @@
      "keys": [
       "c7aab295906b"
      ],
+     "known": null,
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
@@ -6423,6 +6679,7 @@
      "keys": [
       "c18697e3dc39"
      ],
+     "known": null,
      "found": "2026-12-01T20:30:01+03:00"
     },
     {
@@ -6447,6 +6704,7 @@
      "keys": [
       "b275344efc70"
      ],
+     "known": null,
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
@@ -6472,6 +6730,7 @@
      "keys": [
       "cbf84c382d89"
      ],
+     "known": null,
      "found": "2026-11-30T08:30:07+03:00"
     },
     {
@@ -6497,6 +6756,7 @@
      "keys": [
       "b081826732c4"
      ],
+     "known": null,
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
@@ -6522,6 +6782,7 @@
      "keys": [
       "782cf3002fa6"
      ],
+     "known": null,
      "found": "2026-12-03T08:30:00+03:00"
     }
    ],
@@ -6919,6 +7180,7 @@
       "8429f83b16a6",
       "9e5d199f071a"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -6945,6 +7207,7 @@
       "7957fe7dd908",
       "95a46cfce862"
      ],
+     "known": null,
      "found": "2026-12-04T16:45:00+03:00"
     },
     {
@@ -6970,6 +7233,7 @@
       "f7fffef2b47d",
       "15b33d399e74"
      ],
+     "known": null,
      "found": "2026-11-30T12:45:00+03:00"
     },
     {
@@ -6997,6 +7261,7 @@
       "dba98ffcac6c",
       "24ffe005764b"
      ],
+     "known": null,
      "found": "2026-11-30T08:45:13+03:00"
     },
     {
@@ -7024,6 +7289,7 @@
       "972171fcfa8c",
       "5e9e22998972"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -7048,6 +7314,7 @@
      "keys": [
       "704db43d550f"
      ],
+     "known": null,
      "found": "2026-12-06T12:45:13+03:00"
     },
     {
@@ -7072,6 +7339,7 @@
      "keys": [
       "bb5af65b98bc"
      ],
+     "known": null,
      "found": "2026-12-01T12:45:20+03:00"
     },
     {
@@ -7097,6 +7365,7 @@
      "keys": [
       "4071351bb2fe"
      ],
+     "known": null,
      "found": "2026-11-22T20:45:04+03:00"
     },
     {
@@ -7121,6 +7390,7 @@
      "keys": [
       "1a2aa969ae1b"
      ],
+     "known": null,
      "found": "2026-12-03T09:00:00+03:00"
     },
     {
@@ -7145,6 +7415,7 @@
      "keys": [
       "faed5b65e973"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -7170,6 +7441,7 @@
      "keys": [
       "6a3c4fdf9d02"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -7194,6 +7466,7 @@
      "keys": [
       "922abe804111"
      ],
+     "known": null,
      "found": "2026-11-25T16:45:00+03:00"
     },
     {
@@ -7219,6 +7492,7 @@
      "keys": [
       "eb7833d169c4"
      ],
+     "known": null,
      "found": "2026-11-18T12:45:00+03:00"
     },
     {
@@ -7243,6 +7517,7 @@
      "keys": [
       "3c7bb0c0eb5f"
      ],
+     "known": null,
      "found": "2026-12-02T20:45:23+03:00"
     },
     {
@@ -7267,6 +7542,7 @@
      "keys": [
       "bcb70c260f7f"
      ],
+     "known": null,
      "found": "2026-11-27T12:45:00+03:00"
     },
     {
@@ -7291,6 +7567,7 @@
      "keys": [
       "fb040cae0e1b"
      ],
+     "known": null,
      "found": "2026-12-03T16:45:15+03:00"
     },
     {
@@ -7316,6 +7593,7 @@
      "keys": [
       "587def690120"
      ],
+     "known": null,
      "found": "2026-11-23T16:45:01+03:00"
     },
     {
@@ -7340,6 +7618,7 @@
      "keys": [
       "8e79b9056cc5"
      ],
+     "known": null,
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
@@ -7364,6 +7643,7 @@
      "keys": [
       "72501d922e46"
      ],
+     "known": null,
      "found": "2026-11-24T16:45:00+03:00"
     },
     {
@@ -7388,6 +7668,7 @@
      "keys": [
       "52fa90bc030c"
      ],
+     "known": null,
      "found": "2026-11-25T16:45:00+03:00"
     },
     {
@@ -7412,6 +7693,7 @@
      "keys": [
       "4f06d40f4534"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -7436,6 +7718,7 @@
      "keys": [
       "a00a9e7c7a1f"
      ],
+     "known": null,
      "found": "2026-11-25T20:45:14+03:00"
     },
     {
@@ -7460,6 +7743,7 @@
      "keys": [
       "f13d8b553fa2"
      ],
+     "known": null,
      "found": "2026-11-24T12:45:02+03:00"
     },
     {
@@ -7484,6 +7768,7 @@
      "keys": [
       "ed9b4354f8c8"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -7508,6 +7793,7 @@
      "keys": [
       "9f545863bd6f"
      ],
+     "known": null,
      "found": "2026-11-28T08:45:16+03:00"
     },
     {
@@ -7532,6 +7818,7 @@
      "keys": [
       "d9734e9ec28c"
      ],
+     "known": null,
      "found": "2026-11-21T12:45:21+03:00"
     },
     {
@@ -7557,6 +7844,7 @@
      "keys": [
       "d7d060bf880a"
      ],
+     "known": null,
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
@@ -7581,6 +7869,7 @@
      "keys": [
       "9e3be1580d4c"
      ],
+     "known": null,
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
@@ -7606,6 +7895,7 @@
      "keys": [
       "1359fe1fb773"
      ],
+     "known": null,
      "found": "2026-11-29T16:45:06+03:00"
     },
     {
@@ -7631,6 +7921,7 @@
      "keys": [
       "ff5cab6710d9"
      ],
+     "known": null,
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
@@ -7655,6 +7946,7 @@
      "keys": [
       "d770269ef152"
      ],
+     "known": null,
      "found": "2026-12-05T20:45:23+03:00"
     },
     {
@@ -7679,6 +7971,7 @@
      "keys": [
       "642939e74708"
      ],
+     "known": null,
      "found": "2026-11-17T16:45:01+03:00"
     },
     {
@@ -7705,6 +7998,7 @@
       "2681757e93d7",
       "a3edba900905"
      ],
+     "known": null,
      "found": "2026-12-03T20:45:13+03:00"
     },
     {
@@ -7730,6 +8024,7 @@
      "keys": [
       "f4e8d220eb30"
      ],
+     "known": null,
      "found": "2026-11-25T20:45:14+03:00"
     },
     {
@@ -7757,6 +8052,7 @@
       "ae8c79675c60",
       "bc4ca84087f8"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -7785,6 +8081,7 @@
       "3b88d9407d9b",
       "b69d6a72e99b"
      ],
+     "known": null,
      "found": "2026-11-28T12:45:03+03:00"
     },
     {
@@ -7813,6 +8110,7 @@
       "a1e2b0fa3af2",
       "3ecdb3d028e3"
      ],
+     "known": null,
      "found": "2026-11-29T16:45:06+03:00"
     },
     {
@@ -7838,6 +8136,7 @@
      "keys": [
       "151a8821879f"
      ],
+     "known": null,
      "found": "2026-12-03T20:45:13+03:00"
     },
     {
@@ -7862,6 +8161,7 @@
      "keys": [
       "94d9c4a30d80"
      ],
+     "known": null,
      "found": "2026-12-04T16:45:00+03:00"
     },
     {
@@ -7887,6 +8187,7 @@
       "5b5225b384f9",
       "ca5ab346dbcf"
      ],
+     "known": null,
      "found": "2026-12-02T08:45:00+03:00"
     },
     {
@@ -7911,6 +8212,7 @@
      "keys": [
       "015bfd27d29e"
      ],
+     "known": null,
      "found": "2026-12-05T20:45:23+03:00"
     },
     {
@@ -7935,6 +8237,7 @@
      "keys": [
       "cedc5ac89486"
      ],
+     "known": null,
      "found": "2026-11-21T16:45:18+03:00"
     },
     {
@@ -7960,6 +8263,7 @@
      "keys": [
       "f73ab8d578d5"
      ],
+     "known": null,
      "found": "2026-12-05T16:45:00+03:00"
     },
     {
@@ -7984,6 +8288,7 @@
      "keys": [
       "2111dddfd27c"
      ],
+     "known": null,
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
@@ -8008,6 +8313,7 @@
      "keys": [
       "cbcb8630f9d6"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -8033,6 +8339,7 @@
      "keys": [
       "e9fe76aa29fb"
      ],
+     "known": null,
      "found": "2026-11-21T20:45:00+03:00"
     },
     {
@@ -8058,6 +8365,7 @@
      "keys": [
       "e16745ea38c2"
      ],
+     "known": null,
      "found": "2026-12-05T16:45:00+03:00"
     },
     {
@@ -8082,6 +8390,7 @@
      "keys": [
       "1c74d638fa46"
      ],
+     "known": null,
      "found": "2026-11-30T12:45:00+03:00"
     },
     {
@@ -8106,6 +8415,7 @@
      "keys": [
       "98a108ce5f3e"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -8131,6 +8441,7 @@
      "keys": [
       "952bfa3fb21f"
      ],
+     "known": null,
      "found": "2026-12-06T09:00:00+03:00"
     },
     {
@@ -8159,6 +8470,7 @@
       "7b4612583723",
       "3b7094a986dd"
      ],
+     "known": null,
      "found": "2026-11-15T23:19:36+03:00"
     },
     {
@@ -8183,6 +8495,7 @@
      "keys": [
       "9cd19018a395"
      ],
+     "known": null,
      "found": "2026-11-29T12:45:00+03:00"
     },
     {
@@ -8208,6 +8521,7 @@
      "keys": [
       "15daaef9ce97"
      ],
+     "known": null,
      "found": "2026-12-05T16:45:00+03:00"
     },
     {
@@ -8232,6 +8546,7 @@
      "keys": [
       "55fc5f8875c2"
      ],
+     "known": null,
      "found": "2026-12-03T20:45:13+03:00"
     },
     {
@@ -8256,6 +8571,7 @@
      "keys": [
       "2068b037c515"
      ],
+     "known": null,
      "found": "2026-12-03T09:00:00+03:00"
     },
     {
@@ -8281,6 +8597,7 @@
      "keys": [
       "c0aad83f4610"
      ],
+     "known": null,
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
@@ -8305,6 +8622,7 @@
      "keys": [
       "1a811574a76d"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -8329,6 +8647,7 @@
      "keys": [
       "2be8a6d09f67"
      ],
+     "known": null,
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
@@ -8355,6 +8674,7 @@
      "keys": [
       "998d046014a3"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -8380,6 +8700,7 @@
       "042d1f8ded1a",
       "c4030946d2d6"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -8407,6 +8728,7 @@
       "c36414aa546e",
       "5fd7acd1607f"
      ],
+     "known": null,
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
@@ -8431,6 +8753,7 @@
      "keys": [
       "1b39643d0130"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -8455,6 +8778,7 @@
      "keys": [
       "0fe31e2131c9"
      ],
+     "known": null,
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
@@ -8480,6 +8804,7 @@
      "keys": [
       "71c09943aac4"
      ],
+     "known": null,
      "found": "2026-11-22T12:45:19+03:00"
     },
     {
@@ -8504,6 +8829,7 @@
      "keys": [
       "124f4c2a0094"
      ],
+     "known": null,
      "found": "2026-12-04T09:00:00+03:00"
     },
     {
@@ -8528,6 +8854,7 @@
      "keys": [
       "6cc2ddfb97d3"
      ],
+     "known": null,
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
@@ -8552,6 +8879,7 @@
      "keys": [
       "03c259608192"
      ],
+     "known": null,
      "found": "2026-11-24T16:45:00+03:00"
     },
     {
@@ -8576,6 +8904,7 @@
      "keys": [
       "fb85701d69a5"
      ],
+     "known": null,
      "found": "2026-11-21T12:45:21+03:00"
     },
     {
@@ -8600,6 +8929,7 @@
      "keys": [
       "abe3f54751aa"
      ],
+     "known": null,
      "found": "2026-11-24T12:45:02+03:00"
     },
     {
@@ -8624,6 +8954,7 @@
      "keys": [
       "465821b78bc7"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -8648,6 +8979,7 @@
      "keys": [
       "9c77163d1ccf"
      ],
+     "known": null,
      "found": "2026-11-27T12:45:00+03:00"
     },
     {
@@ -8672,6 +9004,7 @@
      "keys": [
       "0b436cc8d5c8"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -8697,6 +9030,7 @@
      "keys": [
       "382377d846df"
      ],
+     "known": null,
      "found": "2026-12-04T16:45:00+03:00"
     },
     {
@@ -8721,6 +9055,7 @@
      "keys": [
       "8a8e650a37d5"
      ],
+     "known": null,
      "found": "2026-11-28T12:45:03+03:00"
     },
     {
@@ -8745,6 +9080,7 @@
      "keys": [
       "2d04ca7a909d"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -8769,6 +9105,7 @@
      "keys": [
       "8797b50237cd"
      ],
+     "known": null,
      "found": "2026-11-30T20:45:18+03:00"
     },
     {
@@ -8793,6 +9130,7 @@
      "keys": [
       "bdd5c75d6e94"
      ],
+     "known": null,
      "found": "2026-11-24T12:45:02+03:00"
     },
     {
@@ -8817,6 +9155,7 @@
      "keys": [
       "b5a5bb9e10f8"
      ],
+     "known": null,
      "found": "2026-12-05T16:45:00+03:00"
     },
     {
@@ -8842,6 +9181,7 @@
      "keys": [
       "ba62668c28b7"
      ],
+     "known": null,
      "found": "2026-11-21T12:45:21+03:00"
     },
     {
@@ -8867,6 +9207,7 @@
      "keys": [
       "8d7dcd9488a0"
      ],
+     "known": null,
      "found": "2026-12-05T12:45:23+03:00"
     },
     {
@@ -8891,6 +9232,7 @@
      "keys": [
       "100ea0aac1b5"
      ],
+     "known": null,
      "found": "2026-11-18T16:45:01+03:00"
     },
     {
@@ -8916,6 +9258,7 @@
      "keys": [
       "aabbc05c1e2f"
      ],
+     "known": null,
      "found": "2026-12-02T12:45:00+03:00"
     },
     {
@@ -8940,6 +9283,7 @@
      "keys": [
       "203de57c5e04"
      ],
+     "known": null,
      "found": "2026-11-27T20:45:00+03:00"
     },
     {
@@ -8965,6 +9309,7 @@
      "keys": [
       "a72362d39f0a"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -8990,7 +9335,34 @@
      "keys": [
       "7b460c0c9bc0"
      ],
+     "known": null,
      "found": "2026-11-20T12:45:23+03:00"
+    },
+    {
+     "key": "6806f791952b",
+     "title": "Женский каддл с практиками перед солнцестоянием",
+     "date": "2026-12-12",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/sensecuddle/1740",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Sense Cuddle Канал",
+     "author_url": "https://t.me/sensecuddle",
+     "image": "https://cdn4.telesco.pe/file/jQtg4L5Tr27i_qu1MvSMK-nLLAhsQYO_rCNMFgs4UDU_IEO0bHO9zMSoeHb_0llL2RZuHz307KwuG-L-sif9DrHjS7tzkUuirWGWcaC7oqPVwHMreGyJQIwB-wyJ3VwqUvLBrP1YZ3nhbewnaotGrvTXs4ebCLWoOID79uVzN0w6Fd3_yw2oMaGX0rKAfrzhOVjk0Dk-ooiNH2pFqhx7YKM7kUVXW3hePXSqZjOdBYlqmWkNv_zCX9sBDt8nkYi3LBa6JE2EJzoUu3kpgObXX2mcqoGCXQL5VXOv6ONzc-vMVCmVtFTWXWfTiB0OGS6SMzRlPs_MtH7rPk5Je-uzqg.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6806f791952b"
+     ],
+     "known": "Sense Cuddle",
+     "found": "2026-11-17T20:45:01+03:00"
     },
     {
      "key": "fbb9da079acd",
@@ -9024,6 +9396,7 @@
       "28678e791227",
       "25e0ff0dae63"
      ],
+     "known": null,
      "found": "2026-11-15T23:19:36+03:00"
     },
     {
@@ -9048,6 +9421,7 @@
      "keys": [
       "a3382aaefff8"
      ],
+     "known": null,
      "found": "2026-11-30T12:45:00+03:00"
     },
     {
@@ -9072,6 +9446,7 @@
      "keys": [
       "561bb66fcd71"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -9097,32 +9472,8 @@
       "f4bc0c4332a5",
       "6caf4223a22a"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
-    },
-    {
-     "key": "6806f791952b",
-     "title": "Женский каддл с практиками перед солнцестоянием",
-     "date": "2026-12-12",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/sensecuddle/1740",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Sense Cuddle Канал",
-     "author_url": "https://t.me/sensecuddle",
-     "image": "https://cdn4.telesco.pe/file/jQtg4L5Tr27i_qu1MvSMK-nLLAhsQYO_rCNMFgs4UDU_IEO0bHO9zMSoeHb_0llL2RZuHz307KwuG-L-sif9DrHjS7tzkUuirWGWcaC7oqPVwHMreGyJQIwB-wyJ3VwqUvLBrP1YZ3nhbewnaotGrvTXs4ebCLWoOID79uVzN0w6Fd3_yw2oMaGX0rKAfrzhOVjk0Dk-ooiNH2pFqhx7YKM7kUVXW3hePXSqZjOdBYlqmWkNv_zCX9sBDt8nkYi3LBa6JE2EJzoUu3kpgObXX2mcqoGCXQL5VXOv6ONzc-vMVCmVtFTWXWfTiB0OGS6SMzRlPs_MtH7rPk5Je-uzqg.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "6806f791952b"
-     ],
-     "found": "2026-11-17T20:45:01+03:00"
     },
     {
      "key": "ec1544cdddbe",
@@ -9146,6 +9497,7 @@
      "keys": [
       "ec1544cdddbe"
      ],
+     "known": null,
      "found": "2026-12-01T12:45:20+03:00"
     },
     {
@@ -9170,6 +9522,7 @@
      "keys": [
       "8e8fbbae2186"
      ],
+     "known": null,
      "found": "2026-11-20T12:45:23+03:00"
     },
     {
@@ -9195,6 +9548,7 @@
      "keys": [
       "737cd17811c9"
      ],
+     "known": null,
      "found": "2026-11-22T08:45:00+03:00"
     },
     {
@@ -9219,6 +9573,7 @@
      "keys": [
       "e5d9bff49380"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -9243,6 +9598,7 @@
      "keys": [
       "eee829e0fcbc"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -9269,6 +9625,7 @@
      "keys": [
       "6ffdf49e9926"
      ],
+     "known": null,
      "found": "2026-12-05T16:45:00+03:00"
     },
     {
@@ -9294,6 +9651,7 @@
      "keys": [
       "14ff4d9429d0"
      ],
+     "known": null,
      "found": "2026-11-26T16:45:00+03:00"
     },
     {
@@ -9319,6 +9677,7 @@
      "keys": [
       "4bd280d7991a"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -9343,6 +9702,7 @@
      "keys": [
       "7b5575b51df6"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -9367,6 +9727,7 @@
      "keys": [
       "71c1111789eb"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -9391,6 +9752,7 @@
      "keys": [
       "c568d938f138"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -9415,6 +9777,7 @@
      "keys": [
       "c3463da0b80d"
      ],
+     "known": null,
      "found": "2026-11-27T12:45:00+03:00"
     },
     {
@@ -9439,6 +9802,7 @@
      "keys": [
       "c781ba0d4650"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -9463,6 +9827,7 @@
      "keys": [
       "7111ad2ab49f"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -9487,6 +9852,7 @@
      "keys": [
       "800f0caabe63"
      ],
+     "known": null,
      "found": "2026-12-01T12:45:20+03:00"
     },
     {
@@ -9511,6 +9877,7 @@
      "keys": [
       "5cb5b4c1075e"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -9536,6 +9903,7 @@
      "keys": [
       "ad52293afcb7"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -9562,6 +9930,7 @@
      "keys": [
       "e3a468085ce3"
      ],
+     "known": null,
      "found": "2026-11-24T12:45:02+03:00"
     },
     {
@@ -9588,6 +9957,7 @@
      "keys": [
       "25c9d85150c3"
      ],
+     "known": null,
      "found": "2026-11-26T12:45:00+03:00"
     },
     {
@@ -9612,6 +9982,7 @@
      "keys": [
       "dd0767c68796"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -9637,6 +10008,7 @@
      "keys": [
       "4a2c907c7430"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -9662,6 +10034,7 @@
      "keys": [
       "e3dc4e90f1a2"
      ],
+     "known": null,
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
@@ -9686,6 +10059,7 @@
      "keys": [
       "a79b3d65286f"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -9714,6 +10088,7 @@
       "5b25a666ce79",
       "79ec24948052"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -9740,6 +10115,7 @@
       "195ca1f301e6",
       "0bb3c9923592"
      ],
+     "known": null,
      "found": "2026-11-19T20:45:28+03:00"
     },
     {
@@ -9765,6 +10141,7 @@
      "keys": [
       "c8eaf959246c"
      ],
+     "known": null,
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
@@ -9790,6 +10167,7 @@
      "keys": [
       "0b43e7c5615e"
      ],
+     "known": null,
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
@@ -9817,6 +10195,7 @@
       "41b0f5518efe",
       "d2252b2c8fee"
      ],
+     "known": null,
      "found": "2026-11-17T20:45:01+03:00"
     },
     {
@@ -9841,6 +10220,7 @@
      "keys": [
       "43725af5e58d"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -9865,6 +10245,7 @@
      "keys": [
       "568c52156db9"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -9889,6 +10270,7 @@
      "keys": [
       "f21bd923c895"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -9914,6 +10296,7 @@
      "keys": [
       "90b9eff49134"
      ],
+     "known": null,
      "found": "2026-11-30T20:45:18+03:00"
     },
     {
@@ -9939,6 +10322,7 @@
      "keys": [
       "553b4cc1753b"
      ],
+     "known": null,
      "found": "2026-11-29T16:45:06+03:00"
     },
     {
@@ -9963,6 +10347,7 @@
      "keys": [
       "17a61a637fd3"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -9987,6 +10372,7 @@
      "keys": [
       "93e7e4042fb7"
      ],
+     "known": null,
      "found": "2026-11-27T12:45:00+03:00"
     },
     {
@@ -10011,6 +10397,7 @@
      "keys": [
       "22e6a249df51"
      ],
+     "known": null,
      "found": "2026-11-22T12:45:19+03:00"
     },
     {
@@ -10035,6 +10422,7 @@
      "keys": [
       "74ec96d909d3"
      ],
+     "known": null,
      "found": "2026-12-05T12:45:23+03:00"
     },
     {
@@ -10059,6 +10447,7 @@
      "keys": [
       "560dce8c05a5"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -10083,6 +10472,7 @@
      "keys": [
       "6dff5fd3d6fc"
      ],
+     "known": null,
      "found": "2026-11-21T12:45:21+03:00"
     },
     {
@@ -10108,6 +10498,7 @@
      "keys": [
       "5598c1940cca"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -10132,6 +10523,7 @@
      "keys": [
       "9f4d41ff28ab"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -10156,6 +10548,7 @@
      "keys": [
       "fd3aa2a1d4ce"
      ],
+     "known": null,
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
@@ -10180,6 +10573,7 @@
      "keys": [
       "2abe532bba14"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -10205,6 +10599,7 @@
      "keys": [
       "22d4566dd3c6"
      ],
+     "known": null,
      "found": "2026-11-20T16:45:15+03:00"
     },
     {
@@ -10229,6 +10624,7 @@
      "keys": [
       "c03e8988e0a2"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -10254,6 +10650,7 @@
      "keys": [
       "373ea27b649f"
      ],
+     "known": null,
      "found": "2026-11-22T12:45:19+03:00"
     },
     {
@@ -10278,6 +10675,7 @@
      "keys": [
       "29cff72c9a91"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -10303,6 +10701,7 @@
      "keys": [
       "adacc00735f5"
      ],
+     "known": null,
      "found": "2026-11-25T20:45:14+03:00"
     },
     {
@@ -10327,6 +10726,7 @@
      "keys": [
       "0ec5fcafa345"
      ],
+     "known": null,
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
@@ -10354,6 +10754,7 @@
       "afeb9ffa5af0",
       "bb39bf9dcf2c"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -10379,6 +10780,7 @@
      "keys": [
       "6fe5ff7e7ec5"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -10404,6 +10806,7 @@
      "keys": [
       "eb1033917853"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -10429,6 +10832,7 @@
      "keys": [
       "258d554e2d8d"
      ],
+     "known": null,
      "found": "2026-11-20T16:45:15+03:00"
     },
     {
@@ -10453,6 +10857,7 @@
      "keys": [
       "42189730b4a1"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -10478,6 +10883,7 @@
       "c31a4ed886ce",
       "80ee039c4cc3"
      ],
+     "known": null,
      "found": "2026-11-15T23:19:36+03:00"
     },
     {
@@ -10506,6 +10912,7 @@
       "30f17c70e514",
       "8220109a8ce7"
      ],
+     "known": null,
      "found": "2026-11-23T20:45:06+03:00"
     },
     {
@@ -10530,6 +10937,7 @@
      "keys": [
       "ab8dc0d6baa5"
      ],
+     "known": null,
      "found": "2026-12-04T09:00:00+03:00"
     },
     {
@@ -10554,6 +10962,7 @@
      "keys": [
       "aaaf8daf2af8"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -10578,6 +10987,7 @@
      "keys": [
       "fe5b68d35cba"
      ],
+     "known": null,
      "found": "2026-11-26T12:45:00+03:00"
     },
     {
@@ -10602,6 +11012,7 @@
      "keys": [
       "11b8ed0b37a7"
      ],
+     "known": null,
      "found": "2026-12-02T20:45:23+03:00"
     },
     {
@@ -10627,6 +11038,7 @@
      "keys": [
       "1e4e26929a4a"
      ],
+     "known": null,
      "found": "2026-12-05T16:45:00+03:00"
     },
     {
@@ -10652,6 +11064,7 @@
      "keys": [
       "5aadd46aefda"
      ],
+     "known": null,
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
@@ -10676,6 +11089,7 @@
      "keys": [
       "45cb6571f3d4"
      ],
+     "known": null,
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
@@ -10700,6 +11114,7 @@
      "keys": [
       "9d141c0165d0"
      ],
+     "known": null,
      "found": "2026-11-25T12:45:00+03:00"
     },
     {
@@ -10726,6 +11141,7 @@
       "6c8181a0bf25",
       "cef2cf62d343"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -10751,6 +11167,7 @@
      "keys": [
       "473167787384"
      ],
+     "known": null,
      "found": "2026-12-03T20:45:13+03:00"
     },
     {
@@ -10776,6 +11193,7 @@
      "keys": [
       "bfee74a76063"
      ],
+     "known": null,
      "found": "2026-11-30T12:45:00+03:00"
     },
     {
@@ -10800,6 +11218,7 @@
      "keys": [
       "9968f1bb56d2"
      ],
+     "known": null,
      "found": "2026-11-21T12:45:21+03:00"
     },
     {
@@ -10824,6 +11243,7 @@
      "keys": [
       "447acfc41676"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -10848,6 +11268,7 @@
      "keys": [
       "358ede3d629c"
      ],
+     "known": null,
      "found": "2026-11-25T16:45:00+03:00"
     },
     {
@@ -10872,6 +11293,7 @@
      "keys": [
       "fec857d1cd75"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -10897,6 +11319,7 @@
      "keys": [
       "9b1fa0cf8bf7"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -10923,6 +11346,7 @@
       "f0bffd79e765",
       "866cbe245d42"
      ],
+     "known": null,
      "found": "2026-12-05T08:45:00+03:00"
     },
     {
@@ -10949,6 +11373,7 @@
      "keys": [
       "bbdc47a79c08"
      ],
+     "known": null,
      "found": "2026-12-06T12:45:13+03:00"
     },
     {
@@ -10974,6 +11399,7 @@
      "keys": [
       "bb3e7f473f39"
      ],
+     "known": null,
      "found": "2026-11-26T12:45:00+03:00"
     },
     {
@@ -10998,6 +11424,7 @@
      "keys": [
       "6ec50fd4f965"
      ],
+     "known": null,
      "found": "2026-11-28T20:45:04+03:00"
     },
     {
@@ -11023,6 +11450,7 @@
      "keys": [
       "27523cb00ada"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -11048,6 +11476,7 @@
      "keys": [
       "a59ddb54bb8b"
      ],
+     "known": null,
      "found": "2026-11-28T16:45:01+03:00"
     },
     {
@@ -11074,6 +11503,7 @@
      "keys": [
       "ce645b903eec"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -11098,6 +11528,7 @@
      "keys": [
       "84f426e72556"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -11123,6 +11554,7 @@
      "keys": [
       "0f9a67cf9986"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -11148,107 +11580,8 @@
      "keys": [
       "d696985071af"
      ],
+     "known": null,
      "found": "2026-11-28T20:45:04+03:00"
-    },
-    {
-     "key": "37d5f7e966fe",
-     "title": "Практикум «Тактильность: пространство доверия»",
-     "date": "2026-12-19",
-     "time": "15:30",
-     "place": "Москва, Ленинская Слобода, 19к2, клуб Bizarre, VIP-зал",
-     "price": null,
-     "link": "https://t.me/uyutnoeprostranstvoo/759",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Уютное пространство",
-     "author_url": "https://t.me/uyutnoeprostranstvoo",
-     "image": "https://cdn4.telesco.pe/file/Jrp2eBVCr3wL4DnmEKWu07fYPNiBT0H5vpUTWpUqRnvrIs__eGbYdpp_C5Ck_8RLp0sPj6y1_XxeMCJvrmO3ygvZi36-TYx8yU1SZeU4ettz3BbDc6RxOnMV4jJD9_75moAdOFC2sSg9JRlICA8offvocfXHS_VJx8wO6kqil5Df0gVzEVOF7njrwgLaJ6u_WjOfpGc0euLAIraV2XSAXuXpHQEpBuxguaesnJRR21QvetIRW4D_iAFNNXfC0UeEyZGI-mir3fs4PKpvkRjjLergrm-k30OeqHlBK9OWXs-QuOcI09mCYNXBiiljGsf7en33eQEjxRo1E8XD1-z3Jw.jpg",
-     "hot": true,
-     "hot_reason": "разовый практикум на фестивале",
-     "keys": [
-      "37d5f7e966fe"
-     ],
-     "found": "2026-11-26T16:45:00+03:00"
-    },
-    {
-     "key": "9d05ba174456",
-     "title": "Банный ретрит «Карачун: ночь возрождения»",
-     "date": "2026-12-19",
-     "time": "16:00",
-     "place": "Московская область",
-     "price": null,
-     "link": "https://t.me/sram_sram18/3021",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm",
-      "body"
-     ],
-     "adult": true,
-     "author": "Срамота 18+",
-     "author_url": "https://t.me/sram_sram18",
-     "image": "https://cdn4.telesco.pe/file/a_WCbNfu5wazVQhDjiPGbH_pbdYUp6rYeTYhMmxMHi-7lyeijq-JUW1SrcGwErvUlU42uoXN--F2oWxlk7qaoNBm9WUOuHQDuxEKsZ6qIRigNQ2X06K1mMCoTkotdOKnK_XRO413H5N4wd4kXdIjG7hIEO25OGO-G554W_wwGyCK6Mw_5WKxt6cBOd2v8fxMC3ff5dYdSJEfCpAus9XsBQMdOchqFlCchbOtTUrgNeYEGlr0mGrw2v2bBVI3pyW4avCIaG69NUFSwBskDhQCDiMsqAb7nyqObMT9XqIcGxzptBPStaq4Cax3Oo3wpfclMmsaqSSbjjoB4pVnjjLNUg",
-     "hot": true,
-     "hot_reason": "ретрит раз в год, ночь солнцестояния",
-     "keys": [
-      "9d05ba174456",
-      "933bf04887cf",
-      "97158bff1d93"
-     ],
-     "found": "2026-11-25T16:45:00+03:00"
-    },
-    {
-     "key": "8e9084befb32",
-     "title": "КИС-ОБНИ: нежность и флирт",
-     "date": "2026-12-19",
-     "time": "18:30",
-     "place": null,
-     "price": "3900 ₽",
-     "link": "https://t.me/cuddle_moscow/4958",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "Obni(me) Москва",
-     "author_url": "https://t.me/cuddle_moscow",
-     "image": "https://cdn4.telesco.pe/file/BOWCwrCjU-OVLvPXhGhDoKkv7ioHQsOKzCwC3TKNKF7lpYHfVFGBsmtIOckEEVFBWFKdxdaFx7euT4KRNPUfGXP8Dv8PYNVra3p1JRHdkcBo9nRlYJmU844OWaMlhNn3Ji0WGolTWdNff9TQNRMwNuqnW1OFJ8sY0yMPmn38NLJ3T5jpxkXUaXSIP4K0TufDfwkA21Uz4aQ865W9GwNyzSuq_778jLiJTPyo-qd9bA0ZO1ltTMsEpoobsK3y1ngtcACvcjEkSjY5AAPJGZCn_3r_Bu9vW1facNxIjsREEjoOvtd99hnq6_ayvZ6wR4SqT3Y2FMEKKc_ZTBQBp4Neag",
-     "hot": true,
-     "hot_reason": "особый формат для опытных",
-     "keys": [
-      "8e9084befb32",
-      "1f2eff0f8a06"
-     ],
-     "found": "2026-11-15T23:19:36+03:00"
-    },
-    {
-     "key": "050f32adf1bb",
-     "title": "Будуар: гедонистический лаунж",
-     "date": "2026-12-19",
-     "time": null,
-     "place": "Отель 5* в центре Москвы, номер с конём",
-     "price": null,
-     "link": "https://t.me/sram_sram18/3011",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "Срамота 18+",
-     "author_url": "https://t.me/sram_sram18",
-     "image": "https://cdn4.telesco.pe/file/s3OAmS8-ukSckE6IqHD1uBWl3CC7lIQ6j9JkgY0wbmkHB66MzWQi_xSim8XxNHj0x8jolt347qsBRAq6IkdF2IOWhpjPz_mCfQxfYqfz9JyJncTJH3Wab-v-KivcAUaYUPUIjH52PS4bxUzeKTzHOevqqwdiMECjnLEXKRwEo8zBiqtENiFqZrQrX-W_vCxR7IOu2pwSz9nybAoPXh5sQc94qX30J89AUpTgh63ApWTa2VnGdFFnApCOT8hocaGEpAWn2vdLaR8eJnooOoPXTk0Crgeg9ToJqb9ExJ-jzXq7CX0_yJOhZVreHWRIwpORvL-EL1LAKZu7xFknKMkR-A.jpg",
-     "hot": true,
-     "hot_reason": "закрытая встреча на 30–40 гостей",
-     "keys": [
-      "050f32adf1bb"
-     ],
-     "found": "2026-11-17T20:45:01+03:00"
     },
     {
      "key": "cd49689c71b0",
@@ -11276,6 +11609,111 @@
       "5072570f4a45",
       "a70056092fa2"
      ],
+     "known": "Sense Cuddle",
+     "found": "2026-11-17T20:45:01+03:00"
+    },
+    {
+     "key": "37d5f7e966fe",
+     "title": "Практикум «Тактильность: пространство доверия»",
+     "date": "2026-12-19",
+     "time": "15:30",
+     "place": "Москва, Ленинская Слобода, 19к2, клуб Bizarre, VIP-зал",
+     "price": null,
+     "link": "https://t.me/uyutnoeprostranstvoo/759",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Уютное пространство",
+     "author_url": "https://t.me/uyutnoeprostranstvoo",
+     "image": "https://cdn4.telesco.pe/file/Jrp2eBVCr3wL4DnmEKWu07fYPNiBT0H5vpUTWpUqRnvrIs__eGbYdpp_C5Ck_8RLp0sPj6y1_XxeMCJvrmO3ygvZi36-TYx8yU1SZeU4ettz3BbDc6RxOnMV4jJD9_75moAdOFC2sSg9JRlICA8offvocfXHS_VJx8wO6kqil5Df0gVzEVOF7njrwgLaJ6u_WjOfpGc0euLAIraV2XSAXuXpHQEpBuxguaesnJRR21QvetIRW4D_iAFNNXfC0UeEyZGI-mir3fs4PKpvkRjjLergrm-k30OeqHlBK9OWXs-QuOcI09mCYNXBiiljGsf7en33eQEjxRo1E8XD1-z3Jw.jpg",
+     "hot": true,
+     "hot_reason": "разовый практикум на фестивале",
+     "keys": [
+      "37d5f7e966fe"
+     ],
+     "known": null,
+     "found": "2026-11-26T16:45:00+03:00"
+    },
+    {
+     "key": "9d05ba174456",
+     "title": "Банный ретрит «Карачун: ночь возрождения»",
+     "date": "2026-12-19",
+     "time": "16:00",
+     "place": "Московская область",
+     "price": null,
+     "link": "https://t.me/sram_sram18/3021",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "calm",
+      "body"
+     ],
+     "adult": true,
+     "author": "Срамота 18+",
+     "author_url": "https://t.me/sram_sram18",
+     "image": "https://cdn4.telesco.pe/file/a_WCbNfu5wazVQhDjiPGbH_pbdYUp6rYeTYhMmxMHi-7lyeijq-JUW1SrcGwErvUlU42uoXN--F2oWxlk7qaoNBm9WUOuHQDuxEKsZ6qIRigNQ2X06K1mMCoTkotdOKnK_XRO413H5N4wd4kXdIjG7hIEO25OGO-G554W_wwGyCK6Mw_5WKxt6cBOd2v8fxMC3ff5dYdSJEfCpAus9XsBQMdOchqFlCchbOtTUrgNeYEGlr0mGrw2v2bBVI3pyW4avCIaG69NUFSwBskDhQCDiMsqAb7nyqObMT9XqIcGxzptBPStaq4Cax3Oo3wpfclMmsaqSSbjjoB4pVnjjLNUg",
+     "hot": true,
+     "hot_reason": "ретрит раз в год, ночь солнцестояния",
+     "keys": [
+      "9d05ba174456",
+      "933bf04887cf",
+      "97158bff1d93"
+     ],
+     "known": null,
+     "found": "2026-11-25T16:45:00+03:00"
+    },
+    {
+     "key": "8e9084befb32",
+     "title": "КИС-ОБНИ: нежность и флирт",
+     "date": "2026-12-19",
+     "time": "18:30",
+     "place": null,
+     "price": "3900 ₽",
+     "link": "https://t.me/cuddle_moscow/4958",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Obni(me) Москва",
+     "author_url": "https://t.me/cuddle_moscow",
+     "image": "https://cdn4.telesco.pe/file/BOWCwrCjU-OVLvPXhGhDoKkv7ioHQsOKzCwC3TKNKF7lpYHfVFGBsmtIOckEEVFBWFKdxdaFx7euT4KRNPUfGXP8Dv8PYNVra3p1JRHdkcBo9nRlYJmU844OWaMlhNn3Ji0WGolTWdNff9TQNRMwNuqnW1OFJ8sY0yMPmn38NLJ3T5jpxkXUaXSIP4K0TufDfwkA21Uz4aQ865W9GwNyzSuq_778jLiJTPyo-qd9bA0ZO1ltTMsEpoobsK3y1ngtcACvcjEkSjY5AAPJGZCn_3r_Bu9vW1facNxIjsREEjoOvtd99hnq6_ayvZ6wR4SqT3Y2FMEKKc_ZTBQBp4Neag",
+     "hot": true,
+     "hot_reason": "особый формат для опытных",
+     "keys": [
+      "8e9084befb32",
+      "1f2eff0f8a06"
+     ],
+     "known": null,
+     "found": "2026-11-15T23:19:36+03:00"
+    },
+    {
+     "key": "050f32adf1bb",
+     "title": "Будуар: гедонистический лаунж",
+     "date": "2026-12-19",
+     "time": null,
+     "place": "Отель 5* в центре Москвы, номер с конём",
+     "price": null,
+     "link": "https://t.me/sram_sram18/3011",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Срамота 18+",
+     "author_url": "https://t.me/sram_sram18",
+     "image": "https://cdn4.telesco.pe/file/s3OAmS8-ukSckE6IqHD1uBWl3CC7lIQ6j9JkgY0wbmkHB66MzWQi_xSim8XxNHj0x8jolt347qsBRAq6IkdF2IOWhpjPz_mCfQxfYqfz9JyJncTJH3Wab-v-KivcAUaYUPUIjH52PS4bxUzeKTzHOevqqwdiMECjnLEXKRwEo8zBiqtENiFqZrQrX-W_vCxR7IOu2pwSz9nybAoPXh5sQc94qX30J89AUpTgh63ApWTa2VnGdFFnApCOT8hocaGEpAWn2vdLaR8eJnooOoPXTk0Crgeg9ToJqb9ExJ-jzXq7CX0_yJOhZVreHWRIwpORvL-EL1LAKZu7xFknKMkR-A.jpg",
+     "hot": true,
+     "hot_reason": "закрытая встреча на 30–40 гостей",
+     "keys": [
+      "050f32adf1bb"
+     ],
+     "known": null,
      "found": "2026-11-17T20:45:01+03:00"
     },
     {
@@ -11302,6 +11740,7 @@
      "keys": [
       "87f753bf69c0"
      ],
+     "known": null,
      "found": "2026-11-28T16:45:01+03:00"
     },
     {
@@ -11329,6 +11768,7 @@
       "ec8c30421dcc",
       "ed957212b4bd"
      ],
+     "known": null,
      "found": "2026-11-17T20:45:01+03:00"
     },
     {
@@ -11354,6 +11794,7 @@
      "keys": [
       "80a6fc47f893"
      ],
+     "known": null,
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
@@ -11378,6 +11819,7 @@
      "keys": [
       "84bae56d7375"
      ],
+     "known": null,
      "found": "2026-12-03T20:45:13+03:00"
     },
     {
@@ -11402,6 +11844,7 @@
      "keys": [
       "19ecd5aabeab"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -11426,6 +11869,7 @@
      "keys": [
       "170954aba151"
      ],
+     "known": null,
      "found": "2026-11-17T16:45:01+03:00"
     },
     {
@@ -11450,6 +11894,7 @@
      "keys": [
       "3be28875019c"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -11474,6 +11919,7 @@
      "keys": [
       "37a89f881f58"
      ],
+     "known": null,
      "found": "2026-12-03T20:45:13+03:00"
     },
     {
@@ -11498,6 +11944,7 @@
      "keys": [
       "81ce8620d027"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -11523,6 +11970,7 @@
      "keys": [
       "5453e55ab74e"
      ],
+     "known": null,
      "found": "2026-11-15T23:19:36+03:00"
     },
     {
@@ -11547,6 +11995,7 @@
      "keys": [
       "f8883f727bdf"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -11572,6 +12021,7 @@
      "keys": [
       "18fb45f5f865"
      ],
+     "known": null,
      "found": "2026-12-02T20:45:23+03:00"
     },
     {
@@ -11596,6 +12046,7 @@
      "keys": [
       "fc121b0ca39d"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -11620,6 +12071,7 @@
      "keys": [
       "065cc0237508"
      ],
+     "known": null,
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
@@ -11645,6 +12097,7 @@
      "keys": [
       "aed25de995e4"
      ],
+     "known": null,
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
@@ -11670,6 +12123,7 @@
      "keys": [
       "271e38a0c823"
      ],
+     "known": null,
      "found": "2026-12-03T12:45:14+03:00"
     },
     {
@@ -11694,6 +12148,7 @@
      "keys": [
       "843553d2b6ec"
      ],
+     "known": null,
      "found": "2026-11-22T12:45:19+03:00"
     },
     {
@@ -11719,6 +12174,7 @@
      "keys": [
       "8ccca3745a8f"
      ],
+     "known": null,
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
@@ -11746,6 +12202,7 @@
       "f055045910b5",
       "3ad2ac98ee32"
      ],
+     "known": null,
      "found": "2026-12-02T08:45:00+03:00"
     },
     {
@@ -11774,6 +12231,7 @@
       "e006b7508657",
       "934e2b78d3d6"
      ],
+     "known": null,
      "found": "2026-11-17T08:45:00+03:00"
     },
     {
@@ -11798,6 +12256,7 @@
      "keys": [
       "aabc4856fa2c"
      ],
+     "known": null,
      "found": "2026-12-03T20:45:13+03:00"
     },
     {
@@ -11822,6 +12281,7 @@
      "keys": [
       "46b478f53732"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -11846,6 +12306,7 @@
      "keys": [
       "07542a5fea32"
      ],
+     "known": null,
      "found": "2026-11-17T16:45:01+03:00"
     },
     {
@@ -11870,6 +12331,7 @@
      "keys": [
       "04c6f246640b"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -11894,6 +12356,7 @@
      "keys": [
       "9d060b5ad1a9"
      ],
+     "known": null,
      "found": "2026-11-27T12:45:00+03:00"
     },
     {
@@ -11918,6 +12381,7 @@
      "keys": [
       "53180ac971b8"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -11942,6 +12406,7 @@
      "keys": [
       "d62ce94366fa"
      ],
+     "known": null,
      "found": "2026-11-24T12:45:02+03:00"
     },
     {
@@ -11966,6 +12431,7 @@
      "keys": [
       "cbba621e5a37"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -11991,6 +12457,7 @@
      "keys": [
       "d9809d4a29cb"
      ],
+     "known": null,
      "found": "2026-11-24T12:45:02+03:00"
     },
     {
@@ -12015,6 +12482,7 @@
      "keys": [
       "0187bc99c922"
      ],
+     "known": null,
      "found": "2026-11-20T12:45:23+03:00"
     },
     {
@@ -12040,6 +12508,7 @@
      "keys": [
       "5e3fc2bc71e5"
      ],
+     "known": null,
      "found": "2026-12-03T12:45:14+03:00"
     },
     {
@@ -12065,6 +12534,7 @@
      "keys": [
       "57e3861592cd"
      ],
+     "known": null,
      "found": "2026-11-22T12:45:19+03:00"
     },
     {
@@ -12090,6 +12560,7 @@
      "keys": [
       "ee1d83025b7d"
      ],
+     "known": null,
      "found": "2026-11-25T20:45:14+03:00"
     },
     {
@@ -12115,6 +12586,7 @@
      "keys": [
       "4069fe3de9fc"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -12142,6 +12614,7 @@
       "773ff84e6d41",
       "6deb435bdc82"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -12167,6 +12640,7 @@
       "d355725d8717",
       "05a8cf48f3a6"
      ],
+     "known": null,
      "found": "2026-11-29T16:45:06+03:00"
     },
     {
@@ -12191,6 +12665,7 @@
      "keys": [
       "415a59a5823b"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -12216,6 +12691,7 @@
      "keys": [
       "d13139635ca4"
      ],
+     "known": null,
      "found": "2026-11-27T08:45:00+03:00"
     },
     {
@@ -12241,6 +12717,7 @@
      "keys": [
       "32f2da4e09ae"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -12265,6 +12742,7 @@
      "keys": [
       "48628fea963d"
      ],
+     "known": null,
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
@@ -12289,6 +12767,7 @@
      "keys": [
       "faf486253fe1"
      ],
+     "known": null,
      "found": "2026-11-30T12:45:00+03:00"
     },
     {
@@ -12316,6 +12795,7 @@
       "023ed066b2de",
       "506e98decc0f"
      ],
+     "known": null,
      "found": "2026-11-23T20:45:06+03:00"
     },
     {
@@ -12341,6 +12821,7 @@
      "keys": [
       "7b48e91c66c4"
      ],
+     "known": null,
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
@@ -12365,6 +12846,7 @@
      "keys": [
       "676f2bcb9311"
      ],
+     "known": null,
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
@@ -12390,6 +12872,7 @@
      "keys": [
       "6d760790eece"
      ],
+     "known": null,
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
@@ -12414,6 +12897,7 @@
      "keys": [
       "662a61273a80"
      ],
+     "known": null,
      "found": "2026-12-03T20:45:13+03:00"
     },
     {
@@ -12439,6 +12923,7 @@
      "keys": [
       "5980dede8fb9"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -12463,6 +12948,7 @@
      "keys": [
       "096933f79a4d"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -12488,6 +12974,7 @@
      "keys": [
       "86ab746bf24b"
      ],
+     "known": null,
      "found": "2026-12-03T12:45:14+03:00"
     },
     {
@@ -12512,6 +12999,7 @@
      "keys": [
       "20a9121b1e18"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -12537,6 +13025,7 @@
      "keys": [
       "58d955f67254"
      ],
+     "known": null,
      "found": "2026-12-05T12:45:23+03:00"
     },
     {
@@ -12561,6 +13050,7 @@
      "keys": [
       "dc1e423e5617"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -12585,103 +13075,8 @@
      "keys": [
       "be5c7fa9a14e"
      ],
+     "known": null,
      "found": "2026-11-25T20:45:14+03:00"
-    },
-    {
-     "key": "8af157122b25",
-     "title": "Обнимательная встреча",
-     "date": "2026-12-26",
-     "time": "18:00",
-     "place": "Obni(me) Москва",
-     "price": "2900 ₽",
-     "link": "https://t.me/cuddle_moscow/4958",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Obni(me) Москва",
-     "author_url": "https://t.me/cuddle_moscow",
-     "image": "https://cdn4.telesco.pe/file/BOWCwrCjU-OVLvPXhGhDoKkv7ioHQsOKzCwC3TKNKF7lpYHfVFGBsmtIOckEEVFBWFKdxdaFx7euT4KRNPUfGXP8Dv8PYNVra3p1JRHdkcBo9nRlYJmU844OWaMlhNn3Ji0WGolTWdNff9TQNRMwNuqnW1OFJ8sY0yMPmn38NLJ3T5jpxkXUaXSIP4K0TufDfwkA21Uz4aQ865W9GwNyzSuq_778jLiJTPyo-qd9bA0ZO1ltTMsEpoobsK3y1ngtcACvcjEkSjY5AAPJGZCn_3r_Bu9vW1facNxIjsREEjoOvtd99hnq6_ayvZ6wR4SqT3Y2FMEKKc_ZTBQBp4Neag",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "8af157122b25"
-     ],
-     "found": "2026-11-30T12:45:00+03:00"
-    },
-    {
-     "key": "89ce910c1bc1",
-     "title": "Выпускной Школы КИ",
-     "date": "2026-12-26",
-     "time": null,
-     "place": "Москва",
-     "price": null,
-     "link": "https://t.me/cimsk/7497",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://cdn4.telesco.pe/file/r_5XCuL6G8LX6-ynpSYukqS9onZObKcHp689YfyNUeuie5L6SPyI-SjOkQyjPz62j7LNr7z6wouEMuGMDYq4z8PmHNpouaEbK6xrkxEMO9vTBgJuv5f9tC46zrZXZMqKGspyRAH8Jqcunnm7KzQB1tgOaRpJWTG215dGlmVEf-PK1VZjba1fCICegcW56SrkHVcdioDb3hCEnVFxzZy_wZ14kW6pXk0fDyuXYM0v0ZbR8L1tFL3DaSlxU8L8Er-KkMzUBgqavlmOGrToO9Imb4kWBcBaO-T1zeKAWdaFLOPvk8scbZc2WtD3jIEGfzm72zxEcCWyPGpSiIRtVXkKpA",
-     "hot": true,
-     "hot_reason": "выпускной раз в сезон",
-     "keys": [
-      "89ce910c1bc1"
-     ],
-     "found": "2026-12-05T16:45:00+03:00"
-    },
-    {
-     "key": "b3585b046030",
-     "title": "Завершающий тренинг школы КИ сезона",
-     "date": "2026-12-26",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cimsk/7398",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://cdn4.telesco.pe/file/mSO4yIJtJNxsecz1QUtZEPNuek-Py2BhZt-Atr5KwKnVm0RDBqnGbw3DOq4b12DfJARJ_FmR-CfW0B9r5E3fKnQ5Hm-l2Soyc013xxJTzDfafCyH1b4s9V9TkzeN5GZmMjXxPGzImrUS3TnIERBUCrTirqd4RhKLgl-Ukg4vN7eTpr2GkmCyFOHkTZ6GocC7bdtvQanWZeIMpRPx1MUz7wUeqDOB82qzt_ecfOGNzlcojPlSimf3n-F1YO6y4fmxECJUw08W0RWx_LXk4CnbXbxRP30hkJ-7ju0ywguijczg5cUsgIlQ9jodVC4a2f3yizMxgzbCRz-FrRdeaQTlKQ",
-     "hot": true,
-     "hot_reason": "финал сезона школы КИ",
-     "keys": [
-      "b3585b046030"
-     ],
-     "found": "2026-11-17T16:45:01+03:00"
-    },
-    {
-     "key": "584ac2d0253c",
-     "title": "Новогодний модуль Школы КИ, день 1",
-     "date": "2026-12-26",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cimsk/7476",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://cdn4.telesco.pe/file/tu4SBxkHk1AKNeEp5JZN85YEtvKp03htAjVe4TwtqgOOibZa11Qn_LLImHHlw96KWmh_uq2gKtdptaw9Pphn3sH5U7yUul5n3LJDFftEeodLrPHenxE6O0ODgJEgtmD--GoEx69atYy-OjCKpgyVI6TSULuhf7bTXYxXB8FxmBKZnMj5d_Qtx4PcNmYM4QkFKunh7kz6rQjPaeLIl58FKC2amXkP-Yhg4nENfoQM1HpiQp1T0kDziU5W6fCC0FDPdik6ha9GoA0ABQyX7pEH0n0g9x9zqJI6dSi4-TwLkGq8fS2XARC-nIo4ioRoe4zfcjEtT28b_amxg-xKf6RjeA.jpg",
-     "hot": true,
-     "hot_reason": "новогодний модуль школы раз в сезон",
-     "keys": [
-      "584ac2d0253c"
-     ],
-     "found": "2026-12-02T20:45:23+03:00"
     },
     {
      "key": "edda59783bae",
@@ -12706,7 +13101,108 @@
      "keys": [
       "edda59783bae"
      ],
+     "known": "Sense Cuddle",
      "found": "2026-11-17T20:45:01+03:00"
+    },
+    {
+     "key": "8af157122b25",
+     "title": "Обнимательная встреча",
+     "date": "2026-12-26",
+     "time": "18:00",
+     "place": "Obni(me) Москва",
+     "price": "2900 ₽",
+     "link": "https://t.me/cuddle_moscow/4958",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) Москва",
+     "author_url": "https://t.me/cuddle_moscow",
+     "image": "https://cdn4.telesco.pe/file/BOWCwrCjU-OVLvPXhGhDoKkv7ioHQsOKzCwC3TKNKF7lpYHfVFGBsmtIOckEEVFBWFKdxdaFx7euT4KRNPUfGXP8Dv8PYNVra3p1JRHdkcBo9nRlYJmU844OWaMlhNn3Ji0WGolTWdNff9TQNRMwNuqnW1OFJ8sY0yMPmn38NLJ3T5jpxkXUaXSIP4K0TufDfwkA21Uz4aQ865W9GwNyzSuq_778jLiJTPyo-qd9bA0ZO1ltTMsEpoobsK3y1ngtcACvcjEkSjY5AAPJGZCn_3r_Bu9vW1facNxIjsREEjoOvtd99hnq6_ayvZ6wR4SqT3Y2FMEKKc_ZTBQBp4Neag",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8af157122b25"
+     ],
+     "known": null,
+     "found": "2026-11-30T12:45:00+03:00"
+    },
+    {
+     "key": "89ce910c1bc1",
+     "title": "Выпускной Школы КИ",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Москва",
+     "price": null,
+     "link": "https://t.me/cimsk/7497",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://cdn4.telesco.pe/file/r_5XCuL6G8LX6-ynpSYukqS9onZObKcHp689YfyNUeuie5L6SPyI-SjOkQyjPz62j7LNr7z6wouEMuGMDYq4z8PmHNpouaEbK6xrkxEMO9vTBgJuv5f9tC46zrZXZMqKGspyRAH8Jqcunnm7KzQB1tgOaRpJWTG215dGlmVEf-PK1VZjba1fCICegcW56SrkHVcdioDb3hCEnVFxzZy_wZ14kW6pXk0fDyuXYM0v0ZbR8L1tFL3DaSlxU8L8Er-KkMzUBgqavlmOGrToO9Imb4kWBcBaO-T1zeKAWdaFLOPvk8scbZc2WtD3jIEGfzm72zxEcCWyPGpSiIRtVXkKpA",
+     "hot": true,
+     "hot_reason": "выпускной раз в сезон",
+     "keys": [
+      "89ce910c1bc1"
+     ],
+     "known": null,
+     "found": "2026-12-05T16:45:00+03:00"
+    },
+    {
+     "key": "b3585b046030",
+     "title": "Завершающий тренинг школы КИ сезона",
+     "date": "2026-12-26",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cimsk/7398",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://cdn4.telesco.pe/file/mSO4yIJtJNxsecz1QUtZEPNuek-Py2BhZt-Atr5KwKnVm0RDBqnGbw3DOq4b12DfJARJ_FmR-CfW0B9r5E3fKnQ5Hm-l2Soyc013xxJTzDfafCyH1b4s9V9TkzeN5GZmMjXxPGzImrUS3TnIERBUCrTirqd4RhKLgl-Ukg4vN7eTpr2GkmCyFOHkTZ6GocC7bdtvQanWZeIMpRPx1MUz7wUeqDOB82qzt_ecfOGNzlcojPlSimf3n-F1YO6y4fmxECJUw08W0RWx_LXk4CnbXbxRP30hkJ-7ju0ywguijczg5cUsgIlQ9jodVC4a2f3yizMxgzbCRz-FrRdeaQTlKQ",
+     "hot": true,
+     "hot_reason": "финал сезона школы КИ",
+     "keys": [
+      "b3585b046030"
+     ],
+     "known": null,
+     "found": "2026-11-17T16:45:01+03:00"
+    },
+    {
+     "key": "584ac2d0253c",
+     "title": "Новогодний модуль Школы КИ, день 1",
+     "date": "2026-12-26",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cimsk/7476",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://cdn4.telesco.pe/file/tu4SBxkHk1AKNeEp5JZN85YEtvKp03htAjVe4TwtqgOOibZa11Qn_LLImHHlw96KWmh_uq2gKtdptaw9Pphn3sH5U7yUul5n3LJDFftEeodLrPHenxE6O0ODgJEgtmD--GoEx69atYy-OjCKpgyVI6TSULuhf7bTXYxXB8FxmBKZnMj5d_Qtx4PcNmYM4QkFKunh7kz6rQjPaeLIl58FKC2amXkP-Yhg4nENfoQM1HpiQp1T0kDziU5W6fCC0FDPdik6ha9GoA0ABQyX7pEH0n0g9x9zqJI6dSi4-TwLkGq8fS2XARC-nIo4ioRoe4zfcjEtT28b_amxg-xKf6RjeA.jpg",
+     "hot": true,
+     "hot_reason": "новогодний модуль школы раз в сезон",
+     "keys": [
+      "584ac2d0253c"
+     ],
+     "known": null,
+     "found": "2026-12-02T20:45:23+03:00"
     },
     {
      "key": "5c0ed44d4b87",
@@ -12730,6 +13226,7 @@
      "keys": [
       "5c0ed44d4b87"
      ],
+     "known": null,
      "found": "2026-12-01T12:45:20+03:00"
     },
     {
@@ -12757,6 +13254,7 @@
       "293b7d2168e3",
       "da01f7dfffc2"
      ],
+     "known": null,
      "found": "2026-11-20T12:45:23+03:00"
     },
     {
@@ -12782,6 +13280,7 @@
      "keys": [
       "467c990b4ef0"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -12807,6 +13306,7 @@
      "keys": [
       "e55be744f429"
      ],
+     "known": null,
      "found": "2026-11-26T16:45:00+03:00"
     },
     {
@@ -12831,6 +13331,7 @@
      "keys": [
       "e2419a2c0f75"
      ],
+     "known": null,
      "found": "2026-11-22T20:45:04+03:00"
     },
     {
@@ -12855,6 +13356,7 @@
      "keys": [
       "3c9bfce4c3da"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -12880,6 +13382,7 @@
      "keys": [
       "3d11883e98cf"
      ],
+     "known": null,
      "found": "2026-12-02T20:45:23+03:00"
     },
     {
@@ -12905,6 +13408,7 @@
      "keys": [
       "27d94c902e3c"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -12929,6 +13433,7 @@
      "keys": [
       "b0c0de92c390"
      ],
+     "known": null,
      "found": "2026-11-29T16:45:06+03:00"
     },
     {
@@ -12953,6 +13458,7 @@
      "keys": [
       "c75c633ff193"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -12977,6 +13483,7 @@
      "keys": [
       "4d65e620129f"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -13001,6 +13508,7 @@
      "keys": [
       "c95b71c05e10"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -13026,6 +13534,7 @@
      "keys": [
       "2a4a94cdb54b"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -13051,6 +13560,7 @@
      "keys": [
       "d76b95eea571"
      ],
+     "known": null,
      "found": "2026-12-03T12:45:14+03:00"
     },
     {
@@ -13077,6 +13587,7 @@
       "7537cd8d62fc",
       "d9fa36ba62de"
      ],
+     "known": null,
      "found": "2026-11-24T20:45:06+03:00"
     },
     {
@@ -13102,6 +13613,7 @@
      "keys": [
       "650b5d5e7e20"
      ],
+     "known": null,
      "found": "2026-12-05T20:45:23+03:00"
     },
     {
@@ -13126,6 +13638,7 @@
      "keys": [
       "d27aac01717c"
      ],
+     "known": null,
      "found": "2026-11-17T16:45:01+03:00"
     },
     {
@@ -13150,6 +13663,7 @@
      "keys": [
       "79452964069d"
      ],
+     "known": null,
      "found": "2026-12-02T20:45:23+03:00"
     },
     {
@@ -13177,6 +13691,7 @@
       "f54081af1a4e",
       "33be2f4be757"
      ],
+     "known": null,
      "found": "2026-11-20T12:45:23+03:00"
     },
     {
@@ -13201,6 +13716,7 @@
      "keys": [
       "1e5f6f25fd60"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -13225,6 +13741,7 @@
      "keys": [
       "61f3d8e5d5b5"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -13250,6 +13767,7 @@
      "keys": [
       "1425dfddeffc"
      ],
+     "known": null,
      "found": "2026-11-20T16:45:15+03:00"
     },
     {
@@ -13274,6 +13792,7 @@
      "keys": [
       "f2fd49a0645b"
      ],
+     "known": null,
      "found": "2026-11-17T16:45:01+03:00"
     },
     {
@@ -13298,6 +13817,7 @@
      "keys": [
       "8dca77cf2f33"
      ],
+     "known": null,
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
@@ -13323,6 +13843,7 @@
      "keys": [
       "c50a6e0208d6"
      ],
+     "known": null,
      "found": "2026-11-24T16:45:00+03:00"
     },
     {
@@ -13348,6 +13869,7 @@
      "keys": [
       "fb6a906f9f7a"
      ],
+     "known": null,
      "found": "2026-12-04T20:45:00+03:00"
     },
     {
@@ -13373,6 +13895,7 @@
      "keys": [
       "47137f25b1ef"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -13398,6 +13921,7 @@
      "keys": [
       "2e89e27c9aad"
      ],
+     "known": null,
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
@@ -13423,6 +13947,7 @@
      "keys": [
       "6014e465cae0"
      ],
+     "known": null,
      "found": "2026-12-05T16:45:00+03:00"
     },
     {
@@ -13447,6 +13972,7 @@
      "keys": [
       "b51795963598"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -13472,6 +13998,7 @@
      "keys": [
       "68a7507112f1"
      ],
+     "known": null,
      "found": "2026-11-25T20:45:14+03:00"
     },
     {
@@ -13497,6 +14024,7 @@
      "keys": [
       "fa765944a05a"
      ],
+     "known": null,
      "found": "2026-11-28T12:45:03+03:00"
     },
     {
@@ -13522,6 +14050,7 @@
      "keys": [
       "978bf7edc26c"
      ],
+     "known": null,
      "found": "2026-11-20T12:45:23+03:00"
     },
     {
@@ -13546,6 +14075,7 @@
      "keys": [
       "747473ebeedd"
      ],
+     "known": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
@@ -13571,6 +14101,7 @@
      "keys": [
       "cb83e711d495"
      ],
+     "known": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -13595,6 +14126,7 @@
      "keys": [
       "248c5c9ca1d3"
      ],
+     "known": null,
      "found": "2026-12-04T16:45:00+03:00"
     },
     {
@@ -13619,6 +14151,7 @@
      "keys": [
       "2da66546964a"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -13644,6 +14177,7 @@
      "keys": [
       "cfd61629ac76"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -13669,6 +14203,7 @@
      "keys": [
       "b65cdfca4e6e"
      ],
+     "known": null,
      "found": "2026-11-29T16:45:06+03:00"
     },
     {
@@ -13694,6 +14229,7 @@
      "keys": [
       "68d266d56415"
      ],
+     "known": null,
      "found": "2026-12-05T20:45:23+03:00"
     },
     {
@@ -13718,6 +14254,7 @@
      "keys": [
       "853d6c2b6345"
      ],
+     "known": null,
      "found": "2026-11-22T12:45:19+03:00"
     },
     {
@@ -13742,6 +14279,7 @@
      "keys": [
       "5f848386b54a"
      ],
+     "known": null,
      "found": "2026-11-30T12:45:00+03:00"
     },
     {
@@ -13766,6 +14304,7 @@
      "keys": [
       "69a283d96ed1"
      ],
+     "known": null,
      "found": "2026-11-29T12:45:00+03:00"
     },
     {
@@ -13790,6 +14329,7 @@
      "keys": [
       "6e649bc3ef4d"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -13815,6 +14355,7 @@
      "keys": [
       "f1a9740ea102"
      ],
+     "known": null,
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
@@ -13839,6 +14380,7 @@
      "keys": [
       "dbb2b4d623e0"
      ],
+     "known": null,
      "found": "2026-11-24T20:45:06+03:00"
     },
     {
@@ -13863,6 +14405,7 @@
      "keys": [
       "c5059df9e601"
      ],
+     "known": null,
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
@@ -13891,6 +14434,7 @@
       "9349a1765740",
       "2cede12ab146"
      ],
+     "known": null,
      "found": "2026-11-19T16:45:08+03:00"
     },
     {
@@ -13915,6 +14459,7 @@
      "keys": [
       "a0c07088af8a"
      ],
+     "known": null,
      "found": "2026-11-30T12:45:00+03:00"
     },
     {
@@ -13940,6 +14485,7 @@
      "keys": [
       "47251d272af5"
      ],
+     "known": null,
      "found": "2026-11-20T08:45:00+03:00"
     },
     {
@@ -13965,6 +14511,7 @@
      "keys": [
       "33979648595c"
      ],
+     "known": null,
      "found": "2026-12-02T08:45:00+03:00"
     },
     {
@@ -13989,6 +14536,7 @@
      "keys": [
       "3ca43976f9bc"
      ],
+     "known": null,
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
@@ -14013,6 +14561,7 @@
      "keys": [
       "0a83ebabbc77"
      ],
+     "known": null,
      "found": "2026-11-27T08:45:00+03:00"
     },
     {
@@ -14037,6 +14586,7 @@
      "keys": [
       "01dc1e6a2141"
      ],
+     "known": null,
      "found": "2026-11-29T12:45:00+03:00"
     },
     {
@@ -14062,6 +14612,7 @@
      "keys": [
       "be634a1a41dc"
      ],
+     "known": null,
      "found": "2026-11-22T08:45:00+03:00"
     },
     {
@@ -14087,6 +14638,7 @@
      "keys": [
       "f0bc1b85405f"
      ],
+     "known": null,
      "found": "2026-11-29T16:45:06+03:00"
     },
     {
@@ -14111,6 +14663,7 @@
      "keys": [
       "ffad6ea5b316"
      ],
+     "known": null,
      "found": "2026-11-29T12:45:00+03:00"
     },
     {
@@ -14135,6 +14688,7 @@
      "keys": [
       "2f2f9cf6f2fe"
      ],
+     "known": null,
      "found": "2026-12-04T16:45:00+03:00"
     },
     {
@@ -14159,6 +14713,7 @@
      "keys": [
       "477aab836cfd"
      ],
+     "known": null,
      "found": "2026-11-30T08:45:13+03:00"
     },
     {
@@ -14184,6 +14739,7 @@
      "keys": [
       "6a82463ae1fc"
      ],
+     "known": null,
      "found": "2026-12-01T08:45:01+03:00"
     },
     {
@@ -14208,6 +14764,7 @@
      "keys": [
       "c1d8979cec06"
      ],
+     "known": null,
      "found": "2026-12-06T12:45:13+03:00"
     },
     {
@@ -14232,6 +14789,7 @@
      "keys": [
       "f7b07396c070"
      ],
+     "known": null,
      "found": "2026-12-06T08:45:00+03:00"
     }
    ],
