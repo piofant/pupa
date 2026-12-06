@@ -821,7 +821,9 @@ function catDefs() {
 }
 function pickCat(name) {  // плитка сводки — фильтр там, где стоишь (Вова 06.12: не уводить в ленту и не прыгать); второй клик — сброс
   S.cat = S.cat === name ? null : name;
+  const y = window.scrollY;
   render('cat:' + name);
+  window.scrollTo(0, y);  // перерисовка не должна уводить страницу наверх
 }
 function jump(e) { S.tab = 'cal'; S.sel = e.date; render(); const el = $main.querySelector('.dh'); if (el) el.scrollIntoView({ block: 'start' }); }
 function when(e) { return dayLabel(e.date) + (e.time ? `, ${e.time}` : ''); }
@@ -946,7 +948,9 @@ function toggleInterest(c) {
   const on = S.interests.has(c.id);
   const apply = () => {
     if (on) S.interests.delete(c.id); else S.interests.add(c.id);
+    const y = window.scrollY;
     saveInterests(); setData(S.raw); render('int:' + c.id);
+    window.scrollTo(0, y);
   };
   apply();
 }
