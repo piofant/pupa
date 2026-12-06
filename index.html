@@ -328,6 +328,7 @@ const HASH = new URLSearchParams(location.hash.slice(1));
 const APP_KEY = PUBLIC ? HASH.get('k') : null;
 const BOT = document.documentElement.dataset.bot || 'pupa_agent';
 const CAN_ACT = !PUBLIC || !!APP_KEY;
+const REACTIONS = false;  // 👍/👎/«Иду»/«Пас» на карточках скрыты (Вова 06.12); код и данные на месте — вернуть: true
 if (APP_KEY) document.querySelectorAll('.mine').forEach(a => a.remove());
 if (PUBLIC && !LOCKED && !APP_KEY) {
   const t = document.querySelector('.tab[data-tab="src"]');
@@ -675,12 +676,12 @@ function card(e, inFeed) {
   const fit = Math.max(0, Math.min(5, Number(e.fit) || 0));
   const isNew = inFeed && ts(e.found) > 0 && Date.now() - ts(e.found) < 864e5;
   const acts = [];
-  if (!past && CAN_ACT) {
+  if (!past && CAN_ACT && REACTIONS) {
     if (going) acts.push(h('span', { class: 'btn done' }, 'Иду ✓'),
       h('button', { class: 'btn', type: 'button', disabled: busy, 'data-f': 'skip:' + e.key, onclick: () => skip(e) }, 'Пас'));
     else acts.push(h('button', { class: 'btn pri', type: 'button', disabled: busy, 'data-f': 'go:' + e.key, onclick: () => go(e) }, '✅ Иду'));
   }
-  if (CAN_ACT) acts.push(
+  if (CAN_ACT && REACTIONS) acts.push(
     h('button', { class: 'btn ic' + (e.vote === 'up' ? ' on' : ''), type: 'button', 'aria-label': 'Нравится',
       'aria-pressed': String(e.vote === 'up'), disabled: busy, 'data-f': 'up:' + e.key, onclick: () => vote(e, 'up') }, '👍'),
     h('button', { class: 'btn ic' + (e.vote === 'down' ? ' on' : ''), type: 'button', 'aria-label': 'Не моё',
@@ -756,13 +757,15 @@ function calRange() {
 }
 
 function renderCal() {
-  const { today, events } = S.data;
+  const { today } = S.data;
+  const cat = S.cat && catDefs().find(c => c.key === S.cat);
+  const events = cat ? S.data.events.filter(cat.test) : S.data.events;  // фильтр плитки — и клетки, и список дня
   const by = {};
   for (const e of events) (by[e.date] = by[e.date] || []).push(e);
   const side = mqSide.matches;
   const evs = by[S.sel] || [];
   const panel = h('section', { class: side ? 'side' : null }, h('h3', { class: 'dh' }, dayLabel(S.sel)),
-    evs.length ? cardList(evs, false) : h('p', { class: 'note' }, 'В этот день ничего не нашла'));
+    evs.length ? cardList(evs, false) : h('p', { class: 'note' }, cat ? `В этот день по фильтру «${cat.name}» ничего` : 'В этот день ничего не нашла'));
   const months = [];
   if (!events.length) months.push(h('p', { class: 'note' }, PUPA ? PUPA_EMPTY : 'Пока ничего не нашла — загляни попозже'));
   const last = pd(calRange()[1]);
@@ -816,12 +819,9 @@ function catDefs() {
       test: e => Array.isArray(e.cats) && e.cats.includes(c.id) }));
   return CATS.map(([ic, name, re]) => ({ key: name, ic, name, test: e => re.test(e.title || '') }));
 }
-function pickCat(name) {  // плитка сводки → список этой недели по категории; второй клик — сброс
+function pickCat(name) {  // плитка сводки — фильтр там, где стоишь (Вова 06.12: не уводить в ленту и не прыгать); второй клик — сброс
   S.cat = S.cat === name ? null : name;
-  S.tab = S.cat ? 'feed' : S.tab;
-  render();
-  const el = $main.querySelector('.catbar') || $main.querySelector('.feed');
-  if (el) el.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  render('cat:' + name);
 }
 function jump(e) { S.tab = 'cal'; S.sel = e.date; render(); const el = $main.querySelector('.dh'); if (el) el.scrollIntoView({ block: 'start' }); }
 function when(e) { return dayLabel(e.date) + (e.time ? `, ${e.time}` : ''); }

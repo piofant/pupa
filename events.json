@@ -89,7 +89,8 @@
       "877fb871cf7e",
       "5a6931d528e6",
       "f47bbb6d41ed",
-      "c5fbef044616"
+      "c5fbef044616",
+      "71d90a14fd8d"
      ],
      "known": "Манеры",
      "about": "Вечер свободного движения под медленный электронный сет DJ Vankavanka. Танцы без разговоров, обуви и телефонов, без правил о том, как двигаться.",
@@ -625,13 +626,13 @@
      "found": "2026-11-30T08:30:07+03:00"
     },
     {
-     "key": "1c6d65813abc",
-     "title": "Открытый Диктофон #100",
+     "key": "8cb14ab733d7",
+     "title": "Открытый диктофон: open mic и джем",
      "date": "2026-12-06",
      "time": "19:00",
-     "place": "Рестобар Глагол, Большой проспект П. С., 81",
+     "place": "Глагол",
      "price": "вход свободный",
-     "link": "https://t.me/opendiktofon/583",
+     "link": "https://t.me/opendiktofon/585",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -639,12 +640,13 @@
       "watch"
      ],
      "adult": false,
-     "author": "opendiktofon",
+     "author": "Открытый Диктофон | Open mic & Jam",
      "author_url": "https://t.me/opendiktofon",
      "image": "https://piofant.github.io/pupa/img/25c66383eae25373.jpg",
      "hot": true,
      "hot_reason": "сотый юбилейный выпуск",
      "keys": [
+      "8cb14ab733d7",
       "1c6d65813abc"
      ],
      "known": null,
@@ -1107,13 +1109,13 @@
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
-     "key": "88d0f56d35a0",
+     "key": "b2179384273e",
      "title": "Литературный клуб «Востоковедьмы»",
      "date": "2026-12-07",
      "time": "18:00",
-     "place": null,
-     "price": null,
-     "link": "https://t.me/open_living/3241",
+     "place": "Гостиная: открыто",
+     "price": "бесплатно",
+     "link": "https://t.me/open_living/3253",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -1126,6 +1128,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "b2179384273e",
       "88d0f56d35a0"
      ],
      "known": null,
@@ -1531,13 +1534,13 @@
      "found": "2026-11-18T08:30:00+03:00"
     },
     {
-     "key": "4411042bc885",
-     "title": "«Дыхание Индии»: концерт в Открытой гостиной",
+     "key": "10850391e2f3",
+     "title": "Концерт индийской музыки и танца «Дыхание Индии»",
      "date": "2026-12-09",
      "time": "18:30",
-     "place": "Открытая гостиная",
-     "price": null,
-     "link": "https://t.me/open_living/3243",
+     "place": "Гостиная: открыто",
+     "price": "бесплатно",
+     "link": "https://t.me/open_living/3253",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -1552,6 +1555,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "10850391e2f3",
       "4411042bc885"
      ],
      "known": null,
@@ -1666,6 +1670,33 @@
      "known": null,
      "about": "Лекция Гильдии мастеров автостопа о стратегии маршрута: расчёт скорости движения, выбор пути и времени выхода на трассу. После лекции чаепитие и общение.",
      "found": "2026-12-04T08:30:00+03:00"
+    },
+    {
+     "key": "defde7b2d881",
+     "title": "Документальный спектакль «Пельмени-театр»",
+     "date": "2026-12-09",
+     "time": "18:00",
+     "place": "проспект Стачек, 72",
+     "price": "бесплатно",
+     "link": "https://yamalspb.timepad.ru/event/4275135/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://yamalspb.timepad.ru/event/4275135/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Представительство Ямало-Ненецкого автономного округа в Санкт-Петербург",
+     "author_url": "https://yamalspb.timepad.ru/",
+     "image": "https://ucare.timepad.ru/c4f0e90b-26a7-4d9d-b1d4-3e0a5a934029/-/crop/1296x728/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "defde7b2d881"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
     },
     {
      "key": "29b15e45131d",
@@ -2491,6 +2522,33 @@
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
+     "key": "bdaba6dbffbf",
+     "title": "Иммерсивное шоу «Петербург Гоголя»",
+     "date": "2026-12-11",
+     "time": "19:00",
+     "place": "Невский пр., 74–76, 4 этаж",
+     "price": "1600 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://ucare.timepad.ru/b6bef417-cd14-48d8-9a78-ef16f6fa630f/-/crop/1280x720/0,67/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bdaba6dbffbf"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
      "key": "a3ab0d4e9d6f",
      "title": "Новогодняя чайная церемония",
      "date": "2026-12-11",
@@ -3281,6 +3339,33 @@
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
+     "key": "90f6e45e7d78",
+     "title": "Иммерсивное шоу «Петербург Гоголя»",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "place": "Невский пр., 74–76, 4 этаж",
+     "price": "1600 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://ucare.timepad.ru/b6bef417-cd14-48d8-9a78-ef16f6fa630f/-/crop/1280x720/0,67/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "90f6e45e7d78"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
      "key": "9a301a99e1ae",
      "title": "Школа КИ и перформанса: модуль 3, день 2",
      "date": "2026-12-13",
@@ -3868,6 +3953,33 @@
      "known": null,
      "about": "Банный вечер с 19:00 до 23:00 в бане «Правильная»: коллективное и индивидуальное парение, парная, хамам, ледяная купель, общая зона со столом. Играет DJ, работают пармастера, доступен массаж.",
      "found": "2026-12-01T20:30:01+03:00"
+    },
+    {
+     "key": "0e2b9c5c87a6",
+     "title": "Аниме-вечер: «Унесённые призраками»",
+     "date": "2026-12-14",
+     "time": "19:30",
+     "place": "Triglinki, Рузовская, 21",
+     "price": "349 ₽, парный 599 ₽",
+     "link": "https://t.me/triglinki/10738",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0e2b9c5c87a6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
     },
     {
      "key": "e9c88ae0dd11",
@@ -4478,7 +4590,7 @@
     },
     {
      "key": "390c22412482",
-     "title": "Концерт «Инди Кит»",
+     "title": "Концерт «Инди Кит» в Triglinki",
      "date": "2026-12-18",
      "time": "20:00",
      "place": "Triglinki, Рузовская, 21",
@@ -4491,7 +4603,7 @@
       "music"
      ],
      "adult": false,
-     "author": "triglinki",
+     "author": "Triglinki • art-residence",
      "author_url": "https://t.me/triglinki",
      "image": "https://piofant.github.io/pupa/img/3978ed8767571d94.jpg",
      "hot": false,
@@ -4765,6 +4877,60 @@
      "known": null,
      "about": "Групповая расстановка с личным запросом для группы до 12 человек, 3 часа. Для тех, у кого повторяющийся сценарий в деньгах, отношениях или реализации. Ведущая — Галина Черкасова. Можно прийти заместителем.",
      "found": "2026-11-19T16:30:00+03:00"
+    },
+    {
+     "key": "77fb065c1b3e",
+     "title": "Иммерсивное шоу «Петербург Гоголя»",
+     "date": "2026-12-18",
+     "time": "19:00",
+     "place": "Невский пр., 74–76, 4 этаж",
+     "price": "1600 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://ucare.timepad.ru/b6bef417-cd14-48d8-9a78-ef16f6fa630f/-/crop/1280x720/0,67/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "77fb065c1b3e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
+     "key": "4f18ad7cf3c8",
+     "title": "Иммерсивное шоу «Рождество. Ожившие традиции»",
+     "date": "2026-12-18",
+     "time": "19:00",
+     "place": "Невский пр., 74–76, 4 этаж",
+     "price": "1800 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345781/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/4345781/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://ucare.timepad.ru/56bb42b3-9dd6-4f86-96d6-bd43a2513a3a/-/crop/1280x719/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4f18ad7cf3c8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
     },
     {
      "key": "cff6cf1f1468",
@@ -5244,6 +5410,33 @@
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
+     "key": "cd17beb9e507",
+     "title": "Иммерсивное шоу «Петербург Гоголя»",
+     "date": "2026-12-19",
+     "time": "19:00",
+     "place": "Невский пр., 74–76, 4 этаж",
+     "price": "1600 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://ucare.timepad.ru/b6bef417-cd14-48d8-9a78-ef16f6fa630f/-/crop/1280x720/0,67/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cd17beb9e507"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
      "key": "ece94d5a6a2a",
      "title": "Творческая встреча с Алисой Фрейндлих",
      "date": "2026-12-19",
@@ -5269,6 +5462,33 @@
      "known": null,
      "about": "Творческая встреча с Алисой Фрейндлих в поддержку «Петербургского театрального журнала». Беседу ведёт главный редактор Марина Дмитревская: о театре, искусстве, профессии. Актриса надпишет книгу «Большой человек».",
      "found": "2026-12-03T12:30:13+03:00"
+    },
+    {
+     "key": "3910fd55b7c0",
+     "title": "Спектакль «Дикий мед»",
+     "date": "2026-12-19",
+     "time": "19:30",
+     "place": "ул. Ораниенбаумская, 27, БЦ «Печатный двор», 3 этаж, студия 308",
+     "price": "бесплатно",
+     "link": "https://teatr-noosfera.timepad.ru/event/4345457/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-noosfera.timepad.ru/event/4345457/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Психологический театр \"Вариации\"",
+     "author_url": "https://teatr-noosfera.timepad.ru/",
+     "image": "https://ucare.timepad.ru/17d82f23-165d-41bb-820a-5b1567a0012d/-/crop/3072x1731/0,710/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3910fd55b7c0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
     },
     {
      "key": "fd9e460e9e64",
@@ -6305,6 +6525,33 @@
      "found": "2026-11-28T20:30:00+03:00"
     },
     {
+     "key": "2bdb35e1b7cc",
+     "title": "Иммерсивное шоу «Петербург Гоголя»",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "place": "Невский пр., 74–76, 4 этаж",
+     "price": "1600 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://ucare.timepad.ru/b6bef417-cd14-48d8-9a78-ef16f6fa630f/-/crop/1280x720/0,67/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2bdb35e1b7cc"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
      "key": "41b24473388d",
      "title": "Спектакль «Снился мне сад»",
      "date": "2026-12-25",
@@ -6728,6 +6975,87 @@
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
+     "key": "bf6c49616b74",
+     "title": "Иммерсивное шоу «Петербург Гоголя»",
+     "date": "2026-12-26",
+     "time": "19:00",
+     "place": "Невский пр., 74–76, 4 этаж",
+     "price": "1600 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/4345734/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://ucare.timepad.ru/b6bef417-cd14-48d8-9a78-ef16f6fa630f/-/crop/1280x720/0,67/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bf6c49616b74"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
+     "key": "610ce905a8b0",
+     "title": "Иммерсивное шоу «Рождество. Ожившие традиции»",
+     "date": "2026-12-26",
+     "time": "19:00",
+     "place": "Невский пр., 74–76, 4 этаж",
+     "price": "1800 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345781/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/4345781/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://ucare.timepad.ru/56bb42b3-9dd6-4f86-96d6-bd43a2513a3a/-/crop/1280x719/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "610ce905a8b0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
+     "key": "0634c2cb361e",
+     "title": "Спектакль «Ангелочек»",
+     "date": "2026-12-26",
+     "time": "19:30",
+     "place": "ул. Ораниенбаумская, 27, БЦ «Печатный двор», 3 этаж, студия 308",
+     "price": "бесплатно",
+     "link": "https://teatr-noosfera.timepad.ru/event/4345459/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-noosfera.timepad.ru/event/4345459/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Психологический театр \"Вариации\"",
+     "author_url": "https://teatr-noosfera.timepad.ru/",
+     "image": "https://ucare.timepad.ru/8bc01afd-7807-4c81-9518-5779c4ea889d/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0634c2cb361e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
      "key": "353fcd59546c",
      "title": "Лаборатория перформанса «Игры»",
      "date": "2026-12-27",
@@ -6883,6 +7211,33 @@
      "known": null,
      "about": "Новогодний спектакль театра НоС: комедия в жанре клоунады и буффонады о Деде с Бабкой и их Внучке. Перед показом проходит творческий мастер-класс по созданию рождественского подарка. Нужен паспорт.",
      "found": "2026-12-06T12:30:01+03:00"
+    },
+    {
+     "key": "1e35119fd1a0",
+     "title": "Иммерсивное шоу «Рождество. Ожившие традиции»",
+     "date": "2026-12-27",
+     "time": "19:00",
+     "place": "Невский пр., 74–76, 4 этаж",
+     "price": "1800 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345781/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/4345781/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://ucare.timepad.ru/56bb42b3-9dd6-4f86-96d6-bd43a2513a3a/-/crop/1280x719/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1e35119fd1a0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
     },
     {
      "key": "841756f12a5e",
@@ -7147,6 +7502,33 @@
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
+     "key": "9733e184f3ce",
+     "title": "Иммерсивное шоу «Рождество. Ожившие традиции»",
+     "date": "2026-12-30",
+     "time": "19:00",
+     "place": "Невский пр., 74–76, 4 этаж",
+     "price": "1800 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345781/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/4345781/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://ucare.timepad.ru/56bb42b3-9dd6-4f86-96d6-bd43a2513a3a/-/crop/1280x719/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9733e184f3ce"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
      "key": "ad271a7289b4",
      "title": "Обни-Новый-Год",
      "date": "2026-12-31",
@@ -7260,6 +7642,33 @@
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
+     "key": "98baece12f16",
+     "title": "Иммерсивное шоу «Рождество. Ожившие традиции»",
+     "date": "2027-01-02",
+     "time": "17:00",
+     "place": "Невский пр., 74–76, 4 этаж",
+     "price": "1800 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345781/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/4345781/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://ucare.timepad.ru/56bb42b3-9dd6-4f86-96d6-bd43a2513a3a/-/crop/1280x719/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "98baece12f16"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
      "key": "8b1a5c70c34c",
      "title": "Рождественский Ecstatic Wild Weekend «Волшебная академия счастья»",
      "date": "2027-01-03",
@@ -7315,6 +7724,33 @@
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
+     "key": "f1c3aee45607",
+     "title": "Новогодний квартирник «ВСмысле»",
+     "date": "2027-01-06",
+     "time": "14:00",
+     "place": "Пространство «ВСмысле», Гороховая, 47",
+     "price": "1100 ₽",
+     "link": "https://igoevent.timepad.ru/event/4344550/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://igoevent.timepad.ru/event/4344550/",
+     "cats": [
+      "music",
+      "circles"
+     ],
+     "adult": false,
+     "author": "ИП Хитров Виталий Глебович",
+     "author_url": "https://igoevent.timepad.ru/",
+     "image": "https://ucare.timepad.ru/e0c4a2f8-d521-4e6b-ae77-50ce30f5dded/-/crop/1672x940/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f1c3aee45607"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
      "key": "b3c43c676ad0",
      "title": "Коллажный мастер-класс: зин «тираж: 1 экз.»",
      "date": "2027-01-06",
@@ -7365,6 +7801,33 @@
      "known": null,
      "about": null,
      "found": "2026-11-24T20:30:11+03:00"
+    },
+    {
+     "key": "45c9a6add495",
+     "title": "Сказка-импровизация «Сказка о рыцаре Ланцелоте»",
+     "date": "2027-01-08",
+     "time": "19:30",
+     "place": "ул. Ораниенбаумская, 27, БЦ «Печатный двор», 3 этаж, офис 308",
+     "price": "бесплатно",
+     "link": "https://teatr-noosfera.timepad.ru/event/4345447/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-noosfera.timepad.ru/event/4345447/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Психологический театр \"Вариации\"",
+     "author_url": "https://teatr-noosfera.timepad.ru/",
+     "image": "https://ucare.timepad.ru/7ffc6750-69c7-4855-9de8-87a4a8935279/-/crop/1920x1081/0,318/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "45c9a6add495"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:30:03+03:00"
     },
     {
      "key": "c18697e3dc39",
@@ -7506,8 +7969,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-06T12:30:01+03:00",
-     "events": 158,
+     "last_post": "2026-12-06T16:30:03+03:00",
+     "events": 174,
      "cats": [
       "craft",
       "watch",
@@ -7552,7 +8015,7 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-05T17:44:30+03:00",
+     "last_post": "2026-12-06T16:08:09+03:00",
      "events": 10,
      "cats": [
       "watch",
@@ -7568,8 +8031,8 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": null,
-     "events": 7,
+     "last_post": "2026-12-06T15:50:34+03:00",
+     "events": 8,
      "cats": [
       "watch",
       "craft",
@@ -7692,7 +8155,7 @@
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
-     "last_post": "2026-12-02T12:32:01+03:00",
+     "last_post": "2026-12-06T14:01:01+03:00",
      "events": 4,
      "cats": [
       "circles",
@@ -7850,7 +8313,7 @@
      "title": "Kris | Тантра | Психотерапия",
      "username": "AradhanaPrema",
      "kind": "extra",
-     "last_post": "2026-12-06T11:03:59+03:00",
+     "last_post": "2026-12-06T15:48:18+03:00",
      "events": 1,
      "cats": [
       "body",
@@ -7865,7 +8328,7 @@
      "title": "Sacred Jam — междисциплинарный джем",
      "username": "sacredjam",
      "kind": "extra",
-     "last_post": null,
+     "last_post": "2026-12-06T02:40:34+03:00",
      "events": 1,
      "cats": [
       "music",
@@ -7909,7 +8372,7 @@
      "title": "Галерея «Автограф Сквер»",
      "username": "autographlife",
      "kind": "extra",
-     "last_post": null,
+     "last_post": "2026-12-05T15:41:03+03:00",
      "events": 1,
      "cats": [
       "art",
@@ -7939,7 +8402,7 @@
      "title": "Гитарники СПб",
      "username": "gitarniki_spb",
      "kind": "extra",
-     "last_post": null,
+     "last_post": "2026-12-05T19:44:24+03:00",
      "events": 1,
      "cats": [
       "music",
@@ -7983,7 +8446,7 @@
      "title": "НОТАБЕНЕ — плейбэк-театр",
      "username": "playback_notabene",
      "kind": "extra",
-     "last_post": "2026-12-02T09:38:59+03:00",
+     "last_post": "2026-12-06T13:37:17+03:00",
      "events": 1,
      "cats": [
       "theatre",
@@ -7999,7 +8462,7 @@
      "title": "Открытый Диктофон | Open mic & Jam",
      "username": "opendiktofon",
      "kind": "extra",
-     "last_post": null,
+     "last_post": "2026-12-06T16:24:23+03:00",
      "events": 1,
      "cats": [
       "music",
@@ -8320,7 +8783,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-06T11:34:52+03:00",
+     "last_post": "2026-12-06T13:37:40+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
