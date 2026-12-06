@@ -104,9 +104,22 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .zoom{position:fixed;inset:0;z-index:20;background:rgba(20,20,20,.82);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
 .zoom img{max-width:min(92vw,900px);max-height:86vh;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.4)}
 .zoom-x{position:fixed;top:14px;right:16px;width:40px;height:40px;border-radius:20px;border:0;background:#fff;color:var(--fg);font-size:18px}
-.weekrow{display:flex;gap:10px;align-items:flex-start}
-.weekrow .sum{flex:1 1 auto;min-width:0}
-.st-entry{margin-top:12px}
+.weekrow{display:block;position:relative}
+/* вход в истории: на телефоне — маленький кружок в углу сводки, шире — справа от неё */
+.st-entry{position:absolute;top:8px;right:8px;width:58px}
+.st-entry .st-ring{width:50px;height:50px;padding:2.5px}
+.st-entry .st-in{font-size:20px;border-width:2px}
+.st-entry span{font-size:11px}
+.weekrow:has(.st-entry) .sum h2{padding-right:62px}
+@media (min-width:700px){
+  .weekrow{display:flex;gap:12px;align-items:flex-start}
+  .weekrow .sum{flex:1 1 auto;min-width:0}
+  .weekrow:has(.st-entry) .sum h2{padding-right:0}
+  .st-entry{position:static;width:72px;margin-top:12px}
+  .st-entry .st-ring{width:68px;height:68px;padding:3px}
+  .st-entry .st-in{font-size:28px;border-width:2.5px}
+  .st-entry span{font-size:12px}
+}
 .say{display:flex;gap:10px;align-items:flex-start;margin:10px 0 4px;max-width:760px}
 .why-say{color:var(--fg)}
 .say .ava{width:36px;height:36px;margin-top:2px}
