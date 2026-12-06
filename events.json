@@ -7511,8 +7511,7 @@
      "cats": [
       "craft",
       "watch",
-      "theatre",
-      "circles"
+      "theatre"
      ],
      "adult": false,
      "known": null
@@ -7525,9 +7524,7 @@
      "events": 14,
      "cats": [
       "body",
-      "circles",
-      "watch",
-      "theatre"
+      "circles"
      ],
      "adult": true,
      "known": null
@@ -7540,9 +7537,7 @@
      "events": 10,
      "cats": [
       "body",
-      "dance",
-      "music",
-      "calm"
+      "dance"
      ],
      "adult": false,
      "known": null
@@ -7556,8 +7551,21 @@
      "cats": [
       "watch",
       "music",
-      "circles",
-      "theatre"
+      "circles"
+     ],
+     "adult": false,
+     "known": null
+    },
+    {
+     "title": "Triglinki • art-residence",
+     "username": "triglinki",
+     "kind": "extra",
+     "last_post": null,
+     "events": 7,
+     "cats": [
+      "watch",
+      "craft",
+      "music"
      ],
      "adult": false,
      "known": null
@@ -7571,8 +7579,7 @@
      "cats": [
       "dance",
       "craft",
-      "calm",
-      "theatre"
+      "calm"
      ],
      "adult": false,
      "known": null
@@ -7585,8 +7592,7 @@
      "events": 7,
      "cats": [
       "theatre",
-      "watch",
-      "circles"
+      "watch"
      ],
      "adult": false,
      "known": null
@@ -7611,8 +7617,7 @@
      "last_post": "2026-12-03T16:32:45+03:00",
      "events": 6,
      "cats": [
-      "dance",
-      "theatre"
+      "dance"
      ],
      "adult": false,
      "known": "КИ по средам"
@@ -7626,8 +7631,7 @@
      "cats": [
       "dance",
       "body",
-      "calm",
-      "circles"
+      "calm"
      ],
      "adult": false,
      "known": null
@@ -7671,6 +7675,21 @@
       "watch",
       "music",
       "calm"
+     ],
+     "adult": false,
+     "known": null
+    },
+    {
+     "title": "Дом 44 | События",
+     "username": "o_dom44news",
+     "kind": "extra",
+     "last_post": null,
+     "events": 4,
+     "cats": [
+      "music",
+      "watch",
+      "calm",
+      "circles"
      ],
      "adult": false,
      "known": null
@@ -7797,6 +7816,32 @@
      "known": null
     },
     {
+     "title": "Sacred Jam — междисциплинарный джем",
+     "username": "sacredjam",
+     "kind": "extra",
+     "last_post": null,
+     "events": 1,
+     "cats": [
+      "music",
+      "calm",
+      "dance"
+     ],
+     "adult": false,
+     "known": null
+    },
+    {
+     "title": "Антиквартирник | Каюты Уюта",
+     "username": "antikvartirnik",
+     "kind": "extra",
+     "last_post": null,
+     "events": 1,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "known": null
+    },
+    {
      "title": "Випассана СПб",
      "username": "spb_vipassana",
      "kind": "folder",
@@ -7804,6 +7849,19 @@
      "events": 1,
      "cats": [
       "calm"
+     ],
+     "adult": false,
+     "known": null
+    },
+    {
+     "title": "Галерея «Автограф Сквер»",
+     "username": "autographlife",
+     "kind": "extra",
+     "last_post": null,
+     "events": 1,
+     "cats": [
+      "art",
+      "craft"
      ],
      "adult": false,
      "known": null
@@ -7822,6 +7880,19 @@
      "known": null
     },
     {
+     "title": "Гитарники СПб",
+     "username": "gitarniki_spb",
+     "kind": "extra",
+     "last_post": null,
+     "events": 1,
+     "cats": [
+      "music",
+      "circles"
+     ],
+     "adult": false,
+     "known": null
+    },
+    {
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
@@ -7829,6 +7900,19 @@
      "events": 1,
      "cats": [
       "watch"
+     ],
+     "adult": false,
+     "known": null
+    },
+    {
+     "title": "Музклуб ИТМО",
+     "username": "muzclubitmo",
+     "kind": "extra",
+     "last_post": null,
+     "events": 1,
+     "cats": [
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "known": null
@@ -7843,6 +7927,19 @@
       "theatre",
       "watch",
       "circles"
+     ],
+     "adult": false,
+     "known": null
+    },
+    {
+     "title": "Открытый Диктофон | Open mic & Jam",
+     "username": "opendiktofon",
+     "kind": "extra",
+     "last_post": null,
+     "events": 1,
+     "cats": [
+      "music",
+      "watch"
      ],
      "adult": false,
      "known": null
@@ -8014,10 +8111,30 @@
      "known": null
     },
     {
+     "title": "Мари и кофе",
+     "username": "mariicoffee",
+     "kind": "extra",
+     "last_post": null,
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null
+    },
+    {
      "title": "Медитация в Санкт-Петербурге [ meditate.spb ]",
      "username": "meditatespb",
      "kind": "extra",
      "last_post": "2026-12-05T13:13:10+03:00",
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null
+    },
+    {
+     "title": "Не прячь музыку",
+     "username": "dhymusicspb",
+     "kind": "extra",
+     "last_post": null,
      "events": 0,
      "cats": [],
      "adult": false,
@@ -16629,8 +16746,7 @@
      "cats": [
       "craft",
       "watch",
-      "theatre",
-      "circles"
+      "theatre"
      ],
      "adult": false,
      "known": null
@@ -16643,12 +16759,23 @@
      "events": 28,
      "cats": [
       "dance",
-      "body",
-      "circles",
-      "music"
+      "body"
      ],
      "adult": false,
      "known": "КИ в Йогаплатформе"
+    },
+    {
+     "title": "Резиденция на Чистых",
+     "username": "residencia_chistych",
+     "kind": "extra",
+     "last_post": null,
+     "events": 12,
+     "cats": [
+      "circles",
+      "body"
+     ],
+     "adult": false,
+     "known": null
     },
     {
      "title": "Obni(me) Москва",
@@ -16657,8 +16784,7 @@
      "last_post": "2026-12-05T16:04:46+03:00",
      "events": 10,
      "cats": [
-      "body",
-      "calm"
+      "body"
      ],
      "adult": false,
      "known": null
@@ -16685,8 +16811,7 @@
      "cats": [
       "body",
       "music",
-      "watch",
-      "circles"
+      "watch"
      ],
      "adult": false,
      "known": null
@@ -16698,11 +16823,22 @@
      "last_post": "2026-12-02T14:51:01+03:00",
      "events": 6,
      "cats": [
-      "body",
-      "watch",
-      "calm"
+      "body"
      ],
      "adult": true,
+     "known": null
+    },
+    {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": null,
+     "events": 5,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
      "known": null
     },
     {
@@ -16757,6 +16893,32 @@
       "body",
       "circles",
       "watch",
+      "music"
+     ],
+     "adult": false,
+     "known": null
+    },
+    {
+     "title": "Банка джема",
+     "username": "banka_jam",
+     "kind": "extra",
+     "last_post": null,
+     "events": 2,
+     "cats": [
+      "music",
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "known": null
+    },
+    {
+     "title": "Гитарник",
+     "username": "gitarnik_msk",
+     "kind": "extra",
+     "last_post": null,
+     "events": 2,
+     "cats": [
       "music"
      ],
      "adult": false,
@@ -16894,6 +17056,16 @@
      "known": null
     },
     {
+     "title": "Лампопо | кинорюмочная",
+     "username": "lampopo_bar",
+     "kind": "extra",
+     "last_post": null,
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null
+    },
+    {
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
@@ -16948,6 +17120,16 @@
      "username": "tenloca",
      "kind": "folder",
      "last_post": "2026-12-06T08:38:38+03:00",
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null
+    },
+    {
+     "title": "Третья Среда",
+     "username": "tretya_sreda",
+     "kind": "extra",
+     "last_post": null,
      "events": 0,
      "cats": [],
      "adult": false,
