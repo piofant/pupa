@@ -8972,33 +8972,6 @@
      "found": "2026-11-30T08:45:13+03:00"
     },
     {
-     "key": "9bd42e1b7ff1",
-     "title": "Бурлеск-шоу «Убийственно красива»",
-     "date": "2026-12-06",
-     "time": "20:00",
-     "place": "Дом винтажной музыки",
-     "price": null,
-     "link": "https://t.me/house_of_vintagemusic/7206",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "house_of_vintagemusic",
-     "author_url": "https://t.me/house_of_vintagemusic",
-     "image": "https://piofant.github.io/pupa/img/a057dea0f7150648.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "9bd42e1b7ff1"
-     ],
-     "known": null,
-     "about": "Иммерсивное бурлеск-шоу в детективном стиле: детективная история с номерами танцовщиц, зрители помогают детективам разгадывать загадки. Работают кухня и бар.",
-     "found": "2026-12-06T14:34:23+03:00"
-    },
-    {
      "key": "b2812e70446a",
      "title": "Караоке в Добролюбов Арт",
      "date": "2026-12-06",
@@ -9021,7 +8994,8 @@
       "b2812e70446a",
       "34992fb122f4",
       "972171fcfa8c",
-      "5e9e22998972"
+      "5e9e22998972",
+      "af7dfb9e902d"
      ],
      "known": null,
      "about": null,
@@ -9054,6 +9028,33 @@
      "found": "2026-12-06T12:45:13+03:00"
     },
     {
+     "key": "c9a0e7563fde",
+     "title": "Matte Jazz, Тони Карапетян",
+     "date": "2026-12-06",
+     "time": null,
+     "place": "Дом винтажной музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7275",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c9a0e7563fde"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
+    },
+    {
      "key": "d30853261585",
      "title": "Александр Галицкий и Ирина Шведова «Не отпускай»",
      "date": "2026-12-06",
@@ -9074,11 +9075,65 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "d30853261585"
+      "d30853261585",
+      "1f622662cd08"
      ],
      "known": null,
      "about": "Совместный вечер Александра Галицкого и Ирины Шведовой в камерном формате: авторские композиции, любимые песни и дуэты. Название дала строчка из новой дуэтной песни.",
      "found": "2026-12-06T14:34:23+03:00"
+    },
+    {
+     "key": "9bd42e1b7ff1",
+     "title": "Бурлеск-шоу «Убийственно красива»",
+     "date": "2026-12-06",
+     "time": null,
+     "place": "Дом винтажной музыки, Нижняя сцена",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7206",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": "https://piofant.github.io/pupa/img/a057dea0f7150648.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9bd42e1b7ff1"
+     ],
+     "known": null,
+     "about": "Иммерсивное бурлеск-шоу в детективном стиле: детективная история с номерами танцовщиц, зрители помогают детективам разгадывать загадки. Работают кухня и бар.",
+     "found": "2026-12-06T14:34:23+03:00"
+    },
+    {
+     "key": "21e041434d6d",
+     "title": "Кинк и Фетиш: фетишная гостиная",
+     "date": "2026-12-06",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/shibarish/4975",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "21e041434d6d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
     },
     {
      "key": "bb5af65b98bc",
@@ -10041,6 +10096,32 @@
      "found": "2026-12-05T20:45:23+03:00"
     },
     {
+     "key": "871424c1dea8",
+     "title": "Мастер-класс «Роспись новогодних фигурок»",
+     "date": "2026-12-08",
+     "time": "19:00",
+     "place": "Москва, лофт «Волио»",
+     "price": "4299 ₽",
+     "link": "https://volio.timepad.ru/event/4345588/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4345588/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://ucare.timepad.ru/211a9f47-802f-441c-a701-79a55237dbb7/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "871424c1dea8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
+    },
+    {
      "key": "cedc5ac89486",
      "title": "Сторителлинг «Мотылёк»",
      "date": "2026-12-08",
@@ -10519,6 +10600,32 @@
      "known": null,
      "about": "Театрализованная читка по «Окаянным дням» и рассказам цикла «Тёмные аллеи» Бунина. Режиссёр Екатерина Половцева, в ролях Надежда Горелова и Денис Степанов. После читки обсуждение с драматургом Валерием Печейкиным.",
      "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
+     "key": "df5f5b0f27ec",
+     "title": "Уютная беседа с психологом Иваном Дёминым",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "place": "Проспект мира, 40, 4 этаж",
+     "price": "1000 ₽",
+     "link": "https://fondnauk.timepad.ru/event/4345419/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fondnauk.timepad.ru/event/4345419/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Проекты Дробышевского",
+     "author_url": "https://fondnauk.timepad.ru/",
+     "image": "https://ucare.timepad.ru/48b3f55b-1053-4ad8-b251-f66d221ac095/-/crop/1672x940/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "df5f5b0f27ec"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
     },
     {
      "key": "042d1f8ded1a",
@@ -11317,7 +11424,8 @@
       "c56d4b88d51b",
       "d3c1535a8d81",
       "28678e791227",
-      "25e0ff0dae63"
+      "25e0ff0dae63",
+      "d0f6339d60c6"
      ],
      "known": null,
      "about": null,
@@ -11746,6 +11854,32 @@
      "found": "2026-11-27T12:45:00+03:00"
     },
     {
+     "key": "f060af8cc845",
+     "title": "Композиция из нобилиса: зимний мастер-класс",
+     "date": "2026-12-12",
+     "time": "15:00",
+     "place": "Флорариум, ул. Куусинена, 11к3",
+     "price": "5300 ₽",
+     "link": "https://incv-community.timepad.ru/event/4337469/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://incv-community.timepad.ru/event/4337469/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "inCV-комьюнити",
+     "author_url": "https://incv-community.timepad.ru/",
+     "image": "https://ucare.timepad.ru/16e3c54d-c16b-4144-89f7-e53e2c4bb986/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f060af8cc845"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
+    },
+    {
      "key": "c781ba0d4650",
      "title": "Чайная дегустация пуэров",
      "date": "2026-12-12",
@@ -12040,32 +12174,6 @@
      "found": "2026-12-06T14:42:04+03:00"
     },
     {
-     "key": "a79b3d65286f",
-     "title": "«Душа поёт» (LeMoor)",
-     "date": "2026-12-13",
-     "time": "14:00",
-     "place": "м. Бутырская",
-     "price": "1800 ₽ (пара 3000 ₽)",
-     "link": "https://t.me/lemoorcloob/985",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "music"
-     ],
-     "adult": false,
-     "author": "LeMoor Cloob инфо",
-     "author_url": "https://t.me/lemoorcloob",
-     "image": "https://piofant.github.io/pupa/img/eef2de47529844b4.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "a79b3d65286f"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-11-15T23:28:44+03:00"
-    },
-    {
      "key": "e561e4f493c0",
      "title": "Воркшоп «Внутренний свет» и вечерний класс-джем",
      "date": "2026-12-13",
@@ -12089,10 +12197,40 @@
       "e561e4f493c0",
       "b4062086c581",
       "5b25a666ce79",
-      "79ec24948052"
+      "79ec24948052",
+      "d0473575a199"
      ],
      "known": null,
      "about": "Воркшоп Ксении Исаевой «Внутренний свет» с 14:00 до 18:00: бодиворк, аутентичное движение, танец. Мягкие практики для восстановления и настройки на контактную импровизацию. Вечером — класс и джем.",
+     "found": "2026-11-15T23:28:44+03:00"
+    },
+    {
+     "key": "e707442e63bc",
+     "title": "Душа поёт",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "place": "м. Бутырская",
+     "price": "1800 руб / 3000 руб (пара)",
+     "link": "https://t.me/lemoorcloob/1004",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "body",
+      "circles"
+     ],
+     "adult": false,
+     "author": "LeMoor Cloob инфо",
+     "author_url": "https://t.me/lemoorcloob",
+     "image": "https://piofant.github.io/pupa/img/eef2de47529844b4.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e707442e63bc",
+      "a79b3d65286f"
+     ],
+     "known": null,
+     "about": null,
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
@@ -12229,6 +12367,33 @@
      "known": null,
      "about": null,
      "found": "2026-11-27T16:45:00+03:00"
+    },
+    {
+     "key": "a7b30f7076ee",
+     "title": "Вечерний класс и джем по КИ",
+     "date": "2026-12-13",
+     "time": null,
+     "place": "Бауманская, центр Басманов",
+     "price": null,
+     "link": "https://t.me/cimsk/7503",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a7b30f7076ee"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
     },
     {
      "key": "4d89b6308aa8",
@@ -13030,6 +13195,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-23T20:45:06+03:00"
+    },
+    {
+     "key": "2617af495f03",
+     "title": "Фотовстреча «Снежная королева»",
+     "date": "2026-12-16",
+     "time": "18:00",
+     "place": "Фотостудия «Где живут птички?», у м. ВДНХ",
+     "price": "3000 ₽",
+     "link": "https://fotovstrechi.timepad.ru/event/4345550/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fotovstrechi.timepad.ru/event/4345550/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фотовстречи",
+     "author_url": "https://fotovstrechi.timepad.ru/",
+     "image": "https://ucare.timepad.ru/cdb20476-f77c-4671-82f9-b8ea17651689/",
+     "hot": true,
+     "hot_reason": "всего 6 участников",
+     "keys": [
+      "2617af495f03"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
     },
     {
      "key": "ab8dc0d6baa5",
@@ -14104,6 +14295,33 @@
      "found": "2026-12-03T20:45:13+03:00"
     },
     {
+     "key": "efe3123abdc9",
+     "title": "Лекция-дегустация «Ароматы баланса»",
+     "date": "2026-12-19",
+     "time": "14:30",
+     "place": "Место быть, Мясницкая, 24/7 стр.1",
+     "price": "1200 ₽",
+     "link": "https://mestobe.timepad.ru/event/4344638/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mestobe.timepad.ru/event/4344638/",
+     "cats": [
+      "calm",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Место быть",
+     "author_url": "https://mestobe.timepad.ru/",
+     "image": "https://ucare.timepad.ru/93df5cfe-651d-471f-98eb-49b8c40c58f8/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "efe3123abdc9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
+    },
+    {
      "key": "81ce8620d027",
      "title": "Картина с гипсовыми цветами и ягодами",
      "date": "2026-12-19",
@@ -14260,6 +14478,32 @@
      "known": null,
      "about": "Читка притчи об Оскаре и Розовой даме: десятилетний мальчик в больнице пишет письма Богу. Актриса Лена Кононенко перед началом раздаёт зрителям розовые конверты.",
      "found": "2026-11-27T16:45:00+03:00"
+    },
+    {
+     "key": "09d098611abe",
+     "title": "Зимний пейзаж акрилом",
+     "date": "2026-12-19",
+     "time": "18:30",
+     "place": "Boiler Open Лофт, Щербаковская ул., 16",
+     "price": "3000 ₽",
+     "link": "https://tvorcheskaya-studiya-feec.timepad.ru/event/4345395/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tvorcheskaya-studiya-feec.timepad.ru/event/4345395/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Творческая студия Алиши",
+     "author_url": "https://tvorcheskaya-studiya-feec.timepad.ru/",
+     "image": "https://ucare.timepad.ru/0262c11f-2871-42b7-b316-73342931ef5f/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "09d098611abe"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
     },
     {
      "key": "aed25de995e4",
@@ -14741,6 +14985,33 @@
      "known": null,
      "about": "Премьера спектакля по мотивам мифа о русалках. Метафизическое исследование противостояния начал, утверждающего жизнь и отрицающего её, и вопроса, как вернуть человеку способность творить историю.",
      "found": "2026-12-03T12:45:14+03:00"
+    },
+    {
+     "key": "9aad04f1a7cd",
+     "title": "Спектакль «Сотворившая чудо»",
+     "date": "2026-12-20",
+     "time": "19:00",
+     "place": "АТО театр на Измайловской, 6-я Парковая, 15",
+     "price": "990 ₽",
+     "link": "https://ato-teatr-na-izmaylovskoy.timepad.ru/event/4345777/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://ato-teatr-na-izmaylovskoy.timepad.ru/event/4345777/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "АТО театр на Измайловской",
+     "author_url": "https://ato-teatr-na-izmaylovskoy.timepad.ru/",
+     "image": "https://ucare.timepad.ru/f3692e75-60bc-47c2-a347-1dc96e05df8a/-/crop/1280x719/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9aad04f1a7cd"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
     },
     {
      "key": "57e3861592cd",
@@ -15382,6 +15653,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-06T14:42:50+03:00"
+    },
+    {
+     "key": "22f592f49aae",
+     "title": "Пятничная группа КИ для продолжающих",
+     "date": "2026-12-25",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cimsk/7502",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "22f592f49aae"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
     },
     {
      "key": "58d955f67254",
@@ -17271,6 +17569,33 @@
      "found": "2026-12-01T08:45:01+03:00"
     },
     {
+     "key": "f34a2c3a53bb",
+     "title": "Мастер-класс по бурлеску с Тамасинушкой",
+     "date": "2027-01-16",
+     "time": "17:00",
+     "place": "Москва",
+     "price": "4200 ₽",
+     "link": "https://sugarfactoryshow.timepad.ru/event/4345528/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://sugarfactoryshow.timepad.ru/event/4345528/",
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": true,
+     "author": "SugarFactoryShow",
+     "author_url": "https://sugarfactoryshow.timepad.ru/",
+     "image": "https://ucare.timepad.ru/abbbf391-f8c2-4c66-be66-3eeed333063f/-/crop/1280x720/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f34a2c3a53bb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T16:45:33+03:00"
+    },
+    {
      "key": "c1d8979cec06",
      "title": "Лекция «Психология здоровья» Татьяны Мунн",
      "date": "2027-01-18",
@@ -17328,8 +17653,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-06T12:45:13+03:00",
-     "events": 220,
+     "last_post": "2026-12-06T16:45:33+03:00",
+     "events": 228,
      "cats": [
       "craft",
       "watch",
@@ -17344,8 +17669,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-06T10:45:13+03:00",
-     "events": 28,
+     "last_post": "2026-12-06T15:03:05+03:00",
+     "events": 30,
      "cats": [
       "dance",
       "body"
@@ -17359,7 +17684,7 @@
      "title": "Резиденция на Чистых",
      "username": "residencia_chistych",
      "kind": "extra",
-     "last_post": null,
+     "last_post": "2026-12-05T10:03:48+03:00",
      "events": 12,
      "cats": [
       "circles",
@@ -17388,7 +17713,7 @@
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-05T17:08:58+03:00",
+     "last_post": "2026-12-06T14:35:27+03:00",
      "events": 7,
      "cats": [
       "watch",
@@ -17403,7 +17728,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-05T21:50:47+03:00",
+     "last_post": "2026-12-06T14:00:37+03:00",
      "events": 7,
      "cats": [
       "body",
@@ -17414,6 +17739,22 @@
      "known": null,
      "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
      "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
+    },
+    {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-06T16:42:24+03:00",
+     "events": 6,
+     "cats": [
+      "watch",
+      "theatre",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Срамота 18+",
@@ -17430,29 +17771,13 @@
      "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
     },
     {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": null,
-     "events": 5,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
-    },
-    {
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-05T18:10:27+03:00",
-     "events": 4,
+     "last_post": "2026-12-06T16:43:11+03:00",
+     "events": 5,
      "cats": [
-      "body",
-      "watch"
+      "body"
      ],
      "adult": true,
      "known": null,
@@ -17463,11 +17788,11 @@
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
-     "last_post": "2026-12-04T20:34:28+03:00",
+     "last_post": "2026-12-06T12:49:14+03:00",
      "events": 4,
      "cats": [
-      "music",
       "circles",
+      "music",
       "body",
       "calm"
      ],
@@ -17674,7 +17999,7 @@
      "title": "Клуб «Быть РАзным»",
      "username": "be_various",
      "kind": "extra",
-     "last_post": "2026-12-05T23:07:59+03:00",
+     "last_post": "2026-12-06T16:14:28+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -17698,7 +18023,7 @@
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": null,
+     "last_post": "2026-12-05T21:39:14+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -17734,7 +18059,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-05T20:20:02+03:00",
+     "last_post": "2026-12-06T15:15:08+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
