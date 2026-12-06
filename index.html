@@ -289,7 +289,16 @@ const APP_KEY = PUBLIC ? HASH.get('k') : null;
 const BOT = document.documentElement.dataset.bot || 'pupa_agent';
 const CAN_ACT = !PUBLIC || !!APP_KEY;
 if (APP_KEY) document.querySelectorAll('.mine').forEach(a => a.remove());
-if (PUBLIC && !LOCKED && !APP_KEY) { const t = document.querySelector('.tab[data-tab="src"]'); if (t) t.textContent = 'О пупе'; }
+if (PUBLIC && !LOCKED && !APP_KEY) {
+  const t = document.querySelector('.tab[data-tab="src"]');
+  if (t) {
+    t.textContent = 'О пупе';
+    // источники на открытой пупе — своей вкладкой (Вова 06.12), с фильтрами по занятиям
+    const b = document.createElement('button');
+    b.className = 'tab'; b.type = 'button'; b.dataset.tab = 'sources'; b.textContent = 'Источники';
+    t.before(b);
+  }
+}
 // открытое мини-приложение «Пупа» (piofant.github.io/pupa): events.json без шифра, интересы из #i=…&c=…, без действий
 const PUPA = PUBLIC && !LOCKED && !APP_KEY;
 const PUPA_EMPTY = 'В моих адресах на эти дни тихо. Загляну ещё — новые анонсы появляются каждый день.';
@@ -323,7 +332,8 @@ function saveInterests() { try { localStorage.setItem('pupa_interests', JSON.str
 // проверенные места (Вова там был, places.py) — выше в дне и с маленьким значком
 const KNOWN_MARK = '❁';  // Вова 06.12: вариант 10, после названия
 // подсказка — при наведении; на телефоне наведения нет, поэтому по нажатию — короткая плашка
-const knownTip = e => `Вова ходил сюда: ${e.known}. Не обязательно на это событие, но площадку знает`;
+const knownTip = e => e.date ? `Вова ходил сюда: ${e.known}. Не обязательно на это событие, но площадку знает`
+  : `Вова ходил сюда: ${e.known}`;  // у источника даты нет
 // своя подсказка вместо title: всплывает сразу при наведении (у title задержка и курсор-вопросик)
 const TIP = document.createElement('div');
 TIP.className = 'tip'; TIP.setAttribute('role', 'tooltip');
@@ -915,18 +925,32 @@ function renderAbout() {
       h('div', { class: 'promo-note' }, 'А ещё со мной можно просто поболтать — я живая.')));
 }
 
+// открытая пупа: источники с теми же фильтрами по занятиям, что на главной; взрослые — только с включённым 18+
+function sourcesPupa(all) {
+  const visible = all.filter(x => S.adult || !x.adult);
+  const pick = x => !S.interests.size || (x.cats || []).some(c => S.interests.has(c));
+  const tiles = S.data.cats.map(c => {
+    const n = visible.filter(x => (x.cats || []).includes(c.id)).length, on = S.interests.has(c.id);
+    return [n, h('button', { class: 'tile' + (on ? ' on' : ''), type: 'button', 'aria-pressed': String(on), title: c.hint || null,
+      'data-f': 'int:' + c.id, onclick: () => toggleInterest(c) }, h('b', null, n), `${c.emoji || ''} ${c.title || c.id}`.trim())];
+  }).filter(t => t[0] || S.interests.has(t[1].dataset.f.slice(4))).sort((a, b) => b[0] - a[0]).map(t => t[1]);
+  const list = visible.filter(pick).sort((a, b) => (a.kind === 'timepad') - (b.kind === 'timepad') || !a.known - !b.known || (b.events || 0) - (a.events || 0));
+  return { tiles: h('section', { class: 'sum' }, h('h2', null, 'Чем занимаются мои адреса'), h('div', { class: 'tiles' }, tiles)), list };
+}
 function renderSources() {
-  const list = S.data.sources;
+  let list = S.data.sources;
   if (!list || !list.length) return h('div', { class: 'state' }, 'Список источников появится после ближайшего сбора');
+  let tiles = null;
+  if (PUPA) ({ tiles, list } = sourcesPupa(list));
   const found = list.filter(x => x.events).length;
-  return [h('p', { class: 'note' },
-    (PUPA ? 'Адреса, которые мне посоветовали свои: мастера, пространства, сообщества. Не вся афиша подряд — только проверенное. ' : '')
+  return [tiles, h('p', { class: 'note' },
+    (PUPA ? 'Адреса, которые мне посоветовали свои: мастера, пространства, сообщества. Не вся афиша подряд, а только проверенное. ' : '')
     + `${list.length} ${plural(list.length, 'источник', 'источника', 'источников')}, `
     + `из ${found} сейчас есть события в календаре.`
     + (PUBLIC ? '' : ' «Папка» — каналы в папке, «без подписки» — читаю по имени, «чат» — беру только длинные сообщения-анонсы.')),
     list.map(x => h('div', { class: 'src' + (x.error ? ' err' : '') },
       h('div', null,
-        x.username ? h('a', { href: `https://t.me/${x.username}`, onclick: ev => { ev.preventDefault(); openUrl(`https://t.me/${x.username}`); } }, x.title)
+        x.username ? h('a', { href: `https://t.me/${x.username}`, onclick: ev => { ev.preventDefault(); openUrl(`https://t.me/${x.username}`); } }, x.title, known(x))
           : x.kind === 'timepad' ? h('a', { href: 'https://afisha.timepad.ru', onclick: ev => { ev.preventDefault(); openUrl('https://afisha.timepad.ru'); } }, x.title)
           : h('span', null, x.title),
         PUPA && (x.kind === 'folder' || x.kind === 'extra') ? null : h('span', { class: 'k' }, KINDS[x.kind] || x.kind || ''),
@@ -1127,6 +1151,7 @@ function render(focusKey) {
       : h('div', { class: 'state' }, 'Загружаю…');
   } else kids = S.tab === 'about' ? h('div', { class: 'feed' }, renderAbout())
     : S.tab === 'src' ? h('div', { class: 'feed' }, PUPA ? renderAbout() : renderSources())
+    : S.tab === 'sources' ? h('div', { class: 'feed' }, renderSources())
     : S.tab === 'cal' ? [summary(), renderCal()]  // истории — только в ленте (Вова 06.12)
     : h('div', { class: 'feed' }, storiesBar(), summary(), renderFeed());  // в ленте сводка — в той же колонке, что и карточки
   const a = document.activeElement, fk = focusKey || (a && a.dataset && a.dataset.f); // keep keyboard focus across re-renders
