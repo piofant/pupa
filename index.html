@@ -169,7 +169,8 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .sum h2{margin:0 0 8px;font-size:15px}
 .tiles{display:flex;flex-wrap:wrap;gap:6px}
 .tile{background:#fff;border:0;border-radius:10px;padding:4px 10px;min-height:34px;font-size:13px;color:var(--muted);cursor:pointer}
-.tile .n{color:inherit;opacity:.7}  /* «🫂 Тактильное · 13» — число в тон, после названия (Вова 07.12) */
+.tile b{font-weight:700;color:var(--fg)}  /* «🫂 Тактильное · 13»: название жирным и тёмным, число серым (Вова 07.12) */
+.tile.on b{color:var(--lime-ink)}
 .tile:hover{box-shadow:inset 0 0 0 1.5px var(--lime)}
 .tile.on{background:var(--lime);color:var(--lime-ink)}
 .catbar{display:flex;align-items:center;gap:8px;margin:12px 0 4px;font-weight:600;scroll-margin-top:110px}
@@ -860,11 +861,11 @@ function pupaTiles(from, to) {
   const tiles = S.data.cats.map(c => {
     const n = week.filter(e => (e.cats || []).includes(c.id)).length, on = S.interests.has(c.id);
     return [n, h('button', { class: 'tile' + (on ? ' on' : ''), type: 'button', 'aria-pressed': String(on), title: c.hint || null,
-      'data-f': 'int:' + c.id, onclick: () => toggleInterest(c) }, `${c.emoji || ''} ${c.title || c.id}`.trim(), h('span', { class: 'n' }, ` · ${n}`))];
+      'data-f': 'int:' + c.id, onclick: () => toggleInterest(c) }, c.emoji ? c.emoji + ' ' : '', h('b', null, c.title || c.id), h('span', { class: 'n' }, ` · ${n}`))];
   }).filter(t => t[0] || S.interests.has(t[1].dataset.f.slice(4))).sort((a, b) => tileRank(a[1].dataset.f.slice(4)) - tileRank(b[1].dataset.f.slice(4)) || b[0] - a[0]).map(t => t[1]);
   tiles.push(h('button', { class: 'tile' + (S.free ? ' on' : ''), type: 'button', 'aria-pressed': String(S.free), 'data-f': 'free',
     onclick: () => { S.free = !S.free; try { localStorage.setItem('pupa_free', S.free ? '1' : '0'); } catch (_) {}
-      setData(S.raw); render('free'); } }, '🎁 Бесплатно'));
+      setData(S.raw); render('free'); } }, '🎁 ', h('b', null, 'Бесплатно')));
   return h('div', { class: 'tiles' }, tiles);
 }
 // под выбранными плитками — «30 из 109 событий»: у плиток свои числа по всей неделе, событие бывает в нескольких
@@ -906,7 +907,7 @@ function summary() {
     PUPA && !list.length ? h('div', { class: 'rec' }, PUPA_EMPTY) : null,
     tiles.length && !PUPA ? h('div', { class: 'tiles' }, tiles.map(([ic, name, n, key]) =>
       h('button', { class: 'tile' + (S.cat === key ? ' on' : ''), type: 'button', 'aria-pressed': String(S.cat === key),
-        'data-f': 'cat:' + key, onclick: () => pickCat(key) }, `${ic} ${name}`, h('span', { class: 'n' }, ` · ${n}`)))) : null,
+        'data-f': 'cat:' + key, onclick: () => pickCat(key) }, ic ? ic + ' ' : '', h('b', null, name), h('span', { class: 'n' }, ` · ${n}`)))) : null,
     going.length ? h('div', { class: 'rec' }, 'Уже идёшь: ', going.map((e, i) => [i ? ', ' : '', h('button', { type: 'button', onclick: () => jump(e) }, `«${e.title}»`)])) : null,
     rec);
   const say = pupaSays(picks.sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || ''))));
@@ -1063,7 +1064,7 @@ function sourcesPupa(all) {
   const tiles = S.data.cats.map(c => {
     const n = visible.filter(x => (x.cats || []).includes(c.id)).length, on = S.interests.has(c.id);
     return [n, h('button', { class: 'tile' + (on ? ' on' : ''), type: 'button', 'aria-pressed': String(on), title: c.hint || null,
-      'data-f': 'int:' + c.id, onclick: () => toggleInterest(c) }, `${c.emoji || ''} ${c.title || c.id}`.trim(), h('span', { class: 'n' }, ` · ${n}`))];
+      'data-f': 'int:' + c.id, onclick: () => toggleInterest(c) }, c.emoji ? c.emoji + ' ' : '', h('b', null, c.title || c.id), h('span', { class: 'n' }, ` · ${n}`))];
   }).filter(t => t[0] || S.interests.has(t[1].dataset.f.slice(4))).sort((a, b) => tileRank(a[1].dataset.f.slice(4)) - tileRank(b[1].dataset.f.slice(4)) || b[0] - a[0]).map(t => t[1]);
   const list = visible.filter(pick).sort((a, b) => (a.kind === 'timepad') - (b.kind === 'timepad') || !a.known - !b.known || (b.events || 0) - (a.events || 0));
   return { tiles: h('section', { class: 'sum' }, h('h2', null, 'Чем занимаются мои адреса'), h('div', { class: 'tiles' }, tiles)), list };
