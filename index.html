@@ -300,6 +300,8 @@ if (PUPA) {
 }
 function saveInterests() { try { localStorage.setItem('pupa_interests', JSON.stringify([...S.interests])); } catch (_) {} }
 // «Бесплатно»: по строке цены (свободный вход, донат, 0 ₽); цены нет — не знаем, не показываем как бесплатное
+// Таймпад — самый низкий приоритет (Вова 06.12): в дне, ленте и историях всегда в конце
+const isTp = e => /(^|\.)timepad\.ru\//i.test(String(e.link || '').replace(/^https?:\/\//, ''));
 const isFree = e => /бесплат|free|свободн\S* вход|вход свободн|донат|donat|по желанию|^\s*0\s*(₽|руб)/i.test(e.price || '');
 S.free = (() => { try { return localStorage.getItem('pupa_free') === '1'; } catch (_) { return false; } })();
 S.openMonths = new Set();
@@ -498,7 +500,7 @@ function setData(d) {
   const cur = cities[S.city] || {};
   const events = (Array.isArray(cur.events) ? cur.events : [])
     .filter(e => e && e.key && isDate(e.date))
-    .sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
+    .sort((a, b) => a.date.localeCompare(b.date) || isTp(a) - isTp(b) || (a.time || '').localeCompare(b.time || ''));
   if (APP_KEY) {  // свои нажатия — поверх данных, пока их не выложили (published_at) и не дольше LOCAL_TTL
     const m = localMarks(), pub = Number(d && d.published_at) || 0;
     for (const [k, x] of Object.entries(m)) if (!x || x.at < pub || Date.now() - x.at > LOCAL_TTL) delete m[k];
@@ -726,7 +728,7 @@ function summary() {
   let rec = null, picks = [];
   if (hasFit) {
     const pool = list.filter(e => !e.plan && e.vote !== 'down' && (Number(e.fit) || 0) >= 4)
-      .sort((a, b) => (b.fit - a.fit) || (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
+      .sort((a, b) => isTp(a) - isTp(b) || (b.fit - a.fit) || (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
     const first = pool[0], second = first && pool.find(e => e.date !== first.date);
     picks = [first, second].filter(Boolean);
   } else if (PUPA) {  // ближайшие не сегодня, с разными датами; сначала те, где указано время
@@ -870,7 +872,7 @@ function renderFeed() {
   let list = events.filter(e => e.date >= today);
   if (S.filter === 'fit') list = list.filter(e => (Number(e.fit) || 0) >= 4);
   if (S.filter === 'going') list = list.filter(e => e.plan === 'going');
-  list = list.slice().sort((a, b) => ts(b.found) - ts(a.found));
+  list = list.slice().sort((a, b) => isTp(a) - isTp(b) || ts(b.found) - ts(a.found));
   const chips = !CAN_ACT ? null : h('div', { class: 'chips' }, FILTERS.map(([k, t]) =>
     h('button', { class: 'chip' + (S.filter === k ? ' on' : ''), type: 'button', 'aria-pressed': String(S.filter === k), 'data-f': 'chip:' + k,
       onclick: () => { S.filter = k; render(); } }, t)));
@@ -879,13 +881,13 @@ function renderFeed() {
 
 
 // ---------- истории (прототип: ?stories=1) ----------
-const STORIES = new URLSearchParams(location.search).get('stories') === '1';
+const STORIES = new URLSearchParams(location.search).get('stories') !== '0';  // включены для всех с 06.12; ?stories=0 — выключить
 const ST_SLIDE_MS = 5000, ST_MAX = 6;
 const stSeen = () => { try { return JSON.parse(localStorage.getItem('pupa_stories_seen') || '{}'); } catch (_) { return {}; } };
 const stSig = st => st.events.map(e => e.key).sort().join(',');  // порядок зависит от битых картинок — не в счёт
 function stRank(a, b) {  // редкое и с картинкой — первыми, дальше по времени
   const sc = e => (e.hot ? 2 : 0) + (e.image && !S.badImg.has(e.image) ? 1 : 0);
-  return sc(b) - sc(a) || (a.date + (a.time || '99:99')).localeCompare(b.date + (b.time || '99:99'));
+  return isTp(a) - isTp(b) || sc(b) - sc(a) || (a.date + (a.time || '99:99')).localeCompare(b.date + (b.time || '99:99'));
 }
 function buildStories() {
   const { today, events } = S.data;
