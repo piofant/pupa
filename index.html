@@ -603,7 +603,8 @@ async function load(silent) {
 
 function setData(d) {
   S.raw = d;
-  const today = isDate(d && d.today) ? d.today : iso(new Date());
+  // «сегодня» — по московским часам (оба города UTC+3), а не дата последней выгрузки: в полночь день сам переключается
+  const now = mskToday(), today = isDate(d && d.today) && d.today > now ? d.today : now;
   // оба города (cities) — или старый формат с одним
   const cities = (d && d.cities && typeof d.cities === 'object') ? d.cities
     : { [(d && d.city) || 'spb']: { name: (d && d.city_name) || '', events: (d && d.events) || [] } };
@@ -629,8 +630,10 @@ function setData(d) {
   if (!S.sel && PUPA && isDate(HASH.get('d')) && HASH.get('d') >= today) {  // «Подробнее» из наджа
     S.sel = HASH.get('d'); S.free = false;  // событие из наджа не прячем фильтром «Бесплатно»
   }
-  if (!S.sel || !isDate(S.sel) || S.sel.slice(0, 7) < today.slice(0, 7)) S.sel = defaultDay();
+  if (!S.sel || !isDate(S.sel) || S.sel.slice(0, 7) < today.slice(0, 7) || (S.prevToday && S.sel < today && S.sel >= S.prevToday)) S.sel = defaultDay();
+  S.prevToday = today;
 }
+function mskToday() { return new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10); }
 function defaultDay() {
   const { today, events } = S.data;
   const next = events.find(e => e.date >= today);
@@ -669,6 +672,9 @@ function cardList(list, inFeed) {
     tp.length ? h('div', { class: 'tpsep' }, h('span', null, `С Таймпада · ${tp.length}`)) : null,
     tp.map(e => card(e, inFeed))];
 }
+// автор и место совпадают («Дом винтажной музыки» дважды) — автора не повторяем
+const norm = x => String(x || '').toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-я0-9]+/g, ' ').trim();
+function sameAsPlace(e) { const a = norm(e.author), p = norm(e.place); return !!a && !!p && (p === a || p.startsWith(a + ' ')); }
 function card(e, inFeed) {
   const past = e.date < S.data.today;
   const busy = S.busy.has(e.key);
@@ -705,7 +711,7 @@ function card(e, inFeed) {
     h('div', { class: 'meta' }, dayLabel(e.date) + (e.time ? `, ${e.time}` : '')),
     e.place ? h('div', { class: 'sub' }, e.place) : null,
     e.price ? h('div', { class: 'sub' }, e.price) : null,
-    e.author ? h('div', { class: 'sub author' },
+    e.author && !sameAsPlace(e) ? h('div', { class: 'sub author' },
       e.author_url && /^https:\/\//.test(e.author_url)
         ? h('a', { href: e.author_url, onclick: ev => { ev.preventDefault(); openUrl(e.author_url); } }, e.author)
         : e.author) : null,
@@ -1308,6 +1314,9 @@ document.addEventListener('keydown', ev => {
   const el = $main.querySelector(`[data-f="${CSS.escape('day:' + ds)}"]`);
   if (el) el.focus({ preventScroll: true }), el.scrollIntoView({ block: 'nearest' });
 });
+setInterval(() => {  // страница открыта через полночь: пересчитать «сегодня» без перезагрузки
+  if (S.raw && S.data && mskToday() > S.data.today) { setData(S.raw); render(); }
+}, 60e3);
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible' && !DEMO) load(true);
 });
