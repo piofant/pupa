@@ -205,7 +205,7 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .card.tp .thumb{opacity:.7;filter:grayscale(.4)}
 .card.tp .btn{color:#77756f}
 .ev.tp{background:#f3f2ef;color:#8d8b85}
-.known{color:var(--accent);font-weight:700;margin-left:5px;font-size:.95em;white-space:nowrap}
+.known{color:var(--accent);font-weight:700;margin-left:5px;font-size:.95em;white-space:nowrap;cursor:help}
 .ev .known{margin-left:3px}
 .sv-text .known{color:#ffb27a}
 /* ---------- истории (прототип, ?stories=1) ---------- */
@@ -318,7 +318,10 @@ function saveInterests() { try { localStorage.setItem('pupa_interests', JSON.str
 // Таймпад — самый низкий приоритет (Вова 06.12): в дне, ленте и историях всегда в конце
 // проверенные места (Вова там был, places.py) — выше в дне и с маленьким значком
 const KNOWN_MARK = '❁';  // Вова 06.12: вариант 10, после названия
-const known = e => e.known ? h('span', { class: 'known', title: `Проверенное место: ${e.known}`, 'aria-label': 'проверенное место' }, KNOWN_MARK) : null;
+// подсказка — при наведении; на телефоне наведения нет, поэтому по нажатию — короткая плашка
+const knownTip = e => `Вова ходил сюда — ${e.known}. Не обязательно на это событие, но площадку знает`;
+const known = e => e.known ? h('span', { class: 'known', title: knownTip(e), 'aria-label': knownTip(e), role: 'note',
+  onclick: ev => { ev.stopPropagation(); toast(knownTip(e)); } }, KNOWN_MARK) : null;
 // картинка: https или своя с сайта (img/<sha>.jpg — их кладёт publish из media.py)
 const IMG_OK = u => /^https:\/\//.test(u) || /^img\/[0-9a-f]{16}\.jpg$/.test(u);
 const isTp = e => /(^|\.)timepad\.ru\//i.test(String(e.link || '').replace(/^https?:\/\//, ''));
