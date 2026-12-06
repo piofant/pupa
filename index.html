@@ -319,6 +319,8 @@ function saveInterests() { try { localStorage.setItem('pupa_interests', JSON.str
 // проверенные места (Вова там был, places.py) — выше в дне и с маленьким значком
 const KNOWN_MARK = '❁';  // Вова 06.12: вариант 10, после названия
 const known = e => e.known ? h('span', { class: 'known', title: `Проверенное место: ${e.known}`, 'aria-label': 'проверенное место' }, KNOWN_MARK) : null;
+// картинка: https или своя с сайта (img/<sha>.jpg — их кладёт publish из media.py)
+const IMG_OK = u => /^https:\/\//.test(u) || /^img\/[0-9a-f]{16}\.jpg$/.test(u);
 const isTp = e => /(^|\.)timepad\.ru\//i.test(String(e.link || '').replace(/^https?:\/\//, ''));
 const isFree = e => /бесплат|free|свободн\S* вход|вход свободн|донат|donat|по желанию|^\s*0\s*(₽|руб)/i.test(e.price || '');
 // режим 18+ (Вова 06.12): на открытой пупе взрослые события скрыты, пока не нажмёшь глазик внизу;
@@ -613,11 +615,12 @@ function card(e, inFeed) {
       'aria-pressed': String(e.vote === 'down'), disabled: busy, 'data-f': 'down:' + e.key, onclick: () => vote(e, 'down') }, '👎'));
   if (e.link) acts.push(h('button', { class: 'btn', type: 'button', title: e.source || '', onclick: () => openUrl(e.link) }, 'Источник'));
   if (e.signup_url) acts.push(h('button', { class: 'btn', type: 'button', onclick: () => openUrl(e.signup_url) }, 'Записаться'));
+  if (e.about || e.image) acts.push(h('button', { class: 'btn', type: 'button', 'data-f': 'more:' + e.key, onclick: () => openEvent(e) }, 'Подробнее'));
   // превью — сразу в карточке, ссылкой (картинка с CDN Telegram/Таймпада); нажатие — попап. «Подробнее» нет:
   // подробности — в источнике
-  const thumb = e.image && /^https:\/\//.test(e.image) && !S.badImg.has(e.image)
+  const thumb = e.image && IMG_OK(e.image) && !S.badImg.has(e.image)
     ? h('img', { class: 'thumb', src: e.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer',
-        title: 'Открыть картинку', onclick: () => zoom(e.image, e.title),
+        title: 'Подробнее', onclick: () => openEvent(e),
         onerror: ev => { S.badImg.add(e.image); ev.target.remove(); } }) : null;
   return h('article', { class: 'card' + (past ? ' past' : '') + (isTp(e) ? ' tp' : '') }, thumb,
     h('div', { class: 'ch' },
@@ -956,7 +959,7 @@ function buildStories() {
   for (const { c } of cats) push('cat:' + c.id, c.title || c.id, c.emoji || '✨', inWeek.filter(e => (e.cats || []).includes(c.id)));
   return out;
 }
-const stImg = e => e && e.image && /^https:\/\//.test(e.image) && !S.badImg.has(e.image) ? e.image : null;
+const stImg = e => e && e.image && IMG_OK(e.image) && !S.badImg.has(e.image) ? e.image : null;
 function storiesBar() {
   if (!STORIES || !S.data) return null;
   const list = buildStories();
@@ -974,9 +977,18 @@ function storiesBar() {
   }));
 }
 const SV = { el: null, si: 0, ei: 0, t0: 0, paused: false, raf: 0, held: 0 };
-function openStory(si, ei) {
+// карточка события как история (Вова 06.12): нажал на картинку — попап с картинкой, «что там будет» и кнопками;
+// листается по событиям того же дня, сам не перелистывает
+function openEvent(e) {
+  const day = S.data.events.filter(x => x.date === e.date);
+  if (!day.some(x => x.key === e.key)) day.push(e);  // событие из сводки недели могло быть скрыто фильтром
+  const list = [...day.filter(x => !isTp(x)), ...day.filter(isTp)];
+  const i = Math.max(0, list.findIndex(x => x.key === e.key));
+  openStory(0, i, [{ id: 'day:' + e.date, title: dayLabel(e.date), emoji: '📅', events: list.length ? list : [e] }], true);
+}
+function openStory(si, ei, list, manual) {
   closeStory(true);
-  SV.list = S.stories; SV.si = si; SV.ei = ei; SV.paused = false;  // снимок: перерисовка страницы список не подменит
+  SV.list = list || S.stories; SV.si = si; SV.ei = ei; SV.paused = false; SV.manual = !!manual;  // снимок: перерисовка страницы список не подменит
   if (document.activeElement) document.activeElement.blur();
   SV.el = h('div', { class: 'sv', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'История',
     onclick: ev => { if (ev.target === SV.el) closeStory(); } });  // клик мимо истории (десктоп) — закрыть
@@ -1003,7 +1015,7 @@ function drawStory(dir) {
       h('h3', null, e.title || 'Без названия', known(e)),
       e.place ? h('div', { class: 'sv-sub' }, e.place) : null,
       e.price ? h('div', { class: 'sv-sub' }, e.price) : null,
-      e.why ? h('div', { class: 'sv-why' }, e.why) : null,
+      e.about || e.why ? h('div', { class: 'sv-why' }, e.about || e.why) : null,
       h('div', { class: 'sv-acts' },
         e.signup_url ? h('button', { class: 'pri', type: 'button', onclick: () => openUrl(e.signup_url) }, 'Записаться') : null,
         e.link ? h('button', { class: e.signup_url ? '' : 'pri', type: 'button', onclick: () => openUrl(e.link) }, 'Источник') : null,
@@ -1043,10 +1055,10 @@ function tickStory(now) {
   if (!SV.el) return;
   if (SV.paused) SV.t0 += now - (SV.last || now);
   SV.last = now;
-  const p = Math.min(1, (now - SV.t0) / ST_SLIDE_MS);
+  const p = SV.manual ? 1 : Math.min(1, (now - SV.t0) / ST_SLIDE_MS);
   const bar = SV.el.querySelectorAll('.sv-bars b')[SV.ei];
   if (bar) bar.style.width = (p * 100) + '%';
-  if (p >= 1 && !SV.paused) stepStory(1);
+  if (p >= 1 && !SV.paused && !SV.manual) stepStory(1);
   SV.raf = requestAnimationFrame(tickStory);
 }
 function bindStory(box) {  // тап слева/справа, удержание — пауза, свайп вбок — соседняя история, вниз — закрыть
