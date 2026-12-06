@@ -197,6 +197,14 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 }
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
+.tpsep{display:flex;align-items:center;gap:10px;margin:18px 2px 4px;color:#a3a19c;font-size:12px;letter-spacing:.2px}
+.tpsep::before,.tpsep::after{content:'';flex:1;border-top:1px dashed #d9d7d2}
+.card.tp{background:#fbfbfa;border-color:#efeeeb}
+.card.tp h3{color:#55544f;font-weight:600}
+.card.tp .meta,.card.tp .sub,.card.tp .why,.card.tp .author,.card.tp .author a{color:#9a9893}
+.card.tp .thumb{opacity:.7;filter:grayscale(.4)}
+.card.tp .btn{color:#77756f}
+.ev.tp{background:#f3f2ef;color:#8d8b85}
 .known{color:var(--accent);font-weight:700;margin-right:5px;font-size:.95em}
 .ev .known{margin-right:3px}
 .sv-text .known{color:#ffb27a}
@@ -579,6 +587,13 @@ const vote = (e, v) => act(e, 'api/vote', { key: e.key, vote: v }, cur => { cur.
   v === 'up' ? 'Запомнила: такое нравится' : 'Запомнила: такое не надо');
 
 // ---------- rendering ----------
+// Таймпад — отдельно под чертой и бледнее (Вова 06.12): сначала свои источники, потом «С Таймпада»
+function cardList(list, inFeed) {
+  const own = list.filter(e => !isTp(e)), tp = list.filter(isTp);
+  return [own.map(e => card(e, inFeed)),
+    tp.length ? h('div', { class: 'tpsep' }, h('span', null, `С Таймпада · ${tp.length}`)) : null,
+    tp.map(e => card(e, inFeed))];
+}
 function card(e, inFeed) {
   const past = e.date < S.data.today;
   const busy = S.busy.has(e.key);
@@ -604,7 +619,7 @@ function card(e, inFeed) {
     ? h('img', { class: 'thumb', src: e.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer',
         title: 'Открыть картинку', onclick: () => zoom(e.image, e.title),
         onerror: ev => { S.badImg.add(e.image); ev.target.remove(); } }) : null;
-  return h('article', { class: 'card' + (past ? ' past' : '') }, thumb,
+  return h('article', { class: 'card' + (past ? ' past' : '') + (isTp(e) ? ' tp' : '') }, thumb,
     h('div', { class: 'ch' },
       h('h3', null, known(e), e.title || 'Без названия'),
       fit || e.adult ? h('span', { class: 'ch-right' },
@@ -652,7 +667,7 @@ function monthGrid(y, m, by, today) {
       title: evs.length ? evs.map(line).join('\n') : null, onclick: () => { S.sel = ds; render(); } },
       h('span', null, d),
       evs.length ? h('span', { class: 'mk' + (going ? ' go' : '') + (evs.length === 1 ? ' dot' : '') }, evs.length > 1 ? evs.length : '') : null,
-      mqWide.matches ? evs.slice(0, shown).map(e => h('span', { class: 'ev' + (e.plan === 'going' ? ' go' : '') }, known(e), line(e))) : null,
+      mqWide.matches ? evs.slice(0, shown).map(e => h('span', { class: 'ev' + (e.plan === 'going' ? ' go' : '') + (isTp(e) ? ' tp' : '') }, known(e), line(e))) : null,
       mqWide.matches && evs.length > shown ? h('span', { class: 'more' }, `+${evs.length - shown}`) : null));
   }
   return h('section', { class: 'month' }, h('h2', null, `${MN[m]} ${y}`), g);
@@ -672,7 +687,7 @@ function renderCal() {
   const side = mqSide.matches;
   const evs = by[S.sel] || [];
   const panel = h('section', { class: side ? 'side' : null }, h('h3', { class: 'dh' }, dayLabel(S.sel)),
-    evs.length ? evs.map(e => card(e, false)) : h('p', { class: 'note' }, 'В этот день ничего не нашла'));
+    evs.length ? cardList(evs, false) : h('p', { class: 'note' }, 'В этот день ничего не нашла'));
   const months = [];
   if (!events.length) months.push(h('p', { class: 'note' }, PUPA ? PUPA_EMPTY : 'Пока ничего не нашла — загляни попозже'));
   const last = pd(calRange()[1]);
@@ -900,7 +915,7 @@ function renderFeed() {
     const list = weekEvents().list.filter(cat.test);
     return [h('div', { class: 'catbar' }, `${cat.ic} ${cat.name} на неделе: ${list.length}`,
       h('button', { class: 'btn', type: 'button', onclick: () => { S.cat = null; render(); } }, 'Показать всё')),
-      list.length ? list.map(e => card(e, false)) : h('div', { class: 'state' }, 'На этой неделе такого нет')];
+      list.length ? cardList(list, false) : h('div', { class: 'state' }, 'На этой неделе такого нет')];
   }
   let list = events.filter(e => e.date >= today);
   if (S.filter === 'fit') list = list.filter(e => (Number(e.fit) || 0) >= 4);
@@ -909,13 +924,13 @@ function renderFeed() {
   const chips = !CAN_ACT ? null : h('div', { class: 'chips' }, FILTERS.map(([k, t]) =>
     h('button', { class: 'chip' + (S.filter === k ? ' on' : ''), type: 'button', 'aria-pressed': String(S.filter === k), 'data-f': 'chip:' + k,
       onclick: () => { S.filter = k; render(); } }, t)));
-  return [chips, list.length ? list.map(e => card(e, true)) : h('div', { class: 'state' }, PUPA ? PUPA_EMPTY : EMPTY[S.filter])];
+  return [chips, list.length ? cardList(list, true) : h('div', { class: 'state' }, PUPA ? PUPA_EMPTY : EMPTY[S.filter])];
 }
 
 
 // ---------- истории (прототип: ?stories=1) ----------
 const STORIES = new URLSearchParams(location.search).get('stories') !== '0';  // включены для всех с 06.12; ?stories=0 — выключить
-const ST_SLIDE_MS = 5000, ST_MAX = 6;
+const ST_SLIDE_MS = 5000, ST_MAX = 15;  // было 6 — Вова: «почему так мало»
 const stSeen = () => { try { return JSON.parse(localStorage.getItem('pupa_stories_seen') || '{}'); } catch (_) { return {}; } };
 const stSig = st => st.events.map(e => e.key).sort().join(',');  // порядок зависит от битых картинок — не в счёт
 function stRank(a, b) {  // редкое и с картинкой — первыми, дальше по времени
