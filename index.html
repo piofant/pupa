@@ -675,6 +675,24 @@ function cardList(list, inFeed) {
 // автор и место совпадают («Дом винтажной музыки» дважды) — автора не повторяем
 const norm = x => String(x || '').toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-я0-9]+/g, ' ').trim();
 function sameAsPlace(e) { const a = norm(e.author), p = norm(e.place); return !!a && !!p && (p === a || p.startsWith(a + ' ')); }
+// серия (один джем каждую среду) в ленте — одной карточкой с ближайшей датой; в календаре по дням — как есть
+const WD_PL = ['по воскресеньям', 'по понедельникам', 'по вторникам', 'по средам', 'по четвергам', 'по пятницам', 'по субботам'];
+function collapseSeries(list) {
+  const seen = new Map(), out = [];
+  for (const e of list.slice().sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')))) {
+    const k = norm(e.title) + '|' + norm(e.place || e.author || e.source);
+    const first = seen.get(k);
+    if (first && norm(e.title)) { first.more.push(e.date); continue; }
+    const c = Object.assign({}, e, { more: [] });
+    seen.set(k, c); out.push(c);
+  }
+  return out.map(c => c.more.length ? c : Object.assign(c, { more: undefined }));
+}
+function seriesLabel(e) {
+  const wd = pd(e.date).getDay(), same = e.more.every(d => pd(d).getDay() === wd);
+  return (same ? `${WD_PL[wd]} · ближайший ` : '') + when(e) + (same ? '' : ` · ещё ${e.more.length} ${e.more.length === 1 ? 'дата' : e.more.length < 5 ? 'даты' : 'дат'}`);
+}
+const moreDates = e => 'Ещё ' + e.more.map(d => `${pd(d).getDate()} ${MG[pd(d).getMonth()]}`).join(', ');
 function card(e, inFeed) {
   const past = e.date < S.data.today;
   const busy = S.busy.has(e.key);
@@ -708,7 +726,7 @@ function card(e, inFeed) {
         e.adult ? h('span', { class: 'badge a18', title: 'для взрослых' }, '18+') : null,
         fit ? h('span', { class: 'fit', title: `подходит на ${fit} из 5`, 'aria-label': `подходит на ${fit} из 5` },
           [1, 2, 3, 4, 5].map(i => h('i', { class: i <= fit ? 'on' : '' }))) : null) : null),
-    h('div', { class: 'meta' }, dayLabel(e.date) + (e.time ? `, ${e.time}` : '')),
+    h('div', { class: 'meta' }, e.more ? seriesLabel(e) : dayLabel(e.date) + (e.time ? `, ${e.time}` : '')),
     e.place ? h('div', { class: 'sub' }, e.place) : null,
     e.price ? h('div', { class: 'sub' }, e.price) : null,
     e.author && !sameAsPlace(e) ? h('div', { class: 'sub author' },
@@ -1085,11 +1103,14 @@ function renderSources() {
       h('div', { class: 'n' }, h('b', null, x.events || 0), h('br'), plural(x.events || 0, 'событие', 'события', 'событий'))))];
 }
 
+// лента — по ближайшей дате (Таймпад в конце, внутри дня — проверенные места первыми), не «свежие и ❁ наверх»:
+// иначе одна серия с ❁ забивала верх ленты (Вова 07.12)
+const feedOrder = (a, b) => isTp(a) - isTp(b) || a.date.localeCompare(b.date) || !a.known - !b.known || (a.time || '').localeCompare(b.time || '');
 function renderFeed() {
   const { today, events } = S.data;
   const cat = S.cat && catDefs().find(c => c.key === S.cat);
   if (cat) {
-    const list = weekEvents().list.filter(cat.test);
+    const list = collapseSeries(weekEvents().list.filter(cat.test)).sort(feedOrder);
     return [h('div', { class: 'catbar' }, `${cat.ic} ${cat.name} на неделе: ${list.length}`,
       h('button', { class: 'btn', type: 'button', onclick: () => { S.cat = null; render(); } }, 'Показать всё')),
       list.length ? cardList(list, false) : h('div', { class: 'state' }, 'На этой неделе такого нет')];
@@ -1097,7 +1118,7 @@ function renderFeed() {
   let list = events.filter(e => e.date >= today);
   if (S.filter === 'fit') list = list.filter(e => (Number(e.fit) || 0) >= 4);
   if (S.filter === 'going') list = list.filter(e => e.plan === 'going');
-  list = list.slice().sort((a, b) => isTp(a) - isTp(b) || !a.known - !b.known || ts(b.found) - ts(a.found));
+  list = collapseSeries(list).sort(feedOrder);
   const chips = !CAN_ACT ? null : h('div', { class: 'chips' }, FILTERS.map(([k, t]) =>
     h('button', { class: 'chip' + (S.filter === k ? ' on' : ''), type: 'button', 'aria-pressed': String(S.filter === k), 'data-f': 'chip:' + k,
       onclick: () => { S.filter = k; render(); } }, t)));
@@ -1122,7 +1143,7 @@ function buildStories() {
   const sat = wd === 6 ? today : wd === 0 ? add(-1) : add(6 - wd), sun = wd === 0 ? today : add(wd === 6 ? 1 : 7 - wd);
   const week = add(6), out = [];
   const push = (id, title, emoji, list) => {
-    list = list.slice().sort(stRank).slice(0, ST_MAX);
+    list = collapseSeries(list).sort(stRank).slice(0, ST_MAX);
     if (list.length) out.push({ id, title, emoji, events: list });
   };
   if (wd !== 5 && wd !== 6) push('tomorrow', 'Завтра', '🌅', up.filter(e => e.date === add(1)));  // в пт и сб завтра — уже «Выходные»
@@ -1155,7 +1176,8 @@ const SV = { el: null, si: 0, ei: 0, t0: 0, paused: false, raf: 0, held: 0 };
 // листается по событиям того же дня, сам не перелистывает
 function openEvent(e) {
   const day = S.data.events.filter(x => x.date === e.date);
-  if (!day.some(x => x.key === e.key)) day.push(e);  // событие из сводки недели могло быть скрыто фильтром
+  const j = day.findIndex(x => x.key === e.key);
+  if (j < 0) day.push(e); else day[j] = e;  // событие из сводки недели могло быть скрыто фильтром; карточка серии — с датами
   const list = [...day.filter(x => !isTp(x)), ...day.filter(isTp)];
   const i = Math.max(0, list.findIndex(x => x.key === e.key));
   openStory(0, i, [{ id: 'day:' + e.date, title: dayLabel(e.date), emoji: '📅', events: list.length ? list : [e] }], true);
@@ -1185,10 +1207,11 @@ function drawStory(dir) {
     img ? h('div', { class: 'sv-img' }, h('img', { src: img, alt: '', referrerpolicy: 'no-referrer', onerror: () => { S.badImg.add(img); if (SV.el && stImg(SV.list[SV.si].events[SV.ei]) === null && SV.list[SV.si].events[SV.ei] === e) drawStory(0); } }))
       : h('div', { class: 'sv-emo' }, stEmoji(st, e)),
     h('div', { class: 'sv-text' },
-      h('div', { class: 'sv-when' }, when(e)),
+      h('div', { class: 'sv-when' }, e.more ? seriesLabel(e) : when(e)),
       h('h3', null, e.title || 'Без названия', known(e)),
       e.place ? h('div', { class: 'sv-sub' }, e.place) : null,
       e.price ? h('div', { class: 'sv-sub' }, e.price) : null,
+      e.more ? h('div', { class: 'sv-sub' }, moreDates(e)) : null,
       e.about || e.why ? h('div', { class: 'sv-why' }, e.about || e.why) : null,
       h('div', { class: 'sv-acts' },
         e.signup_url ? h('button', { class: 'pri', type: 'button', onclick: () => openUrl(e.signup_url) }, 'Записаться') : null,
