@@ -24,7 +24,7 @@
    "id": "music",
    "emoji": "🎶",
    "title": "Джемы",
-   "hint": "джемы и квартирники, где играешь или поёшь сам"
+   "hint": "квартирники, вокальные практики, мантры, звуковые медитации"
   },
   {
    "id": "craft",
@@ -36,7 +36,7 @@
    "id": "art",
    "emoji": "🖼",
    "title": "Выставки",
-   "hint": "вернисажи, открытия, галереи, музейные выставки"
+   "hint": "вернисажи, открытия выставок, галереи"
   },
   {
    "id": "calm",
@@ -54,7 +54,7 @@
    "id": "watch",
    "emoji": "🎓",
    "title": "Лекции",
-   "hint": "лекции и лекции-беседы"
+   "hint": "лекции, спектакли, перформансы, концерты, кинопоказы"
   }
  ],
  "cities": {
@@ -97,7 +97,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "calm"
      ],
      "adult": true,
      "author": "TANTRA🤍TIME | Санкт-Петербург",
@@ -124,7 +125,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "calm"
+      "calm",
+      "circles"
      ],
      "adult": false,
      "author": "aleksun_days (Тропа)",
@@ -248,7 +250,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://sdvig-events.timepad.ru/event/4331587/",
      "cats": [
-      "dance"
+      "dance",
+      "watch"
      ],
      "adult": false,
      "author": "Студия Сдвиг",
@@ -323,7 +326,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "theatre"
      ],
      "adult": true,
      "author": "SensCafe 18+",
@@ -518,7 +522,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://kafedralnyy-sobor-svyatoy.timepad.ru/event/4317908/",
      "cats": [
-      "other"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Кафедральный Собор святой Марии",
@@ -542,7 +547,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles"
+      "circles",
+      "calm"
      ],
      "adult": false,
      "author": "ГОВОРИ",
@@ -593,7 +599,8 @@
      "signup_url": null,
      "cats": [
       "dance",
-      "calm"
+      "calm",
+      "music"
      ],
      "adult": false,
      "author": "Ecstatic Dance Spb",
@@ -626,7 +633,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "music"
      ],
      "adult": false,
      "author": "SHADOW ECSTATIC DANCE SPB",
@@ -675,7 +683,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://detskiy-tvorcheskiy-event.timepad.ru/event/4334399/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Детский творческий центр \"Театральная Семья\"",
@@ -699,7 +708,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Точка Импро",
@@ -723,7 +733,8 @@
      "source": "Пост в канале",
      "signup_url": "https://cbiletom.ru/event.php?event=15790&utm_source=tg",
      "cats": [
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -780,7 +791,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
@@ -804,7 +816,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://festival-eve-2019.timepad.ru/event/4337919/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр студия \"Дом-А\"",
@@ -828,7 +841,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -878,7 +892,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Шамина шарит — дайджест импрова",
@@ -950,7 +965,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
+      "theatre",
       "body"
      ],
      "adult": false,
@@ -999,7 +1014,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://impro-banda.timepad.ru/event/4310436/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Импро-банда",
@@ -1071,7 +1087,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://libkarpovka.timepad.ru/event/4307632/",
      "cats": [
-      "watch"
+      "watch",
+      "circles"
      ],
      "adult": false,
      "author": "Библиотека на Карповке (Лавренёва)",
@@ -1167,7 +1184,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://kira-bergman.timepad.ru/event/4323523/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Kira Bergman",
@@ -1218,6 +1236,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
+      "watch",
       "theatre"
      ],
      "adult": false,
@@ -1242,9 +1261,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
+      "watch",
       "music",
-      "calm",
-      "dance"
+      "calm"
      ],
      "adult": false,
      "author": "Гостиная: открыто",
@@ -1292,7 +1311,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://masterskaya-ss-pronina.timepad.ru/event/4280783/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Мастерская С.С. Пронина",
@@ -1365,7 +1385,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://gbu-dmvo.timepad.ru/event/4322956/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "ГБУ ДМВО",
@@ -1390,7 +1411,8 @@
      "signup_url": null,
      "cats": [
       "body",
-      "circles"
+      "circles",
+      "watch"
      ],
      "adult": true,
      "author": "SensCafe 18+",
@@ -1439,7 +1461,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch"
+      "watch",
+      "circles"
      ],
      "adult": false,
      "author": "Гильдия Мастеров Автостопа",
@@ -1463,9 +1486,10 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://andrey-chubatov.timepad.ru/event/4343066/",
      "cats": [
+      "circles",
       "body"
      ],
-     "adult": true,
+     "adult": false,
      "author": "Андрей Чубатов",
      "author_url": "https://andrey-chubatov.timepad.ru/",
      "image": "https://ucare.timepad.ru/28fbc077-52e9-44d0-9d27-80c8244215b0/",
@@ -1559,7 +1583,9 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://libkarpovka.timepad.ru/event/4251166/",
      "cats": [
-      "watch"
+      "watch",
+      "music",
+      "calm"
      ],
      "adult": false,
      "author": "libkarpovka",
@@ -1873,7 +1899,6 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://otkrytaya-gostinaya.timepad.ru/event/4324778/",
      "cats": [
-      "watch",
       "craft"
      ],
      "adult": false,
@@ -1899,7 +1924,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka-ekateringofska.timepad.ru/event/4331012/",
      "cats": [
-      "watch"
+      "watch",
+      "dance"
      ],
      "adult": false,
      "author": "Библиотека \"Екатерингофская\"",
@@ -1974,6 +2000,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
+      "watch",
       "body"
      ],
      "adult": true,
@@ -2024,7 +2051,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -2048,7 +2076,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "theatre"
      ],
      "adult": false,
      "author": "Школа КИ и Перфоманса СПБ",
@@ -2146,7 +2175,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Точка Импро",
@@ -2218,8 +2248,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "watch"
+      "body"
      ],
      "adult": true,
      "author": "SensCafe 18+",
@@ -2244,7 +2273,7 @@
      "signup_url": "https://meditatsiya-yoga.timepad.ru/event/4333092/",
      "cats": [
       "craft",
-      "calm"
+      "body"
      ],
      "adult": false,
      "author": "Молодежный психологический центр \"Квартира.ru\"",
@@ -2317,8 +2346,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka9prim.timepad.ru/event/4341857/",
      "cats": [
-      "circles",
-      "craft"
+      "craft",
+      "circles"
      ],
      "adult": false,
      "author": "Библиотека №9 Приморского района",
@@ -2342,8 +2371,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://galina-cherkasova.timepad.ru/event/4325359/",
      "cats": [
-      "calm",
-      "body"
+      "body",
+      "calm"
      ],
      "adult": false,
      "author": "Галина Черкасова",
@@ -2368,8 +2397,8 @@
      "signup_url": "https://centersis.timepad.ru/event/4317421/",
      "cats": [
       "body",
-      "art",
-      "circles"
+      "craft",
+      "watch"
      ],
      "adult": false,
      "author": "Центр стратегического менторинга СИС",
@@ -2441,7 +2470,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "calm",
+      "body"
      ],
      "adult": false,
      "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -2517,6 +2548,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://studiya-tdom.timepad.ru/event/4338971/",
      "cats": [
+      "watch",
       "theatre"
      ],
      "adult": false,
@@ -2541,7 +2573,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka-v-pozharke.timepad.ru/event/4343458/",
      "cats": [
-      "circles"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Библиотека в пожарной части",
@@ -2565,8 +2598,9 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://ammasters.timepad.ru/event/4328301/",
      "cats": [
-      "music",
-      "theatre"
+      "watch",
+      "theatre",
+      "music"
      ],
      "adult": false,
      "author": "Мастерская Анастасии Масловой (М.А.М)",
@@ -2614,7 +2648,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "calm"
      ],
      "adult": false,
      "author": "ТОТ ЙОГА ЦЕНТР",
@@ -2639,7 +2674,9 @@
      "source": "Пост в канале",
      "signup_url": "https://playback-teatr-nota-bene.timepad.ru/event/4309588/",
      "cats": [
-      "theatre"
+      "theatre",
+      "watch",
+      "circles"
      ],
      "adult": false,
      "author": "НОТАБЕНЕ — плейбэк-театр",
@@ -2670,8 +2707,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles",
-      "calm"
+      "circles"
      ],
      "adult": false,
      "author": "Play.Event - общение и саморазвитие",
@@ -2697,7 +2733,7 @@
      "signup_url": "https://boris-riger-market.timepad.ru/event/4292489/",
      "cats": [
       "body",
-      "watch"
+      "craft"
      ],
      "adult": false,
      "author": "Борис Ригер Маркет",
@@ -2794,8 +2830,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka-4-prokofeva.timepad.ru/event/4338179/",
      "cats": [
-      "circles",
-      "watch"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Библиотека № 4 им. А. А. Прокофьева",
@@ -2819,8 +2855,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "craft",
-      "circles"
+      "craft"
      ],
      "adult": false,
      "author": "Канал Just Friends коммьюнити",
@@ -2940,7 +2975,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles"
+      "circles",
+      "calm"
      ],
      "adult": false,
      "author": "ГОВОРИ",
@@ -2964,9 +3000,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance",
+      "body",
       "calm",
-      "body"
+      "dance"
      ],
      "adult": false,
      "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
@@ -2990,7 +3026,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://dnevnik-detstva.timepad.ru/event/4339710/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Спектакль «Дневник детства» (невыдуманные истории)",
@@ -3014,7 +3051,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://festival-eve-2019.timepad.ru/event/4337918/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр студия \"Дом-А\"",
@@ -3038,6 +3076,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://vinci-teatre.timepad.ru/event/4341437/",
      "cats": [
+      "watch",
       "theatre"
      ],
      "adult": false,
@@ -3112,8 +3151,8 @@
      "signup_url": null,
      "cats": [
       "body",
-      "calm",
-      "music"
+      "music",
+      "dance"
      ],
      "adult": true,
      "author": "TANTRA🤍TIME | Санкт-Петербург",
@@ -3137,8 +3176,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
+      "calm",
       "dance",
-      "calm"
+      "body"
      ],
      "adult": false,
      "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -3163,7 +3203,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://hand-cover-band.timepad.ru/event/4313941/",
      "cats": [
-      "other"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Музыкально-жестовая кавер-группа Хиты:Эхо наших душ (ХЭНД)",
@@ -3187,8 +3228,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://comix-library.timepad.ru/event/4330402/",
      "cats": [
-      "circles",
-      "watch"
+      "circles"
      ],
      "adult": false,
      "author": "Библиотека Комиксов",
@@ -3284,7 +3324,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://domradio.timepad.ru/event/4334959/",
      "cats": [
-      "watch"
+      "watch",
+      "dance"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -3358,8 +3399,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles",
-      "body"
+      "circles"
      ],
      "adult": false,
      "author": "Play.Event - общение и саморазвитие",
@@ -3503,8 +3543,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://trening-centr-izmaylovsky.timepad.ru/event/4343835/",
      "cats": [
-      "circles",
-      "theatre"
+      "circles"
      ],
      "adult": false,
      "author": "Тренинг центр Измайловский",
@@ -3528,6 +3567,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://glyptic-dance-company.timepad.ru/event/4331685/",
      "cats": [
+      "watch",
       "dance"
      ],
      "adult": false,
@@ -3601,7 +3641,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatrkumkuat.timepad.ru/event/3413069/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр-студия \"Кумкуат\"",
@@ -3698,7 +3739,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka-na-gavanskoy.timepad.ru/event/4339148/",
      "cats": [
-      "watch"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Библиотека На Гаванской (Библиотека № 4 ЦБС Василеостровского района)",
@@ -3771,8 +3813,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
      "cats": [
-      "craft",
-      "circles"
+      "craft"
      ],
      "adult": false,
      "author": "\"Юность\" в Купчино",
@@ -3820,7 +3861,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://masterskaya-bakanova-dv.timepad.ru/event/4342994/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Мастерская Д. В. Баканова",
@@ -3892,7 +3934,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://phil-theatre.timepad.ru/event/4331676/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Камерный театр «На Первой линии»",
@@ -3916,7 +3959,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
@@ -3940,7 +3984,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://timepad.ru/event/2318396/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Арт-группа \"Доллгауз\"",
@@ -4060,8 +4105,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://galina-cherkasova.timepad.ru/event/4326059/",
      "cats": [
-      "circles",
-      "body"
+      "body",
+      "calm"
      ],
      "adult": false,
      "author": "Галина Черкасова",
@@ -4109,8 +4154,9 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://metamorfozy-event.timepad.ru/event/4310668/",
      "cats": [
+      "theatre",
       "watch",
-      "theatre"
+      "circles"
      ],
      "adult": false,
      "author": "Метаморфозы",
@@ -4135,7 +4181,7 @@
      "signup_url": null,
      "cats": [
       "theatre",
-      "music"
+      "watch"
      ],
      "adult": false,
      "author": "эМпров Театр",
@@ -4280,8 +4326,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://ptj.timepad.ru/event/4337158/",
      "cats": [
-      "circles",
-      "watch"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Петербургский театральный журнал",
@@ -4329,7 +4375,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "calm"
+      "calm",
+      "music"
      ],
      "adult": false,
      "author": "TANTRA🤍TIME | Санкт-Петербург",
@@ -4377,7 +4424,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles"
+      "watch",
+      "dance"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -4401,8 +4449,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://stsdb-im-as-pushkina-bibl.timepad.ru/event/4339992/",
      "cats": [
-      "craft",
-      "circles"
+      "craft"
      ],
      "adult": false,
      "author": "СЦДБ им. А.С. Пушкина, библиотека \"Семья и книга\"",
@@ -4450,7 +4497,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://festival-eve-2019.timepad.ru/event/4326821/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр студия \"Дом-А\"",
@@ -4547,7 +4595,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://uchebnyy-teatr-dva-mira.timepad.ru/event/4341988/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр «Два Мира»",
@@ -4571,7 +4620,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "circles"
      ],
      "adult": false,
      "author": "SHADOW ECSTATIC DANCE SPB",
@@ -4620,7 +4670,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://brutalimprov.timepad.ru/event/4324361/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Brutal.improv",
@@ -4644,7 +4695,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://festival-eve-2019.timepad.ru/event/4337920/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр студия \"Дом-А\"",
@@ -4740,8 +4792,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://libkarpovka.timepad.ru/event/4307637/",
      "cats": [
-      "craft",
-      "circles"
+      "circles",
+      "craft"
      ],
      "adult": false,
      "author": "Библиотека на Карповке (Лавренёва)",
@@ -4765,8 +4817,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://otkrytaya-gostinaya.timepad.ru/event/4309301/",
      "cats": [
-      "craft",
-      "circles"
+      "craft"
      ],
      "adult": false,
      "author": "Открытая Гостиная",
@@ -4863,7 +4914,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://timepad.ru/event/2318396/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Арт-группа \"Доллгауз\"",
@@ -4911,6 +4963,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
+      "watch",
       "circles"
      ],
      "adult": false,
@@ -5055,7 +5108,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatralka-tsentr-stsenich.timepad.ru/event/4325887/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Центр сценического искусства ТЕАТРАЛКА",
@@ -5103,6 +5157,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
+      "watch",
       "circles"
      ],
      "adult": false,
@@ -5199,8 +5254,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://yunost-v-kupchino.timepad.ru/event/2835245/",
      "cats": [
-      "craft",
-      "circles"
+      "craft"
      ],
      "adult": false,
      "author": "\"Юность\" в Купчино",
@@ -5224,7 +5278,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://biblioteka-lenina.timepad.ru/event/4329423/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Библиотека Ленина",
@@ -5248,7 +5303,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-tdi.timepad.ru/event/4337555/",
      "cats": [
-      "other"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Театр Драматических Импровизаций",
@@ -5272,6 +5328,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
+      "watch",
       "theatre"
      ],
      "adult": false,
@@ -5298,7 +5355,7 @@
      "signup_url": null,
      "cats": [
       "body",
-      "calm"
+      "circles"
      ],
      "adult": true,
      "author": "Kris | Тантра | Психотерапия",
@@ -5322,7 +5379,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -5492,8 +5550,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://galina-cherkasova.timepad.ru/event/4326086/",
      "cats": [
-      "body",
-      "circles"
+      "body"
      ],
      "adult": false,
      "author": "Галина Черкасова",
@@ -5615,6 +5672,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://glyptic-dance-company.timepad.ru/event/4338239/",
      "cats": [
+      "watch",
       "dance"
      ],
      "adult": false,
@@ -5663,7 +5721,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "dance"
      ],
      "adult": false,
      "author": "Канал Just Friends коммьюнити",
@@ -5687,7 +5745,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Дом Радио",
@@ -5807,7 +5866,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://timepad.ru/event/2318396/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Арт-группа \"Доллгауз\"",
@@ -5831,7 +5891,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://festival-eve-2019.timepad.ru/event/4337922/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр студия \"Дом-А\"",
@@ -6098,8 +6159,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "circles"
+      "body"
      ],
      "adult": true,
      "author": "SensCafe 18+",
@@ -6124,7 +6184,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "music",
+      "calm"
      ],
      "adult": false,
      "author": "Ecstatic Dance Spb",
@@ -6150,7 +6212,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "calm"
      ],
      "adult": false,
      "author": "ТОТ ЙОГА ЦЕНТР",
@@ -6273,7 +6336,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles"
+      "circles",
+      "watch"
      ],
      "adult": false,
      "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -6321,7 +6385,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://fond-poeziya-ulits.timepad.ru/event/1913398/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Фонд \"Поэзия улиц\"",
@@ -6345,8 +6410,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://rozhdenie-sverkhnovoy.timepad.ru/event/4343891/",
      "cats": [
-      "theatre",
-      "circles"
+      "circles",
+      "theatre"
      ],
      "adult": false,
      "author": "Женское объединение «Рождение СверхНовой»",
@@ -6370,7 +6435,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://master-class-events.timepad.ru/event/4314188/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Master-Class Events",
@@ -6813,8 +6879,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://conservation.timepad.ru/event/4319012/",
      "cats": [
-      "craft",
-      "calm"
+      "calm",
+      "craft"
      ],
      "adult": false,
      "author": "Проект \"Консервация\"",
@@ -6959,7 +7025,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://tatyana-yablochkova.timepad.ru/event/4320233/",
      "cats": [
-      "other"
+      "watch",
+      "dance"
      ],
      "adult": false,
      "author": "Татьяна Яблочкова",
@@ -7103,7 +7170,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "music"
+      "music",
+      "circles"
      ],
      "adult": false,
      "author": "LeMoor Cloob инфо",
@@ -7224,7 +7292,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://ty---ne-ty.timepad.ru/event/4276774/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр Мистики \"Порог\"",
@@ -7248,8 +7317,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "calm"
+      "body"
      ],
      "adult": false,
      "author": "Каддл пати Марии Зобниной и команды",
@@ -7324,8 +7392,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -7351,7 +7419,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://iep2.timepad.ru/event/4330501/",
      "cats": [
-      "watch"
+      "watch",
+      "circles"
      ],
      "adult": false,
      "author": "Институт Гайдара",
@@ -7375,7 +7444,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://familytheatremsc.timepad.ru/event/4062561/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "\"Мастерская О. Морозовой\"",
@@ -7426,7 +7496,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch"
      ],
      "adult": false,
      "author": "FoShoo — любительский театр",
@@ -7450,7 +7520,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Шамина шарит — дайджест импрова",
@@ -7498,7 +7569,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://kult-center-ripa-event.timepad.ru/event/4341372/",
      "cats": [
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "author": "Культурный центр Рипа",
@@ -7547,7 +7619,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://moscow-club-storytell.timepad.ru/event/4325500/",
      "cats": [
-      "circles"
+      "circles",
+      "theatre"
      ],
      "adult": false,
      "author": "Московский Клуб Сторителлинга",
@@ -7571,7 +7644,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "circles",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -7596,7 +7671,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles"
+      "circles",
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Пространство Нора",
@@ -7646,7 +7723,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://tsentralnyy-dom-akt.timepad.ru/event/4343851/",
      "cats": [
-      "circles"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Центральный Дом Актера им.А.А.Яблочкиной",
@@ -7718,6 +7796,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
+      "watch",
       "body"
      ],
      "adult": true,
@@ -7745,7 +7824,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://rusrech.timepad.ru/event/4316733/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театральный центр \"Русская речь\"",
@@ -7769,7 +7849,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-postskriptum-event.timepad.ru/event/4343048/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр \"Постскриптум\"",
@@ -7793,7 +7874,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "watch"
      ],
      "adult": true,
      "author": "18+ Канал Шибаришной",
@@ -7890,7 +7972,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://drobyshevcy.timepad.ru/event/4338158/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Актерская мастерская Елены Витальевны Дробышевой",
@@ -7914,8 +7997,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://fudkholl-druzhba-city.timepad.ru/event/4340076/",
      "cats": [
-      "craft",
-      "calm"
+      "craft"
      ],
      "adult": false,
      "author": "Фудхолл \"Дружба-Сити\"",
@@ -7963,8 +8045,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://treningi-2026.timepad.ru/event/4333600/",
      "cats": [
-      "calm",
-      "body"
+      "music",
+      "calm"
      ],
      "adult": false,
      "author": "Тренинги",
@@ -8060,8 +8142,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://skyfolkmusic.timepad.ru/event/4337283/",
      "cats": [
-      "craft",
-      "calm"
+      "craft"
      ],
      "adult": false,
      "author": "продюссерский центр \"Sky Folk Music\"",
@@ -8085,6 +8166,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://lektorij-vdnh.timepad.ru/event/4337094/",
      "cats": [
+      "watch",
+      "theatre",
       "circles"
      ],
      "adult": false,
@@ -8159,7 +8242,9 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://moskovskiy-teatr-pleybek.timepad.ru/event/4279750/",
      "cats": [
-      "theatre"
+      "theatre",
+      "watch",
+      "circles"
      ],
      "adult": false,
      "author": "Хамовнический - 28 центр театра плейбэк",
@@ -8184,7 +8269,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://stendap-tsekh.timepad.ru/event/4337924/",
      "cats": [
-      "other"
+      "watch"
      ],
      "adult": false,
      "author": "Стендап Цех",
@@ -8208,7 +8293,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatrblol.timepad.ru/event/4327562/",
      "cats": [
-      "other"
+      "watch"
      ],
      "adult": false,
      "author": "Театр \"БЫ\"",
@@ -8232,7 +8317,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://rusrech.timepad.ru/event/4318352/",
      "cats": [
-      "dance"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театральный центр \"Русская речь\"",
@@ -8281,7 +8367,8 @@
      "signup_url": null,
      "cats": [
       "dance",
-      "music"
+      "music",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -8499,7 +8586,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://gotonight.timepad.ru/event/4329168/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театральный ужин \"Каменный гость\"",
@@ -8595,8 +8683,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://m-emotion.timepad.ru/event/4322514/",
      "cats": [
-      "circles",
-      "calm"
+      "circles"
      ],
      "adult": false,
      "author": "Мастерская эмоций",
@@ -8644,7 +8731,6 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://tochka-opory-a4.timepad.ru/event/4316205/",
      "cats": [
-      "circles",
       "music",
       "calm"
      ],
@@ -8670,7 +8756,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://viktoriya-emelyanova.timepad.ru/event/4337091/",
      "cats": [
-      "calm"
+      "calm",
+      "music"
      ],
      "adult": false,
      "author": "Виктория Емельянова",
@@ -8767,7 +8854,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://mezhdunarodnyy-inst-2026.timepad.ru/event/4271173/",
      "cats": [
-      "body"
+      "body",
+      "circles"
      ],
      "adult": false,
      "author": "Международный институт практической психологии и психотерапии \"Интегра",
@@ -8791,7 +8879,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://theatre-olimpik.timepad.ru/event/4314412/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр \"ОЛИМПиК\"",
@@ -8839,7 +8928,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -8944,9 +9034,9 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://psikholog-alena-bedoeva.timepad.ru/event/4343052/",
      "cats": [
-      "dance",
-      "craft",
-      "calm"
+      "body",
+      "calm",
+      "craft"
      ],
      "adult": false,
      "author": "Психолог Алена Бедоева",
@@ -8970,7 +9060,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://nitkatea.timepad.ru/event/4325430/",
      "cats": [
-      "craft"
+      "craft",
+      "calm"
      ],
      "adult": false,
      "author": "Нитка",
@@ -9187,8 +9278,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://p2p-teatr.timepad.ru/event/4319677/",
      "cats": [
-      "theatre",
-      "circles"
+      "theatre"
      ],
      "adult": false,
      "author": "P2P Театр",
@@ -9212,7 +9302,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://gerdmitry.timepad.ru/event/4239338/",
      "cats": [
-      "calm"
+      "calm",
+      "music"
      ],
      "adult": false,
      "author": "ИП Герасименко Д.В.",
@@ -9236,7 +9327,9 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-svoimi-glazami.timepad.ru/event/4321595/",
      "cats": [
-      "theatre"
+      "theatre",
+      "circles",
+      "watch"
      ],
      "adult": false,
      "author": "Театр \"Своими глазами\"",
@@ -9261,6 +9354,7 @@
      "signup_url": "https://playback-brusnika.timepad.ru/event/4323093/",
      "cats": [
       "theatre",
+      "watch",
       "circles"
      ],
      "adult": false,
@@ -9333,7 +9427,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340049/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -9357,7 +9452,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://mcmc.timepad.ru/event/4303377/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Московский многофункциональный культурный центр",
@@ -9600,7 +9696,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://studiya-5o5.timepad.ru/event/4330548/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "студия 505",
@@ -9822,7 +9919,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://artklaster.timepad.ru/event/4316838/",
      "cats": [
-      "other"
+      "watch"
      ],
      "adult": false,
      "author": "ГБУК г. Москвы «ОКЦ ВАО» ОСП «ЦКС „Восток“",
@@ -9847,7 +9944,7 @@
      "signup_url": "https://playback-teplo.timepad.ru/event/4300068/",
      "cats": [
       "theatre",
-      "circles"
+      "watch"
      ],
      "adult": false,
      "author": "Плейбек-театр «Тепло»",
@@ -9895,7 +9992,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://ano-muzyka-prizvanie-i-sl.timepad.ru/event/4327242/",
      "cats": [
-      "other"
+      "watch"
      ],
      "adult": false,
      "author": "АНО \"Музыка. Призвание и Служение\"",
@@ -9943,7 +10040,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -9967,7 +10065,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://sdt-org.timepad.ru/event/4314834/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "СДТ",
@@ -9991,7 +10090,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://stendap-tsekh.timepad.ru/event/4337925/",
      "cats": [
-      "other"
+      "watch"
      ],
      "adult": false,
      "author": "Стендап Цех",
@@ -10016,8 +10115,7 @@
      "signup_url": "https://school-seasons.timepad.ru/event/4318638/",
      "cats": [
       "craft",
-      "dance",
-      "circles"
+      "body"
      ],
      "adult": false,
      "author": "Школа Seasons",
@@ -10041,7 +10139,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -10065,7 +10164,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "FoShoo — любительский театр",
@@ -10115,7 +10215,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://moscow-club-storytell.timepad.ru/event/4325500/",
      "cats": [
-      "circles"
+      "circles",
+      "theatre"
      ],
      "adult": false,
      "author": "Московский Клуб Сторителлинга",
@@ -10139,7 +10240,6 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://prostranstvo-favor.timepad.ru/event/4335042/",
      "cats": [
-      "circles",
       "watch"
      ],
      "adult": false,
@@ -10164,7 +10264,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4339996/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -10189,7 +10290,8 @@
      "signup_url": null,
      "cats": [
       "dance",
-      "circles"
+      "circles",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -10214,7 +10316,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://kladova-shtokman.timepad.ru/event/4295522/",
      "cats": [
-      "other"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Мария Кладова-Штокман",
@@ -10238,7 +10341,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://sdt-org.timepad.ru/event/4314834/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "СДТ",
@@ -10407,7 +10511,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://playback-teatr-novyy-jazz.timepad.ru/event/4342685/",
      "cats": [
-      "theatre"
+      "theatre",
+      "watch"
      ],
      "adult": false,
      "author": "Плейбэк театр \"Новый Джаз\"",
@@ -10431,7 +10536,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://familytheatremsc.timepad.ru/event/3913901/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "\"Мастерская О. Морозовой\"",
@@ -10455,7 +10561,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatrblol.timepad.ru/event/4327556/",
      "cats": [
-      "other"
+      "watch"
      ],
      "adult": false,
      "author": "Театр \"БЫ\"",
@@ -10479,7 +10585,9 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "body",
+      "circles"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -10530,7 +10638,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://zigma-art.timepad.ru/event/4331683/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Зигма Арт",
@@ -10700,7 +10809,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://kontsert-71.timepad.ru/event/4324377/",
      "cats": [
-      "other"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Академия имени Маймонида",
@@ -10724,8 +10834,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://mipinstitute.timepad.ru/event/4328820/",
      "cats": [
-      "circles",
-      "theatre"
+      "circles"
      ],
      "adult": false,
      "author": "Московский институт психологии",
@@ -10749,7 +10858,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://suvenirdance.timepad.ru/event/4306829/",
      "cats": [
-      "other"
+      "watch",
+      "dance"
      ],
      "adult": false,
      "author": "Школа танцев \"Сувенир\"",
@@ -10773,7 +10883,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://luchshe-prezhnego.timepad.ru/event/4328322/",
      "cats": [
-      "circles"
+      "circles",
+      "watch"
      ],
      "adult": false,
      "author": "Лучше прежнего",
@@ -10798,7 +10909,8 @@
      "signup_url": "https://marina-pishet-v-more.timepad.ru/event/4295682/",
      "cats": [
       "craft",
-      "circles"
+      "circles",
+      "calm"
      ],
      "adult": false,
      "author": "Марина пишет в море",
@@ -10846,7 +10958,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340176/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -10870,7 +10983,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://d-scene.timepad.ru/event/4320063/",
      "cats": [
-      "theatre"
+      "theatre",
+      "watch"
      ],
      "adult": false,
      "author": "Другая Сцена плейбэк-театр",
@@ -10894,7 +11008,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "music",
+      "watch"
      ],
      "adult": false,
      "author": "Уютное пространство",
@@ -10969,7 +11084,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://galereya-vykhino.timepad.ru/event/4341288/",
      "cats": [
-      "other"
+      "craft"
      ],
      "adult": false,
      "author": "Галерея Выхино",
@@ -11017,7 +11132,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://zverevateam.timepad.ru/event/4308636/",
      "cats": [
-      "other"
+      "theatre"
      ],
      "adult": false,
      "author": "«Мастерская Ю. Зверевой»",
@@ -11213,8 +11328,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://treningi-2026.timepad.ru/event/4338139/",
      "cats": [
-      "calm",
-      "craft"
+      "music",
+      "calm"
      ],
      "adult": false,
      "author": "Тренинги",
@@ -11262,7 +11377,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://lena-kononenko.timepad.ru/event/4326793/",
      "cats": [
-      "other"
+      "watch"
      ],
      "adult": false,
      "author": "Лена Кононенко",
@@ -11311,7 +11426,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://artklaster.timepad.ru/event/4293187/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "ГБУК г. Москвы «ОКЦ ВАО» ОСП «ЦКС „Восток“",
@@ -11335,7 +11451,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-na-doskakh.timepad.ru/event/4339086/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр \"На досках\"",
@@ -11407,7 +11524,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "watch"
      ],
      "adult": false,
      "author": "Sense Cuddle Канал",
@@ -11435,7 +11553,8 @@
      "signup_url": null,
      "cats": [
       "body",
-      "watch"
+      "watch",
+      "circles"
      ],
      "adult": true,
      "author": "Уютное пространство",
@@ -11459,7 +11578,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "FoShoo — любительский театр",
@@ -11485,7 +11605,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://galereya-vykhino.timepad.ru/event/4341288/",
      "cats": [
-      "other"
+      "craft"
      ],
      "adult": false,
      "author": "Галерея Выхино",
@@ -11533,7 +11653,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://zverevateam.timepad.ru/event/4308636/",
      "cats": [
-      "other"
+      "theatre"
      ],
      "adult": false,
      "author": "«Мастерская Ю. Зверевой»",
@@ -11629,8 +11749,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://nafm.timepad.ru/event/4103244/",
      "cats": [
-      "circles",
-      "theatre"
+      "circles"
      ],
      "adult": false,
      "author": "Национальная ассоциация семейных медиаторов",
@@ -11678,6 +11797,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://artklaster.timepad.ru/event/4322488/",
      "cats": [
+      "watch",
       "theatre"
      ],
      "adult": false,
@@ -11726,7 +11846,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-na-doskakh.timepad.ru/event/4339086/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Театр \"На досках\"",
@@ -11775,10 +11896,10 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "dance"
+      "dance",
+      "body"
      ],
-     "adult": true,
+     "adult": false,
      "author": "Потанцуем полежим ⚪️",
      "author_url": "https://t.me/mariamtanec",
      "image": "https://cdn4.telesco.pe/file/gbQLhc21lgRPYnbBPU9k9yjS7yUWy-Y3tO7PXxzresc8gV0y0D9c4fzLjY-nFdOGyO6tPR2xSr_w0-VAshXVjaHcun3t_lAHD6PCKbldpu2WNsifJH1ivbFy6tIpn_lGQS6gaCaP8n0GhwvUR_1VQgRVIbR1_laVns4ivJKOVUEMjNFuErtTSzyuLr9bR__B4f-nh82de1_t_L45Ox0nv5TUQrmQjWm1aC8Zd37exVWiPQrWuHQgR6LZ8Gdh6_mDCwHkRK9Z7uXgMBwfhiVWz5q225-0nR0l_B7PO_M41VGkK4RclPGE0BJlx-8wf1V9k3iKFDWpaWHJ8g0AXqbGXg",
@@ -11827,7 +11948,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "FoShoo — любительский театр",
@@ -11854,7 +11976,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://moscow-club-storytell.timepad.ru/event/4325500/",
      "cats": [
-      "circles"
+      "circles",
+      "theatre"
      ],
      "adult": false,
      "author": "Московский Клуб Сторителлинга",
@@ -11878,7 +12001,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-ostrov.timepad.ru/event/4331185/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "театр ОСТРОВ",
@@ -11926,7 +12050,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://semeinyi-sud.timepad.ru/event/3707147/",
      "cats": [
-      "other"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Театральная компания Maximum",
@@ -11951,7 +12076,8 @@
      "signup_url": null,
      "cats": [
       "dance",
-      "circles"
+      "circles",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -11976,7 +12102,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340055/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -12049,10 +12176,10 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://teatr-na-doskakh.timepad.ru/event/3768115/",
      "cats": [
-      "body",
-      "theatre"
+      "theatre",
+      "watch"
      ],
-     "adult": true,
+     "adult": false,
      "author": "Театр \"На досках\"",
      "author_url": "https://teatr-na-doskakh.timepad.ru/",
      "image": "https://ucare.timepad.ru/2e539e86-5b15-4674-831a-e772c762ec58/-/crop/1280x720/0,56/-/resize/1920x1080/",
@@ -12122,7 +12249,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://familytheatremsc.timepad.ru/event/3913901/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "\"Мастерская О. Морозовой\"",
@@ -12146,7 +12274,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -12196,7 +12325,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340176/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -12244,7 +12374,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://peter-and-wolf.timepad.ru/event/4338598/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Peter and Wolf",
@@ -12292,7 +12423,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://viktoriya-emelyanova.timepad.ru/event/4337091/",
      "cats": [
-      "calm"
+      "calm",
+      "music"
      ],
      "adult": false,
      "author": "Виктория Емельянова",
@@ -12462,8 +12594,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://treningi-2026.timepad.ru/event/4338139/",
      "cats": [
-      "calm",
-      "body"
+      "music",
+      "calm"
      ],
      "adult": false,
      "author": "Тренинги",
@@ -12487,7 +12619,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://gerdmitry.timepad.ru/event/4239338/",
      "cats": [
-      "calm"
+      "calm",
+      "music"
      ],
      "adult": false,
      "author": "gerdmitry",
@@ -12631,7 +12764,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340049/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -12655,7 +12789,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://peter-and-wolf.timepad.ru/event/4338594/",
      "cats": [
-      "watch"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Peter and Wolf",
@@ -12751,7 +12886,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "calm"
      ],
      "adult": false,
      "author": "Sense Cuddle Канал",
@@ -12775,7 +12911,7 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "other"
+      "watch"
      ],
      "adult": false,
      "author": "FoShoo — любительский театр",
@@ -12799,7 +12935,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -12997,7 +13134,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://artklaster.timepad.ru/event/4324220/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "ГБУК г. Москвы «ОКЦ ВАО» ОСП «ЦКС „Восток“",
@@ -13021,7 +13159,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://lektsii-ob-iskusstve-khkh.timepad.ru/event/3734487/",
      "cats": [
-      "craft"
+      "craft",
+      "circles"
      ],
      "adult": false,
      "author": "ПУТЬ ХУДОЖНИКА",
@@ -13070,7 +13209,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://e-x-p-e-r-i-e-n-c-e.timepad.ru/event/4296143/",
      "cats": [
-      "music"
+      "music",
+      "dance"
      ],
      "adult": false,
      "author": "опыты",
@@ -13094,7 +13234,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://e-x-p-e-r-i-e-n-c-e.timepad.ru/event/4342706/",
      "cats": [
-      "theatre"
+      "theatre",
+      "watch"
      ],
      "adult": false,
      "author": "опыты",
@@ -13166,7 +13307,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -13216,7 +13358,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://moscow-club-storytell.timepad.ru/event/4325500/",
      "cats": [
-      "circles"
+      "circles",
+      "theatre"
      ],
      "adult": false,
      "author": "Московский Клуб Сторителлинга",
@@ -13265,7 +13408,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://prostranstvo-favor.timepad.ru/event/4314485/",
      "cats": [
-      "other"
+      "music",
+      "watch"
      ],
      "adult": false,
      "author": "Культурный центр «Фавор»",
@@ -13313,7 +13457,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://gosfilmofond-org.timepad.ru/event/4314607/",
      "cats": [
-      "other"
+      "watch"
      ],
      "adult": false,
      "author": "Госфильмофонд РФ / Кинотеатр «Иллюзион»",
@@ -13361,7 +13505,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://antifon-teatr-event.timepad.ru/event/4339996/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Антифон театр",
@@ -13410,7 +13555,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://prostranstvo-favor.timepad.ru/event/4330639/",
      "cats": [
-      "other"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Культурный центр «Фавор»",
@@ -13434,7 +13580,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://sdt-org.timepad.ru/event/4344240/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "СДТ",
@@ -13530,7 +13677,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://familytheatremsc.timepad.ru/event/4062561/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "\"Мастерская О. Морозовой\"",
@@ -13626,7 +13774,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "dance"
+      "dance",
+      "watch"
      ],
      "adult": false,
      "author": "Контактные Каникулы — фестиваль КИ (чат)",
@@ -13653,7 +13802,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://playback-teplo.timepad.ru/event/4300108/",
      "cats": [
-      "other"
+      "theatre",
+      "watch"
      ],
      "adult": false,
      "author": "Плейбек-театр «Тепло»",
@@ -13749,8 +13899,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "calm",
-      "circles"
+      "circles",
+      "calm"
      ],
      "adult": false,
      "author": "LeMoor Cloob инфо",
@@ -13774,7 +13924,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://master-class-events.timepad.ru/event/4308611/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "Master-Class Events",
@@ -13822,7 +13973,8 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://ladies-of-burlesque.timepad.ru/event/4330685/",
      "cats": [
-      "other"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "author": "School of Burlesque",
@@ -13918,6 +14070,7 @@
      "source": "Страница на Таймпаде",
      "signup_url": "https://svetlovka.timepad.ru/event/4322911/",
      "cats": [
+      "watch",
       "circles"
      ],
      "adult": false,
