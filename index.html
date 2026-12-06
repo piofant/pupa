@@ -235,6 +235,14 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .srcpop-about{font-size:15px;line-height:1.4;margin:12px 0;white-space:pre-line;word-break:break-word}
 .srcpop-cats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
 .srcpop .acts{margin-top:12px}
+.ask{display:flex;align-items:center;gap:8px;margin:10px 0 2px;padding:6px 6px 6px 12px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)}
+.ask:focus-within{box-shadow:inset 0 0 0 2px var(--accent)}
+.ask-ai{font-size:18px;flex:none}
+.ask-in{flex:1;min-width:0;border:0;outline:0;background:none;font:inherit;font-size:15px;padding:8px 0;color:var(--fg)}
+.ask-in::placeholder{color:#a3a19c}
+.ask-go{flex:none;border:0;border-radius:999px;background:var(--lime);color:var(--lime-ink);font-weight:700;padding:9px 14px;font-size:14px;white-space:nowrap}
+@media (max-width:420px){.ask-go{padding:9px 11px;font-size:13px}}
+@media (min-width:700px){.ask{max-width:760px}}
 .known{color:var(--accent);font-weight:700;margin-left:5px;font-size:.95em;white-space:nowrap;cursor:default}
 .ev .known{margin-left:3px}
 .sv-text .known{color:#ffb27a}
@@ -862,6 +870,25 @@ function summary() {
   const say = pupaSays(picks.sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || ''))));
   return h('div', { class: 'weekrow' }, card, say || storyEntry());
 }
+// «Спросить у Пупы» (Вова 06.12): свой запрос — в бота, текст уже в поле ввода (t.me/<бот>?text=…)
+const ASK_EXAMPLES = { msk: ['квартирник сегодня вечером в Москве', 'куда сходить на выходных потанцевать', 'каддл на этой неделе'],
+  spb: ['квартирник сегодня вечером в Петербурге', 'джем в среду после работы', 'куда сходить в субботу вдвоём'] };
+function askPupa(text) {
+  const q = String(text || '').trim().slice(0, 300);
+  const url = `https://t.me/${BOT}` + (q ? `?text=${encodeURIComponent(q)}` : '');
+  if (q && navigator.clipboard) navigator.clipboard.writeText(q).catch(() => {});  // если текст не подставится — он в буфере
+  openUrl(url);
+}
+function askBar() {
+  if (!PUPA) return null;
+  const ex = ASK_EXAMPLES[S.city] || ASK_EXAMPLES.spb;
+  const input = h('input', { class: 'ask-in', type: 'text', maxlength: '300', 'data-f': 'ask', enterkeyhint: 'send', 'aria-label': 'Спросить у Пупы',
+    placeholder: ex[new Date().getDate() % ex.length] });
+  return h('form', { class: 'ask', onsubmit: ev => { ev.preventDefault(); askPupa(input.value || input.placeholder); } },
+    h('span', { class: 'ask-ai', 'aria-hidden': 'true' }, '✨'),
+    input,
+    h('button', { class: 'ask-go', type: 'submit' }, 'Спросить у Пупы'));
+}
 // вход в истории с календаря (Вова 06.12): один кружок справа от сводки; сами кружки историй — в ленте
 function storyEntry() {
   if (!STORIES || !PUPA) return null;
@@ -1216,7 +1243,7 @@ function render(focusKey) {
   } else kids = S.tab === 'about' ? h('div', { class: 'feed' }, renderAbout())
     : S.tab === 'src' ? h('div', { class: 'feed' }, PUPA ? renderAbout() : renderSources())
     : S.tab === 'sources' ? h('div', { class: 'feed' }, renderSources())
-    : S.tab === 'cal' ? [summary(), renderCal()]  // истории — только в ленте (Вова 06.12)
+    : S.tab === 'cal' ? [askBar(), summary(), renderCal()]  // истории — только в ленте (Вова 06.12)
     : h('div', { class: 'feed' }, storiesBar(), summary(), renderFeed());  // в ленте сводка — в той же колонке, что и карточки
   const a = document.activeElement, fk = focusKey || (a && a.dataset && a.dataset.f); // keep keyboard focus across re-renders
   if (PUPA && S.data) {  // подвал — в той же колонке, что и содержимое вкладки
