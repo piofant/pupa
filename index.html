@@ -104,7 +104,9 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .zoom{position:fixed;inset:0;z-index:20;background:rgba(20,20,20,.82);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
 .zoom img{max-width:min(92vw,900px);max-height:86vh;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.4)}
 .zoom-x{position:fixed;top:14px;right:16px;width:40px;height:40px;border-radius:20px;border:0;background:#fff;color:var(--fg);font-size:18px}
-.weekrow{display:block}
+.weekrow{display:flex;gap:10px;align-items:flex-start}
+.weekrow .sum{flex:1 1 auto;min-width:0}
+.st-entry{margin-top:12px}
 .say{display:flex;gap:10px;align-items:flex-start;margin:10px 0 4px;max-width:760px}
 .why-say{color:var(--fg)}
 .say .ava{width:36px;height:36px;margin-top:2px}
@@ -209,6 +211,17 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .ev.tp{background:#f3f2ef;color:#8d8b85}
 .tip{position:fixed;z-index:40;max-width:260px;padding:7px 10px;border-radius:9px;background:#1d1d1f;color:#fff;font-size:13px;font-weight:400;line-height:1.35;pointer-events:none;opacity:0;transition:opacity .08s;left:-999px;top:-999px}
 .tip.show{opacity:1}
+.src.clickable{cursor:pointer}
+.src.clickable:hover{background:var(--soft)}
+.srcpop{position:fixed;inset:0;z-index:25;background:rgba(20,20,20,.45);display:flex;align-items:center;justify-content:center;padding:16px}
+.srcpop-card{position:relative;background:#fff;border-radius:16px;padding:18px 18px 16px;width:min(420px,100%);max-height:86vh;overflow:auto;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.srcpop-x{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:17px;border:0;background:var(--soft);font-size:15px}
+.srcpop-head{display:flex;gap:12px;align-items:center;margin-right:36px}
+.srcpop-head img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
+.srcpop-head h3{margin:0 0 2px;font-size:17px;line-height:1.25}
+.srcpop-about{font-size:15px;line-height:1.4;margin:12px 0;white-space:pre-line;word-break:break-word}
+.srcpop-cats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.srcpop .acts{margin-top:12px}
 .known{color:var(--accent);font-weight:700;margin-left:5px;font-size:.95em;white-space:nowrap;cursor:default}
 .ev .known{margin-left:3px}
 .sv-text .known{color:#ffb27a}
@@ -834,7 +847,22 @@ function summary() {
     going.length ? h('div', { class: 'rec' }, 'Уже идёшь: ', going.map((e, i) => [i ? ', ' : '', h('button', { type: 'button', onclick: () => jump(e) }, `«${e.title}»`)])) : null,
     rec);
   const say = pupaSays(picks.sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || ''))));
-  return h('div', { class: 'weekrow' }, card, say);
+  return h('div', { class: 'weekrow' }, card, say || storyEntry());
+}
+// вход в истории с календаря (Вова 06.12): один кружок справа от сводки; сами кружки историй — в ленте
+function storyEntry() {
+  if (!STORIES || !PUPA) return null;
+  const list = buildStories();
+  if (!list.length) return null;
+  S.stories = list;
+  const seen = stSeen(), fresh = list.some(st => seen[st.id] !== stSig(st));
+  const cover = stImg(list.flatMap(st => st.events).find(stImg));
+  return h('button', { class: 'st st-entry' + (fresh ? '' : ' seen'), type: 'button', 'data-f': 'st-entry',
+    'aria-label': 'Открыть истории', onclick: () => openStory(0, 0) },
+    h('div', { class: 'st-ring' }, h('div', { class: 'st-in' }, cover
+      ? h('img', { src: cover, alt: '', referrerpolicy: 'no-referrer', onerror: ev => { S.badImg.add(cover); ev.target.replaceWith('✨'); } })
+      : '✨')),
+    h('span', null, 'Истории'));
 }
 
 // аргумент «за» — по категории события (первой из интересов человека, если выбраны), как будто уговаривает лично
@@ -937,6 +965,28 @@ function sourcesPupa(all) {
   const list = visible.filter(pick).sort((a, b) => (a.kind === 'timepad') - (b.kind === 'timepad') || !a.known - !b.known || (b.events || 0) - (a.events || 0));
   return { tiles: h('section', { class: 'sum' }, h('h2', null, 'Чем занимаются мои адреса'), h('div', { class: 'tiles' }, tiles)), list };
 }
+// попап источника (Вова 06.12): аватарка, описание канала (как написал сам канал), занятия, число событий
+function openSource(x) {
+  const url = x.username ? `https://t.me/${x.username}` : x.kind === 'timepad' ? 'https://afisha.timepad.ru' : null;
+  const close = () => { box.remove(); document.removeEventListener('keydown', esc); };
+  const esc = ev => { if (ev.key === 'Escape') close(); };
+  const names = Object.fromEntries((S.data.cats || []).map(c => [c.id, `${c.emoji || ''} ${c.title || c.id}`.trim()]));
+  const img = x.image && IMG_OK(x.image) ? x.image : null;
+  const card = h('div', { class: 'srcpop-card', onclick: ev => ev.stopPropagation() },
+    h('button', { class: 'srcpop-x', type: 'button', 'aria-label': 'Закрыть', onclick: close }, '✕'),
+    h('div', { class: 'srcpop-head' },
+      img ? h('img', { src: img, alt: '', referrerpolicy: 'no-referrer', onerror: ev => ev.target.remove() }) : null,
+      h('div', null, h('h3', null, x.title, known(x)), x.username ? h('div', { class: 'sub' }, '@' + x.username) : null)),
+    x.about ? h('p', { class: 'srcpop-about' }, x.about) : h('p', { class: 'sub' }, 'Канал о себе ничего не написал.'),
+    (x.cats || []).length ? h('div', { class: 'srcpop-cats' }, x.cats.filter(c => names[c]).map(c => h('span', { class: 'badge' }, names[c]))) : null,
+    h('div', { class: 'sub' }, `${x.events || 0} ${plural(x.events || 0, 'событие', 'события', 'событий')} в календаре`
+      + (x.last_post ? ` · ${ago(x.last_post)}` : '')),
+    url ? h('div', { class: 'acts' }, h('button', { class: 'btn pri', type: 'button', onclick: () => openUrl(url) }, 'Открыть канал')) : null);
+  const box = h('div', { class: 'srcpop', role: 'dialog', 'aria-modal': 'true', 'aria-label': x.title, onclick: close }, card);
+  document.body.append(box);
+  document.addEventListener('keydown', esc);
+  const b = card.querySelector('.btn.pri') || card.querySelector('.srcpop-x'); if (b) b.focus();
+}
 function renderSources() {
   let list = S.data.sources;
   if (!list || !list.length) return h('div', { class: 'state' }, 'Список источников появится после ближайшего сбора');
@@ -948,9 +998,10 @@ function renderSources() {
     + `${list.length} ${plural(list.length, 'источник', 'источника', 'источников')}, `
     + `из ${found} сейчас есть события в календаре.`
     + (PUBLIC ? '' : ' «Папка» — каналы в папке, «без подписки» — читаю по имени, «чат» — беру только длинные сообщения-анонсы.')),
-    list.map(x => h('div', { class: 'src' + (x.error ? ' err' : '') },
+    list.map(x => h('div', { class: 'src' + (x.error ? ' err' : '') + (PUPA ? ' clickable' : ''),
+      onclick: PUPA ? ev => { if (!ev.target.closest('a')) openSource(x); } : null },
       h('div', null,
-        x.username ? h('a', { href: `https://t.me/${x.username}`, onclick: ev => { ev.preventDefault(); openUrl(`https://t.me/${x.username}`); } }, x.title, known(x))
+        x.username ? h('a', { href: `https://t.me/${x.username}`, onclick: ev => { ev.preventDefault(); if (PUPA) openSource(x); else openUrl(`https://t.me/${x.username}`); } }, x.title, known(x))
           : x.kind === 'timepad' ? h('a', { href: 'https://afisha.timepad.ru', onclick: ev => { ev.preventDefault(); openUrl('https://afisha.timepad.ru'); } }, x.title)
           : h('span', null, x.title),
         PUPA && (x.kind === 'folder' || x.kind === 'extra') ? null : h('span', { class: 'k' }, KINDS[x.kind] || x.kind || ''),

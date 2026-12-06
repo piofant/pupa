@@ -7514,7 +7514,9 @@
       "theatre"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": null,
+     "image": null
     },
     {
      "title": "SensCafe 18+",
@@ -7527,7 +7529,9 @@
       "circles"
      ],
      "adult": true,
-     "known": null
+     "known": null,
+     "about": "robots: noindex Питер, Театральная площадь. Место встреч секс-позитивных людей. Закрытый клуб. Как к нам попасть: @SensCafe Мастер-классы, секс-просвет, кинопросмотры, музыкальные вечера и многое другое. 18+ Правила https://t.me/sensualcafe/763",
+     "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
@@ -7540,7 +7544,9 @@
       "dance"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
+     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
      "title": "Дом Радио",
@@ -7554,7 +7560,9 @@
       "circles"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
+     "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
     },
     {
      "title": "Triglinki • art-residence",
@@ -7568,7 +7576,9 @@
       "music"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
+     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
     },
     {
      "title": "Канал Just Friends коммьюнити",
@@ -7582,7 +7592,9 @@
       "calm"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Канал комьюнити тревэл-энтузиастов, цифровых кочевников и просто ценителей природы, саморазвития и глубоких связей — с сердцем в Петербурге ❤️ Just Friends Fest (СПб,мир); Коливинг на Саперном (СПб) https://jf-fest.ru/winter_2027 пиши: @jf_fest_admin",
+     "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
     },
     {
      "title": "Точка Импро",
@@ -7595,7 +7607,9 @@
       "watch"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
+     "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
     },
     {
      "title": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
@@ -7608,7 +7622,9 @@
       "watch"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Школа стендапа и импровизации Антона Захарьина и Анастасии Меттус 📍Санкт-Петербург, Тамбовская, 63 (м. Обводный канал) По всем вопросам: @improschool_admin Сайт: http://improschoolspb.ru",
+     "image": "https://piofant.github.io/pupa/img/74426e36dfd0449e.jpg"
     },
     {
      "title": "Школа КИ и Перфоманса СПБ",
@@ -7620,7 +7636,9 @@
       "dance"
      ],
      "adult": false,
-     "known": "КИ по средам"
+     "known": "КИ по средам",
+     "about": "12-13 декабря Интенсив! Годовая программа интенсивов, классов и джемов ci-spb.ru",
+     "image": "https://piofant.github.io/pupa/img/112c5b8ccb1f0978.jpg"
     },
     {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -7634,7 +7652,9 @@
       "calm"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "В закрепах: О НАС и актуальное расписание событий. Канал всех экстатичных мероприятий от @vankavanka в Санкт-Петербурге и не только. ⚡️ Ecstatic dance и многое другое 😋 Никакого трепа: только анонсы 🤐 ну и музыка для вас 🥰",
+     "image": "https://piofant.github.io/pupa/img/ffc00098a05952fa.jpg"
     },
     {
      "title": "Play.Event - общение и саморазвитие",
@@ -7647,7 +7667,9 @@
       "body"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Экосистема игровых развивающих мероприятий в разных городах России. Чаты сообщества Play.Event: @playevent_chat Менеджер: @playevent_manager",
+     "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
     },
     {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
@@ -7662,7 +7684,9 @@
       "dance"
      ],
      "adult": true,
-     "known": null
+     "known": null,
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "Гостиная: открыто",
@@ -7677,7 +7701,9 @@
       "calm"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
+     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
      "title": "Дом 44 | События",
@@ -7692,7 +7718,9 @@
       "circles"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "• адрес - Московский проспект 57 Г, Санкт-Петербург музыка > концерты > квартирники > творческие мк › занятия вокалом, перкуссией, традиционным ансамблевым пением по всем вопросам: @bu_ba_ju",
+     "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
     },
     {
      "title": "ТОТ ЙОГА ЦЕНТР",
@@ -7707,7 +7735,9 @@
       "dance"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
+     "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
     },
     {
      "title": "Playground.SPb 18+",
@@ -7720,7 +7750,9 @@
       "circles"
      ],
      "adult": true,
-     "known": null
+     "known": null,
+     "about": "Внимание! 18+ Подписываясь на канал, Вы подтверждаете, что Вам есть 18. Канал клуба Playground (СПб). Новости и анонсы мероприятий🤗 Бот @playgroundclub_bot Запись: @pg_manager Инфо: www.vk.com/playground_public @playground_info #сообщения #анонсы",
+     "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
     },
     {
      "title": "МЕТАТЕАТР",
@@ -7733,7 +7765,9 @@
       "watch"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Театрально-психологическая лаборатория МЕТА ТЕАТР Театр как путь к себе. Здесь где игра рождает глубину 🎭 https://metatheater.ru Тренинги, курсы, прогулки, ретриты и постановки в СПб @Metatheater_bot запись, инфо Основатель, куратор @olia_whynot",
+     "image": "https://piofant.github.io/pupa/img/7ba19896093f2699.jpg"
     },
     {
      "title": "Ecstatic Dance Spb",
@@ -7747,7 +7781,9 @@
       "music"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
+     "image": "https://piofant.github.io/pupa/img/9de4e3b1e7d8b80c.jpg"
     },
     {
      "title": "SHADOW ECSTATIC DANCE SPB",
@@ -7761,7 +7797,9 @@
       "circles"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Анонсы мероприятий Shadow Ecstatic Dance Экстатик-сеты от наших проводников: 🎧 https://t.me/shadow_ecstatic_sets 🗣️ Чат для общения: https://t.me/shadowecstatic",
+     "image": "https://piofant.github.io/pupa/img/58453e4263a15bc0.jpg"
     },
     {
      "title": "ГОВОРИ",
@@ -7774,7 +7812,9 @@
       "calm"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Исследование процесса мышления путём диалога. На основе методов, разработанных квантовым физиком Дэвидом Бомом. Живые встречи. Следите за расписанием. Куратор проекта — Андрей Черепанов @cherepashka",
+     "image": "https://piofant.github.io/pupa/img/389b2826700d0759.jpg"
     },
     {
      "title": "aleksun_days (Тропа)",
@@ -7787,7 +7827,9 @@
       "circles"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "мой канал. он о мероприятиях с моим участием и о некоторых фотовпечатлениях из неповседневной жизни. лс @aleksun_day",
+     "image": "https://piofant.github.io/pupa/img/2aff0566c5648771.jpg"
     },
     {
      "title": "Improv Life",
@@ -7800,7 +7842,9 @@
       "body"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Improv Life - канал про импровизацию от экспертов с авторским материалом (анонсы, афиши, интервью, аналитика, трансляции, чат единомышленников, рендом кофе).",
+     "image": "https://piofant.github.io/pupa/img/b7f9a523c37d9bf0.jpg"
     },
     {
      "title": "Kris | Тантра | Психотерапия",
@@ -7813,7 +7857,9 @@
       "circles"
      ],
      "adult": true,
-     "known": null
+     "known": null,
+     "about": "Психолог, Сертифицированный Мастер телесных, психоэнергетических, тантрических практик. 🕉️Групповые трипы 🕉️Индивидуальный коучинг/ психотерапия 🕉️Тантра для пар (искусство близости) 🕉️Тантрический массаж(искусство прикосновений) @KristinaAgahanova",
+     "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
     },
     {
      "title": "Sacred Jam — междисциплинарный джем",
@@ -7827,7 +7873,9 @@
       "dance"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Мой путь: https://t.me/sacredjam/3528 Междисциплинарный джем Синтез всех видов искусств через настоящий момент Ремонтники реальности забыли что они ремонтники и у них украли инструменты. Им нужно вспомнить кто они, найти свои инструменты и заняться делом",
+     "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
     },
     {
      "title": "Антиквартирник | Каюты Уюта",
@@ -7839,7 +7887,9 @@
       "music"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Летом - каюты уюта, не летом - антиквартирник Санкт-Петербург Сначала слушаем других, потом поём хором ⚓️ по всем вопросам писать @s4815162342s (это я, Сергей, главный по балагану) или @aniushka19",
+     "image": "https://piofant.github.io/pupa/img/179374644a3cbc7d.jpg"
     },
     {
      "title": "Випассана СПб",
@@ -7851,7 +7901,9 @@
       "calm"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Vipassana as taught by S.N.Goenka St.-Petersburg area newsfeed Випассана, как преподает С.Н.Гоенка Новостной канал Санкт-Петербурга",
+     "image": "https://piofant.github.io/pupa/img/2672203dbc202e97.jpg"
     },
     {
      "title": "Галерея «Автограф Сквер»",
@@ -7864,7 +7916,9 @@
       "craft"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Это канал моего творчества и большого проекта, к которому я шёл всю жизнь. Это место наполнено жизнью, искусством и чувствами. По вопросам и предложениям: @autograph_art ул. Некрасова 3-5в, АТС 4 этаж Вт, Чт, Пт, Сб, Вс 14:00-21:",
+     "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
     },
     {
      "title": "Гильдия Мастеров Автостопа",
@@ -7877,7 +7931,9 @@
       "circles"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Гильдия Мастеров Автостопа (ГМА) Наш клуб - один из старейших автостопных клубов Петербурга и России. Встречи клуба проходят каждую неделю по средам. Ждем всех, кто интересуется автостопом и самостоятельными путешествиями! Добро пожаловать!",
+     "image": "https://piofant.github.io/pupa/img/6a15eb6867ca5c74.jpg"
     },
     {
      "title": "Гитарники СПб",
@@ -7890,7 +7946,9 @@
       "circles"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Канал душевных атмосферных гитарных встреч в СПб✨ Чатик 👉 https://t.me/gitarniki_spb_chat",
+     "image": "https://piofant.github.io/pupa/img/2cac24f31b70f4f1.jpg"
     },
     {
      "title": "Каледонский Лес",
@@ -7902,7 +7960,9 @@
       "watch"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
+     "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
     },
     {
      "title": "Музклуб ИТМО",
@@ -7915,7 +7975,9 @@
       "theatre"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "You can view and join @muzclubitmo right away.",
+     "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
     },
     {
      "title": "НОТАБЕНЕ — плейбэк-театр",
@@ -7929,7 +7991,9 @@
       "circles"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "You can view and join @playback_notabene right away.",
+     "image": "https://piofant.github.io/pupa/img/feb239ee75f361ba.jpg"
     },
     {
      "title": "Открытый Диктофон | Open mic & Jam",
@@ -7942,7 +8006,9 @@
       "watch"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Музыкальный открытый микрофон и джем каждое воскресенье в рестобаре Глагол",
+     "image": "https://piofant.github.io/pupa/img/4ebccf283ed60e05.jpg"
     },
     {
      "title": "Шамина шарит — дайджест импрова",
@@ -7955,7 +8021,9 @@
       "theatre"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Все о мире рус.импрова - дайджесты, полезные материалы, история, развитие в регионах, заметки с шоу🫰и мЭмы😜 Весь контент 18+ и не менее🔞 Связь - @ira_shamrock Исполнительный продюсер; импров-суетолог; живу ради прикола, сцены и денег. И похвалы😄",
+     "image": "https://piofant.github.io/pupa/img/5816b4aa1e60bbd2.jpg"
     },
     {
      "title": "эМпров Театр",
@@ -7968,7 +8036,9 @@
       "watch"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Мы театр и студия импровизации со своими шоу и курсами для всех желающих🔥 Для записи на МК и курсы пишите @mprovtheatre_admin Наш сайт: https://mprovteatr.ru",
+     "image": "https://piofant.github.io/pupa/img/2996ec9707c8cc11.jpg"
     },
     {
      "title": "bastión",
@@ -7978,7 +8048,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "мы — творческое объединение. ваши лучшие партнеры. ваши любимые мастера, верхи, низы, свитчи, тумблеры, массажисты, теоретики и практики. ваши новые лучшие друзья. — санкт-петербург по всем вопросам: @bastion_connection",
+     "image": "https://piofant.github.io/pupa/img/358ae2a99ff6d858.jpg"
     },
     {
      "title": "BRIF — фестиваль импровизации",
@@ -7988,7 +8060,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "🗓 26 июля — 1 августа 📍 СПб Трансляции шоу: @mediabrif Сайт: bestimprov.ru VK: vk.ru/bestimprov Нельзяграм: bestimprov Для связи: @Goblegoble Чат участников: @brif2026",
+     "image": "https://piofant.github.io/pupa/img/595b43dbddc92845.jpg"
     },
     {
      "title": "Ecstatic Events SPb",
@@ -7998,7 +8072,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Афиша событий Санкт-Петербурга по темам йоги, свободного танца (экстатик данс, ecstatic dance), тантры, и всё, что с этим связано.",
+     "image": "https://piofant.github.io/pupa/img/f95438ad4a81a399.jpg"
     },
     {
      "title": "Feel it | Почувствуй",
@@ -8008,7 +8084,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Проект об этичном сближении и изучении себя в Петербурге. Здесь разговорные перформансы, медитации, необычные мероприятия и идеи для свиданий! Ведущая: психолог Татьяна Бакун Обратная связь: @feelit_info 18+",
+     "image": "https://piofant.github.io/pupa/img/3088931da1b67354.jpg"
     },
     {
      "title": "FREEMA SPORT CLUB",
@@ -8018,7 +8096,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Спортивный клуб с многочисленными мероприятиями в Петербурге Вся основная информация здесь 🥇 Чат-болталка участников: https://t.me/+UX38RcVxgEsyM2Uy По всем вопросам - основатель https://t.me/merry_maker1",
+     "image": "https://piofant.github.io/pupa/img/510af3075cf53a89.jpg"
     },
     {
      "title": "Massage Band",
@@ -8028,7 +8108,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": "Massage Band"
+     "known": "Massage Band",
+     "about": "Канал мастеров массажа команды Sensual https://t.me/sensmassagemasters/179 - навигация по каналу Пока базируемся в СПб",
+     "image": "https://piofant.github.io/pupa/img/12c127f57c1a4bb6.jpg"
     },
     {
      "title": "OWG Youth",
@@ -8038,7 +8120,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Молодежное служение @wolspb #owgyouth #wolspbyouth",
+     "image": "https://piofant.github.io/pupa/img/6311fc7724db6b28.jpg"
     },
     {
      "title": "Play.Primal - праймал в России",
@@ -8048,7 +8132,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Первое Primal-сообщество в России Создаём пространства, где взрослые исследуют себя и других через тело и игру Ветка экосистемы @play_events Чат сообщества: https://t.me/+0o9h-6nFSfgyMTJi Менеджер: @playevent_manager СПб | Мск | Екб 🔞Строго 18+",
+     "image": "https://piofant.github.io/pupa/img/bf77a8b62ce56b51.jpg"
     },
     {
      "title": "Sensual Party 5 декабря",
@@ -8058,7 +8144,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Вечеринки чувственности, осознанности и этичности. Мы за культуру согласия и секс-просвет. Санкт-Петербург Те, кто пишет в личку участникам сообщества, попадают в бан. http://sensualparty.tilda.ws/ - наш сайт t.me/sensualcafe - наше антикафе",
+     "image": "https://piofant.github.io/pupa/img/220d538dd598ff55.jpg"
     },
     {
      "title": "Дом Сердца",
@@ -8068,7 +8156,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": "Манеры"
+     "known": "Манеры",
+     "about": "Мы создаём пространство для развития потенциала человека через практики души и тела 💜",
+     "image": "https://piofant.github.io/pupa/img/eea249c8e99ce9bc.jpg"
     },
     {
      "title": "Домашняя конференция Петербург",
@@ -8078,7 +8168,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Домашняя конференция — это неформальный обмен знаниями. Любой желающий может подготовить доклад на 10 минут. Вход за пожертвование, деньги идут на благотворительность.",
+     "image": "https://piofant.github.io/pupa/img/e12391634823832b.jpg"
     },
     {
      "title": "Импров+",
@@ -8088,7 +8180,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Канал авторской школы Алекса Микерова по импровизации «Импров+». Вся информация об импровизации — просто и профессионально. Ну и, конечно, все новости школы «Импров+».",
+     "image": "https://piofant.github.io/pupa/img/b984d59b52cfc417.jpg"
     },
     {
      "title": "ИТМОМЕНТ",
@@ -8098,7 +8192,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Не упусти момент! Здесь все о конференциях, воркшопах, соревнованиях, конкурсах и мероприятиях студенческих клубов ИТМО. 🔔 Stay tuned! 💌 По всем вопросам: @pusechniy",
+     "image": "https://piofant.github.io/pupa/img/519f736f8c79f58d.jpg"
     },
     {
      "title": "КосОкэмпе (Бундок)",
@@ -8108,7 +8204,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Boondocks Improv Camp — лагерь-интенсив по сценической импровизации для взрослых 2027 — Парк-музей «Этномир» Бронирование: https://boondockscamp.ru/?utm_source=tg_bio Поддержка: @managerBDX Чат участников: https://t.me/+RWIJASXITeMzZmM6",
+     "image": "https://piofant.github.io/pupa/img/1d641bae668c837e.jpg"
     },
     {
      "title": "Мари и кофе",
@@ -8118,7 +8216,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Будни Кофейни",
+     "image": "https://piofant.github.io/pupa/img/22100b5313311b1e.jpg"
     },
     {
      "title": "Медитация в Санкт-Петербурге [ meditate.spb ]",
@@ -8128,7 +8228,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "— Коллективные медитации в Санкт-Петербурге: — Простой и ёмкий способ медитации — Для новичков и опытных — Испытайте на собственных ощущениях — Бесплатные занятия",
+     "image": "https://piofant.github.io/pupa/img/9580cc7d9c568ebc.jpg"
     },
     {
      "title": "Не прячь музыку",
@@ -8138,7 +8240,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Проект для сонграйтеров и музыкантов «НЕ ПРЯЧЬ МУЗЫКУ» Акустические концерты в Петербурге. Занятия по вокалу и сонграйтингу. Музыкальное коммьюнити. Ищем новых резидентов проекта и творческих людей для коллабораций 🖤",
+     "image": "https://piofant.github.io/pupa/img/a8281c0296a2b6a4.jpg"
     },
     {
      "title": "Нормальное место (нормальный канал)",
@@ -8148,7 +8252,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "открытое общественное пространство. мы организуем и проводим мероприятия, объединяем людей, проекты и сообщества. находимся в Севкабель Порт, Кожевенная линия, 34А, 2 этаж.",
+     "image": "https://piofant.github.io/pupa/img/a4cee8b89e67e323.jpg"
     },
     {
      "title": "Плейбек-театр \"ЭХО\"",
@@ -8158,7 +8264,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "You can view and join @playback_812 right away.",
+     "image": "https://piofant.github.io/pupa/img/4385c830fdcbc6f1.jpg"
     },
     {
      "title": "Путь театра | Андрей Черепанов",
@@ -8168,7 +8276,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Театральные и духовные практики. Тренинги, курсы, спектакли. Для актёров и не актёров. Канал ведёт режиссёр Андрей Черепанов (ТИ им. Б.Щукина, курс Ю.Н. Погребничко, театр «ОКОЛО»). Для связи - @cherepashka",
+     "image": "https://piofant.github.io/pupa/img/2815155642bf7577.jpg"
     },
     {
      "title": "Стендап и импро школа Меерсона",
@@ -8178,7 +8288,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Стендап школа Игоря Меерсона 🎤 Онлайн и офлайн обучение ▫️Стендап ◾️Импровизация ▫️Корпоративные тренинги ◾️Публичные выступления ▫️Актёрское мастерство Актуальные программы: https://igormeerson.ru/",
+     "image": "https://piofant.github.io/pupa/img/808848f9a4eba0ac.jpg"
     },
     {
      "title": "Театр «Свой вариант»",
@@ -8188,7 +8300,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Мы — театр «Свой Вариант». Театр был основан в 2001 году и уже более 20 лет знакомит зрителя со своими постановками. В 2023 году мы стали победителями проекта «Твой ход» и выиграли грант в размере 1 миллиона рублей. Мы — твой СВ.",
+     "image": "https://piofant.github.io/pupa/img/cb490dc0a72f12c0.jpg"
     },
     {
      "title": "Хочу к тебе, Vlad Oni",
@@ -8198,7 +8312,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Deep Dark Fantasies Творческий блог. Запись на массаж @Pr3tor Скажу ребенку \"Вырастешь - поймёшь\" Потом подумаю \"Прости, на самом деле, нет\"",
+     "image": "https://piofant.github.io/pupa/img/bd696982ef0e1357.jpg"
     },
     {
      "title": "Церковь Большого Города («Слово Жизни») СПб",
@@ -8208,7 +8324,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Молодежное служение: @owgyouth Воскресные богослужения: ➡️ 11:00 — Льва Толстого, 1–3 (коворкинг «Ясная Поляна», вход справа от арки) ➡️ 13:00 — Льва Толстого, 1–3 (коворкинг «Ясная Поляна», вход справа от арки) ➡️ 17:00 — Таллинская, 9",
+     "image": "https://piofant.github.io/pupa/img/0bdb673f25dac45a.jpg"
     },
     {
      "title": "Чаща Попроще",
@@ -8218,7 +8336,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Творческая студия, открытая мастерская, лекторий, лавка артефактов ручной работы. Адрес: Санкт-Петербург, м. Чкаловская, Петрозаводская 3б Паблик в вк: https://vk.com/chapopro #time@chapopro - актуальное расписание на текущую неделю",
+     "image": "https://piofant.github.io/pupa/img/7b026a2bb1a7d476.jpg"
     },
     {
      "title": "Я 2.0",
@@ -8228,7 +8348,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Канал для лучшей версии тебя! Психологические тренинги с практикующими специалистами и лекции от профессионалов по Санкт-Петербургу Связь: @bgirl_mahoney",
+     "image": "https://piofant.github.io/pupa/img/e17aa37307fc9183.jpg"
     },
     {
      "title": "Ясно в Поляне",
@@ -8238,7 +8360,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "О жизни коворкинга «Ясная Поляна» Вопросы партнерства — @dasha1717171717 Бронирование — @coworkingspbru",
+     "image": "https://piofant.github.io/pupa/img/81f846c8885191d4.jpg"
     }
    ]
   },
@@ -16749,7 +16873,9 @@
       "theatre"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": null,
+     "image": null
     },
     {
      "title": "Контактная Импровизация в Москве",
@@ -16762,7 +16888,9 @@
       "body"
      ],
      "adult": false,
-     "known": "КИ в Йогаплатформе"
+     "known": "КИ в Йогаплатформе",
+     "about": "ВСЕ НОВОСТИ Контактной Импровизации в МОСКВЕ Чат/Вопросы? t.me/cimsk/10 Комменты t.me/cimskgroup @YuraLvov для публикации МСК КИ события Расписание ContactImprovisation.ru Контакты t.me/cimsk/5978 Ограничение ответственности t.me/cimsk/5109",
+     "image": "https://piofant.github.io/pupa/img/f8170858fdb993a0.jpg"
     },
     {
      "title": "Резиденция на Чистых",
@@ -16775,7 +16903,9 @@
       "body"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Место, где встречают своих Для записи и по вопросам @residence_me IG: @residence_me_",
+     "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
     },
     {
      "title": "Obni(me) Москва",
@@ -16787,7 +16917,9 @@
       "body"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Обнимательные встречи в Москве 🤍 ЗАПИСЬ: @obnime_msk_bot Мы в Питере: https://t.me/cuddlepiter Мы в ВК: https://vk.com/cuddle_moscow 🤍",
+     "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
     },
     {
      "title": "FoShoo — любительский театр",
@@ -16800,7 +16932,9 @@
       "theatre"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Театр, студия и творческое комьюнити в Москве 🫂 Под руководством актеров и педагогов Ивана Фоминова и Александра Шульгина 🎭 http://foshoo-theatre.ru 📲 foshoo.theatre — в той самой соцсети 📩 по вопросам обучения — @foshoo 📍Ленинградский пр 26к1",
+     "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
     },
     {
      "title": "Уютное пространство",
@@ -16814,7 +16948,9 @@
       "watch"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
+     "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
     },
     {
      "title": "Срамота 18+",
@@ -16826,7 +16962,9 @@
       "body"
      ],
      "adult": true,
-     "known": null
+     "known": null,
+     "about": "Мероприятия 18+ 💕 По вопросам размещения объявлений в канале — @adm_sram",
+     "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
     },
     {
      "title": "Дом винтажной музыки",
@@ -16839,7 +16977,9 @@
       "theatre"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "18+ Канал Шибаришной",
@@ -16852,7 +16992,9 @@
       "watch"
      ],
      "adult": true,
-     "known": null
+     "known": null,
+     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
+     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "LeMoor Cloob инфо",
@@ -16867,7 +17009,9 @@
       "calm"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
+     "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
     },
     {
      "title": "Sense Cuddle Канал",
@@ -16881,7 +17025,9 @@
       "watch"
      ],
      "adult": false,
-     "known": "Sense Cuddle"
+     "known": "Sense Cuddle",
+     "about": "Каддлы — телесная практика прикосновений и контакта БЕЗ сексуализации. Бережно. Внимательно. Красиво. Здесь собрана вся основная информация о нашем проекте: • Навигация — t.me/sensecuddle/249 Отзывы о нас: • Отзывы — https://t.me/sensecuddlefeedback",
+     "image": "https://piofant.github.io/pupa/img/b7c4312bcfe17e63.jpg"
     },
     {
      "title": "Пространство Нора",
@@ -16896,7 +17042,9 @@
       "music"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "🪩 м. Бауманская/Комсомольская 🤗 Регулярные душевные мероприятия ☕ Аренда для частных мероприятий ✏️ Для психологов/тренеров/массажистов 🕯️114м², несколько зон, мягкий пол, кухня, душ ▫️комфортно для групп до 45 человек Бронирование у @Nora_admin_space",
+     "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
     },
     {
      "title": "Банка джема",
@@ -16910,7 +17058,9 @@
       "circles"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
+     "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
     },
     {
      "title": "Гитарник",
@@ -16922,7 +17072,9 @@
       "music"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Гитарник собирает людей вокруг музыки: кто-то выходит играть, кто-то приходит послушать, а вместе получается самый уютный вечер 🫂 По всем вопросам: @julsrxo Мы есть во Вконтакте: https://vk.ru/gitarnik_moscow Наш английский клуб: https://t.me/engspbud",
+     "image": "https://piofant.github.io/pupa/img/92be1ca4e9fa6ac5.jpg"
     },
     {
      "title": "Каддл пати Марии Зобниной и команды",
@@ -16935,7 +17087,9 @@
       "music"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
+     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
      "title": "Потанцуем полежим ⚪️",
@@ -16948,7 +17102,9 @@
       "body"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Танцевальные связки и музыка с классов Мариам Нагайчук 🤍",
+     "image": "https://piofant.github.io/pupa/img/b2f486e7a8df52d6.jpg"
     },
     {
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
@@ -16960,7 +17116,9 @@
       "body"
      ],
      "adult": true,
-     "known": null
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "Шамина шарит — дайджест импрова",
@@ -16973,7 +17131,9 @@
       "theatre"
      ],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Все о мире рус.импрова - дайджесты, полезные материалы, история, развитие в регионах, заметки с шоу🫰и мЭмы😜 Весь контент 18+ и не менее🔞 Связь - @ira_shamrock Исполнительный продюсер; импров-суетолог; живу ради прикола, сцены и денег. И похвалы😄",
+     "image": "https://piofant.github.io/pupa/img/5816b4aa1e60bbd2.jpg"
     },
     {
      "title": "FLUR",
@@ -16983,7 +17143,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Самый неоновый рейв Москвы Наш сайт: https://flur.space Наш чат: @flurchat По всем вопросам: @flur_admin Подробнее: @FlurPartyBot",
+     "image": "https://piofant.github.io/pupa/img/43cf518b0e3bf348.jpg"
     },
     {
      "title": "Poly-datings | Поли-знакомства",
@@ -16993,7 +17155,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Если хочешь познакомиться, то заполни анкету по образцу из предпоследнего закрепа и отправь её в личку @dragons_luck. Если тебе не ответили в течение суток -- спрашивай в чате.",
+     "image": "https://piofant.github.io/pupa/img/50328bfe0227841a.jpg"
     },
     {
      "title": "Postдрама — театр-школа",
@@ -17003,7 +17167,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Школа postдрама ­– Школа, в которой вы научитесь основам актерского мастерства, ораторскому искусству и пластической выразительности.",
+     "image": "https://piofant.github.io/pupa/img/962686d3ba04e672.jpg"
     },
     {
      "title": "SECTION",
@@ -17013,7 +17179,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Мы обязательно снова вернемся к онлайн-лекциям Архив онлайн: boosty.to/section_ecosystem",
+     "image": "https://piofant.github.io/pupa/img/9d966b2a4ac9be66.jpg"
     },
     {
      "title": "Sumerki: cuddles (Москва)",
@@ -17023,7 +17191,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "обнимательные мероприятия в Москве сообщество вк: https://vk.com/sumerki_cuddles записаться и задать вопросы можно в личку @s90963",
+     "image": "https://piofant.github.io/pupa/img/75f991d1be1752ec.jpg"
     },
     {
      "title": "Дорога Единорога",
@@ -17033,7 +17203,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Агрегатор событий для технологических предпринимателей ✔️онлайн и оффлайн встречи, ✔️ акселераторы, ✔️ конкурсы, ✔️ гранты, меры поддержки, ✔️ питчи, инвестиции, Реклама @byalyy",
+     "image": "https://piofant.github.io/pupa/img/e917174eaeb4760d.jpg"
     },
     {
      "title": "Клуб «Быть РАзным»",
@@ -17043,7 +17215,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "💙 https://t.me/+eJLQoY_mWfw4OTBi 🌟 Мультиформатное пространство для отдыха, вдохновения и пользы 🌿 Чайная • Настолки • Кинозал • Танцпол • Практики 🕊️ 400м свободы 24/7",
+     "image": "https://piofant.github.io/pupa/img/ced8c49e5668ec96.jpg"
     },
     {
      "title": "Кнут и Пряник 18+",
@@ -17053,7 +17227,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Помогаем почувствовать себя свободнее, увереннее и счастливее в близости 🩷 knutundprianik.ru — онлайн-пространство о сексе, удовольствии и близости Задать вопрос: @knutundprianik_official",
+     "image": "https://piofant.github.io/pupa/img/1699e308e60dc696.jpg"
     },
     {
      "title": "Лампопо | кинорюмочная",
@@ -17063,7 +17239,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
+     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
      "title": "ПБ•Клуб — Знакомства в Москве.",
@@ -17073,7 +17251,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "🔅Вечеринки знакомств и не-дейтинги Афиша: https://pb-club.ru/r/tg-ev Следующая вечеринка: https://pb-club.ru/r/tg-isk По всем вопросам: @pb_helper Для честных отзывов: @pb_parents",
+     "image": "https://piofant.github.io/pupa/img/af13b087cb42d157.jpg"
     },
     {
      "title": "Пятая Пятница",
@@ -17083,7 +17263,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Моя жизнь",
+     "image": "https://piofant.github.io/pupa/img/a7ee9cc1084a6949.jpg"
     },
     {
      "title": "РанДом Культуры — коммуны Москвы",
@@ -17093,7 +17275,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Подполье культурных событий в центре столицы! •Как нас найти: t.me/random_culture/1538 Код от ворот: 5984 Поддержать нашу деятельность: +7 (995) 301-79-67 (Т-Банк) Алексей К. •РанДом — это event-коммуна. Больше о нас: t.me/random_culture/605",
+     "image": "https://piofant.github.io/pupa/img/fab6f988e1d7cf69.jpg"
     },
     {
      "title": "Тактильный Дом (пространство чувственного опыта)",
@@ -17103,7 +17287,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": "Тактильный Дом"
+     "known": "Тактильный Дом",
+     "about": "(дом, в котором тебя обнимут) ⦙развиваем тактильность ⦙раскрываем чувственность ⇢ проводим: • телесные практики и терапию, • сессии внимательных прикосновений • тактильные вечеринки ⇢ @tactil_dom (карта) связь: @mseverjan",
+     "image": "https://piofant.github.io/pupa/img/edcf57836e9fec8b.jpg"
     },
     {
      "title": "ТЕНЬ",
@@ -17113,7 +17299,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Уютное гнездышко для своих взрослых. Строго 18+ Все вопросы — @Ten_manager Шоурум — @waxmemngr",
+     "image": "https://piofant.github.io/pupa/img/659c0355a3fa5fad.jpg"
     },
     {
      "title": "ТЕНЬ",
@@ -17123,7 +17311,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "канал содержит материалы 18+. все материалы содержат сцены только с совершеннолетними лицами.",
+     "image": "https://piofant.github.io/pupa/img/0f1324c4c2e21162.jpg"
     },
     {
      "title": "Третья Среда",
@@ -17133,7 +17323,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "https://vk.com/tretya_sreda",
+     "image": "https://piofant.github.io/pupa/img/c510623f2fe18d4a.jpg"
     },
     {
      "title": "Халяwood",
@@ -17143,7 +17335,9 @@
      "events": 0,
      "cats": [],
      "adult": false,
-     "known": null
+     "known": null,
+     "about": "Спектакли, выставки, концерты и лекции. Бесплатно или дёшево. Очень субъективная подборка событий и лайфхаков в Москве. Для связи: @habumbik",
+     "image": "https://piofant.github.io/pupa/img/9f429906870d1498.jpg"
     }
    ]
   }
