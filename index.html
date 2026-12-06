@@ -143,6 +143,10 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .btn.wide{width:100%;min-height:48px;font-size:16px}
 .about-author{font-size:14px;color:var(--muted);margin:6px 0}
 .btn.tg{min-height:44px;padding:0 18px;font-size:15px}
+.foot .eye{display:inline-flex;align-items:center;gap:6px;margin-top:10px;border:0;background:none;padding:6px 8px;margin-left:-8px;border-radius:8px;color:#b7b5b0;font-size:12px;letter-spacing:2px;opacity:.75}
+.foot .eye svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.foot .eye:hover,.foot .eye:focus-visible{opacity:1;color:var(--muted);background:var(--soft)}
+.foot .eye.on{color:var(--muted);letter-spacing:0}
 .foot .tglink{display:inline-block;margin-bottom:6px;font-weight:600;text-decoration:none}
 .sum{border-radius:14px;padding:12px 14px;margin:10px 0 4px;background:var(--lime-soft);box-shadow:inset 0 0 0 1.5px #dcef9a}
 .sum h2{margin:0 0 8px;font-size:15px}
@@ -309,6 +313,26 @@ const KNOWN_MARK = '✻';
 const known = e => e.known ? h('span', { class: 'known', title: `Проверенное место: ${e.known}`, 'aria-label': 'проверенное место' }, KNOWN_MARK) : null;
 const isTp = e => /(^|\.)timepad\.ru\//i.test(String(e.link || '').replace(/^https?:\/\//, ''));
 const isFree = e => /бесплат|free|свободн\S* вход|вход свободн|донат|donat|по желанию|^\s*0\s*(₽|руб)/i.test(e.price || '');
+// режим 18+ (Вова 06.12): на открытой пупе взрослые события скрыты, пока не нажмёшь глазик внизу;
+// выбор помнит этот браузер (localStorage), из бота приходит #a=1 после /adult
+S.adult = (() => { try { return localStorage.getItem('pupa_adult') === '1'; } catch (_) { return false; } })();
+if (PUPA && HASH.get('a') === '1') { S.adult = true; try { localStorage.setItem('pupa_adult', '1'); } catch (_) {} }
+const adultOk = e => !PUPA || S.adult || !e.adult;
+function toggleAdult() {
+  S.adult = !S.adult;
+  try { localStorage.setItem('pupa_adult', S.adult ? '1' : '0'); } catch (_) {}
+  setData(S.raw); render('adult');
+  toast(S.adult ? 'Показываю и 18+' : '18+ скрыты');
+}
+const EYE = on => {
+  const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('width', '18'); svg.setAttribute('height', '18');
+  svg.setAttribute('aria-hidden', 'true');
+  const d = on ? ['M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z', 'M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z']
+    : ['M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z', 'M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z', 'M4 4l16 16'];
+  for (const x of d) { const pth = document.createElementNS(ns, 'path'); pth.setAttribute('d', x); svg.append(pth); }
+  return svg;
+};
 S.free = (() => { try { return localStorage.getItem('pupa_free') === '1'; } catch (_) { return false; } })();
 S.openMonths = new Set();
 S.badImg = new Set();
@@ -517,7 +541,7 @@ function setData(d) {
     }
   }
   S.catsMeta = (d && Array.isArray(d.cats) && d.cats.length ? d.cats : DEFAULT_CATS).filter(c => c && catId(c.id));
-  S.data = { city_name: cur.name || '', today, events: PUPA ? events.filter(e => interestOk(e) && (!S.free || isFree(e))) : events, all: events, cats: S.catsMeta,
+  S.data = { city_name: cur.name || '', today, events: PUPA ? events.filter(e => adultOk(e) && interestOk(e) && (!S.free || isFree(e))) : events, all: events.filter(adultOk), cats: S.catsMeta,
     sources: Array.isArray(cur.sources) ? cur.sources : null };
   if (!S.sel && PUPA && isDate(HASH.get('d')) && HASH.get('d') >= today) {  // «Подробнее» из наджа
     S.sel = HASH.get('d'); S.free = false;  // событие из наджа не прячем фильтром «Бесплатно»
@@ -824,7 +848,10 @@ function footer(about) {
     about ? null : h('a', { class: 'tglink', href: BOT_URL, onclick: ev => { ev.preventDefault(); openUrl(BOT_URL); } }, 'Телеграм-бот пупы'),
     h('div', null, 'Сделал Вова — ',
       h('a', { href: AUTHOR_URL, onclick: ev => { ev.preventDefault(); openUrl(AUTHOR_URL); } }, 'piofant'),
-      ', пиши идеи и вопросы. Некоммерческая штука: без рекламы и платных размещений.'));
+      ', пиши идеи и вопросы. Некоммерческая штука: без рекламы и платных размещений.'),
+    PUPA ? h('button', { class: 'eye' + (S.adult ? ' on' : ''), type: 'button', 'data-f': 'adult', onclick: toggleAdult,
+      'aria-pressed': String(S.adult), 'aria-label': S.adult ? 'Скрыть события 18+' : 'Показать события 18+',
+      title: S.adult ? 'Скрыть 18+' : 'Показать 18+' }, EYE(S.adult), S.adult ? h('span', null, '18+') : h('span', null, '* * *')) : null);
 }
 function renderAbout() {
   const cities = (S.raw && S.raw.cities) || {};
