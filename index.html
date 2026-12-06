@@ -205,8 +205,8 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .card.tp .thumb{opacity:.7;filter:grayscale(.4)}
 .card.tp .btn{color:#77756f}
 .ev.tp{background:#f3f2ef;color:#8d8b85}
-.known{color:var(--accent);font-weight:700;margin-right:5px;font-size:.95em}
-.ev .known{margin-right:3px}
+.known{color:var(--accent);font-weight:700;margin-left:5px;font-size:.95em;white-space:nowrap}
+.ev .known{margin-left:3px}
 .sv-text .known{color:#ffb27a}
 /* ---------- истории (прототип, ?stories=1) ---------- */
 .stories{display:flex;gap:12px;overflow-x:auto;padding:10px 4px 4px;margin:0 -4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
@@ -317,7 +317,7 @@ function saveInterests() { try { localStorage.setItem('pupa_interests', JSON.str
 // «Бесплатно»: по строке цены (свободный вход, донат, 0 ₽); цены нет — не знаем, не показываем как бесплатное
 // Таймпад — самый низкий приоритет (Вова 06.12): в дне, ленте и историях всегда в конце
 // проверенные места (Вова там был, places.py) — выше в дне и с маленьким значком
-const KNOWN_MARK = '✻';
+const KNOWN_MARK = '❁';  // Вова 06.12: вариант 10, после названия
 const known = e => e.known ? h('span', { class: 'known', title: `Проверенное место: ${e.known}`, 'aria-label': 'проверенное место' }, KNOWN_MARK) : null;
 const isTp = e => /(^|\.)timepad\.ru\//i.test(String(e.link || '').replace(/^https?:\/\//, ''));
 const isFree = e => /бесплат|free|свободн\S* вход|вход свободн|донат|donat|по желанию|^\s*0\s*(₽|руб)/i.test(e.price || '');
@@ -621,7 +621,7 @@ function card(e, inFeed) {
         onerror: ev => { S.badImg.add(e.image); ev.target.remove(); } }) : null;
   return h('article', { class: 'card' + (past ? ' past' : '') + (isTp(e) ? ' tp' : '') }, thumb,
     h('div', { class: 'ch' },
-      h('h3', null, known(e), e.title || 'Без названия'),
+      h('h3', null, e.title || 'Без названия', known(e)),
       fit || e.adult ? h('span', { class: 'ch-right' },
         e.adult ? h('span', { class: 'badge a18', title: 'для взрослых' }, '18+') : null,
         fit ? h('span', { class: 'fit', title: `подходит на ${fit} из 5`, 'aria-label': `подходит на ${fit} из 5` },
@@ -667,7 +667,7 @@ function monthGrid(y, m, by, today) {
       title: evs.length ? evs.map(line).join('\n') : null, onclick: () => { S.sel = ds; render(); } },
       h('span', null, d),
       evs.length ? h('span', { class: 'mk' + (going ? ' go' : '') + (evs.length === 1 ? ' dot' : '') }, evs.length > 1 ? evs.length : '') : null,
-      mqWide.matches ? evs.slice(0, shown).map(e => h('span', { class: 'ev' + (e.plan === 'going' ? ' go' : '') + (isTp(e) ? ' tp' : '') }, known(e), line(e))) : null,
+      mqWide.matches ? evs.slice(0, shown).map(e => h('span', { class: 'ev' + (e.plan === 'going' ? ' go' : '') + (isTp(e) ? ' tp' : '') }, line(e), known(e))) : null,
       mqWide.matches && evs.length > shown ? h('span', { class: 'more' }, `+${evs.length - shown}`) : null));
   }
   return h('section', { class: 'month' }, h('h2', null, `${MN[m]} ${y}`), g);
@@ -1000,7 +1000,7 @@ function drawStory(dir) {
       : h('div', { class: 'sv-emo' }, stEmoji(st, e)),
     h('div', { class: 'sv-text' },
       h('div', { class: 'sv-when' }, when(e)),
-      h('h3', null, known(e), e.title || 'Без названия'),
+      h('h3', null, e.title || 'Без названия', known(e)),
       e.place ? h('div', { class: 'sv-sub' }, e.place) : null,
       e.price ? h('div', { class: 'sv-sub' }, e.price) : null,
       e.why ? h('div', { class: 'sv-why' }, e.why) : null,
