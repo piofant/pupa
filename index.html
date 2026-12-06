@@ -1106,7 +1106,7 @@ function render(focusKey) {
       : h('div', { class: 'state' }, 'Загружаю…');
   } else kids = S.tab === 'about' ? h('div', { class: 'feed' }, renderAbout())
     : S.tab === 'src' ? h('div', { class: 'feed' }, PUPA ? renderAbout() : renderSources())
-    : S.tab === 'cal' ? [storiesBar(), summary(), renderCal()]
+    : S.tab === 'cal' ? [summary(), renderCal()]  // истории — только в ленте (Вова 06.12)
     : h('div', { class: 'feed' }, storiesBar(), summary(), renderFeed());  // в ленте сводка — в той же колонке, что и карточки
   const a = document.activeElement, fk = focusKey || (a && a.dataset && a.dataset.f); // keep keyboard focus across re-renders
   if (PUPA && S.data) {  // подвал — в той же колонке, что и содержимое вкладки
