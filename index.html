@@ -463,6 +463,10 @@ function h(tag, props, ...kids) {
 
 const pad = n => String(n).padStart(2, '0');
 const iso = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+// приоритет категорий (Вова 07.12): тактильное – джемы – театр – тишина – выставки – остальное
+const CAT_PRIO = ['body', 'music', 'theatre', 'calm', 'art'];
+const tileRank = id => { const i = CAT_PRIO.indexOf(id); return i < 0 ? CAT_PRIO.length : i; };
+const catRank = e => Math.min(CAT_PRIO.length, ...(Array.isArray(e.cats) ? e.cats : []).map(tileRank));
 const pd = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
 const dayLabel = s => { const d = pd(s); return `${WD[d.getDay()]} ${d.getDate()} ${MG[d.getMonth()]}`; };
 const ts = s => { const t = Date.parse(s || ''); return isNaN(t) ? 0 : t; };
@@ -614,7 +618,7 @@ function setData(d) {
   const cur = cities[S.city] || {};
   const events = (Array.isArray(cur.events) ? cur.events : [])
     .filter(e => e && e.key && isDate(e.date))
-    .sort((a, b) => a.date.localeCompare(b.date) || isTp(a) - isTp(b) || !a.known - !b.known || (a.time || '').localeCompare(b.time || ''));
+    .sort((a, b) => a.date.localeCompare(b.date) || isTp(a) - isTp(b) || catRank(a) - catRank(b) || !a.known - !b.known || (a.time || '').localeCompare(b.time || ''));
   if (APP_KEY) {  // свои нажатия — поверх данных, пока их не выложили (published_at) и не дольше LOCAL_TTL
     const m = localMarks(), pub = Number(d && d.published_at) || 0;
     for (const [k, x] of Object.entries(m)) if (!x || x.at < pub || Date.now() - x.at > LOCAL_TTL) delete m[k];
@@ -858,7 +862,7 @@ function pupaTiles(from, to) {
     const n = week.filter(e => (e.cats || []).includes(c.id)).length, on = S.interests.has(c.id);
     return [n, h('button', { class: 'tile' + (on ? ' on' : ''), type: 'button', 'aria-pressed': String(on), title: c.hint || null,
       'data-f': 'int:' + c.id, onclick: () => toggleInterest(c) }, h('b', null, n), `${c.emoji || ''} ${c.title || c.id}`.trim())];
-  }).filter(t => t[0] || S.interests.has(t[1].dataset.f.slice(4))).sort((a, b) => b[0] - a[0]).map(t => t[1]);
+  }).filter(t => t[0] || S.interests.has(t[1].dataset.f.slice(4))).sort((a, b) => tileRank(a[1].dataset.f.slice(4)) - tileRank(b[1].dataset.f.slice(4)) || b[0] - a[0]).map(t => t[1]);
   tiles.push(h('button', { class: 'tile' + (S.free ? ' on' : ''), type: 'button', 'aria-pressed': String(S.free), 'data-f': 'free',
     onclick: () => { S.free = !S.free; try { localStorage.setItem('pupa_free', S.free ? '1' : '0'); } catch (_) {}
       setData(S.raw); render('free'); } }, '🎁 Бесплатно'));
@@ -874,17 +878,17 @@ function summary() {
   const { from, to, list } = weekEvents();
   if (!list.length && !PUPA) return null;
   const tiles = catDefs().map(c => [c.ic, c.name, list.filter(c.test).length, c.key])
-    .filter(t => t[2]).sort((a, b) => b[2] - a[2]);
+    .filter(t => t[2]).sort((a, b) => tileRank(a[3]) - tileRank(b[3]) || b[2] - a[2]);
   const going = list.filter(e => e.plan === 'going');
   const hasFit = list.some(e => Number(e.fit) > 0);
   let rec = null, picks = [];
   if (hasFit) {
     const pool = list.filter(e => !e.plan && e.vote !== 'down' && (Number(e.fit) || 0) >= 4)
-      .sort((a, b) => isTp(a) - isTp(b) || (b.fit - a.fit) || (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
+      .sort((a, b) => isTp(a) - isTp(b) || catRank(a) - catRank(b) || (b.fit - a.fit) || (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
     const first = pool[0], second = first && pool.find(e => e.date !== first.date);
     picks = [first, second].filter(Boolean);
   } else if (PUPA) {  // ближайшие не сегодня, с разными датами; сначала те, где указано время
-    const later = list.filter(e => e.date > S.data.today);
+    const later = list.filter(e => e.date > S.data.today).sort((a, b) => catRank(a) - catRank(b));  // стабильно: внутри — по дате
     const cat0 = e => (e.cats || [])[0];
     for (const pass of [e => !!e.time && !picks.some(p => cat0(p) === cat0(e)), e => !!e.time, () => true])
       for (const e of later) if (picks.length < 2 && pass(e) && !picks.some(p => p.date === e.date)) picks.push(e);
@@ -1061,7 +1065,7 @@ function sourcesPupa(all) {
     const n = visible.filter(x => (x.cats || []).includes(c.id)).length, on = S.interests.has(c.id);
     return [n, h('button', { class: 'tile' + (on ? ' on' : ''), type: 'button', 'aria-pressed': String(on), title: c.hint || null,
       'data-f': 'int:' + c.id, onclick: () => toggleInterest(c) }, h('b', null, n), `${c.emoji || ''} ${c.title || c.id}`.trim())];
-  }).filter(t => t[0] || S.interests.has(t[1].dataset.f.slice(4))).sort((a, b) => b[0] - a[0]).map(t => t[1]);
+  }).filter(t => t[0] || S.interests.has(t[1].dataset.f.slice(4))).sort((a, b) => tileRank(a[1].dataset.f.slice(4)) - tileRank(b[1].dataset.f.slice(4)) || b[0] - a[0]).map(t => t[1]);
   const list = visible.filter(pick).sort((a, b) => (a.kind === 'timepad') - (b.kind === 'timepad') || !a.known - !b.known || (b.events || 0) - (a.events || 0));
   return { tiles: h('section', { class: 'sum' }, h('h2', null, 'Чем занимаются мои адреса'), h('div', { class: 'tiles' }, tiles)), list };
 }
@@ -1111,7 +1115,7 @@ function renderSources() {
 
 // лента — по ближайшей дате (Таймпад в конце, внутри дня — проверенные места первыми), не «свежие и ❁ наверх»:
 // иначе одна серия с ❁ забивала верх ленты (Вова 07.12)
-const feedOrder = (a, b) => isTp(a) - isTp(b) || a.date.localeCompare(b.date) || !a.known - !b.known || (a.time || '').localeCompare(b.time || '');
+const feedOrder = (a, b) => isTp(a) - isTp(b) || a.date.localeCompare(b.date) || catRank(a) - catRank(b) || !a.known - !b.known || (a.time || '').localeCompare(b.time || '');
 function renderFeed() {
   const { today, events } = S.data;
   const cat = S.cat && catDefs().find(c => c.key === S.cat);
@@ -1139,7 +1143,7 @@ const stSeen = () => { try { return JSON.parse(localStorage.getItem('pupa_storie
 const stSig = st => st.events.map(e => e.key).sort().join(',');  // порядок зависит от битых картинок — не в счёт
 function stRank(a, b) {  // редкое и с картинкой — первыми, дальше по времени
   const sc = e => (e.hot ? 2 : 0) + (e.image && !S.badImg.has(e.image) ? 1 : 0);
-  return isTp(a) - isTp(b) || !a.known - !b.known || sc(b) - sc(a) || (a.date + (a.time || '99:99')).localeCompare(b.date + (b.time || '99:99'));
+  return isTp(a) - isTp(b) || catRank(a) - catRank(b) || !a.known - !b.known || sc(b) - sc(a) || (a.date + (a.time || '99:99')).localeCompare(b.date + (b.time || '99:99'));
 }
 function buildStories() {
   const { today, events } = S.data;
@@ -1156,7 +1160,7 @@ function buildStories() {
   push('weekend', 'Выходные', '🎉', up.filter(e => e.date >= (wd === 6 || wd === 0 ? today : sat) && e.date <= sun));
   const inWeek = up.filter(e => e.date <= week);
   const cats = (S.data.cats || []).map(c => ({ c, n: inWeek.filter(e => (e.cats || []).includes(c.id)).length }))
-    .filter(x => x.n).sort((a, b) => (S.interests.has(b.c.id) - S.interests.has(a.c.id)) || b.n - a.n).slice(0, 3);
+    .filter(x => x.n).sort((a, b) => (S.interests.has(b.c.id) - S.interests.has(a.c.id)) || tileRank(a.c.id) - tileRank(b.c.id) || b.n - a.n).slice(0, 3);
   for (const { c } of cats) push('cat:' + c.id, c.title || c.id, c.emoji || '✨', inWeek.filter(e => (e.cats || []).includes(c.id)));
   return out;
 }
