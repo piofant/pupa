@@ -249,6 +249,33 @@
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
+     "key": "e9f9e62a0f61",
+     "title": "Школа импровизации, занятие 9",
+     "date": "2026-12-08",
+     "time": "20:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/sacredjam/3944",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre",
+      "music"
+     ],
+     "adult": false,
+     "author": "Sacred Jam — междисциплинарный джем",
+     "author_url": "https://t.me/sacredjam",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e9f9e62a0f61"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T12:30:03+03:00"
+    },
+    {
      "key": "07424511a382",
      "title": "Старт курса импровизации, 1 этап (Виталий Козловский)",
      "date": "2026-12-08",
@@ -730,6 +757,32 @@
      "known": null,
      "about": "Лекция Гильдии мастеров автостопа о стратегии маршрута: расчёт скорости движения, выбор пути и времени выхода на трассу. После лекции чаепитие и общение.",
      "found": "2026-12-04T08:30:00+03:00"
+    },
+    {
+     "key": "fc006479a099",
+     "title": "Кинопоказ нового русского неизвестного кино с Нилом Экскалором",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/sacredjam/3944",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Sacred Jam — междисциплинарный джем",
+     "author_url": "https://t.me/sacredjam",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fc006479a099"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T12:30:03+03:00"
     },
     {
      "key": "23b6466a8ca2",
@@ -2750,6 +2803,34 @@
      "known": null,
      "about": "Мастер-класс Андрея Танзю по игре на дарбуке: традиционные и авторские ритмы, классические и современные техники, полиритмические упражнения в группе, ритмическая композиция. Инструмент можно взять на месте.",
      "found": "2026-12-06T14:33:45+03:00"
+    },
+    {
+     "key": "1d81dc21267c",
+     "title": "Импровизационное интерактивное шоу Sacred Jam",
+     "date": "2026-12-13",
+     "time": "18:18",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/sacredjam/3944",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Sacred Jam — междисциплинарный джем",
+     "author_url": "https://t.me/sacredjam",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1d81dc21267c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T12:30:03+03:00"
     },
     {
      "key": "5d3878da03c1",
@@ -7346,6 +7427,32 @@
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
+     "key": "ca7c93ff145c",
+     "title": "Вечер короткометражного кино в Триглинках",
+     "date": "2027-01-17",
+     "time": null,
+     "place": "Триглинки, бальный зал",
+     "price": null,
+     "link": "https://t.me/triglinki/10745",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый показ, дата пока предварительная",
+     "keys": [
+      "ca7c93ff145c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T12:30:03+03:00"
+    },
+    {
      "key": "782cf3002fa6",
      "title": "Дмитрий Бозин «Невидимость»",
      "date": "2027-01-17",
@@ -7378,7 +7485,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-07T08:30:00+03:00",
+     "last_post": "2026-12-07T12:30:03+03:00",
      "events": 167,
      "cats": [
       "craft",
@@ -7406,6 +7513,21 @@
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
+     "title": "Triglinki • art-residence",
+     "username": "triglinki",
+     "kind": "extra",
+     "last_post": "2026-12-07T12:14:09+03:00",
+     "events": 11,
+     "cats": [
+      "watch",
+      "craft"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
+     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
+    },
+    {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
@@ -7419,21 +7541,6 @@
      "known": null,
      "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
      "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
-    },
-    {
-     "title": "Triglinki • art-residence",
-     "username": "triglinki",
-     "kind": "extra",
-     "last_post": "2026-12-06T19:40:46+03:00",
-     "events": 10,
-     "cats": [
-      "watch",
-      "craft"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
-     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
     },
     {
      "title": "Дом Радио",
@@ -7574,6 +7681,22 @@
      "known": null,
      "about": "Внимание! 18+ Подписываясь на канал, Вы подтверждаете, что Вам есть 18. Канал клуба Playground (СПб). Новости и анонсы мероприятий🤗 Бот @playgroundclub_bot Запись: @pg_manager Инфо: www.vk.com/playground_public @playground_info #сообщения #анонсы",
      "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
+    },
+    {
+     "title": "Sacred Jam — междисциплинарный джем",
+     "username": "sacredjam",
+     "kind": "extra",
+     "last_post": "2026-12-07T10:30:27+03:00",
+     "events": 3,
+     "cats": [
+      "theatre",
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Мой путь: https://t.me/sacredjam/3528 Междисциплинарный джем Синтез всех видов искусств через настоящий момент Ремонтники реальности забыли что они ремонтники и у них украли инструменты. Им нужно вспомнить кто они, найти свои инструменты и заняться делом",
+     "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
     },
     {
      "title": "Дом 44 | События",
@@ -7749,7 +7872,7 @@
      "title": "ГОВОРИ",
      "username": "dialogboma",
      "kind": "extra",
-     "last_post": "2026-12-07T00:10:42+03:00",
+     "last_post": "2026-12-07T10:52:48+03:00",
      "events": 1,
      "cats": [
       "circles",
@@ -7882,7 +8005,7 @@
      "title": "Massage Band",
      "username": "sensmassagemasters",
      "kind": "folder",
-     "last_post": "2026-12-06T19:00:17+03:00",
+     "last_post": "2026-12-07T12:12:02+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -7913,18 +8036,6 @@
      "known": null,
      "about": "Первое Primal-сообщество в России Создаём пространства, где взрослые исследуют себя и других через тело и игру Ветка экосистемы @play_events Чат сообщества: https://t.me/+0o9h-6nFSfgyMTJi Менеджер: @playevent_manager СПб | Мск | Екб 🔞Строго 18+",
      "image": "https://piofant.github.io/pupa/img/bf77a8b62ce56b51.jpg"
-    },
-    {
-     "title": "Sacred Jam — междисциплинарный джем",
-     "username": "sacredjam",
-     "kind": "extra",
-     "last_post": "2026-12-07T00:07:42+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Мой путь: https://t.me/sacredjam/3528 Междисциплинарный джем Синтез всех видов искусств через настоящий момент Ремонтники реальности забыли что они ремонтники и у них украли инструменты. Им нужно вспомнить кто они, найти свои инструменты и заняться делом",
-     "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
     },
     {
      "title": "Sensual Party 5 декабря",
@@ -8182,7 +8293,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-06T20:50:28+03:00",
+     "last_post": "2026-12-07T09:10:19+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
