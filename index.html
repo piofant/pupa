@@ -277,9 +277,10 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .sv-text h3{font-size:22px;line-height:1.2;margin:4px 0 6px;word-break:break-word}
 .sv-sub{font-size:14px;opacity:.85;word-break:break-word}
 .sv-why{font-size:15px;margin-top:8px;line-height:1.35}
-.sv-acts{display:flex;flex-wrap:nowrap;gap:8px;margin-top:12px}  /* все действия в один ряд (Вова 07.12) */
+.sv-acts{display:flex;flex-wrap:nowrap;gap:clamp(5px,1.6vw,8px);margin-top:12px}  /* все действия в один ряд (Вова 07.12) */
 .sv-acts button{border:0;border-radius:999px;padding:0 clamp(9px,2.6vw,14px);min-height:40px;font-size:14px;font-weight:600;background:rgba(255,255,255,.18);color:#fff;white-space:nowrap;flex:0 1 auto}
-.sv-acts button.only-ic{display:inline-flex;align-items:center;justify-content:center;width:40px;padding:0;flex:none}
+.sv-acts button.only-ic{display:inline-flex;align-items:center;justify-content:center;width:clamp(34px,10.3vw,40px);min-height:clamp(34px,10.3vw,40px);align-self:center;padding:0;flex:none}
+.sv-acts button.ghost{background:rgba(255,255,255,.08);color:rgba(255,255,255,.85)}  /* «поделиться» — прозрачнее соседей (Вова 07.12) */
 .sv-acts button.pri{background:#c5f02a;color:#2f3d00}
 .sv-acts .ic{display:inline-flex}
 .card.flash{animation:flash 2.4s ease-out}
@@ -291,8 +292,6 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .sv-head{display:flex;align-items:center;gap:8px;margin-top:9px;font-weight:700;font-size:14px}
 .sv-head .n{font-weight:400;opacity:.75}
 .sv-x{margin-left:auto;width:36px;height:36px;border:0;border-radius:18px;background:rgba(0,0,0,.3);color:#fff;font-size:18px}
-.sv-share{position:absolute;top:calc(72px + env(safe-area-inset-top));right:14px;z-index:3;width:40px;height:40px;border:0;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.32);color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.sv-share:hover{background:rgba(0,0,0,.5)}
 .sv-tap{position:absolute;top:64px;bottom:150px;width:35%;z-index:1}
 .sv-tap.l{left:0}.sv-tap.r{right:0}
 </style>
@@ -339,7 +338,7 @@ const SHARED = (() => {
   const q = new URLSearchParams(location.search), k = q.get('e') || HASH.get('e');
   return k && /^[0-9a-f]{6,40}$/.test(k) ? { key: k, city: q.get('c') || HASH.get('c') || '' } : null;
 })();
-const PUPA_SITE = 'https://piofant.github.io/pupa/';
+const PUPA_SITE = 'https://piofant.github.io/pupa/', PUPA_BOT = 'pupa_agent';
 const hasKey = (e, k) => e && (e.key === k || (Array.isArray(e.keys) && e.keys.includes(k)));
 const APP_KEY = PUBLIC ? HASH.get('k') : null;
 const BOT = document.documentElement.dataset.bot || 'pupa_agent';
@@ -634,7 +633,10 @@ async function shareEvent(e) {
   const url = shareUrl(e), text = `${e.title || 'Событие'}, ${when(e)}`;
   if (SV.el) SV.paused = true;
   try {
-    if (inTg) return tg.openTelegramLink(`https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`);
+    if (inTg) {  // в Telegram — ссылкой на мини-апп (Main Mini App @pupa_agent включён 07.12): откроется внутри Telegram
+      const app = `https://t.me/${PUPA_BOT}?startapp=e_${e.key}_${S.city || ''}`.replace(/_$/, '');
+      return tg.openTelegramLink(`https://t.me/share/url?url=${encodeURIComponent(app)}&text=${encodeURIComponent(text)}`);
+    }
     if (navigator.share && matchMedia('(pointer: coarse)').matches) return await navigator.share({ title: e.title || 'Пупа', text, url });
   } catch (err) { if (err && err.name === 'AbortError') return; }
   try { await navigator.clipboard.writeText(url); toast('Ссылка скопирована'); }
@@ -1294,15 +1296,15 @@ function drawStory(dir) {
         h('button', { class: 'only-ic', type: 'button', title: 'Показать в календаре Пупы', 'aria-label': 'Показать в календаре Пупы',
           onclick: () => { closeStory(true); jump(e); } }, icon(CURSOR_IC)),
         h('button', { class: 'only-ic', type: 'button', title: 'Добавить в Google Календарь', 'aria-label': 'Добавить в Google Календарь',
-          onclick: () => openUrl(gcalUrl(e)) }, icon(CAL_IC)))));
+          onclick: () => openUrl(gcalUrl(e)) }, icon(CAL_IC)),
+        h('button', { class: 'only-ic ghost', type: 'button', title: 'Поделиться', 'aria-label': 'Поделиться', onclick: () => shareEvent(e) }, icon(SHARE_IC)))));
   const box = h('div', { class: 'sv-box' },
     h('div', { class: 'sv-track', style: dir ? `transform:translateX(${dir * 100}%)` : '' }, slide),
     h('div', { class: 'sv-top' },
       h('div', { class: 'sv-bars' }, st.events.map((_, i) => h('i', null, h('b', { style: i < SV.ei ? 'width:100%' : '' })))),
       h('div', { class: 'sv-head' }, st.emoji, ' ', st.title, h('span', { class: 'n' }, `${SV.ei + 1}/${st.events.length}`),
         h('button', { class: 'sv-x', type: 'button', 'aria-label': 'Закрыть', onclick: () => closeStory() }, '✕'))),
-    h('div', { class: 'sv-tap l', 'aria-hidden': 'true' }), h('div', { class: 'sv-tap r', 'aria-hidden': 'true' }),
-    h('button', { class: 'sv-share', type: 'button', title: 'Поделиться', 'aria-label': 'Поделиться', onclick: () => shareEvent(e) }, icon(SHARE_IC)));
+    h('div', { class: 'sv-tap l', 'aria-hidden': 'true' }), h('div', { class: 'sv-tap r', 'aria-hidden': 'true' }));
   SV.el.replaceChildren(box);
   if (dir) requestAnimationFrame(() => requestAnimationFrame(() => { box.querySelector('.sv-track').style.transform = 'translateX(0)'; }));
   SV.t0 = performance.now(); SV.done = 0;
