@@ -305,13 +305,13 @@
      "found": "2026-11-16T02:48:51+03:00"
     },
     {
-     "key": "e845a6b85124",
-     "title": "Выпускной показ курса «Основы импровизации»",
+     "key": "67767cb0043e",
+     "title": "Выпускной 44 курса «Основы импровизации»",
      "date": "2026-12-08",
      "time": "20:00",
-     "place": "«Кофе Арт Холл», Сытнинская, 14",
-     "price": "вход свободный по записи",
-     "link": "https://t.me/improschoolspb/7739",
+     "place": "Кофе Арт Холл, Сытнинская, 14",
+     "price": "вход свободный, по записи",
+     "link": "https://t.me/improschoolspb/7740",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -325,11 +325,39 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "67767cb0043e",
       "e845a6b85124"
      ],
      "known": null,
      "about": "Выпускной показ 44 курса «Основы импровизации»: ученики первой ступени показывают импровизационные сцены и истории. Вход свободный по предварительной записи.",
      "found": "2026-12-05T16:30:02+03:00"
+    },
+    {
+     "key": "950088470eea",
+     "title": "Шоу «Брезгливая любовь»",
+     "date": "2026-12-08",
+     "time": "20:00",
+     "place": "Black Box, ул. Мира, 3",
+     "price": null,
+     "link": "https://t.me/tochkabest/5523",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "950088470eea"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "bc79a889b010",
@@ -651,6 +679,60 @@
      "known": null,
      "about": "Концерт индийской музыки и танца «Дыхание Индии». Начало в 18:30.",
      "found": "2026-11-28T12:30:01+03:00"
+    },
+    {
+     "key": "e246b6149613",
+     "title": "Концерт musicAeterna: Бетховен, Квартет №13",
+     "date": "2026-12-09",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2296",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e246b6149613"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
+     "key": "6577eaa2fead",
+     "title": "Открытый микрофон с Галиной Подкопаевой",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "place": "В Душе, Куйбышева, 33/8",
+     "price": null,
+     "link": "https://t.me/tochkabest/5523",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6577eaa2fead"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "a6c1637a2715",
@@ -1053,6 +1135,84 @@
      "found": "2026-12-05T20:30:00+03:00"
     },
     {
+     "key": "d3b69464ef8c",
+     "title": "Пробный урок по импровизации «Истории из ничего»",
+     "date": "2026-12-10",
+     "time": "19:30",
+     "place": "Точка Импро, Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5523",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d3b69464ef8c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
+     "key": "361597dc912f",
+     "title": "Разгоны с Василием Волкодаевым",
+     "date": "2026-12-10",
+     "time": "19:30",
+     "place": "Точка Импро, Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5523",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "361597dc912f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
+     "key": "a70a94ea455a",
+     "title": "Comedy Buddy: клуб разгонов",
+     "date": "2026-12-10",
+     "time": "20:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/improschoolspb/7740",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
+     "author_url": "https://t.me/improschoolspb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a70a94ea455a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
      "key": "fc0750bb2297",
      "title": "Чайная церемония в Лесу",
      "date": "2026-12-10",
@@ -1077,6 +1237,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-07T08:30:00+03:00"
+    },
+    {
+     "key": "cf0dc9856bf8",
+     "title": "Медиация по выставке «Электричество»",
+     "date": "2026-12-10",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2296",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cf0dc9856bf8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "91819d737ac5",
@@ -1428,13 +1614,13 @@
      "found": "2026-12-01T12:30:00+03:00"
     },
     {
-     "key": "670c713fa440",
-     "title": "Лекция-перформанс Азата Гайфуллина о Колтрейне",
+     "key": "d857c05e5d67",
+     "title": "Лекция-перформанс «Духовная эволюция Джона Колтрейна»",
      "date": "2026-12-11",
      "time": null,
      "place": "Дом Радио",
      "price": null,
-     "link": "https://t.me/domradio_online/2279",
+     "link": "https://t.me/domradio_online/2296",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -1448,11 +1634,38 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "d857c05e5d67",
       "670c713fa440"
      ],
      "known": null,
      "about": "Лекция-перформанс саксофониста Азата Гайфуллина о Джоне Колтрейне: пять неочевидных фактов о жизни и наследии музыканта. Проходит в Доме Радио.",
      "found": "2026-12-04T20:30:03+03:00"
+    },
+    {
+     "key": "7a236347d6d7",
+     "title": "Джем с Валентиной Самохваловой",
+     "date": "2026-12-11",
+     "time": "19:30",
+     "place": "Точка Импро, Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5523",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7a236347d6d7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "f15139f9f441",
@@ -1480,6 +1693,32 @@
      "known": null,
      "about": "Финисаж выставки Алёны Козловой «23:23»: психологическая практика с арт-терапевтом Анастасией Седых, где картина служит метафорической картой, затем работа красками на холсте. Мини-фуршет. Рисовать уметь не нужно.",
      "found": "2026-12-06T14:33:45+03:00"
+    },
+    {
+     "key": "9b0de9bf651f",
+     "title": "Выставка «Электричество»",
+     "date": "2026-12-11",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2296",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9b0de9bf651f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "ed70913e39a4",
@@ -1824,7 +2063,8 @@
       "f678ae3d5b87",
       "3809a8f40a00",
       "ffd182f735cd",
-      "cc2d0400ddd3"
+      "cc2d0400ddd3",
+      "797a72ef9dd2"
      ],
      "known": null,
      "about": null,
@@ -2021,6 +2261,32 @@
      "found": "2026-11-18T16:30:01+03:00"
     },
     {
+     "key": "14a176274684",
+     "title": "Пробный урок по импровизации «Секреты комедии»",
+     "date": "2026-12-12",
+     "time": "12:00",
+     "place": "Точка Импро, Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5523",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "14a176274684"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
      "key": "73580f6939e7",
      "title": "Плейбэк-перформанс «Моя стая»",
      "date": "2026-12-12",
@@ -2056,6 +2322,33 @@
      "found": "2026-11-16T02:48:51+03:00"
     },
     {
+     "key": "33c682f33277",
+     "title": "Шоу «Фулл Хаос»",
+     "date": "2026-12-12",
+     "time": "20:00",
+     "place": "Black Box, ул. Мира, 3",
+     "price": null,
+     "link": "https://t.me/tochkabest/5523",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "33c682f33277"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
      "key": "8510c3a535c5",
      "title": "Ecstatic Dance в ТОТ Сенная",
      "date": "2026-12-12",
@@ -2082,6 +2375,32 @@
      "known": null,
      "about": "Ecstatic Dance в ТОТ Сенная: танцевальный вечер с DJ Stasis, Юлей и Валерой, свободное движение под музыку.",
      "found": "2026-11-27T09:00:02+03:00"
+    },
+    {
+     "key": "27ba7b9c6c59",
+     "title": "Выставка «Электричество»",
+     "date": "2026-12-12",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2296",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "27ba7b9c6c59"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "c047d4257fba",
@@ -2695,6 +3014,33 @@
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
+     "key": "c04da6ca0295",
+     "title": "Секси-игротека в SensCafe",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "place": "SensCafe",
+     "price": "тариф тайм-кафе + донат ведущей",
+     "link": "https://t.me/sensualcafe/8896",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c04da6ca0295"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
      "key": "977e235e7b4a",
      "title": "Телесный тренинг с Леной про завершение года",
      "date": "2026-12-13",
@@ -2862,13 +3208,199 @@
      "found": "2026-12-06T14:33:45+03:00"
     },
     {
-     "key": "5f1c43ab4d3d",
-     "title": "Лаборатория перформанса «Игры»",
+     "key": "b1e1ddef6979",
+     "title": "Практикум по юмору и импровизации (Дэн Фомичев и Саша Грейнер)",
+     "date": "2026-12-13",
+     "time": "12:00",
+     "place": null,
+     "price": "800 / 1500 ₽",
+     "link": "https://t.me/improschoolspb/7740",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
+     "author_url": "https://t.me/improschoolspb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b1e1ddef6979"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
+     "key": "7955e82f5565",
+     "title": "Практикум по юмору и импровизации (Дэн Фомичев и Саша Грейнер, 14:00)",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "place": null,
+     "price": "800 / 1500 ₽",
+     "link": "https://t.me/improschoolspb/7740",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
+     "author_url": "https://t.me/improschoolspb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7955e82f5565"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
+     "key": "d860f7da1e9a",
+     "title": "Шоу «Ок! Чо?»",
+     "date": "2026-12-13",
+     "time": "16:00",
+     "place": "Black Box, ул. Мира, 3",
+     "price": null,
+     "link": "https://t.me/tochkabest/5523",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d860f7da1e9a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
+     "key": "00c5709cffd6",
+     "title": "Пробный урок по юмору и импровизации",
+     "date": "2026-12-13",
+     "time": "16:30",
+     "place": null,
+     "price": "500 ₽",
+     "link": "https://t.me/improschoolspb/7740",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
+     "author_url": "https://t.me/improschoolspb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "00c5709cffd6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
+     "key": "06b0a623668c",
+     "title": "Импро-шоу «Свайп»",
+     "date": "2026-12-13",
+     "time": "18:00",
+     "place": "Le Phare, Каменноостровский, 10Б",
+     "price": null,
+     "link": "https://t.me/tochkabest/5523",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "06b0a623668c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
+     "key": "80c8ba41ca1d",
+     "title": "Новогодний утренник от «Стихийного Альянса»",
+     "date": "2026-12-13",
+     "time": "18:00",
+     "place": "Black Box, ул. Мира, 3",
+     "price": null,
+     "link": "https://t.me/tochkabest/5523",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "80c8ba41ca1d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
+     "key": "e0d04267f9d7",
+     "title": "Шоу сборной команды школы «Сразу»",
+     "date": "2026-12-13",
+     "time": "20:00",
+     "place": null,
+     "price": "500 ₽",
+     "link": "https://t.me/improschoolspb/7740",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
+     "author_url": "https://t.me/improschoolspb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e0d04267f9d7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
+     "key": "8c814568e9db",
+     "title": "«Игры»: лаборатория перформанса",
      "date": "2026-12-13",
      "time": null,
      "place": "Дом Радио",
      "price": null,
-     "link": "https://t.me/domradio_online/2277",
+     "link": "https://t.me/domradio_online/2296",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -2881,6 +3413,7 @@
      "hot": true,
      "hot_reason": "разовое занятие, отбор по видеовизитке",
      "keys": [
+      "8c814568e9db",
       "5f1c43ab4d3d"
      ],
      "known": null,
@@ -2913,6 +3446,32 @@
      "known": null,
      "about": "Диалог для постоянных участников: беседа без заданных тем и целей, исследование процесса мышления. Практики: удержание внимания на мышлении, приостановка реакций и суждений, осознавание связи мысли, тела и чувств, соблюдение пауз.",
      "found": "2026-12-04T16:30:00+03:00"
+    },
+    {
+     "key": "deaaab4d6a98",
+     "title": "Медиация по выставке «Электричество»",
+     "date": "2026-12-13",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2296",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "deaaab4d6a98"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "9a301a99e1ae",
@@ -3019,13 +3578,13 @@
      "found": "2026-12-06T20:30:00+03:00"
     },
     {
-     "key": "e6d266e8999c",
-     "title": "Киноверсия оперы «Орфей и Эвридика» Уилсона с лекцией",
+     "key": "21c3e658cf3f",
+     "title": "«Орфей и Эвридика» Уилсона: кинопоказ и лекция",
      "date": "2026-12-13",
      "time": null,
-     "place": null,
+     "place": "Дом Радио",
      "price": null,
-     "link": "https://t.me/domradio_online/2212",
+     "link": "https://t.me/domradio_online/2296",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -3039,6 +3598,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "21c3e658cf3f",
       "e6d266e8999c"
      ],
      "known": null,
@@ -3312,6 +3872,32 @@
      "found": "2026-11-28T16:30:00+03:00"
     },
     {
+     "key": "c11d1e3c6cad",
+     "title": "Клуб аудиокниг и вязания",
+     "date": "2026-12-13",
+     "time": "16:00",
+     "place": "Библиотека Малоохтинская, Новочеркасский пр., 49",
+     "price": "бесплатно",
+     "link": "https://biblioteka-gogolya.timepad.ru/event/4344430/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-gogolya.timepad.ru/event/4344430/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека Гоголя",
+     "author_url": "https://biblioteka-gogolya.timepad.ru/",
+     "image": "https://ucare.timepad.ru/f7c09791-5363-49dc-8658-ac3449eaccf1/-/crop/2560x1440/0,134/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c11d1e3c6cad"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
      "key": "9c498fde9029",
      "title": "Мастер-класс по живописи во Втором дворе",
      "date": "2026-12-13",
@@ -3412,11 +3998,39 @@
      "hot_reason": "первая баня зимы, всего 20 мест",
      "keys": [
       "644bf5ca9d12",
-      "2b903a883915"
+      "2b903a883915",
+      "a4811bc87ac6"
      ],
      "known": null,
      "about": "Банный вечер с 19:00 до 23:00 в бане «Правильная»: коллективное и индивидуальное парение, парная, хамам, ледяная купель, общая зона со столом. Играет DJ, работают пармастера, доступен массаж.",
      "found": "2026-12-01T20:30:01+03:00"
+    },
+    {
+     "key": "04d10ad17d15",
+     "title": "Шоу «До Понедельника»",
+     "date": "2026-12-14",
+     "time": "20:00",
+     "place": "Black Box, ул. Мира, 3",
+     "price": null,
+     "link": "https://t.me/tochkabest/5523",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "04d10ad17d15"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "0e2b9c5c87a6",
@@ -3497,6 +4111,33 @@
      "known": null,
      "about": "Лекция-практикум психолога Анастасии Лукьяновой по аниме «Очень приятно, Бог» через терапию принятия и ответственности (ACT). Разбирают границы, уязвимость, выход из созависимости и синтоистские образы ками и ёкаев.",
      "found": "2026-11-29T16:30:00+03:00"
+    },
+    {
+     "key": "e09fea1809a2",
+     "title": "Лекция «Арт-терапия как инструмент практической психологии»",
+     "date": "2026-12-15",
+     "time": "18:30",
+     "place": "Открытая гостиная",
+     "price": null,
+     "link": "https://t.me/open_living/3256",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Гостиная: открыто",
+     "author_url": "https://t.me/open_living",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e09fea1809a2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "dfea496870ec",
@@ -3632,6 +4273,32 @@
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
+     "key": "bd0bc87a2827",
+     "title": "Искусство прикосновения: мужское и женское",
+     "date": "2026-12-16",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tantratime_spb/1879",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bd0bc87a2827"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
      "key": "83e33eb627a5",
      "title": "Джем контактной импровизации по средам",
      "date": "2026-12-16",
@@ -3735,6 +4402,33 @@
      "known": null,
      "about": "Анти-кафе Playground с практикумом «Шибари+» для увлекающихся и опытных. Перед встречей создаётся чат для знакомства и договорённостей. Время: 20:00–01:00.",
      "found": "2026-11-30T12:30:13+03:00"
+    },
+    {
+     "key": "dff457059147",
+     "title": "Лекция «На пороге 2027»",
+     "date": "2026-12-17",
+     "time": "18:30",
+     "place": "Открытая гостиная",
+     "price": null,
+     "link": "https://t.me/open_living/3255",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Гостиная: открыто",
+     "author_url": "https://t.me/open_living",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "dff457059147"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "d36ae4f06bf5",
@@ -4079,6 +4773,34 @@
      "found": "2026-11-19T20:30:00+03:00"
     },
     {
+     "key": "b9ab1b1782fa",
+     "title": "Тантра освобождения. Тени: выездной ретрит с Аруном",
+     "date": "2026-12-18",
+     "time": null,
+     "place": "Ретритный центр «Ашрам», Ленинградская область, район Петергофа",
+     "price": null,
+     "link": "https://t.me/tantratime_spb/1880",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "dance",
+      "calm"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "трёхдневный ретрит, до 24 человек",
+     "keys": [
+      "b9ab1b1782fa"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
      "key": "390c22412482",
      "title": "Концерт «Инди Кит» в Triglinki",
      "date": "2026-12-18",
@@ -4104,6 +4826,32 @@
      "known": null,
      "about": "Бесплатный концерт питерской инди-группы «Инди Кит» с новой акустической программой для пианино и акустической гитары. Вход по регистрации.",
      "found": "2026-12-06T14:33:45+03:00"
+    },
+    {
+     "key": "4436f2b96801",
+     "title": "Ecstatic Lab: финальная лаборатория года",
+     "date": "2026-12-18",
+     "time": "18:30",
+     "place": "Пространство «Манеры», Тележная 8-10, дверь Doris, 2 этаж",
+     "price": "2500–3000 ₽",
+     "link": "https://t.me/lifeisecstatic/5760",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
+     "author_url": "https://t.me/lifeisecstatic",
+     "image": null,
+     "hot": true,
+     "hot_reason": "последний Lab года, до весны не будет",
+     "keys": [
+      "4436f2b96801"
+     ],
+     "known": "Манеры",
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "da70d0e16fb1",
@@ -4823,6 +5571,32 @@
      "known": null,
      "about": "Мастер-класс скетчинг-мастерской «СкетчБук»: из картона делают объёмные фигурки для новогоднего декора. Заготовки покрывают белой гуашью, получаются ёлочки и пряничные домики.",
      "found": "2026-11-27T16:30:03+03:00"
+    },
+    {
+     "key": "0c71cf737e5e",
+     "title": "Лекция «Гибель группы Дятлова»",
+     "date": "2026-12-19",
+     "time": "15:00",
+     "place": "Библиотека «Екатерингофская», Циолковского, 7",
+     "price": "бесплатно",
+     "link": "https://biblioteka-ekateringofska.timepad.ru/event/4344225/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-ekateringofska.timepad.ru/event/4344225/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Библиотека \"Екатерингофская\"",
+     "author_url": "https://biblioteka-ekateringofska.timepad.ru/",
+     "image": "https://ucare.timepad.ru/6be9b7dc-8819-4724-a7ad-70f38f000228/-/crop/2000x1125/0,92/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0c71cf737e5e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
     },
     {
      "key": "1511233a32f9",
@@ -6654,6 +7428,32 @@
      "found": "2026-12-02T16:30:03+03:00"
     },
     {
+     "key": "98b59340415a",
+     "title": "Комикстерий: Рисовальный санта",
+     "date": "2026-12-27",
+     "time": "13:00",
+     "place": "Библиотека Комиксов, 7-я Красноармейская, 30",
+     "price": "бесплатно",
+     "link": "https://comix-library.timepad.ru/event/4344162/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://comix-library.timepad.ru/event/4344162/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека Комиксов",
+     "author_url": "https://comix-library.timepad.ru/",
+     "image": "https://ucare.timepad.ru/145a773c-4feb-4fe0-85c6-090c99330e3f/-/crop/3100x1744/0,5/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "98b59340415a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T16:30:00+03:00"
+    },
+    {
      "key": "47cdab565386",
      "title": "Мастер-класс «Новогодний подарок»",
      "date": "2026-12-27",
@@ -7485,8 +8285,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-07T12:30:03+03:00",
-     "events": 167,
+     "last_post": "2026-12-07T16:30:00+03:00",
+     "events": 170,
      "cats": [
       "craft",
       "watch",
@@ -7501,8 +8301,8 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-07T08:11:56+03:00",
-     "events": 17,
+     "last_post": "2026-12-07T13:58:21+03:00",
+     "events": 18,
      "cats": [
       "body",
       "circles"
@@ -7513,10 +8313,41 @@
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
+     "title": "Дом Радио",
+     "username": "domradio_online",
+     "kind": "folder",
+     "last_post": "2026-12-07T14:04:15+03:00",
+     "events": 14,
+     "cats": [
+      "watch",
+      "music",
+      "art"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
+     "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
+    },
+    {
+     "title": "Точка Импро",
+     "username": "tochkaBest",
+     "kind": "extra",
+     "last_post": "2026-12-07T12:44:51+03:00",
+     "events": 14,
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
+     "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
+    },
+    {
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-07T12:14:09+03:00",
+     "last_post": "2026-12-07T15:20:33+03:00",
      "events": 11,
      "cats": [
       "watch",
@@ -7543,22 +8374,6 @@
      "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
-     "title": "Дом Радио",
-     "username": "domradio_online",
-     "kind": "folder",
-     "last_post": "2026-12-06T16:08:09+03:00",
-     "events": 9,
-     "cats": [
-      "watch",
-      "music",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
-     "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
-    },
-    {
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
@@ -7574,6 +8389,36 @@
      "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
     },
     {
+     "title": "Гостиная: открыто",
+     "username": "open_living",
+     "kind": "folder",
+     "last_post": "2026-12-07T15:43:45+03:00",
+     "events": 6,
+     "cats": [
+      "circles",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
+     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
+    },
+    {
+     "title": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
+     "username": "improschoolspb",
+     "kind": "extra",
+     "last_post": "2026-12-07T14:06:38+03:00",
+     "events": 6,
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Школа стендапа и импровизации Антона Захарьина и Анастасии Меттус 📍Санкт-Петербург, Тамбовская, 63 (м. Обводный канал) По всем вопросам: @improschool_admin Сайт: http://improschoolspb.ru",
+     "image": "https://piofant.github.io/pupa/img/74426e36dfd0449e.jpg"
+    },
+    {
      "title": "Школа КИ и Перфоманса СПБ",
      "username": "cischoolspb",
      "kind": "extra",
@@ -7586,6 +8431,22 @@
      "known": "КИ по средам",
      "about": "12-13 декабря Интенсив! Годовая программа интенсивов, классов и джемов ci-spb.ru",
      "image": "https://piofant.github.io/pupa/img/112c5b8ccb1f0978.jpg"
+    },
+    {
+     "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
+     "username": "lifeisecstatic",
+     "kind": "extra",
+     "last_post": "2026-12-07T16:24:51+03:00",
+     "events": 5,
+     "cats": [
+      "dance",
+      "calm",
+      "body"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "В закрепах: О НАС и актуальное расписание событий. Канал всех экстатичных мероприятий от @vankavanka в Санкт-Петербурге и не только. ⚡️ Ecstatic dance и многое другое 😋 Никакого трепа: только анонсы 🤐 ну и музыка для вас 🥰",
+     "image": "https://piofant.github.io/pupa/img/ffc00098a05952fa.jpg"
     },
     {
      "title": "Play.Event - общение и саморазвитие",
@@ -7606,7 +8467,7 @@
      "title": "Канал Just Friends коммьюнити",
      "username": "jf_festival",
      "kind": "folder",
-     "last_post": "2026-12-03T16:32:52+03:00",
+     "last_post": "2026-12-07T16:29:03+03:00",
      "events": 5,
      "cats": [
       "craft",
@@ -7618,38 +8479,21 @@
      "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
     },
     {
-     "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
-     "username": "lifeisecstatic",
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-05T10:56:12+03:00",
+     "last_post": "2026-12-07T16:25:50+03:00",
      "events": 4,
      "cats": [
-      "dance",
-      "calm",
       "body",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "В закрепах: О НАС и актуальное расписание событий. Канал всех экстатичных мероприятий от @vankavanka в Санкт-Петербурге и не только. ⚡️ Ecstatic dance и многое другое 😋 Никакого трепа: только анонсы 🤐 ну и музыка для вас 🥰",
-     "image": "https://piofant.github.io/pupa/img/ffc00098a05952fa.jpg"
-    },
-    {
-     "title": "Гостиная: открыто",
-     "username": "open_living",
-     "kind": "folder",
-     "last_post": "2026-12-06T14:01:01+03:00",
-     "events": 4,
-     "cats": [
-      "circles",
-      "watch",
       "music",
+      "dance",
       "calm"
      ],
-     "adult": false,
+     "adult": true,
      "known": null,
-     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
-     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "ТОТ ЙОГА ЦЕНТР",
@@ -7729,38 +8573,6 @@
      "known": null,
      "about": "Театрально-психологическая лаборатория МЕТА ТЕАТР Театр как путь к себе. Здесь где игра рождает глубину 🎭 https://metatheater.ru Тренинги, курсы, прогулки, ретриты и постановки в СПб @Metatheater_bot запись, инфо Основатель, куратор @olia_whynot",
      "image": "https://piofant.github.io/pupa/img/7ba19896093f2699.jpg"
-    },
-    {
-     "title": "Точка Импро",
-     "username": "tochkaBest",
-     "kind": "extra",
-     "last_post": "2026-12-05T20:21:51+03:00",
-     "events": 3,
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
-     "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
-    },
-    {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
-     "kind": "extra",
-     "last_post": "2026-12-04T13:59:57+03:00",
-     "events": 2,
-     "cats": [
-      "music",
-      "body",
-      "dance",
-      "calm"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
-     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "Ecstatic Dance Spb",
@@ -7872,7 +8684,7 @@
      "title": "ГОВОРИ",
      "username": "dialogboma",
      "kind": "extra",
-     "last_post": "2026-12-07T10:52:48+03:00",
+     "last_post": "2026-12-07T15:39:25+03:00",
      "events": 1,
      "cats": [
       "circles",
@@ -7898,21 +8710,6 @@
      "known": null,
      "about": "You can view and join @playback_notabene right away.",
      "image": "https://piofant.github.io/pupa/img/feb239ee75f361ba.jpg"
-    },
-    {
-     "title": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
-     "username": "improschoolspb",
-     "kind": "extra",
-     "last_post": "2026-12-05T15:40:59+03:00",
-     "events": 1,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Школа стендапа и импровизации Антона Захарьина и Анастасии Меттус 📍Санкт-Петербург, Тамбовская, 63 (м. Обводный канал) По всем вопросам: @improschool_admin Сайт: http://improschoolspb.ru",
-     "image": "https://piofant.github.io/pupa/img/74426e36dfd0449e.jpg"
     },
     {
      "title": "эМпров Театр",
@@ -7969,7 +8766,7 @@
      "title": "Ecstatic Events SPb",
      "username": "ecstaticeventsspb",
      "kind": "extra",
-     "last_post": "2026-12-04T15:13:39+03:00",
+     "last_post": "2026-12-07T13:26:37+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8269,7 +9066,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-06T17:32:58+03:00",
+     "last_post": "2026-12-07T14:04:45+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8293,7 +9090,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-07T09:10:19+03:00",
+     "last_post": "2026-12-07T12:56:20+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
