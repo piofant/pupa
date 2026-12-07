@@ -242,7 +242,8 @@
      "hot_reason": "",
      "keys": [
       "4934a69a2cf5",
-      "eb17c639953e"
+      "eb17c639953e",
+      "45208527b279"
      ],
      "known": null,
      "about": "Разговорный вечер об итогах года: участники рассказывают о своих провалах и неудачах, за самый мощный провал полагается приз. Ведут Даша и Машенька.",
@@ -396,7 +397,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "craft"
+      "craft",
+      "circles"
      ],
      "adult": false,
      "author": "Каледонский Лес",
@@ -405,7 +407,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "cf5f922dd588"
+      "cf5f922dd588",
+      "93e52491ec94"
      ],
      "known": null,
      "about": null,
@@ -457,7 +460,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "ecdcb1b7abf1"
+      "ecdcb1b7abf1",
+      "7e5e4707759e"
      ],
      "known": null,
      "about": null,
@@ -1581,7 +1585,8 @@
      "keys": [
       "e89fb87c3a51",
       "bb33adbb0549",
-      "b93093176d19"
+      "b93093176d19",
+      "a1cbeef8aa6d"
      ],
      "known": null,
      "about": "Вечеринка флирта и романтики в стиле панк с поцелуями по взаимному желанию. Несколько локаций, варианты игры в бутылочку, тематические конкурсы, кино, караоке. Дресс-код в стиле панк.",
@@ -2064,7 +2069,8 @@
       "3809a8f40a00",
       "ffd182f735cd",
       "cc2d0400ddd3",
-      "797a72ef9dd2"
+      "797a72ef9dd2",
+      "f18a72c9c956"
      ],
      "known": null,
      "about": null,
@@ -3069,6 +3075,61 @@
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
+     "key": "d8ddd1a0cf52",
+     "title": "Терапия движением",
+     "date": "2026-12-13",
+     "time": "19:00",
+     "place": "SensCafe",
+     "price": "по тарифу тайм-кафе + донат",
+     "link": "https://t.me/sensualcafe/8888",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d8ddd1a0cf52",
+      "1d6000d5cb3f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T08:30:00+03:00"
+    },
+    {
+     "key": "da77d4bc471d",
+     "title": "Йога на гвоздях с Олегом Задорожным",
+     "date": "2026-12-13",
+     "time": null,
+     "place": "ТОТ ЙОГА ЦЕНТР",
+     "price": null,
+     "link": "https://t.me/totyoga/3070",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "ТОТ ЙОГА ЦЕНТР",
+     "author_url": "https://t.me/totyoga",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "da77d4bc471d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T20:30:00+03:00"
+    },
+    {
      "key": "c901c484bf71",
      "title": "От Тени к Свету: звуковая практика",
      "date": "2026-12-13",
@@ -3095,33 +3156,6 @@
      "known": null,
      "about": null,
      "found": "2026-12-02T20:30:00+03:00"
-    },
-    {
-     "key": "d8ddd1a0cf52",
-     "title": "Терапия движением",
-     "date": "2026-12-13",
-     "time": null,
-     "place": "SensCafe",
-     "price": "по тарифу тайм-кафе + донат",
-     "link": "https://t.me/sensualcafe/8888",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "body"
-     ],
-     "adult": false,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensualcafe",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "d8ddd1a0cf52"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-07T08:30:00+03:00"
     },
     {
      "key": "5de04607f70c",
@@ -3976,6 +4010,32 @@
      "found": "2026-11-30T20:30:13+03:00"
     },
     {
+     "key": "4c9982554e34",
+     "title": "Рождественские истории и упаковка подарков",
+     "date": "2026-12-13",
+     "time": "18:00",
+     "place": "Библиотека «Космос», ул. Типанова, 27/39, 2-й этаж, секция 203",
+     "price": "бесплатно",
+     "link": "https://biblioteka-kosmos-event.timepad.ru/event/4344700/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-kosmos-event.timepad.ru/event/4344700/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека «Космос»",
+     "author_url": "https://biblioteka-kosmos-event.timepad.ru/",
+     "image": "https://ucare.timepad.ru/109f52d8-8a21-4c6f-9948-43f0c745a8da/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4c9982554e34"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T20:30:00+03:00"
+    },
+    {
      "key": "644bf5ca9d12",
      "title": "Ecstatic Banya в Муринских",
      "date": "2026-12-14",
@@ -4774,7 +4834,7 @@
     },
     {
      "key": "b9ab1b1782fa",
-     "title": "Тантра освобождения. Тени: выездной ретрит с Аруном",
+     "title": "Тантра освобождения. Тени — выездной ретрит с Аруном",
      "date": "2026-12-18",
      "time": null,
      "place": "Ретритный центр «Ашрам», Ленинградская область, район Петергофа",
@@ -4784,7 +4844,6 @@
      "signup_url": null,
      "cats": [
       "body",
-      "dance",
       "calm"
      ],
      "adult": true,
@@ -4792,7 +4851,7 @@
      "author_url": "https://t.me/tantratime_spb",
      "image": "https://piofant.github.io/pupa/img/fb5ea77d857adc92.jpg",
      "hot": true,
-     "hot_reason": "трёхдневный ретрит, до 24 человек",
+     "hot_reason": "выездной ретрит, до 24 человек",
      "keys": [
       "b9ab1b1782fa"
      ],
@@ -7988,6 +8047,33 @@
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
+     "key": "a8c8986af25a",
+     "title": "Концерт неоклассики irina claire при свечах",
+     "date": "2027-01-05",
+     "time": "19:00",
+     "place": "Арт-резиденция Triglinki, Рузовская, 21",
+     "price": "800–1200 ₽",
+     "link": "https://t.me/triglinki/10753",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a8c8986af25a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-07T20:30:00+03:00"
+    },
+    {
      "key": "f523d0abfb0f",
      "title": "Play.Kiss: поцелуйная игра",
      "date": "2027-01-06",
@@ -8285,8 +8371,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-07T16:30:00+03:00",
-     "events": 170,
+     "last_post": "2026-12-07T20:30:00+03:00",
+     "events": 171,
      "cats": [
       "craft",
       "watch",
@@ -8301,7 +8387,7 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-07T13:58:21+03:00",
+     "last_post": "2026-12-07T19:30:02+03:00",
      "events": 18,
      "cats": [
       "body",
@@ -8332,7 +8418,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-07T12:44:51+03:00",
+     "last_post": "2026-12-07T19:46:51+03:00",
      "events": 14,
      "cats": [
       "theatre",
@@ -8347,11 +8433,12 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-07T15:20:33+03:00",
-     "events": 11,
+     "last_post": "2026-12-07T16:31:52+03:00",
+     "events": 12,
      "cats": [
       "watch",
-      "craft"
+      "craft",
+      "music"
      ],
      "adult": false,
      "known": null,
@@ -8362,7 +8449,7 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-05T22:03:00+03:00",
+     "last_post": "2026-12-07T17:07:23+03:00",
      "events": 10,
      "cats": [
       "body",
@@ -8377,7 +8464,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-06T21:06:59+03:00",
+     "last_post": "2026-12-07T19:01:54+03:00",
      "events": 8,
      "cats": [
       "craft",
@@ -8436,7 +8523,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-07T16:24:51+03:00",
+     "last_post": "2026-12-07T18:01:26+03:00",
      "events": 5,
      "cats": [
       "dance",
@@ -8479,37 +8566,36 @@
      "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
     },
     {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
-     "kind": "extra",
-     "last_post": "2026-12-07T16:25:50+03:00",
-     "events": 4,
-     "cats": [
-      "body",
-      "music",
-      "dance",
-      "calm"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
-     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
-    },
-    {
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-06T18:15:14+03:00",
-     "events": 4,
+     "last_post": "2026-12-07T18:48:04+03:00",
+     "events": 5,
      "cats": [
       "calm",
-      "body",
-      "dance"
+      "body"
      ],
      "adult": false,
      "known": null,
      "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
      "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
+    },
+    {
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
+     "kind": "extra",
+     "last_post": "2026-12-07T18:38:23+03:00",
+     "events": 4,
+     "cats": [
+      "body",
+      "music",
+      "calm",
+      "dance"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "Playground.SPb 18+",
@@ -8838,7 +8924,7 @@
      "title": "Sensual Party 5 декабря",
      "username": "sensualparty",
      "kind": "folder",
-     "last_post": "2026-11-29T14:40:56+03:00",
+     "last_post": "2026-12-07T19:31:08+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8898,7 +8984,7 @@
      "title": "Импров+",
      "username": "improvplus",
      "kind": "folder",
-     "last_post": "2026-12-06T21:55:05+03:00",
+     "last_post": "2026-12-07T19:30:14+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8910,7 +8996,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-06T19:34:08+03:00",
+     "last_post": "2026-12-07T19:29:53+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -9018,7 +9104,7 @@
      "title": "Путь театра | Андрей Черепанов",
      "username": "rabbitholelab",
      "kind": "folder",
-     "last_post": "2026-12-03T11:58:21+03:00",
+     "last_post": "2026-12-07T18:21:45+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -9090,7 +9176,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-07T12:56:20+03:00",
+     "last_post": "2026-12-07T16:33:02+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
