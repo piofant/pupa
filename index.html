@@ -136,6 +136,9 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .badge.a18{background:none;border:1px solid var(--line);color:#a1a1a6;font-size:11px;padding:1px 7px}
 .ints .n{margin-left:6px;font-size:12px;color:var(--muted);font-weight:700}
 .int.on .n{color:inherit}
+.day.far{opacity:.42;filter:blur(.35px)}  /* дальше двух недель — приглушено, по тапу день выбирается */
+.day.far:hover{opacity:.75;filter:none}
+.monthlink{display:block;margin:10px 0 4px auto;padding:6px 2px;border:0;background:none;color:var(--accent-dark);font-weight:600;font-size:14px;cursor:pointer}
 .monthcut{display:block;width:100%;margin:14px 0 4px;padding:12px;border:1px dashed #f1c9a6;border-radius:12px;background:var(--accent-soft);color:var(--accent-dark);font-weight:600;font-size:14px}
 .foot{margin:28px 4px 8px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 .foot a,.about a{color:var(--accent-dark)}
@@ -789,7 +792,10 @@ function card(e, inFeed) {
     h('div', { class: 'acts' }, acts));
 }
 
-function monthGrid(y, m, by, today) {
+// Вова 07.12: дальше двух недель от сегодня дни приглушены (кликабельны); у конца месяца — хвост следующего в той же сетке
+const FAR_DAYS = 14;
+function farLimit(today) { const t = pd(today); t.setDate(t.getDate() + FAR_DAYS); return iso(t); }
+function monthGrid(y, m, by, today, tail, plain) {  // plain — месяц, открытый ссылкой «Январь →»: без приглушения
   const g = h('div', { class: 'grid' }, WD_MON.map((w, i) => h('div', { class: 'wd' + (i > 4 ? ' we' : '') }, w)));
   const off = (new Date(y, m, 1).getDay() + 6) % 7;
   const n = new Date(y, m + 1, 0).getDate();
@@ -797,14 +803,18 @@ function monthGrid(y, m, by, today) {
   const t = pd(today), from = new Date(t.getFullYear(), t.getMonth(), t.getDate() - ((t.getDay() + 6) % 7) - 7);
   const skipRows = from.getFullYear() === y && from.getMonth() === m ? Math.floor((off + from.getDate() - 1) / 7) : 0;
   for (let i = 0; i < off; i++) if (skipRows === 0) g.append(h('div', { class: 'blank' + (i > 4 ? ' we' : '') }));
-  for (let d = 1; d <= n; d++) {
-    if (Math.floor((off + d - 1) / 7) < skipRows) continue;
-    const ds = `${y}-${pad(m + 1)}-${pad(d)}`;
+  const lim = farLimit(today), MS = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
+  const cells = [];
+  for (let d = 1; d <= n; d++) if (Math.floor((off + d - 1) / 7) >= skipRows) cells.push([new Date(y, m, d), off + d - 1]);
+  if (tail) for (let x = new Date(y, m + 1, 1), k = off + n; iso(x) <= tail; x.setDate(x.getDate() + 1), k++) cells.push([new Date(x), k]);
+  for (const [dt, k] of cells) {
+    const d = dt.getDate(), ds = iso(dt), other = dt.getMonth() !== m;
     const evs = by[ds] || [];
     const going = evs.some(e => e.plan === 'going');
     const cls = ['day'];
-    if ((off + d - 1) % 7 > 4) cls.push('we');
+    if (k % 7 > 4) cls.push('we');
     if (ds < today) cls.push('past');
+    if (!plain && ds > lim && ds !== S.sel) cls.push('far');
     if (ds === today) cls.push('today');
     if (ds === S.sel) cls.push('sel');
     const label = `${dayLabel(ds)}${evs.length ? `, событий: ${evs.length}` : ''}${going ? ', ты идёшь' : ''}`;
@@ -812,7 +822,7 @@ function monthGrid(y, m, by, today) {
     const shown = evs.length > 3 ? 2 : 3;
     g.append(h('button', { class: cls.join(' '), type: 'button', 'aria-label': label, 'data-f': 'day:' + ds,
       title: evs.length ? evs.map(line).join('\n') : null, onclick: () => { S.sel = ds; render(); } },
-      h('span', null, d),
+      h('span', null, other && d === 1 ? `1 ${MS[dt.getMonth()]}` : d),
       evs.length ? h('span', { class: 'mk' + (going ? ' go' : '') + (evs.length === 1 ? ' dot' : '') }, evs.length > 1 ? evs.length : '') : null,
       mqWide.matches ? evs.slice(0, shown).map(e => h('span', { class: 'ev' + (e.plan === 'going' ? ' go' : '') + (isTp(e) ? ' tp' : '') }, line(e), known(e))) : null,
       mqWide.matches && evs.length > shown ? h('span', { class: 'more' }, `+${evs.length - shown}`) : null));
@@ -840,21 +850,30 @@ function renderCal() {
   const months = [];
   if (!events.length) months.push(h('p', { class: 'note' }, PUPA ? PUPA_EMPTY : 'Пока ничего не нашла — загляни попозже'));
   const last = pd(calRange()[1]);
-  let y = pd(today).getFullYear(), m = pd(today).getMonth(), first = true;
+  // текущий месяц; если до его конца меньше двух недель — хвост следующего до конца недели «сегодня + 14»
+  const lim = pd(farLimit(today)), monthEnd = new Date(pd(today).getFullYear(), pd(today).getMonth() + 1, 0);
+  let tail = null;
+  if (lim > monthEnd) { const w = new Date(lim); w.setDate(w.getDate() + (7 - ((w.getDay() + 6) % 7) - 1)); tail = iso(w); }
+  let y = pd(today).getFullYear(), m = pd(today).getMonth(), first = true, placed = false;
+  const putPanel = () => { if (!side && !placed) { months.push(panel); placed = true; } };
   while (y < last.getFullYear() || (y === last.getFullYear() && m <= last.getMonth())) {
     const ym = `${y}-${pad(m + 1)}`;
-    if (!PUPA || first || S.openMonths.has(ym) || S.sel.slice(0, 7) === ym) {  // в открытой пупе — следующие месяцы под катом
-      months.push(monthGrid(y, m, by, today));
-      if (!side && S.sel.slice(0, 7) === ym) months.push(panel);
+    const selHere = S.sel.slice(0, 7) === ym && !(tail && S.sel <= tail && !first);
+    if (first) {
+      months.push(monthGrid(y, m, by, today, tail));
+      if (S.sel.slice(0, 7) === ym || (tail && S.sel <= tail)) putPanel();
+    } else if (S.openMonths.has(ym) || selHere) {
+      months.push(monthGrid(y, m, by, today, null, true));
+      if (selHere) putPanel();
     } else {
-      const n = events.filter(e => e.date.slice(0, 7) === ym).length;
-      months.push(h('button', { class: 'monthcut', type: 'button', 'data-f': 'month:' + ym,
-        onclick: () => { S.openMonths.add(ym); render('month:' + ym); } },
-        `Показать ${MN[m].toLowerCase()}` + (n ? ` · ${n} ${plural(n, 'событие', 'события', 'событий')}` : '')));
+      const n = events.filter(e => e.date.slice(0, 7) === ym && (!tail || e.date > tail)).length;
+      if (n) months.push(h('button', { class: 'monthlink', type: 'button', 'data-f': 'month:' + ym,
+        onclick: () => { S.openMonths.add(ym); render('month:' + ym); } }, `${MN[m]} →`));
     }
     first = false;
     if (++m > 11) { m = 0; y++; }
   }
+  putPanel();
   return side ? h('div', { class: 'calwrap' }, h('div', null, months), panel) : months;
 }
 
