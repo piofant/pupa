@@ -291,6 +291,8 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .sv-head{display:flex;align-items:center;gap:8px;margin-top:9px;font-weight:700;font-size:14px}
 .sv-head .n{font-weight:400;opacity:.75}
 .sv-x{margin-left:auto;width:36px;height:36px;border:0;border-radius:18px;background:rgba(0,0,0,.3);color:#fff;font-size:18px}
+.sv-share{position:absolute;top:calc(72px + env(safe-area-inset-top));right:14px;z-index:3;width:40px;height:40px;border:0;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.32);color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.sv-share:hover{background:rgba(0,0,0,.5)}
 .sv-tap{position:absolute;top:64px;bottom:150px;width:35%;z-index:1}
 .sv-tap.l{left:0}.sv-tap.r{right:0}
 </style>
@@ -329,6 +331,16 @@ const S = { data: null, error: '', tab: 'cal', sel: null, filter: 'all', busy: n
 try { S.pw = localStorage.getItem('afisha_pw') || ''; } catch (_) {}
 // мини-приложение в боте: ссылка с #k=<ключ> — личная версия (me.enc.json), действия уходят сообщением в чат с ботом
 const HASH = new URLSearchParams(location.hash.slice(1));
+// ссылка на событие (Вова 07.12): ?e=<key>&c=<город> (или #e=…), в мини-аппе — startapp=e_<key>_<город>
+const SHARED = (() => {
+  const sp = String((window.Telegram && Telegram.WebApp && Telegram.WebApp.initDataUnsafe && Telegram.WebApp.initDataUnsafe.start_param) || '');
+  const m = sp.match(/^e_([0-9a-f]{6,40})(?:_([a-z]{2,5}))?$/);
+  if (m) return { key: m[1], city: m[2] || '' };
+  const q = new URLSearchParams(location.search), k = q.get('e') || HASH.get('e');
+  return k && /^[0-9a-f]{6,40}$/.test(k) ? { key: k, city: q.get('c') || HASH.get('c') || '' } : null;
+})();
+const PUPA_SITE = 'https://piofant.github.io/pupa/';
+const hasKey = (e, k) => e && (e.key === k || (Array.isArray(e.keys) && e.keys.includes(k)));
 const APP_KEY = PUBLIC ? HASH.get('k') : null;
 const BOT = document.documentElement.dataset.bot || 'pupa_agent';
 const CAN_ACT = !PUBLIC || !!APP_KEY;
@@ -606,8 +618,29 @@ async function load(silent) {
     } else if (S.data) toast(e.message, true); else S.error = e.message;
   }
   render();
+  if (SHARED && !SHARED.done && S.data) { SHARED.done = true; openShared(); return; }
   maybeAskCity();
 }
+function openShared() {
+  const raw = ((S.raw && S.raw.cities && S.raw.cities[S.city]) || {}).events || [];
+  const e = S.data.events.find(x => hasKey(x, SHARED.key)) || (S.data.all || []).find(x => hasKey(x, SHARED.key)) || raw.find(x => hasKey(x, SHARED.key));
+  if (!e || !isDate(e.date)) return toast('Этого события уже нет в афише. Вот календарь');
+  if (e.date < S.data.today) { S.tab = 'cal'; S.sel = defaultDay(); render(); return toast('Это событие уже прошло. Вот что дальше'); }
+  jump(e);
+  openEvent(e);
+}
+function shareUrl(e) { return `${PUPA_SITE}?e=${e.key}&c=${S.city || ''}`; }
+async function shareEvent(e) {
+  const url = shareUrl(e), text = `${e.title || 'Событие'}, ${when(e)}`;
+  if (SV.el) SV.paused = true;
+  try {
+    if (inTg) return tg.openTelegramLink(`https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`);
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) return await navigator.share({ title: e.title || 'Пупа', text, url });
+  } catch (err) { if (err && err.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(url); toast('Ссылка скопирована'); }
+  catch (_) { window.prompt('Ссылка на событие', url); }
+}
+const SHARE_IC = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v6.5A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5V12"/></svg>';
 
 function setData(d) {
   S.raw = d;
@@ -616,6 +649,10 @@ function setData(d) {
   // оба города (cities) — или старый формат с одним
   const cities = (d && d.cities && typeof d.cities === 'object') ? d.cities
     : { [(d && d.city) || 'spb']: { name: (d && d.city_name) || '', events: (d && d.events) || [] } };
+  if (SHARED && !SHARED.done) {  // город события из ссылки главнее сохранённого
+    const hit = Object.entries(cities).find(([, c]) => ((c && c.events) || []).some(e => hasKey(e, SHARED.key)));
+    if (hit) S.city = hit[0]; else if (cities[SHARED.city]) S.city = SHARED.city;
+  }
   if (!S.city) { try { S.city = sessionStorage.getItem('pupa_city') || (PUPA && localStorage.getItem('pupa_city')) || ''; } catch (_) {} }  // на сессию: /city в боте главнее; открытая пупа помнит выбор
   if (!cities[S.city]) S.city = cities[d && d.city] ? d.city : Object.keys(cities)[0];
   S.cities = Object.entries(cities).map(([code, c]) => [code, (c && c.name) || code]);
@@ -1264,7 +1301,8 @@ function drawStory(dir) {
       h('div', { class: 'sv-bars' }, st.events.map((_, i) => h('i', null, h('b', { style: i < SV.ei ? 'width:100%' : '' })))),
       h('div', { class: 'sv-head' }, st.emoji, ' ', st.title, h('span', { class: 'n' }, `${SV.ei + 1}/${st.events.length}`),
         h('button', { class: 'sv-x', type: 'button', 'aria-label': 'Закрыть', onclick: () => closeStory() }, '✕'))),
-    h('div', { class: 'sv-tap l', 'aria-hidden': 'true' }), h('div', { class: 'sv-tap r', 'aria-hidden': 'true' }));
+    h('div', { class: 'sv-tap l', 'aria-hidden': 'true' }), h('div', { class: 'sv-tap r', 'aria-hidden': 'true' }),
+    h('button', { class: 'sv-share', type: 'button', title: 'Поделиться', 'aria-label': 'Поделиться', onclick: () => shareEvent(e) }, icon(SHARE_IC)));
   SV.el.replaceChildren(box);
   if (dir) requestAnimationFrame(() => requestAnimationFrame(() => { box.querySelector('.sv-track').style.transform = 'translateX(0)'; }));
   SV.t0 = performance.now(); SV.done = 0;
