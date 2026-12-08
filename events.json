@@ -10207,6 +10207,7 @@
       "3b88d9407d9b",
       "b69d6a72e99b",
       "76206522ce3f",
+      "2eada88de6a8",
       "7727952eca8b"
      ],
      "known": null,
@@ -10214,13 +10215,13 @@
      "found": "2026-11-28T12:45:03+03:00"
     },
     {
-     "key": "5b5225b384f9",
+     "key": "a27eefbd7699",
      "title": "Пробное занятие актёрской лаборатории FoShoo",
      "date": "2026-12-08",
-     "time": null,
+     "time": "19:00",
      "place": null,
      "price": null,
-     "link": "https://t.me/fo_shoo/1422",
+     "link": "https://t.me/fo_shoo/1437",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -10233,6 +10234,7 @@
      "hot": true,
      "hot_reason": "пробное занятие, разовое",
      "keys": [
+      "a27eefbd7699",
       "5b5225b384f9",
       "ca5ab346dbcf"
      ],
@@ -10499,7 +10501,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "1c74d638fa46"
+      "1c74d638fa46",
+      "3beba8447456"
      ],
      "known": null,
      "about": "Обнимательные встречи: классический формат с бережным тактильным контактом для новичков, а также особые форматы — для опытных участников и телесный тренинг.",
@@ -10641,6 +10644,7 @@
       "7b4612583723",
       "3b7094a986dd",
       "a14ede411c96",
+      "3f6799d797f3",
       "3e705f1d11cc"
      ],
      "known": null,
@@ -11362,6 +11366,32 @@
      "known": null,
      "about": "Мастер-класс по мехенди, росписи хной. Разбирают, как из точек, линий и завитков складывается орнамент, и рисуют собственный узор.",
      "found": "2026-12-08T12:45:12+03:00"
+    },
+    {
+     "key": "09b28bd3a374",
+     "title": "Дискуссионный клуб: Подмосковная битва",
+     "date": "2026-12-10",
+     "time": "19:00",
+     "place": "МИИУЭП, Цветной бульвар, 7с11",
+     "price": "бесплатно",
+     "link": "https://fond-ist-patriotika.timepad.ru/event/4350123/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fond-ist-patriotika.timepad.ru/event/4350123/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Фонд \"Ист-Патриотика\"",
+     "author_url": "https://fond-ist-patriotika.timepad.ru/",
+     "image": "https://ucare.timepad.ru/8a7af84c-ecc6-449f-ab40-3695a9495cdf/-/crop/1332x749/0,51/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "09b28bd3a374"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-08T16:45:09+03:00"
     },
     {
      "key": "fb85701d69a5",
@@ -12107,7 +12137,8 @@
       "d0f6339d60c6",
       "cfd40d7b909c",
       "cf0e170d38a1",
-      "182d90d9dea3"
+      "182d90d9dea3",
+      "acefd0374734"
      ],
      "known": null,
      "about": null,
@@ -13618,6 +13649,32 @@
      "known": null,
      "about": "Лекция клинического психолога Юлии Зеленской о привыкании к хорошему, социальном сравнении и источниках благополучия. Опирается на КПТ и психоанализ. Включает упражнения и составление плана ежедневных действий.",
      "found": "2026-12-05T12:45:23+03:00"
+    },
+    {
+     "key": "d2cb3118b672",
+     "title": "Мастер-класс по мемам на холстах",
+     "date": "2026-12-13",
+     "time": "17:00",
+     "place": "Москва, улица Маросейка, 7/8с1",
+     "price": "2900 ₽",
+     "link": "https://memopis.timepad.ru/event/4350367/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://memopis.timepad.ru/event/4350367/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Мемопись",
+     "author_url": "https://memopis.timepad.ru/",
+     "image": "https://ucare.timepad.ru/165dd757-0cbf-4eca-9bed-0728eed72d95/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d2cb3118b672"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-08T16:45:09+03:00"
     },
     {
      "key": "560dce8c05a5",
@@ -16080,6 +16137,32 @@
      "known": null,
      "about": "Вечер с арт-терапевтом Филиппом Жевлаковым: творчество, игры, разговоры, внимание к себе без пользы и великой цели. Пауза перед подведением итогов года.",
      "found": "2026-11-22T12:45:19+03:00"
+    },
+    {
+     "key": "ffe876bf131f",
+     "title": "Стендап в клубе Бар Чук",
+     "date": "2026-12-20",
+     "time": "20:00",
+     "place": "Клуб Бар Чук, Староваганьковский пер, 19, стр. 3",
+     "price": "бесплатно",
+     "link": "https://stendap-tsekh.timepad.ru/event/4350202/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://stendap-tsekh.timepad.ru/event/4350202/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Стендап Цех",
+     "author_url": "https://stendap-tsekh.timepad.ru/",
+     "image": "https://ucare.timepad.ru/fe94d164-8d8b-4ca3-a7cb-8e6ed235b73c/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ffe876bf131f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-08T16:45:09+03:00"
     },
     {
      "key": "94b35937c6c9",
@@ -19541,8 +19624,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-08T12:45:12+03:00",
-     "events": 249,
+     "last_post": "2026-12-08T16:45:09+03:00",
+     "events": 252,
      "cats": [
       "craft",
       "watch",
@@ -19557,7 +19640,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-08T12:02:13+03:00",
+     "last_post": "2026-12-08T16:02:40+03:00",
      "events": 37,
      "cats": [
       "dance",
@@ -19587,7 +19670,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-06T23:02:06+03:00",
+     "last_post": "2026-12-08T14:29:45+03:00",
      "events": 9,
      "cats": [
       "body"
@@ -19617,7 +19700,7 @@
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-07T15:31:16+03:00",
+     "last_post": "2026-12-08T14:06:57+03:00",
      "events": 6,
      "cats": [
       "theatre",
@@ -19709,7 +19792,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-07T13:15:25+03:00",
+     "last_post": "2026-12-08T13:35:17+03:00",
      "events": 3,
      "cats": [
       "watch",
@@ -19725,7 +19808,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-08T07:23:01+03:00",
+     "last_post": "2026-12-08T14:26:01+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -19843,7 +19926,7 @@
      "title": "Poly-datings | Поли-знакомства",
      "username": "PolyDatings",
      "kind": "folder",
-     "last_post": "2026-12-03T13:38:01+03:00",
+     "last_post": "2026-12-08T15:41:28+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -19915,7 +19998,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-07T15:08:13+03:00",
+     "last_post": "2026-12-08T14:45:13+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
