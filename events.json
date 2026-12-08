@@ -11348,13 +11348,13 @@
      "found": "2026-12-06T14:34:23+03:00"
     },
     {
-     "key": "29aa55a63e21",
-     "title": "КИ: класс «Третья сила» и джем",
+     "key": "046567c06468",
+     "title": "Контактная импровизация: класс и джем",
      "date": "2026-12-10",
      "time": "11:00",
      "place": "Йогаплатформа",
-     "price": null,
-     "link": "https://t.me/cimsk/7508",
+     "price": "1600 ₽ класс + джем, 700 ₽ только джем",
+     "link": "https://t.me/cimsk/7522",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -11367,6 +11367,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "046567c06468",
       "29aa55a63e21"
      ],
      "known": "Йогаплатформа",
@@ -11844,6 +11845,33 @@
      "known": null,
      "about": "Презентация курса по телесно-ориентированному подходу: структура модулей, формат обучения, условия получения диплома. Теория, демонстрационная сессия с участником, вопросы и ответы. Преподаватель — психолог Евгений Садовников.",
      "found": "2026-11-16T08:45:01+03:00"
+    },
+    {
+     "key": "4f6b1688687c",
+     "title": "Мастер-класс «Озвучь мультфильм!»",
+     "date": "2026-12-11",
+     "time": "18:00",
+     "place": "Москва, м. Бутырская, ул. Добролюбова, 3 стр. 1 (Студия творчества 4k)",
+     "price": "2850 ₽",
+     "link": "https://studiya-tvorchestva-4k.timepad.ru/event/3856088/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://studiya-tvorchestva-4k.timepad.ru/event/3856088/",
+     "cats": [
+      "theatre",
+      "music"
+     ],
+     "adult": false,
+     "author": "Студия творчества 4k",
+     "author_url": "https://studiya-tvorchestva-4k.timepad.ru/",
+     "image": "https://ucare.timepad.ru/c8d59ece-563f-40a3-bb12-117ea9d11fb6/-/crop/2336x1315/0,292/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4f6b1688687c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-08T20:45:00+03:00"
     },
     {
      "key": "ba62668c28b7",
@@ -15173,7 +15201,8 @@
       "cd49689c71b0",
       "f8914a2dfc0c",
       "5072570f4a45",
-      "a70056092fa2"
+      "a70056092fa2",
+      "800da3fe373e"
      ],
      "known": "Sense Cuddle",
      "about": "Каддл с кино: вводная часть для настройки, затем свободное время, в которое участники обнимаются и смотрят фильм. Можно не смотреть, а взаимодействовать или дремать. Фильм выбирают голосованием.",
@@ -19788,8 +19817,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-08T16:45:09+03:00",
-     "events": 252,
+     "last_post": "2026-12-08T20:45:00+03:00",
+     "events": 253,
      "cats": [
       "craft",
       "watch",
@@ -19804,7 +19833,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-08T16:02:40+03:00",
+     "last_post": "2026-12-08T18:34:20+03:00",
      "events": 37,
      "cats": [
       "dance",
@@ -19940,7 +19969,7 @@
      "title": "Sense Cuddle Канал",
      "username": "sensecuddle",
      "kind": "folder",
-     "last_post": "2026-12-03T15:21:27+03:00",
+     "last_post": "2026-12-08T17:51:45+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -19956,7 +19985,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-08T13:35:17+03:00",
+     "last_post": "2026-12-08T16:55:34+03:00",
      "events": 3,
      "cats": [
       "watch",
@@ -20150,7 +20179,7 @@
      "title": "Кнут и Пряник 18+",
      "username": "knutundprianik",
      "kind": "folder",
-     "last_post": "2026-12-06T11:22:01+03:00",
+     "last_post": "2026-12-08T17:59:52+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -20186,7 +20215,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-07T21:21:01+03:00",
+     "last_post": "2026-12-08T20:36:22+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
