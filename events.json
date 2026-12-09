@@ -10084,6 +10084,33 @@
      "found": "2026-11-15T23:19:36+03:00"
     },
     {
+     "key": "1ae1444994e0",
+     "title": "Игровой вечер и караоке в Bizarre",
+     "date": "2026-12-09",
+     "time": null,
+     "place": "Клуб Bizarre, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/bizarreclubmsk/8738",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "music"
+     ],
+     "adult": true,
+     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "author_url": "https://t.me/bizarreclubmsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1ae1444994e0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-09T12:45:01+03:00"
+    },
+    {
      "key": "fe3bc697917f",
      "title": "Импро-шоу дуэта Лолиты",
      "date": "2026-12-09",
@@ -10162,6 +10189,32 @@
      "known": null,
      "about": "Класс и джем по контактной импровизации, проходят каждую среду в Москве.",
      "found": "2026-11-29T12:45:00+03:00"
+    },
+    {
+     "key": "c7df6005c086",
+     "title": "Стендап на Верхней сцене",
+     "date": "2026-12-09",
+     "time": null,
+     "place": "Дом винтажной музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7284",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c7df6005c086"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-09T12:45:01+03:00"
     },
     {
      "key": "c0aad83f4610",
@@ -10643,13 +10696,13 @@
      "found": "2026-12-07T08:45:00+03:00"
     },
     {
-     "key": "5eb4a4cf2b08",
-     "title": "КИ: основы для начинающих",
+     "key": "bc3eece629f9",
+     "title": "Контактная импровизация: класс для начинающих",
      "date": "2026-12-10",
      "time": "19:00",
-     "place": "Центр Хронос",
-     "price": null,
-     "link": "https://t.me/cimsk/7508",
+     "place": "Центр Хронос, Кожевнический проезд, 3, м. Павелецкая",
+     "price": "1800 ₽ при оплате до среды, 2100 ₽ в четверг",
+     "link": "https://t.me/cimsk/7524",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -10662,6 +10715,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "bc3eece629f9",
       "5eb4a4cf2b08"
      ],
      "known": null,
@@ -14451,6 +14505,35 @@
      "found": "2026-11-17T20:45:01+03:00"
     },
     {
+     "key": "5f07f27b9a2c",
+     "title": "Фестиваль чувственного просвещения Bizarre",
+     "date": "2026-12-19",
+     "time": "14:00",
+     "place": "Клуб Bizarre, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/shibarish/4980",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch",
+      "circles"
+     ],
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": "https://piofant.github.io/pupa/img/bb9448e653ab895a.jpg",
+     "hot": true,
+     "hot_reason": "разовый фестиваль, нужна запись",
+     "keys": [
+      "5f07f27b9a2c",
+      "87f753bf69c0"
+     ],
+     "known": null,
+     "about": "Фестиваль в клубе Bizarre, 18+: маркет, лекции о сексуальном здоровье и отношениях, мастер-классы, лабиринт желаний, типирование доноров костного мозга, анонимный тест на ВИЧ, экскурсия по клубу.",
+     "found": "2026-11-28T16:45:01+03:00"
+    },
+    {
      "key": "37d5f7e966fe",
      "title": "Практикум «Тактильность: пространство доверия»",
      "date": "2026-12-19",
@@ -14533,6 +14616,32 @@
      "found": "2026-11-15T23:19:36+03:00"
     },
     {
+     "key": "dd45db096bd1",
+     "title": "Вечеринка «Влажные фантазии» в Bizarre",
+     "date": "2026-12-19",
+     "time": "23:00",
+     "place": "Клуб Bizarre, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/shibarish/4980",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "dd45db096bd1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-09T12:45:01+03:00"
+    },
+    {
      "key": "050f32adf1bb",
      "title": "Будуар: гедонистический лаунж",
      "date": "2026-12-19",
@@ -14557,34 +14666,6 @@
      "known": null,
      "about": "Закрытая встреча сообщества Free People в формате «Будуар» в номере отеля, 18+. Рассчитана на 30–40 гостей, предполагает тесный контакт и чувственные практики в интимной обстановке.",
      "found": "2026-11-17T20:45:01+03:00"
-    },
-    {
-     "key": "87f753bf69c0",
-     "title": "Пятый фестиваль чувственного просвещения Bizarre",
-     "date": "2026-12-19",
-     "time": null,
-     "place": "клуб Bizarre, Москва",
-     "price": "бесплатно",
-     "link": "https://t.me/uyutnoeprostranstvoo/764",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "watch",
-      "circles"
-     ],
-     "adult": true,
-     "author": "Уютное пространство",
-     "author_url": "https://t.me/uyutnoeprostranstvoo",
-     "image": "https://piofant.github.io/pupa/img/bb9448e653ab895a.jpg",
-     "hot": true,
-     "hot_reason": "фестиваль раз в год",
-     "keys": [
-      "87f753bf69c0"
-     ],
-     "known": null,
-     "about": "Фестиваль в клубе Bizarre, 18+: маркет, лекции о сексуальном здоровье и отношениях, мастер-классы, лабиринт желаний, типирование доноров костного мозга, анонимный тест на ВИЧ, экскурсия по клубу.",
-     "found": "2026-11-28T16:45:01+03:00"
     },
     {
      "key": "f6897b24c2dd",
@@ -16374,6 +16455,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-23T12:45:07+03:00"
+    },
+    {
+     "key": "a53d9cde520a",
+     "title": "Снежинки в технике киригами",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "place": "Медиацентр БРИКС+, Николоямская ул., 1",
+     "price": "бесплатно",
+     "link": "https://mediacenter-brics.timepad.ru/event/4351337/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mediacenter-brics.timepad.ru/event/4351337/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Информационно-культурный медиацентр БРИКС+",
+     "author_url": "https://mediacenter-brics.timepad.ru/",
+     "image": "https://ucare.timepad.ru/08e7a7ef-e24e-4e26-bc89-2145cd35536f/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a53d9cde520a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-09T12:45:01+03:00"
     },
     {
      "key": "be5c7fa9a14e",
@@ -19059,8 +19166,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-09T08:45:00+03:00",
-     "events": 246,
+     "last_post": "2026-12-09T12:45:01+03:00",
+     "events": 247,
      "cats": [
       "craft",
       "watch"
@@ -19074,7 +19181,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-08T18:34:20+03:00",
+     "last_post": "2026-12-09T12:02:20+03:00",
      "events": 35,
      "cats": [
       "dance",
@@ -19119,11 +19226,10 @@
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
      "last_post": "2026-12-07T10:02:28+03:00",
-     "events": 7,
+     "events": 6,
      "cats": [
       "body",
-      "calm",
-      "watch"
+      "calm"
      ],
      "adult": true,
      "known": null,
@@ -19134,7 +19240,7 @@
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-08T14:06:57+03:00",
+     "last_post": "2026-12-09T09:33:01+03:00",
      "events": 5,
      "cats": [
       "watch",
@@ -19176,6 +19282,22 @@
      "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
+     "title": "18+ Канал Шибаришной",
+     "username": "shibarish",
+     "kind": "folder",
+     "last_post": "2026-12-09T12:14:01+03:00",
+     "events": 3,
+     "cats": [
+      "body",
+      "watch",
+      "circles"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
+     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
+    },
+    {
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
@@ -19209,6 +19331,21 @@
      "image": "https://piofant.github.io/pupa/img/b7c4312bcfe17e63.jpg"
     },
     {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-09T12:01:27+03:00",
+     "events": 3,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
+    },
+    {
      "title": "Банка джема",
      "username": "banka_jam",
      "kind": "extra",
@@ -19223,21 +19360,6 @@
      "known": null,
      "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
      "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
-    },
-    {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-08T16:55:34+03:00",
-     "events": 2,
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Каддл пати Марии Зобниной и команды",
@@ -19269,20 +19391,6 @@
      "known": null,
      "about": "🪩 м. Бауманская/Комсомольская 🤗 Регулярные душевные мероприятия ☕ Аренда для частных мероприятий ✏️ Для психологов/тренеров/массажистов 🕯️114м², несколько зон, мягкий пол, кухня, душ ▫️комфортно для групп до 45 человек Бронирование у @Nora_admin_space",
      "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
-    },
-    {
-     "title": "18+ Канал Шибаришной",
-     "username": "shibarish",
-     "kind": "folder",
-     "last_post": "2026-12-07T19:36:06+03:00",
-     "events": 1,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
-     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "Sumerki: cuddles (Москва)",
@@ -19326,6 +19434,21 @@
      "known": null,
      "about": "Танцевальные связки и музыка с классов Мариам Нагайчук 🤍",
      "image": "https://piofant.github.io/pupa/img/b2f486e7a8df52d6.jpg"
+    },
+    {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-12-09T09:15:06+03:00",
+     "events": 1,
+     "cats": [
+      "body",
+      "music"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "Шамина шарит — дайджест импрова",
@@ -19418,7 +19541,7 @@
      "title": "Кнут и Пряник 18+",
      "username": "knutundprianik",
      "kind": "folder",
-     "last_post": "2026-12-08T17:59:52+03:00",
+     "last_post": "2026-12-09T12:32:01+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -19461,18 +19584,6 @@
      "known": null,
      "about": "Подполье культурных событий в центре столицы! •Как нас найти: t.me/random_culture/1538 Код от ворот: 5984 Поддержать нашу деятельность: +7 (995) 301-79-67 (Т-Банк) Алексей К. •РанДом — это event-коммуна. Больше о нас: t.me/random_culture/605",
      "image": "https://piofant.github.io/pupa/img/fab6f988e1d7cf69.jpg"
-    },
-    {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-12-07T09:15:13+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
-     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "Тактильный Дом (пространство чувственного опыта)",
