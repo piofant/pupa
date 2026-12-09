@@ -16592,6 +16592,33 @@
      "found": "2026-11-20T12:45:23+03:00"
     },
     {
+     "key": "a8990c538263",
+     "title": "Школа КИ, третий модуль: верхние поддержки",
+     "date": "2026-12-26",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cimsk/7525",
+     "source": "Пост в канале",
+     "signup_url": "https://www.contactimprovisation.ru/events/shkola-ki-intermediate/",
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": true,
+     "hot_reason": "модуль школы раз в полугодие, ранняя регистрация",
+     "keys": [
+      "a8990c538263"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-09T15:00:01+03:00"
+    },
+    {
      "key": "800093a2f26b",
      "title": "Фейковый корпоратив «Гламур Фэбрик»",
      "date": "2026-12-26",
@@ -19182,7 +19209,7 @@
      "username": "cimsk",
      "kind": "folder",
      "last_post": "2026-12-09T12:02:20+03:00",
-     "events": 35,
+     "events": 36,
      "cats": [
       "dance",
       "body"
