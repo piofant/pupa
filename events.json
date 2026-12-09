@@ -10558,46 +10558,19 @@
      "found": "2026-12-07T20:45:05+03:00"
     },
     {
-     "key": "7311ff9f5b10",
-     "title": "Бодиворк в паре в Норе",
-     "date": "2026-12-09",
-     "time": "19:30",
-     "place": "Пространство Нора",
-     "price": "2000 ₽",
-     "link": "https://t.me/LoftNora/1621",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Пространство Нора",
-     "author_url": "https://t.me/LoftNora",
-     "image": "https://piofant.github.io/pupa/img/bcd62c811e18eb9a.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "7311ff9f5b10",
-      "c0fbb831da48"
-     ],
-     "known": null,
-     "about": "Бодиворк в паре: работа через прикосновение и внимание, не массаж. Два подхода по часу на каждого партнёра, сочетание разных техник. Ведёт Мариам Нагйчук. Для одиночных участников и пар.",
-     "found": "2026-12-08T08:45:01+03:00"
-    },
-    {
      "key": "952bfa3fb21f",
      "title": "Бодиворк с Мариам в Норе",
      "date": "2026-12-09",
      "time": "19:30",
      "place": "Пространство Нора",
-     "price": null,
+     "price": "2000 ₽",
      "link": "https://t.me/LoftNora/1616",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "body",
-      "dance"
+      "dance",
+      "calm"
      ],
      "adult": false,
      "author": "Пространство Нора",
@@ -10606,10 +10579,12 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "952bfa3fb21f"
+      "952bfa3fb21f",
+      "7311ff9f5b10",
+      "c0fbb831da48"
      ],
      "known": null,
-     "about": null,
+     "about": "Бодиворк в паре: работа через прикосновение и внимание, не массаж. Два подхода по часу на каждого партнёра, сочетание разных техник. Ведёт Мариам Нагйчук. Для одиночных участников и пар.",
      "found": "2026-12-06T09:00:00+03:00"
     },
     {
@@ -11392,6 +11367,32 @@
      "found": "2026-11-24T16:45:00+03:00"
     },
     {
+     "key": "c8b6c7b1cd4f",
+     "title": "Мастер-класс: новогодний венок из хвои",
+     "date": "2026-12-10",
+     "time": "13:00",
+     "place": "магазин «Флаувау», ул. Мясницкая, 14/2 с.1",
+     "price": "3900 ₽",
+     "link": "https://flauvau.timepad.ru/event/4354124/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://flauvau.timepad.ru/event/4354124/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Флаувау",
+     "author_url": "https://flauvau.timepad.ru/",
+     "image": "https://ucare.timepad.ru/ee5df450-193f-43f5-82eb-579cff87f08f/-/crop/1623x912/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c8b6c7b1cd4f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-09T20:45:08+03:00"
+    },
+    {
      "key": "37742ceace4b",
      "title": "Мастер-класс по мехенди",
      "date": "2026-12-10",
@@ -11662,7 +11663,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "music"
+      "music",
+      "watch"
      ],
      "adult": false,
      "author": "Лампопо | кинорюмочная",
@@ -11672,7 +11674,8 @@
      "hot_reason": "",
      "keys": [
       "bd87c5f5d3d1",
-      "94652fdf97ff"
+      "94652fdf97ff",
+      "d012c100ea52"
      ],
      "known": null,
      "about": "Собираются в подвале, играют на гитарах и поют любимые песни. Возраст 18–25.",
@@ -20028,8 +20031,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-09T16:45:09+03:00",
-     "events": 254,
+     "last_post": "2026-12-09T20:45:08+03:00",
+     "events": 255,
      "cats": [
       "craft",
       "watch",
@@ -20240,22 +20243,6 @@
      "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
     },
     {
-     "title": "Пространство Нора",
-     "username": "LoftNora",
-     "kind": "folder",
-     "last_post": "2026-12-08T14:26:01+03:00",
-     "events": 2,
-     "cats": [
-      "body",
-      "calm",
-      "dance"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "🪩 м. Бауманская/Комсомольская 🤗 Регулярные душевные мероприятия ☕ Аренда для частных мероприятий ✏️ Для психологов/тренеров/массажистов 🕯️114м², несколько зон, мягкий пол, кухня, душ ▫️комфортно для групп до 45 человек Бронирование у @Nora_admin_space",
-     "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
-    },
-    {
      "title": "Sumerki: cuddles (Москва)",
      "username": "sumerki_cuddles",
      "kind": "folder",
@@ -20273,7 +20260,7 @@
      "title": "Гитарник",
      "username": "gitarnik_msk",
      "kind": "extra",
-     "last_post": null,
+     "last_post": "2026-12-09T18:19:22+03:00",
      "events": 1,
      "cats": [
       "music"
@@ -20297,6 +20284,22 @@
      "known": null,
      "about": "Танцевальные связки и музыка с классов Мариам Нагайчук 🤍",
      "image": "https://piofant.github.io/pupa/img/b2f486e7a8df52d6.jpg"
+    },
+    {
+     "title": "Пространство Нора",
+     "username": "LoftNora",
+     "kind": "folder",
+     "last_post": "2026-12-08T14:26:01+03:00",
+     "events": 1,
+     "cats": [
+      "body",
+      "dance",
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "🪩 м. Бауманская/Комсомольская 🤗 Регулярные душевные мероприятия ☕ Аренда для частных мероприятий ✏️ Для психологов/тренеров/массажистов 🕯️114м², несколько зон, мягкий пол, кухня, душ ▫️комфортно для групп до 45 человек Бронирование у @Nora_admin_space",
+     "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
     },
     {
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
@@ -20440,7 +20443,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-08T20:36:22+03:00",
+     "last_post": "2026-12-09T17:46:36+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
