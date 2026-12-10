@@ -10560,38 +10560,12 @@
      "hot_reason": "разовый выпускной показ",
      "keys": [
       "7128e537307e",
-      "832ef768a28b"
+      "832ef768a28b",
+      "fa405836ce26"
      ],
      "known": null,
      "about": "Участники актёрской лаборатории I.N.LAB показывают спектакль о человеческих желаниях, неожиданных решениях и цене счастья. Судьбу в нём выбирают как товар на ярмарке.",
      "found": "2026-12-06T14:34:23+03:00"
-    },
-    {
-     "key": "fa405836ce26",
-     "title": "Театральный показ I.N.LAB о желаниях и цене счастья",
-     "date": "2026-12-10",
-     "time": null,
-     "place": "Дом винтажной музыки, Нижняя сцена",
-     "price": null,
-     "link": "https://t.me/house_of_vintagemusic/7285",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Дом винтажной музыки",
-     "author_url": "https://t.me/house_of_vintagemusic",
-     "image": "https://piofant.github.io/pupa/img/c255d51e783cc832.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "fa405836ce26"
-     ],
-     "known": null,
-     "about": "Участники актёрской лаборатории I.N.LAB покажут на Нижней сцене спектакль о человеческих желаниях, неожиданных решениях и цене счастья.",
-     "found": "2026-12-10T12:45:00+03:00"
     },
     {
      "key": "046567c06468",
@@ -11035,7 +11009,8 @@
      "hot_reason": "новое место, запись по форме",
      "keys": [
       "ec26e50ac57b",
-      "3c99a5132758"
+      "3c99a5132758",
+      "626989a23a3a"
      ],
      "known": null,
      "about": "Обнимательная вечеринка в зале «Добролюбов Арт»: вечер в тишине, без спешки и экранов, чтобы приглушить шум рабочей недели.",
@@ -12847,7 +12822,7 @@
      "price": null,
      "link": "https://t.me/cimsk/7529",
      "source": "Пост в канале",
-     "signup_url": null,
+     "signup_url": "https://www.contactimprovisation.ru/events/vnutrennij-svet-kontaktnaya-improvizacziya-i-autentichnoe-dvizhenie-master-klass-s-kseniej-isaevoj/",
      "cats": [
       "dance",
       "body"
@@ -12859,11 +12834,12 @@
      "hot": true,
      "hot_reason": "разовый мастер-класс Ксении Исаевой",
      "keys": [
-      "6b2cf653a4a7"
+      "6b2cf653a4a7",
+      "86b6ad4ca54e"
      ],
      "known": null,
      "about": "Встреча с длинным бодиворком для оживления тканей и суставов, контактным дуэтом и танцем с закрытыми глазами для интеграции.",
-     "found": "2026-12-10T19:00:09+03:00"
+     "found": "2026-12-10T10:00:08+03:00"
     },
     {
      "key": "e707442e63bc",
@@ -12893,33 +12869,6 @@
      "known": null,
      "about": "Встреча с пением, едой и напитками. Фото и видео без регистрации. Время: 16:00–20:00.",
      "found": "2026-11-15T23:28:44+03:00"
-    },
-    {
-     "key": "86b6ad4ca54e",
-     "title": "Внутренний свет: контактная импровизация и аутентичное движение",
-     "date": "2026-12-13",
-     "time": "14:00",
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cimsk/7529",
-     "source": "Пост в канале",
-     "signup_url": "https://www.contactimprovisation.ru/events/vnutrennij-svet-kontaktnaya-improvizacziya-i-autentichnoe-dvizhenie-master-klass-s-kseniej-isaevoj/",
-     "cats": [
-      "dance",
-      "body"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/04313fe04bc34c6d.jpg",
-     "hot": true,
-     "hot_reason": "разовый мастер-класс",
-     "keys": [
-      "86b6ad4ca54e"
-     ],
-     "known": null,
-     "about": "Контактная импровизация с Ксенией Исаевой: длинный бодиворк, контактный дуэт и танец с закрытыми глазами для интеграции.",
-     "found": "2026-12-10T10:00:08+03:00"
     },
     {
      "key": "e561e4f493c0",
@@ -13149,38 +13098,12 @@
      "keys": [
       "4d89b6308aa8",
       "41b0f5518efe",
-      "d2252b2c8fee"
+      "d2252b2c8fee",
+      "c6fac6937b2e"
      ],
      "known": null,
      "about": "Спектакль «Цианистый калий: с молоком или без?» на сцене FoShoo.",
      "found": "2026-11-17T20:45:01+03:00"
-    },
-    {
-     "key": "c6fac6937b2e",
-     "title": "Спектакль-фарс «Цианистый калий: с молоком или без?»",
-     "date": "2026-12-13",
-     "time": null,
-     "place": "театр-студия FoShoo",
-     "price": null,
-     "link": "https://t.me/fo_shoo/1438",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "FoShoo — любительский театр",
-     "author_url": "https://t.me/fo_shoo",
-     "image": "https://piofant.github.io/pupa/img/ca2c23b34a84852f.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "c6fac6937b2e"
-     ],
-     "known": null,
-     "about": "Спектакль-фарс, комедия с чёрным юмором в двух актах. Режиссёры: Александр Шульгин (1 акт) и Иван Фоминов (2 акт). 18+, три часа с антрактом 15 минут.",
-     "found": "2026-12-10T19:00:09+03:00"
     },
     {
      "key": "fff1cbd2340a",
@@ -14160,6 +14083,33 @@
      "known": null,
      "about": "Классическая обнимательная встреча с бережным тактильным контактом. Подходит новичкам. Ведёт Лера.",
      "found": "2026-11-15T23:19:36+03:00"
+    },
+    {
+     "key": "35627fe815c2",
+     "title": "Практикум по шибари",
+     "date": "2026-12-16",
+     "time": "19:00",
+     "place": "м. Бутырская, студия",
+     "price": "4000 ₽ пара, 2500 ₽ соло",
+     "link": "https://t.me/uyutnoeprostranstvoo/799",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "craft"
+     ],
+     "adult": true,
+     "author": "Уютное пространство",
+     "author_url": "https://t.me/uyutnoeprostranstvoo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "35627fe815c2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T20:45:12+03:00"
     },
     {
      "key": "b8fe0c2fc508",
@@ -20326,7 +20276,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-10T16:45:00+03:00",
+     "last_post": "2026-12-10T20:45:12+03:00",
      "events": 268,
      "cats": [
       "craft",
@@ -20343,7 +20293,7 @@
      "username": "cimsk",
      "kind": "folder",
      "last_post": "2026-12-10T14:01:01+03:00",
-     "events": 39,
+     "events": 38,
      "cats": [
       "dance",
       "body"
@@ -20383,21 +20333,6 @@
      "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
     },
     {
-     "title": "FoShoo — любительский театр",
-     "username": "fo_shoo",
-     "kind": "extra",
-     "last_post": "2026-12-09T09:33:01+03:00",
-     "events": 6,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Театр, студия и творческое комьюнити в Москве 🫂 Под руководством актеров и педагогов Ивана Фоминова и Александра Шульгина 🎭 http://foshoo-theatre.ru 📲 foshoo.theatre — в той самой соцсети 📩 по вопросам обучения — @foshoo 📍Ленинградский пр 26к1",
-     "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
-    },
-    {
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
@@ -20410,6 +20345,36 @@
      "known": null,
      "about": "Мероприятия 18+ 💕 По вопросам размещения объявлений в канале — @adm_sram",
      "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
+    },
+    {
+     "title": "Уютное пространство",
+     "username": "uyutnoeprostranstvoo",
+     "kind": "extra",
+     "last_post": "2026-12-10T17:32:27+03:00",
+     "events": 6,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
+     "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
+    },
+    {
+     "title": "FoShoo — любительский театр",
+     "username": "fo_shoo",
+     "kind": "extra",
+     "last_post": "2026-12-09T09:33:01+03:00",
+     "events": 5,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Театр, студия и творческое комьюнити в Москве 🫂 Под руководством актеров и педагогов Ивана Фоминова и Александра Шульгина 🎭 http://foshoo-theatre.ru 📲 foshoo.theatre — в той самой соцсети 📩 по вопросам обучения — @foshoo 📍Ленинградский пр 26к1",
+     "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
     },
     {
      "title": "Лампопо | кинорюмочная",
@@ -20426,37 +20391,6 @@
      "known": null,
      "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
      "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
-    },
-    {
-     "title": "Уютное пространство",
-     "username": "uyutnoeprostranstvoo",
-     "kind": "extra",
-     "last_post": "2026-12-10T10:58:29+03:00",
-     "events": 5,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
-     "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
-    },
-    {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-10T14:06:58+03:00",
-     "events": 4,
-     "cats": [
-      "watch",
-      "theatre",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "18+ Канал Шибаришной",
@@ -20508,6 +20442,22 @@
      "image": "https://piofant.github.io/pupa/img/b7c4312bcfe17e63.jpg"
     },
     {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-10T19:23:45+03:00",
+     "events": 3,
+     "cats": [
+      "watch",
+      "theatre",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
+    },
+    {
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
@@ -20542,7 +20492,7 @@
      "title": "Sumerki: cuddles (Москва)",
      "username": "sumerki_cuddles",
      "kind": "folder",
-     "last_post": "2026-12-10T08:47:57+03:00",
+     "last_post": "2026-12-10T19:56:44+03:00",
      "events": 1,
      "cats": [
       "body",
@@ -20648,7 +20598,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-09T14:30:28+03:00",
+     "last_post": "2026-12-10T18:26:08+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -20684,7 +20634,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-09T16:40:21+03:00",
+     "last_post": "2026-12-10T17:10:01+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -20696,7 +20646,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-08T14:26:01+03:00",
+     "last_post": "2026-12-10T20:00:01+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
