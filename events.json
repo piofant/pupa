@@ -10369,13 +10369,13 @@
      "found": "2026-12-10T12:45:00+03:00"
     },
     {
-     "key": "227bde81cb12",
-     "title": "Каддл без слов",
+     "key": "0cd021a7ffcb",
+     "title": "Каддл без слов в Норе",
      "date": "2026-12-10",
      "time": null,
-     "place": null,
+     "place": "Нора",
      "price": null,
-     "link": "https://t.me/da_budet_cuddle/1876",
+     "link": "https://t.me/da_budet_cuddle/1879",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -10388,6 +10388,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "0cd021a7ffcb",
       "227bde81cb12"
      ],
      "known": null,
@@ -10395,13 +10396,13 @@
      "found": "2026-12-08T08:45:01+03:00"
     },
     {
-     "key": "a13507b8f8ed",
-     "title": "Концерт «Песни сердца» Ильи Рапопорта",
+     "key": "f9719e4d1b5a",
+     "title": "Сольный концерт в Доме винтажной музыки",
      "date": "2026-12-10",
-     "time": null,
-     "place": "Дом винтажной музыки, Верхняя сцена",
+     "time": "20:00",
+     "place": "Дом винтажной музыки, Москва",
      "price": null,
-     "link": "https://t.me/house_of_vintagemusic/7285",
+     "link": "https://t.me/house_of_vintagemusic/7287",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -10415,38 +10416,12 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "f9719e4d1b5a",
       "a13507b8f8ed"
      ],
      "known": null,
      "about": "На Верхней сцене певец Илья Рапопорт исполнит «песни сердца»: композиции из мюзиклов и кинофильмов, музыку на разных языках в мягком ретро-звучании.",
      "found": "2026-12-10T12:45:00+03:00"
-    },
-    {
-     "key": "832ef768a28b",
-     "title": "«Ярмарка судеб» — показ актёрской лаборатории I.N.LAB",
-     "date": "2026-12-10",
-     "time": null,
-     "place": "Дом винтажной музыки",
-     "price": null,
-     "link": "https://t.me/house_of_vintagemusic/7266",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "author": "house_of_vintagemusic",
-     "author_url": "https://t.me/house_of_vintagemusic",
-     "image": "https://piofant.github.io/pupa/img/c255d51e783cc832.jpg",
-     "hot": true,
-     "hot_reason": "разовый выпускной показ",
-     "keys": [
-      "832ef768a28b"
-     ],
-     "known": null,
-     "about": "Выпускной театральный показ участников модуля «Кинестетика и художественное мышление» актёрской школы Игоря Неведрова I.N.LAB о человеческих желаниях и выборе судьбы.",
-     "found": "2026-12-06T14:34:23+03:00"
     },
     {
      "key": "7128e537307e",
@@ -10466,14 +10441,15 @@
      "author": "Дом винтажной музыки",
      "author_url": "https://t.me/house_of_vintagemusic",
      "image": "https://piofant.github.io/pupa/img/c255d51e783cc832.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "разовый выпускной показ",
      "keys": [
-      "7128e537307e"
+      "7128e537307e",
+      "832ef768a28b"
      ],
      "known": null,
      "about": "Участники актёрской лаборатории I.N.LAB показывают спектакль о человеческих желаниях, неожиданных решениях и цене счастья. Судьбу в нём выбирают как товар на ярмарке.",
-     "found": "2026-12-10T12:00:04+03:00"
+     "found": "2026-12-06T14:34:23+03:00"
     },
     {
      "key": "fa405836ce26",
@@ -10581,6 +10557,33 @@
      "known": null,
      "about": "Практический мастер-класс по методу П. М. Ершова: выразительность через осознанное действие, направленное на партнёра. Не лекция, упражнения на себе. Ведёт режиссёр и кинопродюсер Антон Ярош.",
      "found": "2026-11-27T16:45:00+03:00"
+    },
+    {
+     "key": "30fbd7004637",
+     "title": "Спектакль «И снова день. И снова ночь...» по Хармсу",
+     "date": "2026-12-10",
+     "time": "19:00",
+     "place": "Москва, Библиотечная улица, 23",
+     "price": "1000 ₽",
+     "link": "https://sretenit-fest.timepad.ru/event/4344623/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://sretenit-fest.timepad.ru/event/4344623/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Фестиваль \"Сретение\" воскресных школ и православных объединений",
+     "author_url": "https://sretenit-fest.timepad.ru/",
+     "image": "https://ucare.timepad.ru/2ac39b47-e55b-4c0b-b5a8-b0c097dd9166/-/crop/1809x1018/0,6/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "30fbd7004637"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
     },
     {
      "key": "382377d846df",
@@ -11488,7 +11491,8 @@
       "cfd40d7b909c",
       "cf0e170d38a1",
       "182d90d9dea3",
-      "acefd0374734"
+      "acefd0374734",
+      "f56f8a2739b8"
      ],
      "known": null,
      "about": null,
@@ -11631,6 +11635,32 @@
      "found": "2026-12-07T08:45:00+03:00"
     },
     {
+     "key": "45fbeb2f83f9",
+     "title": "Показ финала Гран-при по фигурному катанию",
+     "date": "2026-12-12",
+     "time": "14:20",
+     "place": "Лампопо, кинорюмочная",
+     "price": "вход свободный, 18+",
+     "link": "https://t.me/lampopo_bar/666",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "45fbeb2f83f9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
+    },
+    {
      "key": "11d17e284aae",
      "title": "Покер с фантами",
      "date": "2026-12-12",
@@ -11764,6 +11794,33 @@
      "known": null,
      "about": "Мастер-класс для взрослых и детей: украшение картонной звезды на палочке бубенцами, узорами и лентами, разучивание колядок. Проводит проект «Своя школа» при храме Трёх Святителей на Кулишках.",
      "found": "2026-11-22T16:45:16+03:00"
+    },
+    {
+     "key": "7fba995f37c6",
+     "title": "Концерт «Голоса будущего»",
+     "date": "2026-12-12",
+     "time": "14:30",
+     "place": "Культурный центр им. Вульфа, Банный пер., 4",
+     "price": "бесплатно",
+     "link": "https://kulturnyy-tsentr-imeni-vy.timepad.ru/event/4354323/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://kulturnyy-tsentr-imeni-vy.timepad.ru/event/4354323/",
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Культурный центр имени В.Я. Вульфа",
+     "author_url": "https://kulturnyy-tsentr-imeni-vy.timepad.ru/",
+     "image": "https://ucare.timepad.ru/bb284dc6-5ad5-4d20-a6a8-ccdd10935458/-/crop/1285x724/0,17/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7fba995f37c6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
     },
     {
      "key": "ad52293afcb7",
@@ -12271,6 +12328,32 @@
      "found": "2026-11-27T12:45:00+03:00"
     },
     {
+     "key": "2d7de3a486cf",
+     "title": "Встреча за чаем о взаимоотношениях",
+     "date": "2026-12-12",
+     "time": "15:00",
+     "place": "Библиотека 159, Нагатинская ул. 11 к.1",
+     "price": "бесплатно",
+     "link": "https://sila-kreposti.timepad.ru/event/4353930/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://sila-kreposti.timepad.ru/event/4353930/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Сила крепости",
+     "author_url": "https://sila-kreposti.timepad.ru/",
+     "image": "https://ucare.timepad.ru/e92b125d-bffa-4b1a-82f2-17d63aab7856/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2d7de3a486cf"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
+    },
+    {
      "key": "f060af8cc845",
      "title": "Композиция из нобилиса: зимний мастер-класс",
      "date": "2026-12-12",
@@ -12295,6 +12378,32 @@
      "known": null,
      "about": "Мастер-класс флориста: участники делают рождественскую композицию из лап нобилиса и забирают её домой. Подают мандарины и шампанское, есть безалкогольный вариант.",
      "found": "2026-12-06T16:45:33+03:00"
+    },
+    {
+     "key": "c89b791d12f0",
+     "title": "ЭкоТворчество в «Приемочной №1»",
+     "date": "2026-12-12",
+     "time": "15:00",
+     "place": "Экоцентр «Приемочная1», Коммунарка, Калужское шоссе 21 км",
+     "price": "бесплатно",
+     "link": "https://priemochnaya-n1.timepad.ru/event/4353667/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://priemochnaya-n1.timepad.ru/event/4353667/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Приемочная N1",
+     "author_url": "https://priemochnaya-n1.timepad.ru/",
+     "image": "https://ucare.timepad.ru/be3bffc2-d931-4745-9a78-4c588a8c88ff/-/crop/1280x721/0,173/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c89b791d12f0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
     },
     {
      "key": "7111ad2ab49f",
@@ -12604,6 +12713,33 @@
      "known": null,
      "about": null,
      "found": "2026-11-27T16:45:00+03:00"
+    },
+    {
+     "key": "29d8b051ef74",
+     "title": "Бодиворк и танец с Ксенией Исаевой",
+     "date": "2026-12-13",
+     "time": null,
+     "place": "Москва, контактная импровизация",
+     "price": null,
+     "link": "https://t.me/cimsk/7532",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "29d8b051ef74"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
     },
     {
      "key": "62af778b9a65",
@@ -13594,6 +13730,33 @@
      "found": "2026-12-04T09:00:00+03:00"
     },
     {
+     "key": "7662b13b97d4",
+     "title": "Спектакль «Раис»",
+     "date": "2026-12-16",
+     "time": "17:00",
+     "place": "Театр Мистики «Порог», Ленинский проспект, 12",
+     "price": "1200 ₽",
+     "link": "https://ty---ne-ty.timepad.ru/event/4354247/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://ty---ne-ty.timepad.ru/event/4354247/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр Мистики \"Порог\"",
+     "author_url": "https://ty---ne-ty.timepad.ru/",
+     "image": "https://ucare.timepad.ru/3a709163-4523-4f2a-aa38-5d18767fe290/-/crop/1337x752/36,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7662b13b97d4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
+    },
+    {
      "key": "1e4e26929a4a",
      "title": "Плейбэк-театр «Новый Джаз»: Новогодний балаган",
      "date": "2026-12-16",
@@ -13702,6 +13865,32 @@
      "found": "2026-12-06T16:45:33+03:00"
     },
     {
+     "key": "a541526caae1",
+     "title": "Клуб «Голос Севера»: Соловецкий морской музей",
+     "date": "2026-12-16",
+     "time": "18:30",
+     "place": "Библиотека «Просвещение трудящихся», Шаболовка, 36",
+     "price": "бесплатно",
+     "link": "https://golos-severa.timepad.ru/event/4354329/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://golos-severa.timepad.ru/event/4354329/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Голос Севера",
+     "author_url": "https://golos-severa.timepad.ru/",
+     "image": "https://ucare.timepad.ru/541f2135-6e68-4066-b6ff-5da281a06143/-/crop/5040x2834/0,163/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a541526caae1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
+    },
+    {
      "key": "aaaf8daf2af8",
      "title": "Клуб «Леди Арт»: юбка для ёлки из ротанга",
      "date": "2026-12-16",
@@ -13752,6 +13941,32 @@
      "known": null,
      "about": "Мастер-класс по японской каллиграфии сёдо кистью и тушью: иероглиф 羊 и новогодние пожелания, традиция какидзомэ, история открыток нэнгадзё. Ведёт мастер Алексей Мамонов.",
      "found": "2026-11-26T12:45:00+03:00"
+    },
+    {
+     "key": "7ed6467fbda4",
+     "title": "Роспись новогодней игрушки",
+     "date": "2026-12-16",
+     "time": "19:00",
+     "place": "Фудхолл «Дружба», Большой Овчинниковский пер., 16",
+     "price": "бесплатно",
+     "link": "https://druzhba-moskva-event.timepad.ru/event/4354977/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://druzhba-moskva-event.timepad.ru/event/4354977/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Дружба-Москва",
+     "author_url": "https://druzhba-moskva-event.timepad.ru/",
+     "image": "https://ucare.timepad.ru/36a2e12d-9aa6-4bea-b939-2e1d2d37f314/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7ed6467fbda4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
     },
     {
      "key": "11b8ed0b37a7",
@@ -13939,6 +14154,33 @@
      "known": null,
      "about": "Концерт Молодежного хора Сретенского монастыря: рождественская музыка, духовные произведения, колядки, хоровая музыка русских композиторов XVIII–XXI веков. Хор любительский, в нём поют люди разных профессий.",
      "found": "2026-12-08T12:45:12+03:00"
+    },
+    {
+     "key": "861c23632ba9",
+     "title": "Дипломный спектакль «Эпифания»",
+     "date": "2026-12-17",
+     "time": "17:00",
+     "place": "ТКЗ, Новозаводская, 27А",
+     "price": "бесплатно",
+     "link": "https://drobyshevcy.timepad.ru/event/4355077/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://drobyshevcy.timepad.ru/event/4355077/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Актерская мастерская Елены Витальевны Дробышевой",
+     "author_url": "https://drobyshevcy.timepad.ru/",
+     "image": "https://ucare.timepad.ru/b912a6f9-b15b-44dd-9424-ffc5acff647d/-/crop/1280x719/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "861c23632ba9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
     },
     {
      "key": "bfee74a76063",
@@ -14234,6 +14476,33 @@
      "known": null,
      "about": "Спектакль-путешествие в формате ресторанного вечера: живой аккордеон, музыка танго, история любви в Буэнос-Айресе. Среди героев — Хуан де Солис.",
      "found": "2026-12-09T16:45:09+03:00"
+    },
+    {
+     "key": "ead41a797cd4",
+     "title": "Дипломный спектакль «Таланты и поклонники»",
+     "date": "2026-12-18",
+     "time": "19:00",
+     "place": "ТКЗ, Новозаводская, 27А",
+     "price": "бесплатно",
+     "link": "https://drobyshevcy.timepad.ru/event/4354343/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://drobyshevcy.timepad.ru/event/4354343/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Актерская мастерская Елены Витальевны Дробышевой",
+     "author_url": "https://drobyshevcy.timepad.ru/",
+     "image": "https://ucare.timepad.ru/0cdfbc8d-7c39-401f-a2b3-6560deb9b335/-/crop/1754x986/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ead41a797cd4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
     },
     {
      "key": "0f9a67cf9986",
@@ -14913,6 +15182,58 @@
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
+     "key": "e04907715972",
+     "title": "Мастер-класс по рождественскому венку",
+     "date": "2026-12-19",
+     "time": "12:00",
+     "place": "Кулинарная школа Даниловского рынка, Мытная 74",
+     "price": "4500 ₽",
+     "link": "https://danilovsky.timepad.ru/event/4354510/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://danilovsky.timepad.ru/event/4354510/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Даниловский рынок",
+     "author_url": "https://danilovsky.timepad.ru/",
+     "image": "https://ucare.timepad.ru/6df0fc34-1c82-4f83-82a7-b84379a8233a/-/crop/1492x840/0,42/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e04907715972"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
+    },
+    {
+     "key": "951bdfa65726",
+     "title": "Флаувау Маркет",
+     "date": "2026-12-19",
+     "time": "12:00",
+     "place": "Хлебозавод №9, Новодмитровская ул., 1 стр. 17",
+     "price": "бесплатно",
+     "link": "https://flowwow-2023.timepad.ru/event/4354958/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://flowwow-2023.timepad.ru/event/4354958/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Флаувау",
+     "author_url": "https://flowwow-2023.timepad.ru/",
+     "image": "https://ucare.timepad.ru/53a270e4-03e9-45ed-9c37-0330ec581aa7/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "951bdfa65726"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
+    },
+    {
      "key": "3be28875019c",
      "title": "Аромасвечи в стиле хюгге",
      "date": "2026-12-19",
@@ -15315,6 +15636,33 @@
      "found": "2026-11-17T16:45:01+03:00"
     },
     {
+     "key": "fb802950a849",
+     "title": "Спектакль «Поворот судьбы»",
+     "date": "2026-12-20",
+     "time": "18:00",
+     "place": "КЦ «Северный», 3-я Северная линия, 17",
+     "price": "бесплатно",
+     "link": "https://kc-severnyy.timepad.ru/event/4353907/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://kc-severnyy.timepad.ru/event/4353907/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Культурный центр \"Северный\"",
+     "author_url": "https://kc-severnyy.timepad.ru/",
+     "image": "https://ucare.timepad.ru/1b00da93-624f-476b-9e3e-9fcb247d61d9/-/crop/1869x1051/0,90/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fb802950a849"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
+    },
+    {
      "key": "d9809d4a29cb",
      "title": "Театральный вечер студии «Пикколо»",
      "date": "2026-12-20",
@@ -15472,6 +15820,32 @@
      "known": null,
      "about": "Мастер-класс по росписи светлого свитшота текстильными красками: цветные брызги и козочка, символ 2027 года, с подписями. Опыт не нужен. Можно взять свитшот студии или принести свою светлую одежду.",
      "found": "2026-12-08T12:45:12+03:00"
+    },
+    {
+     "key": "99e9b885910c",
+     "title": "Флаувау Маркет",
+     "date": "2026-12-20",
+     "time": "12:00",
+     "place": "Хлебозавод №9, Новодмитровская ул., 1 стр. 17",
+     "price": "бесплатно",
+     "link": "https://flowwow-2023.timepad.ru/event/4354958/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://flowwow-2023.timepad.ru/event/4354958/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Флаувау",
+     "author_url": "https://flowwow-2023.timepad.ru/",
+     "image": "https://ucare.timepad.ru/53a270e4-03e9-45ed-9c37-0330ec581aa7/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "99e9b885910c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
     },
     {
      "key": "04c6f246640b",
@@ -18797,6 +19171,32 @@
      "found": "2026-11-20T08:45:00+03:00"
     },
     {
+     "key": "0371dd03b11c",
+     "title": "Мастерская печатной графики: рождественские открытки",
+     "date": "2027-01-04",
+     "time": "14:00",
+     "place": "Философский клуб и кафе Quercus, ул. Ивановская, 16А",
+     "price": "2500–3800 ₽",
+     "link": "https://quercus-club.timepad.ru/event/4353718/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://quercus-club.timepad.ru/event/4353718/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Философский клуб и кафе QUERCUS",
+     "author_url": "https://quercus-club.timepad.ru/",
+     "image": "https://ucare.timepad.ru/76390e16-7870-4d1d-807a-799718acb470/-/crop/2560x1438/0,0/-/resize/1920x1080/",
+     "hot": true,
+     "hot_reason": "разовая мастерская на каникулах",
+     "keys": [
+      "0371dd03b11c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
+    },
+    {
      "key": "33979648595c",
      "title": "Зимний Лемур Коттедж",
      "date": "2027-01-05",
@@ -19275,6 +19675,33 @@
      "found": "2026-12-06T08:45:00+03:00"
     },
     {
+     "key": "ce157a898401",
+     "title": "Иммерсивный спектакль «Порог»",
+     "date": "2027-01-21",
+     "time": "16:00",
+     "place": "Театр Мистики «Порог», Ленинский проспект, 12",
+     "price": "1000 ₽",
+     "link": "https://ty---ne-ty.timepad.ru/event/4353917/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://ty---ne-ty.timepad.ru/event/4353917/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр Мистики \"Порог\"",
+     "author_url": "https://ty---ne-ty.timepad.ru/",
+     "image": "https://ucare.timepad.ru/9acf3223-8e5c-46a2-a76b-1e6ab2a63c75/-/crop/1280x719/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ce157a898401"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T16:45:00+03:00"
+    },
+    {
      "key": "cd385221c058",
      "title": "Витраж в технике Тиффани",
      "date": "2027-01-21",
@@ -19411,11 +19838,12 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-10T12:45:00+03:00",
-     "events": 241,
+     "last_post": "2026-12-10T16:45:00+03:00",
+     "events": 256,
      "cats": [
       "craft",
-      "watch"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "known": null,
@@ -19426,8 +19854,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-10T12:01:01+03:00",
-     "events": 37,
+     "last_post": "2026-12-10T14:01:01+03:00",
+     "events": 38,
      "cats": [
       "dance",
       "body"
@@ -19496,19 +19924,20 @@
      "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
     },
     {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
+     "title": "Лампопо | кинорюмочная",
+     "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-10T11:19:12+03:00",
+     "last_post": "2026-12-10T14:35:33+03:00",
      "events": 5,
      "cats": [
       "watch",
-      "theatre"
+      "music",
+      "circles"
      ],
      "adult": false,
      "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
+     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
+     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
      "title": "Уютное пространство",
@@ -19526,20 +19955,20 @@
      "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
     },
     {
-     "title": "Лампопо | кинорюмочная",
-     "username": "lampopo_bar",
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-09T16:38:01+03:00",
+     "last_post": "2026-12-10T14:06:58+03:00",
      "events": 4,
      "cats": [
-      "music",
       "watch",
-      "circles"
+      "theatre",
+      "music"
      ],
      "adult": false,
      "known": null,
-     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
-     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "18+ Канал Шибаришной",
@@ -19594,7 +20023,7 @@
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2026-12-09T15:17:01+03:00",
+     "last_post": "2026-12-10T13:21:18+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -19694,7 +20123,7 @@
      "title": "Poly-datings | Поли-знакомства",
      "username": "PolyDatings",
      "kind": "folder",
-     "last_post": "2026-12-08T15:41:28+03:00",
+     "last_post": "2026-12-10T14:05:30+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -19754,7 +20183,7 @@
      "title": "Кнут и Пряник 18+",
      "username": "knutundprianik",
      "kind": "folder",
-     "last_post": "2026-12-09T12:32:01+03:00",
+     "last_post": "2026-12-10T16:24:40+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -19874,7 +20303,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-10T10:03:09+03:00",
+     "last_post": "2026-12-10T14:13:53+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
