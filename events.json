@@ -175,10 +175,10 @@
      "date": "2026-12-10",
      "time": "19:30",
      "place": "Точка Импро, Большая Посадская, 24/2",
-     "price": null,
+     "price": "500 ₽",
      "link": "https://t.me/tochkabest/5523",
      "source": "Пост в канале",
-     "signup_url": null,
+     "signup_url": "https://impro-event.timepad.ru/event/2685098/",
      "cats": [
       "theatre"
      ],
@@ -189,11 +189,12 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "d3b69464ef8c"
+      "d3b69464ef8c",
+      "ea66fe9ab47c"
      ],
      "known": null,
-     "about": null,
-     "found": "2026-12-07T16:30:00+03:00"
+     "about": "Двухчасовой мастер-класс по актёрской импровизации в игровой форме: упражнения на работу с ошибками, адаптацию к обстоятельствам и soft skills. Можно прийти с друзьями.",
+     "found": "2026-12-05T16:30:02+03:00"
     },
     {
      "key": "361597dc912f",
@@ -433,32 +434,6 @@
      "known": null,
      "about": "Тренинг по управлению волнением на выступлении: техника «60 секунд», работа с голосом, телом и жестами, формула презентации, составление самопрезентации. Ведёт оперная певица и тренер Екатерина Кардакова.",
      "found": "2026-11-23T12:30:21+03:00"
-    },
-    {
-     "key": "ea66fe9ab47c",
-     "title": "Мастер-класс по актёрской импровизации",
-     "date": "2026-12-10",
-     "time": "19:30",
-     "place": "м. Горьковская, ул. Большая Посадская 24/2",
-     "price": "500 ₽",
-     "link": "https://impro-event.timepad.ru/event/2685098/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://impro-event.timepad.ru/event/2685098/",
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Школа актерской импровизации и юмора \"Точка Импро\"",
-     "author_url": "https://impro-event.timepad.ru/",
-     "image": "https://ucare.timepad.ru/120b22b5-f905-4fae-9c37-f93351228e06/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ea66fe9ab47c"
-     ],
-     "known": null,
-     "about": "Двухчасовой мастер-класс по актёрской импровизации в игровой форме: упражнения на работу с ошибками, адаптацию к обстоятельствам и soft skills. Можно прийти с друзьями.",
-     "found": "2026-12-05T16:30:02+03:00"
     },
     {
      "key": "dc5c3c2cf09a",
@@ -1495,10 +1470,10 @@
      "date": "2026-12-12",
      "time": "12:00",
      "place": "Точка Импро, Большая Посадская, 24/2",
-     "price": null,
+     "price": "500 ₽",
      "link": "https://t.me/tochkabest/5523",
      "source": "Пост в канале",
-     "signup_url": null,
+     "signup_url": "https://impro-event.timepad.ru/event/2685098/",
      "cats": [
       "theatre"
      ],
@@ -1509,11 +1484,12 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "14a176274684"
+      "14a176274684",
+      "de5ffdeacf6a"
      ],
      "known": null,
      "about": null,
-     "found": "2026-12-07T16:30:00+03:00"
+     "found": "2026-12-05T16:30:02+03:00"
     },
     {
      "key": "73580f6939e7",
@@ -2034,32 +2010,6 @@
      "known": null,
      "about": "Шоу с живым вокалом, театром теней и импровизацией. Пластика и игра света превращают песни в визуальные истории.",
      "found": "2026-11-28T16:30:00+03:00"
-    },
-    {
-     "key": "de5ffdeacf6a",
-     "title": "Мастер-класс по актёрской импровизации",
-     "date": "2026-12-12",
-     "time": "12:00",
-     "place": "м. Горьковская, ул. Большая Посадская 24/2",
-     "price": "500 ₽",
-     "link": "https://impro-event.timepad.ru/event/2685098/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://impro-event.timepad.ru/event/2685098/",
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Школа актерской импровизации и юмора \"Точка Импро\"",
-     "author_url": "https://impro-event.timepad.ru/",
-     "image": "https://ucare.timepad.ru/120b22b5-f905-4fae-9c37-f93351228e06/",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "de5ffdeacf6a"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-05T16:30:02+03:00"
     },
     {
      "key": "97fde34fa0e3",
@@ -3955,6 +3905,32 @@
      "found": "2026-12-08T12:30:00+03:00"
     },
     {
+     "key": "482b5c15d9e4",
+     "title": "Практическая лекция: работа с архивами",
+     "date": "2026-12-15",
+     "time": "17:30",
+     "place": "ЦДБ им. Внукова, пр. Просвещения, 36/141",
+     "price": "бесплатно",
+     "link": "https://tsdb-im-na-vnukova-event.timepad.ru/event/4353604/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tsdb-im-na-vnukova-event.timepad.ru/event/4353604/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "ЦДБ им. Н.А. Внукова",
+     "author_url": "https://tsdb-im-na-vnukova-event.timepad.ru/",
+     "image": "https://ucare.timepad.ru/453c5996-173f-47d2-a783-fad90780bab6/-/crop/2048x1151/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "482b5c15d9e4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T12:30:05+03:00"
+    },
+    {
      "key": "dfea496870ec",
      "title": "Живопись «Живой холст»",
      "date": "2026-12-15",
@@ -5303,6 +5279,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-30T12:30:13+03:00"
+    },
+    {
+     "key": "029e37b7ff19",
+     "title": "Кашмирские техники прикосновения: уикенд в 4 руки",
+     "date": "2026-12-19",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tantratime_spb/1890",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "двухдневный уикенд-интенсив, нечастый формат",
+     "keys": [
+      "029e37b7ff19"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T12:30:05+03:00"
     },
     {
      "key": "f39eddd234ed",
@@ -9113,8 +9115,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-10T08:30:00+03:00",
-     "events": 189,
+     "last_post": "2026-12-10T12:30:05+03:00",
+     "events": 188,
      "cats": [
       "craft",
       "watch",
@@ -9188,8 +9190,8 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-09T14:00:19+03:00",
-     "events": 10,
+     "last_post": "2026-12-10T11:54:06+03:00",
+     "events": 11,
      "cats": [
       "body",
       "calm"
@@ -9326,7 +9328,7 @@
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
-     "last_post": "2026-12-09T18:35:38+03:00",
+     "last_post": "2026-12-10T12:16:01+03:00",
      "events": 4,
      "cats": [
       "circles",
@@ -9921,7 +9923,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-07T16:33:02+03:00",
+     "last_post": "2026-12-10T10:03:09+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -10036,6 +10038,33 @@
      "known": null,
      "about": "Выпускной театральный показ участников модуля «Кинестетика и художественное мышление» актёрской школы Игоря Неведрова I.N.LAB о человеческих желаниях и выборе судьбы.",
      "found": "2026-12-06T14:34:23+03:00"
+    },
+    {
+     "key": "7128e537307e",
+     "title": "Театральный показ I.N.LAB о желаниях и выборе судьбы",
+     "date": "2026-12-10",
+     "time": null,
+     "place": "Дом винтажной музыки, Нижняя сцена",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7285",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": "https://piofant.github.io/pupa/img/c255d51e783cc832.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7128e537307e"
+     ],
+     "known": null,
+     "about": "Участники актёрской лаборатории I.N.LAB показывают спектакль о человеческих желаниях, неожиданных решениях и цене счастья. Судьбу в нём выбирают как товар на ярмарке.",
+     "found": "2026-12-10T12:00:04+03:00"
     },
     {
      "key": "046567c06468",
@@ -12193,6 +12222,33 @@
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
+     "key": "481593eda354",
+     "title": "Антикорпоратив Банки джема",
+     "date": "2026-12-13",
+     "time": "18:30",
+     "place": "Бар «Евгений Шотский», ул. Арбат, 6/2",
+     "price": null,
+     "link": "https://t.me/banka_jam/1997",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Банка джема",
+     "author_url": "https://t.me/banka_jam",
+     "image": "https://piofant.github.io/pupa/img/54829813137b1cc5.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "481593eda354"
+     ],
+     "known": null,
+     "about": "Предновогодний фестиваль-антикорпоратив в баре. Выступают Улица Солнечная, Брюки Бри, МИШУРА, Безобидный Тип и Ник Ждан.",
+     "found": "2026-12-10T12:00:04+03:00"
+    },
+    {
      "key": "62af778b9a65",
      "title": "Банка джема: фестиваль в Шотском 3.0, антикорпоратив",
      "date": "2026-12-13",
@@ -14313,10 +14369,10 @@
     },
     {
      "key": "aed25de995e4",
-     "title": "Спектакль «Непрошенная» по Метерлинку",
+     "title": "«Непрошенная» Метерлинка, студия «Пикколо»",
      "date": "2026-12-19",
      "time": "19:00",
-     "place": "Вешняковская ул., 12Д",
+     "place": "Москва, ул. Вешняковская 12Д",
      "price": "бесплатно",
      "link": "https://artklaster.timepad.ru/event/4293187/",
      "source": "Страница на Таймпаде",
@@ -19108,6 +19164,37 @@
      "image": "https://piofant.github.io/pupa/img/b7c4312bcfe17e63.jpg"
     },
     {
+     "title": "Банка джема",
+     "username": "banka_jam",
+     "kind": "extra",
+     "last_post": "2026-12-07T20:00:34+03:00",
+     "events": 3,
+     "cats": [
+      "music",
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
+     "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
+    },
+    {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-09T12:01:27+03:00",
+     "events": 3,
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
+    },
+    {
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
@@ -19135,37 +19222,6 @@
      "known": null,
      "about": "обнимательные мероприятия в Москве сообщество вк: https://vk.com/sumerki_cuddles записаться и задать вопросы можно в личку @s90963",
      "image": "https://piofant.github.io/pupa/img/75f991d1be1752ec.jpg"
-    },
-    {
-     "title": "Банка джема",
-     "username": "banka_jam",
-     "kind": "extra",
-     "last_post": "2026-12-07T20:00:34+03:00",
-     "events": 2,
-     "cats": [
-      "music",
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
-     "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
-    },
-    {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-09T12:01:27+03:00",
-     "events": 2,
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Гитарник",
