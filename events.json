@@ -2693,7 +2693,7 @@
      "adult": false,
      "author": "Открытый Диктофон | Open mic & Jam",
      "author_url": "https://t.me/opendiktofon",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/121ac0a6fd73f0e4.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
@@ -7049,7 +7049,7 @@
      "adult": false,
      "author": "Дом Радио",
      "author_url": "https://t.me/domradio_online",
-     "image": "https://piofant.github.io/pupa/img/cb781eabb3c75d19.jpg",
+     "image": "https://piofant.github.io/pupa/img/5e053a1d2c538de4.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
@@ -7057,7 +7057,7 @@
       "1d674762c946"
      ],
      "known": null,
-     "about": "Музыкально-поэтический концерт проекта «ОРКиКО» в Доме Радио: Озерский, Рубанов и Коловский из «АукцЫона», Бичан и Шарр. В программе тексты разных лет с музыкальной игрой.",
+     "about": "Концерт группы «ОРКиКО» Дмитрия Озерского, сложившейся на съёмках фильма «Хармс». В составе саксофон, туба, бас, перкуссия и мультиинструменты.",
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
@@ -8803,7 +8803,7 @@
      "adult": false,
      "author": "Play.Event - общение и саморазвитие",
      "author_url": "https://t.me/play_events",
-     "image": "https://piofant.github.io/pupa/img/de8518d2f8a083fc.jpg",
+     "image": "https://piofant.github.io/pupa/img/433384932883224c.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
@@ -9104,7 +9104,7 @@
       "c5a822d9eefa"
      ],
      "known": null,
-     "about": null,
+     "about": "Моноспектакль по произведениям Иосифа Бродского, основанный на его автобиографических эссе. Темы: самоанализ, самоопределение, внутренняя свобода.",
      "found": "2026-12-10T08:30:00+03:00"
     }
    ],
@@ -10499,14 +10499,14 @@
      "adult": false,
      "author": "Sumerki: cuddles (Москва)",
      "author_url": "https://t.me/sumerki_cuddles",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/0d3d63f5c4e15f6e.jpg",
      "hot": true,
      "hot_reason": "новое место, запись по форме",
      "keys": [
       "3c99a5132758"
      ],
      "known": null,
-     "about": null,
+     "about": "Обнимательная встреча в классическом формате в новом просторном лофте у метро Бутырская.",
      "found": "2026-12-10T09:00:00+03:00"
     },
     {
@@ -11987,6 +11987,33 @@
      "known": null,
      "about": "Практика акро-йоги в парах и группах под руководством преподавателей: балансы и поддержки, затем фотосессия с профессиональным фотографом. Опыт не нужен, практика проходит босиком.",
      "found": "2026-12-06T14:42:04+03:00"
+    },
+    {
+     "key": "86b6ad4ca54e",
+     "title": "Внутренний свет: контактная импровизация с Ксенией Исаевой",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cimsk/7529",
+     "source": "Пост в канале",
+     "signup_url": "https://www.contactimprovisation.ru/events/vnutrennij-svet-kontaktnaya-improvizacziya-i-autentichnoe-dvizhenie-master-klass-s-kseniej-isaevoj/",
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://piofant.github.io/pupa/img/04313fe04bc34c6d.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "86b6ad4ca54e"
+     ],
+     "known": null,
+     "about": "Контактная импровизация с Ксенией Исаевой: длинный бодиворк, контактный дуэт и танец с закрытыми глазами для интеграции.",
+     "found": "2026-12-10T10:00:08+03:00"
     },
     {
      "key": "e561e4f493c0",
@@ -18906,7 +18933,7 @@
       "fc373543a6c4"
      ],
      "known": null,
-     "about": null,
+     "about": "Фестиваль трансформационных игр: две игры, интеллектуальная разминка, нетворкинг, авторская музыкальная подборка и розыгрыш призов.",
      "found": "2026-12-10T08:45:13+03:00"
     }
    ],
@@ -18931,7 +18958,7 @@
      "username": "cimsk",
      "kind": "folder",
      "last_post": "2026-12-09T14:34:16+03:00",
-     "events": 34,
+     "events": 35,
      "cats": [
       "dance",
       "body"
