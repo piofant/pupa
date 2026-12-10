@@ -9961,6 +9961,36 @@
    "name": "Москва",
    "events": [
     {
+     "key": "bc3eece629f9",
+     "title": "Контактная импровизация для начинающих: вращения и лёгкие поддержки",
+     "date": "2026-12-10",
+     "time": "19:00",
+     "place": "центр Хронос, Кожевнический проезд, 3 (м. Павелецкая)",
+     "price": "2100 ₽ разово в четверг; абонемент 4 класса 6200 ₽",
+     "link": "https://t.me/cimsk/7524",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://piofant.github.io/pupa/img/bfa4c3ec441ed2c6.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bc3eece629f9",
+      "5eb4a4cf2b08",
+      "141242c96332",
+      "6720cf826a61"
+     ],
+     "known": null,
+     "about": "Первый класс контактной импровизации для начинающих: танец на нижнем уровне, у пола, работа с расслаблением и мягкостью. Группа открыта, серия из 8 классов, присоединиться можно в любой четверг.",
+     "found": "2026-12-07T08:45:00+03:00"
+    },
+    {
      "key": "4ffda69797f7",
      "title": "Obni(me): вечер объятий, мужские места на сегодня",
      "date": "2026-12-10",
@@ -9987,6 +10017,32 @@
      "found": "2026-12-10T09:00:00+03:00"
     },
     {
+     "key": "faed25e4e204",
+     "title": "SW & GB вечер в клубе Bizarre",
+     "date": "2026-12-10",
+     "time": null,
+     "place": "Клуб Bizarre, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/bizarreclubmsk/8739",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "author_url": "https://t.me/bizarreclubmsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "faed25e4e204"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T12:45:00+03:00"
+    },
+    {
      "key": "227bde81cb12",
      "title": "Каддл без слов",
      "date": "2026-12-10",
@@ -10011,6 +10067,33 @@
      "known": null,
      "about": "Тихий каддл без слов, ведёт Ника. Общение без разговоров: через язык тела, жесты и записки. Контакт ограничен, а способы взаимодействия участники ищут сами.",
      "found": "2026-12-08T08:45:01+03:00"
+    },
+    {
+     "key": "a13507b8f8ed",
+     "title": "Концерт «Песни сердца» Ильи Рапопорта",
+     "date": "2026-12-10",
+     "time": null,
+     "place": "Дом винтажной музыки, Верхняя сцена",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7285",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a13507b8f8ed"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T12:45:00+03:00"
     },
     {
      "key": "832ef768a28b",
@@ -10067,6 +10150,33 @@
      "found": "2026-12-10T12:00:04+03:00"
     },
     {
+     "key": "fa405836ce26",
+     "title": "Театральный показ I.N.LAB о желаниях и цене счастья",
+     "date": "2026-12-10",
+     "time": null,
+     "place": "Дом винтажной музыки, Нижняя сцена",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7285",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fa405836ce26"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T12:45:00+03:00"
+    },
+    {
      "key": "046567c06468",
      "title": "Контактная импровизация: класс и джем",
      "date": "2026-12-10",
@@ -10091,33 +10201,6 @@
      ],
      "known": "Йогаплатформа",
      "about": "Класс по контактной импровизации с разминкой от Мариам, затем часовой джем. Тема — третья сила в контактном дуэте и активное слушание. Ведут Ксюша и Мариам.",
-     "found": "2026-12-07T08:45:00+03:00"
-    },
-    {
-     "key": "bc3eece629f9",
-     "title": "Контактная импровизация: класс для начинающих",
-     "date": "2026-12-10",
-     "time": "19:00",
-     "place": "Центр Хронос, Кожевнический проезд, 3, м. Павелецкая",
-     "price": "1800 ₽ при оплате до среды, 2100 ₽ в четверг",
-     "link": "https://t.me/cimsk/7524",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/bfa4c3ec441ed2c6.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "bc3eece629f9",
-      "5eb4a4cf2b08"
-     ],
-     "known": null,
-     "about": "Первый класс контактной импровизации для начинающих: танец на нижнем уровне, у пола, работа с расслаблением и мягкостью. Группа открыта, серия из 8 классов, присоединиться можно в любой четверг.",
      "found": "2026-12-07T08:45:00+03:00"
     },
     {
@@ -10503,40 +10586,15 @@
      "author": "Sumerki: cuddles (Москва)",
      "author_url": "https://t.me/sumerki_cuddles",
      "image": "https://piofant.github.io/pupa/img/f2a164fa57f97cdd.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "новое место, запись по форме",
      "keys": [
-      "ec26e50ac57b"
+      "ec26e50ac57b",
+      "3c99a5132758"
      ],
      "known": null,
      "about": "Обнимательная вечеринка в зале «Добролюбов Арт»: вечер в тишине, без спешки и экранов, чтобы приглушить шум рабочей недели.",
      "found": "2026-12-06T20:45:00+03:00"
-    },
-    {
-     "key": "3c99a5132758",
-     "title": "Обнимательная встреча Sumerki в лофте у Бутырской",
-     "date": "2026-12-11",
-     "time": null,
-     "place": "Новый лофт у метро Бутырская",
-     "price": null,
-     "link": "https://t.me/sumerki_cuddles/112",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Sumerki: cuddles (Москва)",
-     "author_url": "https://t.me/sumerki_cuddles",
-     "image": "https://piofant.github.io/pupa/img/0d3d63f5c4e15f6e.jpg",
-     "hot": true,
-     "hot_reason": "новое место, запись по форме",
-     "keys": [
-      "3c99a5132758"
-     ],
-     "known": null,
-     "about": "Обнимательная встреча в классическом формате в новом просторном лофте у метро Бутырская.",
-     "found": "2026-12-10T09:00:00+03:00"
     },
     {
      "key": "bd87c5f5d3d1",
@@ -12019,7 +12077,7 @@
     },
     {
      "key": "86b6ad4ca54e",
-     "title": "Внутренний свет: контактная импровизация с Ксенией Исаевой",
+     "title": "Внутренний свет: контактная импровизация и аутентичное движение",
      "date": "2026-12-13",
      "time": "14:00",
      "place": null,
@@ -12035,8 +12093,8 @@
      "author": "Контактная Импровизация в Москве",
      "author_url": "https://t.me/cimsk",
      "image": "https://piofant.github.io/pupa/img/04313fe04bc34c6d.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "разовый мастер-класс",
      "keys": [
       "86b6ad4ca54e"
      ],
@@ -12222,55 +12280,29 @@
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
-     "key": "481593eda354",
-     "title": "Антикорпоратив Банки джема",
-     "date": "2026-12-13",
-     "time": "18:30",
-     "place": "Бар «Евгений Шотский», ул. Арбат, 6/2",
-     "price": null,
-     "link": "https://t.me/banka_jam/1997",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "music",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Банка джема",
-     "author_url": "https://t.me/banka_jam",
-     "image": "https://piofant.github.io/pupa/img/54829813137b1cc5.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "481593eda354"
-     ],
-     "known": null,
-     "about": "Предновогодний фестиваль-антикорпоратив в баре. Выступают Улица Солнечная, Брюки Бри, МИШУРА, Безобидный Тип и Ник Ждан.",
-     "found": "2026-12-10T12:00:04+03:00"
-    },
-    {
      "key": "62af778b9a65",
-     "title": "Банка джема: фестиваль в Шотском 3.0, антикорпоратив",
+     "title": "Банка джема: антикорпоратив в Шотском",
      "date": "2026-12-13",
      "time": "18:30",
-     "place": "Бар «Евгений Шотский», ул. Арбат, 6/2",
-     "price": "вход свободный по регистрации",
+     "place": "бар Евгений Шотский, Арбат, 6/2",
+     "price": null,
      "link": "https://t.me/banka_jam/1965",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "music",
-      "watch"
+      "watch",
+      "music"
      ],
      "adult": false,
-     "author": "banka_jam",
+     "author": "Банка джема",
      "author_url": "https://t.me/banka_jam",
      "image": "https://piofant.github.io/pupa/img/e89401bd05430385.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "62af778b9a65",
-      "a8b64685f417"
+      "a8b64685f417",
+      "481593eda354"
      ],
      "known": null,
      "about": "Музыкальный антикорпоратив фестиваля «Шотское 3.0» в стилистике необычного корпоратива. Вход по регистрации.",
@@ -13446,6 +13478,33 @@
      "known": null,
      "about": "Премьера спектакля Театра «БЫ» по рассказам А. В. Вампилова о юности, первой любви и человеческих чувствах.",
      "found": "2026-11-27T16:45:00+03:00"
+    },
+    {
+     "key": "836c10d7acf1",
+     "title": "Контактная импровизация для начинающих, класс",
+     "date": "2026-12-17",
+     "time": "19:00",
+     "place": "Центр Хронос, Кожевнический проезд, 3, м. Павелецкая",
+     "price": null,
+     "link": "https://t.me/cimsk/7530",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "836c10d7acf1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T12:45:00+03:00"
     },
     {
      "key": "78b6cb112804",
@@ -15783,6 +15842,33 @@
      "known": null,
      "about": "Мастер-класс по изготовлению гирлянд, аксессуаров, глазированных пряников и эко-украшений для новогодних подарков бездомным и пожилым людям. Организует «Друзья Общины святого Эгидия».",
      "found": "2026-12-01T16:45:18+03:00"
+    },
+    {
+     "key": "69e015302de8",
+     "title": "Контактная импровизация для начинающих, класс",
+     "date": "2026-12-24",
+     "time": "19:00",
+     "place": "Центр Хронос, Кожевнический проезд, 3, м. Павелецкая",
+     "price": null,
+     "link": "https://t.me/cimsk/7530",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "69e015302de8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T12:45:00+03:00"
     },
     {
      "key": "2f702093b266",
@@ -18999,7 +19085,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-10T08:45:13+03:00",
+     "last_post": "2026-12-10T12:45:00+03:00",
      "events": 241,
      "cats": [
       "craft",
@@ -19014,8 +19100,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-09T14:34:16+03:00",
-     "events": 35,
+     "last_post": "2026-12-10T12:01:01+03:00",
+     "events": 37,
      "cats": [
       "dance",
       "body"
@@ -19058,7 +19144,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-09T14:32:43+03:00",
+     "last_post": "2026-12-10T12:15:17+03:00",
      "events": 6,
      "cats": [
       "body"
@@ -19084,10 +19170,25 @@
      "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
     },
     {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-10T11:19:12+03:00",
+     "events": 5,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
+    },
+    {
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-09T15:50:20+03:00",
+     "last_post": "2026-12-10T10:58:29+03:00",
      "events": 5,
      "cats": [
       "body",
@@ -19164,37 +19265,6 @@
      "image": "https://piofant.github.io/pupa/img/b7c4312bcfe17e63.jpg"
     },
     {
-     "title": "Банка джема",
-     "username": "banka_jam",
-     "kind": "extra",
-     "last_post": "2026-12-07T20:00:34+03:00",
-     "events": 3,
-     "cats": [
-      "music",
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
-     "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
-    },
-    {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-09T12:01:27+03:00",
-     "events": 3,
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
-    },
-    {
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
@@ -19210,11 +19280,27 @@
      "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
+     "title": "Банка джема",
+     "username": "banka_jam",
+     "kind": "extra",
+     "last_post": "2026-12-10T11:56:21+03:00",
+     "events": 2,
+     "cats": [
+      "music",
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
+     "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
+    },
+    {
      "title": "Sumerki: cuddles (Москва)",
      "username": "sumerki_cuddles",
      "kind": "folder",
-     "last_post": "2026-12-06T19:52:01+03:00",
-     "events": 2,
+     "last_post": "2026-12-10T08:47:57+03:00",
+     "events": 1,
      "cats": [
       "body"
      ],
@@ -19251,6 +19337,20 @@
      "known": null,
      "about": "Танцевальные связки и музыка с классов Мариам Нагайчук 🤍",
      "image": "https://piofant.github.io/pupa/img/b2f486e7a8df52d6.jpg"
+    },
+    {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-12-10T09:15:10+03:00",
+     "events": 1,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "FLUR",
@@ -19376,25 +19476,13 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-09T17:46:36+03:00",
+     "last_post": "2026-12-10T12:34:02+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
      "known": null,
      "about": "Подполье культурных событий в центре столицы! •Как нас найти: t.me/random_culture/1538 Код от ворот: 5984 Поддержать нашу деятельность: +7 (995) 301-79-67 (Т-Банк) Алексей К. •РанДом — это event-коммуна. Больше о нас: t.me/random_culture/605",
      "image": "https://piofant.github.io/pupa/img/fab6f988e1d7cf69.jpg"
-    },
-    {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-12-09T09:15:06+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
-     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "Тактильный Дом (пространство чувственного опыта)",
@@ -19460,7 +19548,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-07T16:33:02+03:00",
+     "last_post": "2026-12-10T10:03:09+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
