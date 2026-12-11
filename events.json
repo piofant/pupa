@@ -18464,7 +18464,8 @@
      "hot": true,
      "hot_reason": "новогодний каддл раз в год",
      "keys": [
-      "650b5d5e7e20"
+      "650b5d5e7e20",
+      "113d51ae5572"
      ],
      "known": null,
      "about": "Новогодний утренник для каддл-сообщества: музыкальный джем, конкурсы от ведущих, шуточные гадания на картах, раскрашивание имбирных печений, обмен подарками, просмотр мультфильмов, угощения.",
@@ -19772,6 +19773,34 @@
      "found": "2026-12-11T12:45:01+03:00"
     },
     {
+     "key": "30772d724188",
+     "title": "Продлёнка: новогодние сказки под одеялом",
+     "date": "2027-01-03",
+     "time": "17:30",
+     "place": "Пространство Нора",
+     "price": "2300 ₽",
+     "link": "https://t.me/LoftNora/1630",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Пространство Нора",
+     "author_url": "https://t.me/LoftNora",
+     "image": null,
+     "hot": true,
+     "hot_reason": "новогодний выпуск, приходит Дед Мороз",
+     "keys": [
+      "30772d724188"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T20:45:08+03:00"
+    },
+    {
      "key": "890f912b94d9",
      "title": "Зимний фестиваль «Контактные Каникулы»",
      "date": "2027-01-03",
@@ -20603,7 +20632,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-11T16:45:02+03:00",
+     "last_post": "2026-12-11T20:45:08+03:00",
      "events": 267,
      "cats": [
       "craft",
@@ -20786,7 +20815,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-11T10:57:28+03:00",
+     "last_post": "2026-12-11T19:51:38+03:00",
      "events": 2,
      "cats": [
       "watch",
@@ -20802,7 +20831,7 @@
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2026-12-10T13:21:18+03:00",
+     "last_post": "2026-12-11T19:01:01+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -20856,6 +20885,22 @@
      "known": null,
      "about": "Танцевальные связки и музыка с классов Мариам Нагайчук 🤍",
      "image": "https://piofant.github.io/pupa/img/b2f486e7a8df52d6.jpg"
+    },
+    {
+     "title": "Пространство Нора",
+     "username": "LoftNora",
+     "kind": "folder",
+     "last_post": "2026-12-11T19:01:13+03:00",
+     "events": 1,
+     "cats": [
+      "body",
+      "calm",
+      "craft"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "🪩 м. Бауманская/Комсомольская 🤗 Регулярные душевные мероприятия ☕ Аренда для частных мероприятий ✏️ Для психологов/тренеров/массажистов 🕯️114м², несколько зон, мягкий пол, кухня, душ ▫️комфортно для групп до 45 человек Бронирование у @Nora_admin_space",
+     "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
     },
     {
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
@@ -20914,7 +20959,7 @@
      "title": "Postдрама — театр-школа",
      "username": "postdrama",
      "kind": "extra",
-     "last_post": "2026-12-07T09:23:06+03:00",
+     "last_post": "2026-12-11T20:26:19+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -20938,7 +20983,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-10T18:26:08+03:00",
+     "last_post": "2026-12-11T18:54:08+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -20981,18 +21026,6 @@
      "known": null,
      "about": "🔅Вечеринки знакомств и не-дейтинги Афиша: https://pb-club.ru/r/tg-ev Следующая вечеринка: https://pb-club.ru/r/tg-isk По всем вопросам: @pb_helper Для честных отзывов: @pb_parents",
      "image": "https://piofant.github.io/pupa/img/af13b087cb42d157.jpg"
-    },
-    {
-     "title": "Пространство Нора",
-     "username": "LoftNora",
-     "kind": "folder",
-     "last_post": "2026-12-10T20:00:01+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "🪩 м. Бауманская/Комсомольская 🤗 Регулярные душевные мероприятия ☕ Аренда для частных мероприятий ✏️ Для психологов/тренеров/массажистов 🕯️114м², несколько зон, мягкий пол, кухня, душ ▫️комфортно для групп до 45 человек Бронирование у @Nora_admin_space",
-     "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
     },
     {
      "title": "Пятая Пятница",
