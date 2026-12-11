@@ -1297,7 +1297,7 @@ function storiesBar() {
       h('span', null, st.title));
   }));
 }
-const SV = { el: null, si: 0, ei: 0, t0: 0, paused: false, raf: 0, held: 0, imageTimer: 0, preloads: [] };
+const SV = { el: null, si: 0, ei: 0, t0: 0, paused: false, raf: 0, held: 0, imageTimer: 0, preloads: [], returnScroll: null };
 function preloadStories() {
   let si = SV.si, ei = SV.ei;
   const images = [];
@@ -1325,6 +1325,7 @@ function openEvent(e) {
 }
 function openStory(si, ei, list, manual) {
   closeStory(true);
+  SV.returnScroll = { window: window.scrollY, side: document.querySelector('.side')?.scrollTop ?? null };
   SV.list = list || S.stories; SV.si = si; SV.ei = ei; SV.paused = false; SV.manual = !!manual;  // снимок: перерисовка страницы список не подменит
   if (document.activeElement) document.activeElement.blur();
   SV.el = h('div', { class: 'sv', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'История',
@@ -1338,7 +1339,19 @@ function closeStory(quiet) {
   cancelAnimationFrame(SV.raf);
   clearTimeout(SV.imageTimer);
   SV.preloads = [];
-  if (SV.el) { SV.el.remove(); SV.el = null; document.body.style.overflow = ''; if (!quiet) render(); }
+  const scroll = SV.returnScroll;
+  SV.returnScroll = null;
+  if (SV.el) {
+    SV.el.remove(); SV.el = null; document.body.style.overflow = '';
+    if (!quiet) {
+      render();
+      if (scroll) requestAnimationFrame(() => {
+        window.scrollTo(0, scroll.window);
+        const side = document.querySelector('.side');
+        if (side && scroll.side != null) side.scrollTop = scroll.side;
+      });
+    }
+  }
 }
 function drawStory(dir) {
   clearTimeout(SV.imageTimer);
