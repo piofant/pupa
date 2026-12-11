@@ -10707,7 +10707,8 @@
       "ec26e50ac57b",
       "3c99a5132758",
       "626989a23a3a",
-      "42eba4beb3cd"
+      "42eba4beb3cd",
+      "d519066f1b6c"
      ],
      "known": null,
      "about": "Обнимательная вечеринка в зале «Добролюбов Арт»: вечер в тишине, без спешки и экранов, чтобы приглушить шум рабочей недели.",
@@ -11061,6 +11062,32 @@
      "known": null,
      "about": "Мастер-класс в РГБИ о карнавальных традициях разных стран и создании собственной маски. Ведёт дизайнер-иллюстратор Елена Зиядуллаева.",
      "found": "2026-12-04T12:45:03+03:00"
+    },
+    {
+     "key": "9a333bc78b1e",
+     "title": "Керамическая мастерская: ручная лепка",
+     "date": "2026-12-11",
+     "time": "17:00",
+     "place": "Москва, Станиславского, 15",
+     "price": "2700 ₽",
+     "link": "https://tvorcheskielyudii.timepad.ru/event/3182502/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tvorcheskielyudii.timepad.ru/event/3182502/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Творческие Люди",
+     "author_url": "https://tvorcheskielyudii.timepad.ru/",
+     "image": "https://ucare.timepad.ru/8398888a-de23-4a1f-8150-c16504d1ba27/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9a333bc78b1e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
     },
     {
      "key": "61424a622f83",
@@ -11537,7 +11564,7 @@
      "date": "2026-12-12",
      "time": "19:00",
      "place": "Йогаплатформа",
-     "price": null,
+     "price": "1600 ₽ класс + джем, 700 ₽ только джем",
      "link": "https://t.me/cimsk/7508",
      "source": "Пост в канале",
      "signup_url": null,
@@ -11554,6 +11581,7 @@
      "keys": [
       "dfc35619374e",
       "3cf0322f1d17",
+      "d0de5c57187b",
       "8c3b01df0073"
      ],
      "known": "КИ в Йогаплатформе",
@@ -12150,6 +12178,32 @@
      "known": null,
      "about": "Мастер-класс по редизайну стула от декоратора Александра Мершиева: перекраска основания, финишные покрытия, работа с наполнителем и перетяжка сиденья. Стул и материалы выдаются, можно принести свой.",
      "found": "2026-11-20T12:45:23+03:00"
+    },
+    {
+     "key": "de28a0257b6a",
+     "title": "Керамическая мастерская: ручная лепка",
+     "date": "2026-12-12",
+     "time": "12:00",
+     "place": "Москва, Станиславского, 15",
+     "price": "2700 ₽",
+     "link": "https://tvorcheskielyudii.timepad.ru/event/3182502/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tvorcheskielyudii.timepad.ru/event/3182502/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Творческие Люди",
+     "author_url": "https://tvorcheskielyudii.timepad.ru/",
+     "image": "https://ucare.timepad.ru/8398888a-de23-4a1f-8150-c16504d1ba27/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "de28a0257b6a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
     },
     {
      "key": "e5d9bff49380",
@@ -13104,6 +13158,32 @@
      "found": "2026-12-07T12:45:01+03:00"
     },
     {
+     "key": "1bcc77f61a0d",
+     "title": "Керамическая мастерская: ручная лепка",
+     "date": "2026-12-13",
+     "time": "12:00",
+     "place": "Москва, Станиславского, 15",
+     "price": "2700 ₽",
+     "link": "https://tvorcheskielyudii.timepad.ru/event/3182502/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tvorcheskielyudii.timepad.ru/event/3182502/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Творческие Люди",
+     "author_url": "https://tvorcheskielyudii.timepad.ru/",
+     "image": "https://ucare.timepad.ru/8398888a-de23-4a1f-8150-c16504d1ba27/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1bcc77f61a0d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
+    },
+    {
      "key": "43725af5e58d",
      "title": "Мастер-класс «Зеленая палочка»",
      "date": "2026-12-13",
@@ -13312,6 +13392,32 @@
      "found": "2026-12-05T12:45:23+03:00"
     },
     {
+     "key": "9e3611b47062",
+     "title": "Письменная практика «Карта перехода»",
+     "date": "2026-12-13",
+     "time": "16:00",
+     "place": "Книжная гостиная «Маяк», Покровка 1/13/6с2",
+     "price": "2250 ₽",
+     "link": "https://knizhnaya-gostinaya-mayak.timepad.ru/event/4355708/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://knizhnaya-gostinaya-mayak.timepad.ru/event/4355708/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Книжная гостиная \"Маяк\"",
+     "author_url": "https://knizhnaya-gostinaya-mayak.timepad.ru/",
+     "image": "https://ucare.timepad.ru/0f9b02b5-b48a-4cfe-b8b1-c08580f18fca/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9e3611b47062"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
+    },
+    {
      "key": "d2cb3118b672",
      "title": "Мастер-класс по мемам на холстах",
      "date": "2026-12-13",
@@ -13466,6 +13572,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-23T12:45:07+03:00"
+    },
+    {
+     "key": "787ec156f677",
+     "title": "Рождественские композиции из хвои",
+     "date": "2026-12-13",
+     "time": "19:00",
+     "place": "Москва",
+     "price": "бесплатно",
+     "link": "https://nord-grace-event.timepad.ru/event/4355229/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://nord-grace-event.timepad.ru/event/4355229/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Nord Grace Event",
+     "author_url": "https://nord-grace-event.timepad.ru/",
+     "image": "https://ucare.timepad.ru/57fa1ac6-1a1b-44a4-90af-3b3f2945bf77/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "787ec156f677"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
     },
     {
      "key": "c03e8988e0a2",
@@ -13735,6 +13867,33 @@
      "known": null,
      "about": "Спектакль СДТ по мотивам «Гамлета», где главную роль занимает принцесса Ханна. После смерти отца и смены короля она наблюдает за придворными и ищет ответ на вопрос, кому выгодно, чтобы всё осталось как есть.",
      "found": "2026-11-20T16:45:15+03:00"
+    },
+    {
+     "key": "f5d7d9d47afd",
+     "title": "«Зазеркалье: карта желаний» — игра",
+     "date": "2026-12-15",
+     "time": "18:00",
+     "place": "Москва, ул. Дмитрия Ульянова, 35 с.1",
+     "price": "4000 ₽",
+     "link": "https://artdevino.timepad.ru/event/4356318/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://artdevino.timepad.ru/event/4356318/",
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Art D'Vino",
+     "author_url": "https://artdevino.timepad.ru/",
+     "image": "https://ucare.timepad.ru/38428436-836e-4adf-904d-f094cd24d72f/-/crop/1402x788/0,169/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f5d7d9d47afd"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
     },
     {
      "key": "e9a9dda92fed",
@@ -15111,6 +15270,33 @@
      "found": "2026-11-17T20:45:01+03:00"
     },
     {
+     "key": "93d2cde99d0d",
+     "title": "«Сет-лист»: импровизационный стендап",
+     "date": "2026-12-19",
+     "time": "21:30",
+     "place": "ИмпроКультура, ул. Сергея Радонежского, 15–17с28, 2 этаж",
+     "price": "вход свободный по регистрации",
+     "link": "https://t.me/shamina_sharit/3835",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Шамина шарит — дайджест импрова",
+     "author_url": "https://t.me/shamina_sharit",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "93d2cde99d0d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
+    },
+    {
      "key": "f6897b24c2dd",
      "title": "«Цианистый калий с молоком или без» в FoShoo",
      "date": "2026-12-19",
@@ -15327,6 +15513,33 @@
      "known": null,
      "about": "Трёхчасовая китайская чайная церемония: четыре чая, знакомство с искусством гунфу ча, посуда и техника заваривания, водяная каллиграфия.",
      "found": "2026-11-15T23:19:36+03:00"
+    },
+    {
+     "key": "374dd1e6e85f",
+     "title": "Торжественная сервировка чайного стола",
+     "date": "2026-12-19",
+     "time": "17:00",
+     "place": "«Нитка», Гоголевский бульвар, 11, БЦ Гоголевский",
+     "price": "4000 ₽",
+     "link": "https://nitkatea.timepad.ru/event/4325443/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://nitkatea.timepad.ru/event/4325443/",
+     "cats": [
+      "calm",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Нитка",
+     "author_url": "https://nitkatea.timepad.ru/",
+     "image": "https://ucare.timepad.ru/30428b34-2709-4bf9-a11d-22f53c7307db/-/crop/3840x2158/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "374dd1e6e85f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
     },
     {
      "key": "84bae56d7375",
@@ -16151,6 +16364,33 @@
      "found": "2026-11-24T12:45:02+03:00"
     },
     {
+     "key": "c605dce62453",
+     "title": "«Зазеркалье: карта желаний» — игра",
+     "date": "2026-12-20",
+     "time": "18:00",
+     "place": "Москва, ул. Дмитрия Ульянова, 35 с.1",
+     "price": "4000 ₽",
+     "link": "https://artdevino.timepad.ru/event/4356318/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://artdevino.timepad.ru/event/4356318/",
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Art D'Vino",
+     "author_url": "https://artdevino.timepad.ru/",
+     "image": "https://ucare.timepad.ru/38428436-836e-4adf-904d-f094cd24d72f/-/crop/1402x788/0,169/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c605dce62453"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
+    },
+    {
      "key": "cbba621e5a37",
      "title": "Мастер-класс: венок из искусственной хвои",
      "date": "2026-12-20",
@@ -16414,7 +16654,8 @@
      "keys": [
       "d355725d8717",
       "05a8cf48f3a6",
-      "e34834af23b4"
+      "e34834af23b4",
+      "fe5e9afaaf27"
      ],
      "known": null,
      "about": "Новогодняя вечеринка в стиле отеля: праздничные декорации, подарки, развлечения в «номерах» и этикетная зона с особыми правилами.",
@@ -16715,6 +16956,33 @@
      "known": null,
      "about": "Одноактная трагикомедия 12+ о шести женщинах в роддоме маленького городка. Режиссёр-педагог Ольга Морозова, 1 час 20 минут без антракта.",
      "found": "2026-11-16T12:45:07+03:00"
+    },
+    {
+     "key": "2d0bab24f4f1",
+     "title": "«Зазеркалье: карта желаний» — игра",
+     "date": "2026-12-23",
+     "time": "18:00",
+     "place": "Москва, ул. Дмитрия Ульянова, 35 с.1",
+     "price": "4000 ₽",
+     "link": "https://artdevino.timepad.ru/event/4356318/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://artdevino.timepad.ru/event/4356318/",
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Art D'Vino",
+     "author_url": "https://artdevino.timepad.ru/",
+     "image": "https://ucare.timepad.ru/38428436-836e-4adf-904d-f094cd24d72f/-/crop/1402x788/0,169/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2d0bab24f4f1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
     },
     {
      "key": "676f2bcb9311",
@@ -18918,6 +19186,33 @@
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
+     "key": "e1901725844b",
+     "title": "«Зазеркалье: карта желаний» — игра",
+     "date": "2026-12-28",
+     "time": "18:00",
+     "place": "Москва, ул. Дмитрия Ульянова, 35 с.1",
+     "price": "4000 ₽",
+     "link": "https://artdevino.timepad.ru/event/4356318/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://artdevino.timepad.ru/event/4356318/",
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Art D'Vino",
+     "author_url": "https://artdevino.timepad.ru/",
+     "image": "https://ucare.timepad.ru/38428436-836e-4adf-904d-f094cd24d72f/-/crop/1402x788/0,169/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e1901725844b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
+    },
+    {
      "key": "747473ebeedd",
      "title": "Мастер-класс: рождественские композиции в коробках",
      "date": "2026-12-28",
@@ -20035,6 +20330,33 @@
      "found": "2026-12-08T12:45:12+03:00"
     },
     {
+     "key": "e55bc4f8cb94",
+     "title": "Вечер памяти Валерия Ободзинского",
+     "date": "2027-01-22",
+     "time": "19:00",
+     "place": "Библиотека им. Юргенсона №17, Николоямский пер., 3а, к. 4",
+     "price": "бесплатно",
+     "link": "https://notno-muzykalnaya-b-2025.timepad.ru/event/4355689/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://notno-muzykalnaya-b-2025.timepad.ru/event/4355689/",
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Нотно-музыкальная библиотека им. П.И. Юргенсона №17",
+     "author_url": "https://notno-muzykalnaya-b-2025.timepad.ru/",
+     "image": "https://ucare.timepad.ru/14c6e17b-7f4e-4cfd-a2c9-3a91e5c18c85/-/crop/1920x1080/0,495/-/preview/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e55bc4f8cb94"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
+    },
+    {
      "key": "77b6a42bd90c",
      "title": "Творческая встреча с акварелистом Николасом Лопесом Арони",
      "date": "2027-01-22",
@@ -20060,6 +20382,32 @@
      "known": null,
      "about": "Творческая встреча с перуанским акварелистом Николасом Лопесом Арони в рамках выставки «Объединённые светом: О — X» (более 60 работ). Живая демонстрация акварельной живописи, общение с автором и вопросы.",
      "found": "2026-12-08T08:45:01+03:00"
+    },
+    {
+     "key": "19f939ed8635",
+     "title": "Встреча с Альбертом Сафиным о скрытом давлении",
+     "date": "2027-01-22",
+     "time": "19:00",
+     "place": "Московский дом книги, Новый Арбат, 8",
+     "price": "бесплатно",
+     "link": "https://bombora-event.timepad.ru/event/4355208/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://bombora-event.timepad.ru/event/4355208/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "БОМБОРА",
+     "author_url": "https://bombora-event.timepad.ru/",
+     "image": "https://ucare.timepad.ru/a0c6e8c8-6c49-4b0d-b24a-adb785ddc1f2/-/crop/1672x940/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "19f939ed8635"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T16:45:02+03:00"
     },
     {
      "key": "fc373543a6c4",
@@ -20119,12 +20467,11 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-11T12:45:01+03:00",
-     "events": 255,
+     "last_post": "2026-12-11T16:45:02+03:00",
+     "events": 267,
      "cats": [
       "craft",
-      "watch",
-      "theatre"
+      "watch"
      ],
      "adult": false,
      "known": null,
@@ -20135,7 +20482,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-11T12:01:01+03:00",
+     "last_post": "2026-12-11T14:09:01+03:00",
      "events": 36,
      "cats": [
       "dance",
@@ -20165,7 +20512,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-09T23:41:10+03:00",
+     "last_post": "2026-12-11T15:16:52+03:00",
      "events": 8,
      "cats": [
       "body"
@@ -20255,7 +20602,7 @@
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-09T12:14:01+03:00",
+     "last_post": "2026-12-11T14:31:10+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -20334,7 +20681,7 @@
      "title": "Sumerki: cuddles (Москва)",
      "username": "sumerki_cuddles",
      "kind": "folder",
-     "last_post": "2026-12-11T11:45:14+03:00",
+     "last_post": "2026-12-11T15:46:44+03:00",
      "events": 1,
      "cats": [
       "body",
@@ -20387,6 +20734,21 @@
      "known": null,
      "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
      "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
+    },
+    {
+     "title": "Шамина шарит — дайджест импрова",
+     "username": "shamina_sharit",
+     "kind": "extra",
+     "last_post": "2026-12-11T16:16:07+03:00",
+     "events": 1,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Все о мире рус.импрова - дайджесты, полезные материалы, история, развитие в регионах, заметки с шоу🫰и мЭмы😜 Весь контент 18+ и не менее🔞 Связь - @ira_shamrock Исполнительный продюсер; импров-суетолог; живу ради прикола, сцены и денег. И похвалы😄",
+     "image": "https://piofant.github.io/pupa/img/5816b4aa1e60bbd2.jpg"
     },
     {
      "title": "FLUR",
@@ -20579,18 +20941,6 @@
      "known": null,
      "about": "Спектакли, выставки, концерты и лекции. Бесплатно или дёшево. Очень субъективная подборка событий и лайфхаков в Москве. Для связи: @habumbik",
      "image": "https://piofant.github.io/pupa/img/9f429906870d1498.jpg"
-    },
-    {
-     "title": "Шамина шарит — дайджест импрова",
-     "username": "shamina_sharit",
-     "kind": "extra",
-     "last_post": "2026-12-10T14:13:53+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Все о мире рус.импрова - дайджесты, полезные материалы, история, развитие в регионах, заметки с шоу🫰и мЭмы😜 Весь контент 18+ и не менее🔞 Связь - @ira_shamrock Исполнительный продюсер; импров-суетолог; живу ради прикола, сцены и денег. И похвалы😄",
-     "image": "https://piofant.github.io/pupa/img/5816b4aa1e60bbd2.jpg"
     }
    ]
   }
