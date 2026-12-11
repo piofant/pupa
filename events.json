@@ -10149,6 +10149,32 @@
      "found": "2026-12-07T16:45:13+03:00"
     },
     {
+     "key": "224d524d0764",
+     "title": "Стендап на Нижней сцене Дома винтажной музыки",
+     "date": "2026-12-11",
+     "time": null,
+     "place": "Дом винтажной музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7291",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "224d524d0764"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T11:00:03+03:00"
+    },
+    {
      "key": "a72362d39f0a",
      "title": "Презентация телесно-ориентированного подхода",
      "date": "2026-12-11",
@@ -10809,7 +10835,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "circles"
      ],
      "adult": true,
      "author": "Срамота 18+",
@@ -10819,7 +10846,8 @@
      "hot_reason": "",
      "keys": [
       "561bb66fcd71",
-      "a66e707ee84b"
+      "a66e707ee84b",
+      "3ff8f8d40ade"
      ],
      "known": null,
      "about": "Ночь с астрологическими играми и интерактивами, гаданиями, играми на доверие и астрологическим квестом. Дресс-код «Четыре стихии»: красный, синий, белый, чёрный.",
@@ -19536,6 +19564,21 @@
      "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
     },
     {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-10T19:23:45+03:00",
+     "events": 2,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
+    },
+    {
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
@@ -19578,20 +19621,6 @@
      "known": null,
      "about": "Гитарник собирает людей вокруг музыки: кто-то выходит играть, кто-то приходит послушать, а вместе получается самый уютный вечер 🫂 По всем вопросам: @julsrxo Мы есть во Вконтакте: https://vk.ru/gitarnik_moscow Наш английский клуб: https://t.me/engspbud",
      "image": "https://piofant.github.io/pupa/img/92be1ca4e9fa6ac5.jpg"
-    },
-    {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-10T19:23:45+03:00",
-     "events": 1,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Потанцуем полежим ⚪️",
