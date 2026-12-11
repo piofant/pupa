@@ -631,7 +631,7 @@ function openShared() {
   jump(e);
   openEvent(e);
 }
-function shareUrl(e) { return `${PUPA_SITE}?e=${e.key}&c=${S.city || ''}`; }
+function shareUrl(e) { return `${PUPA_SITE}e/${e.key}/`; }  // страничка с превью события (event_pages.py) → сразу на ?e=&c=
 async function shareEvent(e) {
   const url = shareUrl(e), text = `${e.title || 'Событие'}, ${when(e)}`;
   if (SV.el) SV.paused = true;
