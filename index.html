@@ -285,6 +285,7 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .sv-bg.blur{filter:blur(22px) brightness(.7);transform:scale(1.15)}
 .sv-img{position:absolute;left:0;right:0;top:64px;bottom:42%;display:flex;align-items:center;justify-content:center;padding:0 14px}
 .sv-img img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.sv-slide[data-image-state=loading] .sv-img{visibility:hidden}
 .sv-emo{position:absolute;left:0;right:0;top:22%;text-align:center;font-size:96px}
 .sv-text{position:relative;padding:24px 18px calc(18px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(0,0,0,.78) 26%)}
 .sv-when{font-size:14px;font-weight:700;color:#d9f97a}
@@ -1296,7 +1297,22 @@ function storiesBar() {
       h('span', null, st.title));
   }));
 }
-const SV = { el: null, si: 0, ei: 0, t0: 0, paused: false, raf: 0, held: 0 };
+const SV = { el: null, si: 0, ei: 0, t0: 0, paused: false, raf: 0, held: 0, imageTimer: 0, preloads: [] };
+function preloadStories() {
+  let si = SV.si, ei = SV.ei;
+  const images = [];
+  for (let n = 0; n < 2; n++) {
+    if (++ei >= SV.list[si].events.length) { si++; ei = 0; }
+    if (si >= SV.list.length) break;
+    const url = stImg(SV.list[si].events[ei]);
+    if (!url) continue;
+    const image = SV.preloads.find(x => x.src === new URL(url, location.href).href) || new Image();
+    image.referrerPolicy = 'no-referrer';
+    if (!image.src) image.src = url;
+    images.push(image);
+  }
+  SV.preloads = images;
+}
 // карточка события как история (Вова 06.12): нажал на картинку — попап с картинкой, «что там будет» и кнопками;
 // листается по событиям того же дня, сам не перелистывает
 function openEvent(e) {
@@ -1320,17 +1336,20 @@ function openStory(si, ei, list, manual) {
 }
 function closeStory(quiet) {
   cancelAnimationFrame(SV.raf);
+  clearTimeout(SV.imageTimer);
+  SV.preloads = [];
   if (SV.el) { SV.el.remove(); SV.el = null; document.body.style.overflow = ''; if (!quiet) render(); }
 }
 function drawStory(dir) {
+  clearTimeout(SV.imageTimer);
   const st = SV.list[SV.si], e = st.events[SV.ei];
   const seen = stSeen(); seen[st.id] = stSig(st);
   try { localStorage.setItem('pupa_stories_seen', JSON.stringify(seen)); } catch (_) {}
   const img = stImg(e);
-  const slide = h('div', { class: 'sv-slide' },
-    img ? h('img', { class: 'sv-bg blur', src: img, alt: '', referrerpolicy: 'no-referrer' }) : h('div', { class: 'sv-bg', style: `background:${stColor(st, e)}` }),
-    img ? h('div', { class: 'sv-img' }, h('img', { src: img, alt: '', referrerpolicy: 'no-referrer', onerror: () => { S.badImg.add(img); if (SV.el && stImg(SV.list[SV.si].events[SV.ei]) === null && SV.list[SV.si].events[SV.ei] === e) drawStory(0); } }))
-      : h('div', { class: 'sv-emo' }, stEmoji(st, e)),
+  const backdrop = h('div', { class: 'sv-bg', style: `background:${stColor(st, e)}` });
+  const emoji = h('div', { class: 'sv-emo', 'aria-label': 'Категория события' }, stEmoji(st, e));
+  const slide = h('div', { class: 'sv-slide', 'data-image-state': img ? 'loading' : 'fallback' },
+    backdrop, emoji,
     h('div', { class: 'sv-text' },
       h('div', { class: 'sv-when' }, e.more ? seriesLabel(e) : when(e)),
       h('h3', null, e.title || 'Без названия', known(e)),
@@ -1346,6 +1365,30 @@ function drawStory(dir) {
         h('button', { class: 'only-ic', type: 'button', title: 'Добавить в Google Календарь', 'aria-label': 'Добавить в Google Календарь',
           onclick: () => openUrl(gcalUrl(e)) }, icon(CAL_IC)),
         h('button', { class: 'only-ic ghost', type: 'button', title: 'Поделиться', 'aria-label': 'Поделиться', onclick: () => shareEvent(e) }, icon(SHARE_IC)))));
+  if (img) {
+    const photo = h('img', { alt: '', referrerpolicy: 'no-referrer' });
+    const frame = h('div', { class: 'sv-img' }, photo);
+    slide.insertBefore(frame, slide.querySelector('.sv-text'));
+    const active = () => SV.el && SV.el.contains(slide) && slide.dataset.imageState === 'loading';
+    const fallback = () => {
+      if (!active()) return;
+      clearTimeout(SV.imageTimer);
+      slide.dataset.imageState = 'fallback';
+      photo.onload = photo.onerror = null;
+      frame.remove();
+    };
+    photo.onload = () => {
+      if (!active() || !photo.naturalWidth) return;
+      clearTimeout(SV.imageTimer);
+      slide.dataset.imageState = 'ready';
+      emoji.hidden = true;
+      backdrop.replaceWith(h('img', { class: 'sv-bg blur', src: img, alt: '', referrerpolicy: 'no-referrer' }));
+    };
+    photo.onerror = () => { if (active()) { S.badImg.add(img); fallback(); } };
+    // Медленная сеть не должна оставлять серую рамку. Тайм-аут не портит URL на всю сессию.
+    SV.imageTimer = setTimeout(fallback, 6000);
+    photo.src = img;
+  }
   const box = h('div', { class: 'sv-box' },
     h('div', { class: 'sv-track', style: dir ? `transform:translateX(${dir * 100}%)` : '' }, slide),
     h('div', { class: 'sv-top' },
@@ -1354,6 +1397,7 @@ function drawStory(dir) {
         h('button', { class: 'sv-x', type: 'button', 'aria-label': 'Закрыть', onclick: () => closeStory() }, '✕'))),
     h('div', { class: 'sv-tap l', 'aria-hidden': 'true' }), h('div', { class: 'sv-tap r', 'aria-hidden': 'true' }));
   SV.el.replaceChildren(box);
+  preloadStories();
   if (dir) requestAnimationFrame(() => requestAnimationFrame(() => { box.querySelector('.sv-track').style.transform = 'translateX(0)'; }));
   SV.t0 = performance.now(); SV.done = 0;
   bindStory(box);
