@@ -10125,6 +10125,32 @@
    "name": "Москва",
    "events": [
     {
+     "key": "6b7f007c32c6",
+     "title": "Lady in Red в Bizarre",
+     "date": "2026-12-11",
+     "time": null,
+     "place": "Клуб Bizarre, Москва, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/bizarreclubmsk/8740",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "author_url": "https://t.me/bizarreclubmsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6b7f007c32c6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T12:45:01+03:00"
+    },
+    {
      "key": "ec26e50ac57b",
      "title": "Обнимательная вечеринка Sumerki",
      "date": "2026-12-11",
@@ -10210,8 +10236,8 @@
      "found": "2026-12-07T16:45:13+03:00"
     },
     {
-     "key": "224d524d0764",
-     "title": "Стендап на Нижней сцене Дома винтажной музыки",
+     "key": "e848d23901a4",
+     "title": "Стендап и Matte Jazz в Доме винтажной музыки",
      "date": "2026-12-11",
      "time": null,
      "place": "Дом винтажной музыки",
@@ -10220,7 +10246,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch"
+      "watch",
+      "music"
      ],
      "adult": false,
      "author": "Дом винтажной музыки",
@@ -10229,6 +10256,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "e848d23901a4",
       "224d524d0764"
      ],
      "known": null,
@@ -10852,6 +10880,7 @@
       "182d90d9dea3",
       "acefd0374734",
       "f56f8a2739b8",
+      "5ae6f0ca7919",
       "453d424eee09"
      ],
      "known": null,
@@ -12114,8 +12143,7 @@
      "signup_url": null,
      "cats": [
       "body",
-      "calm",
-      "circles"
+      "calm"
      ],
      "adult": true,
      "author": "Уютное пространство",
@@ -12189,6 +12217,33 @@
      "known": null,
      "about": null,
      "found": "2026-11-27T16:45:00+03:00"
+    },
+    {
+     "key": "eee50aee5b41",
+     "title": "Классы по бодиворку и танцу с Ксенией Исаевой",
+     "date": "2026-12-13",
+     "time": null,
+     "place": "Москва, место в посте не указано",
+     "price": null,
+     "link": "https://t.me/cimsk/7542",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "eee50aee5b41"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T12:45:01+03:00"
     },
     {
      "key": "62af778b9a65",
@@ -13337,6 +13392,33 @@
      "known": null,
      "about": "Спектакль об отцах и детях: 26-летняя Алиса потеряла отца и заново проживает их совместную жизнь, вспоминая заботу, ссоры и примирения.",
      "found": "2026-12-10T16:45:00+03:00"
+    },
+    {
+     "key": "b3893f2d3874",
+     "title": "Показ «Распаковка» студии ЛиссЭ",
+     "date": "2026-12-16",
+     "time": "19:00",
+     "place": "Центральный Дом Актёра, Малый зал, ул. Арбат, 35",
+     "price": "1200 ₽",
+     "link": "https://lisse-art.timepad.ru/event/4355248/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://lisse-art.timepad.ru/event/4355248/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театральная студия ЛиссЭ",
+     "author_url": "https://lisse-art.timepad.ru/",
+     "image": "https://ucare.timepad.ru/98038ee5-61db-47c6-a72e-7b558545e367/-/crop/1920x1079/0,0/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b3893f2d3874"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T12:45:01+03:00"
     },
     {
      "key": "1e4e26929a4a",
@@ -16691,13 +16773,14 @@
      "title": "Душа поёт",
      "date": "2026-12-26",
      "time": "14:00",
-     "place": "м. Бутырская",
-     "price": "1800 ₽ / 3000 ₽ для пары",
+     "place": "м. Бутырская, Москва",
+     "price": "1800 ₽ / 3000 ₽ для двоих",
      "link": "https://t.me/lemoorcloob/1005",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "music"
+      "music",
+      "circles"
      ],
      "adult": false,
      "author": "LeMoor Cloob инфо",
@@ -18698,6 +18781,33 @@
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
+     "key": "7cb3ebe2c451",
+     "title": "Лемурник: новогодний утренник",
+     "date": "2027-01-03",
+     "time": "14:30",
+     "place": "м. Новые Черёмушки, Москва",
+     "price": "3000 ₽ / 5000 ₽ для двоих",
+     "link": "https://t.me/lemoorcloob/1005",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": false,
+     "author": "LeMoor Cloob инфо",
+     "author_url": "https://t.me/lemoorcloob",
+     "image": null,
+     "hot": true,
+     "hot_reason": "новогодняя встреча раз в год",
+     "keys": [
+      "7cb3ebe2c451"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T12:45:01+03:00"
+    },
+    {
      "key": "890f912b94d9",
      "title": "Зимний фестиваль «Контактные Каникулы»",
      "date": "2027-01-03",
@@ -18807,16 +18917,17 @@
      "found": "2026-12-10T16:45:00+03:00"
     },
     {
-     "key": "33979648595c",
-     "title": "Зимний Лемур Коттедж",
+     "key": "7b429b97dbc0",
+     "title": "Лемур Коттедж: зимний выезд",
      "date": "2027-01-05",
      "time": null,
-     "place": "Лемур Коттедж (выезд)",
-     "price": "гостевой билет на сутки 14 000 ₽, на все дни 36 000 ₽",
-     "link": "https://t.me/lemoorcloob/995",
+     "place": "Коттедж (выезд за город), место в посте не указано",
+     "price": "36 тыс. ₽ основной состав; 14 тыс. ₽ гостевой билет на сутки",
+     "link": "https://t.me/lemoorcloob/1005",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
+      "body",
       "circles",
       "calm"
      ],
@@ -18825,8 +18936,9 @@
      "author_url": "https://t.me/lemoorcloob",
      "image": "https://piofant.github.io/pupa/img/9e07bf03a8b5bdb5.jpg",
      "hot": true,
-     "hot_reason": "зимний выезд раз в сезон",
+     "hot_reason": "зимний выезд на 4 дня",
      "keys": [
+      "7b429b97dbc0",
       "33979648595c"
      ],
      "known": null,
@@ -19474,11 +19586,12 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-11T08:45:18+03:00",
-     "events": 254,
+     "last_post": "2026-12-11T12:45:01+03:00",
+     "events": 255,
      "cats": [
       "craft",
-      "watch"
+      "watch",
+      "theatre"
      ],
      "adult": false,
      "known": null,
@@ -19489,8 +19602,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-11T01:24:10+03:00",
-     "events": 35,
+     "last_post": "2026-12-11T12:01:01+03:00",
+     "events": 36,
      "cats": [
       "dance",
       "body"
@@ -19533,7 +19646,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-10T12:15:17+03:00",
+     "last_post": "2026-12-11T10:03:46+03:00",
      "events": 6,
      "cats": [
       "body"
@@ -19547,7 +19660,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-10T17:32:27+03:00",
+     "last_post": "2026-12-11T11:52:32+03:00",
      "events": 6,
      "cats": [
       "body",
@@ -19574,6 +19687,22 @@
      "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
     },
     {
+     "title": "LeMoor Cloob инфо",
+     "username": "lemoorcloob",
+     "kind": "folder",
+     "last_post": "2026-12-11T11:29:10+03:00",
+     "events": 5,
+     "cats": [
+      "body",
+      "circles",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
+     "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
+    },
+    {
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
@@ -19588,23 +19717,6 @@
      "known": null,
      "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
      "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
-    },
-    {
-     "title": "LeMoor Cloob инфо",
-     "username": "lemoorcloob",
-     "kind": "folder",
-     "last_post": "2026-12-06T12:49:14+03:00",
-     "events": 4,
-     "cats": [
-      "music",
-      "body",
-      "circles",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
-     "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
     },
     {
      "title": "18+ Канал Шибаришной",
@@ -19658,10 +19770,11 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-10T19:23:45+03:00",
+     "last_post": "2026-12-11T10:57:28+03:00",
      "events": 2,
      "cats": [
       "watch",
+      "music",
       "theatre"
      ],
      "adult": false,
@@ -19688,7 +19801,7 @@
      "title": "Sumerki: cuddles (Москва)",
      "username": "sumerki_cuddles",
      "kind": "folder",
-     "last_post": "2026-12-10T19:56:44+03:00",
+     "last_post": "2026-12-11T11:45:14+03:00",
      "events": 1,
      "cats": [
       "body",
@@ -19727,6 +19840,20 @@
      "known": null,
      "about": "Танцевальные связки и музыка с классов Мариам Нагайчук 🤍",
      "image": "https://piofant.github.io/pupa/img/b2f486e7a8df52d6.jpg"
+    },
+    {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-12-11T09:15:12+03:00",
+     "events": 1,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "FLUR",
@@ -19816,7 +19943,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-10T17:10:01+03:00",
+     "last_post": "2026-12-11T11:30:01+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -19859,18 +19986,6 @@
      "known": null,
      "about": "Подполье культурных событий в центре столицы! •Как нас найти: t.me/random_culture/1538 Код от ворот: 5984 Поддержать нашу деятельность: +7 (995) 301-79-67 (Т-Банк) Алексей К. •РанДом — это event-коммуна. Больше о нас: t.me/random_culture/605",
      "image": "https://piofant.github.io/pupa/img/fab6f988e1d7cf69.jpg"
-    },
-    {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-12-10T09:15:10+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
-     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "Тактильный Дом (пространство чувственного опыта)",
