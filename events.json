@@ -711,32 +711,6 @@
      "found": "2026-12-08T12:30:00+03:00"
     },
     {
-     "key": "743627261198",
-     "title": "БДСМ мастер-класс: фемдом для начинающих",
-     "date": "2026-12-12",
-     "time": "14:00",
-     "place": null,
-     "price": "3000 ₽ соло ж, 3500 ₽ соло м, 5500 ₽ пара",
-     "link": "https://t.me/sensualcafe/8913",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensualcafe",
-     "image": "https://piofant.github.io/pupa/img/3b3eacb8aac8d562.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "743627261198"
-     ],
-     "known": null,
-     "about": "Мастер-класс по фемдому для начинающих Домин: футфетиш, порка, бондаж, петплей, пажизм. Практика проходит на моделях.",
-     "found": "2026-12-11T08:30:00+03:00"
-    },
-    {
      "key": "9ef2776e9f9c",
      "title": "Школа начинающей домины: практический тренинг",
      "date": "2026-12-12",
@@ -757,7 +731,8 @@
      "hot_reason": "",
      "keys": [
       "9ef2776e9f9c",
-      "4a1b674d47c0"
+      "4a1b674d47c0",
+      "743627261198"
      ],
      "known": null,
      "about": "Практический тренинг по направлению фемдом: практика на моделях, обмен опытом и разбор типичных ошибок, демонстрация девайсов, презентация мини-сессии. Можно прийти в паре или найти партнёра на месте.",
@@ -795,7 +770,8 @@
       "4d64a656e6fe",
       "ec7fee67c391",
       "ffa789dc4646",
-      "9dc3092ae4f8"
+      "9dc3092ae4f8",
+      "d384d8bfc244"
      ],
      "known": null,
      "about": null,
@@ -1030,7 +1006,8 @@
      "signup_url": null,
      "cats": [
       "watch",
-      "theatre"
+      "theatre",
+      "circles"
      ],
      "adult": false,
      "author": "Точка Импро",
@@ -1039,7 +1016,8 @@
      "hot": true,
      "hot_reason": "разовая вечеринка раз в год",
      "keys": [
-      "3204fb8e2f89"
+      "3204fb8e2f89",
+      "d53655287f1b"
      ],
      "known": null,
      "about": "Вечеринка с презентациями на новогодние темы: участники выступают до 15 минут со слайдами в формате PPTX — теория, традиция или история. Можно прийти слушателем.",
@@ -1158,7 +1136,8 @@
      "hot_reason": "двухдневный интенсив, разовый",
      "keys": [
       "20b8417994bf",
-      "17d187c849d6"
+      "17d187c849d6",
+      "745421eab173"
      ],
      "known": null,
      "about": "Двухдневный интенсив с Анной Дегтяревой по созданию персонажей с нуля: походка, голос, характер, эмоции и повадки. Участники перевоплощаются и экспериментируют.",
@@ -4502,13 +4481,13 @@
      "found": "2026-11-19T20:30:00+03:00"
     },
     {
-     "key": "b9ab1b1782fa",
-     "title": "Тантра освобождения. Тени — выездной ретрит с Аруном",
+     "key": "7296bfd735a1",
+     "title": "Тантра освобождения: Тени, ретрит с Аруном",
      "date": "2026-12-18",
      "time": null,
-     "place": "Ретритный центр «Ашрам», Ленинградская область, район Петергофа",
+     "place": "Ретритный центр «Ашрам», район Петергофа",
      "price": null,
-     "link": "https://t.me/tantratime_spb/1880",
+     "link": "https://t.me/tantratime_spb/1897",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -4522,6 +4501,7 @@
      "hot": true,
      "hot_reason": "выездной ретрит, до 24 человек",
      "keys": [
+      "7296bfd735a1",
       "b9ab1b1782fa"
      ],
      "known": null,
@@ -7323,6 +7303,33 @@
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
+     "key": "fb92250710f0",
+     "title": "Предновогодний ретрит «Точка перехода»",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Тантра-Сити",
+     "price": "5 000 ₽",
+     "link": "https://t.me/tantratime_spb/1896",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "предновогодний ретрит раз в год",
+     "keys": [
+      "fb92250710f0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T12:30:00+03:00"
+    },
+    {
      "key": "c5e408409dcf",
      "title": "Хоровой концерт «Музыкальные миры Дмитрия Смирнова»",
      "date": "2026-12-26",
@@ -7849,6 +7856,32 @@
      "known": null,
      "about": "Групповая расстановка с личным запросом: камерная группа до 12 человек, 3 часа. Ведёт системный расстановщик Галина Черкасова. Можно прийти заместителем.",
      "found": "2026-11-19T16:30:00+03:00"
+    },
+    {
+     "key": "f46dcd6f96ce",
+     "title": "Джем с Ладушкой в Доме44",
+     "date": "2026-12-27",
+     "time": "18:00",
+     "place": "Дом 44",
+     "price": "400 ₽",
+     "link": "https://t.me/o_dom44news/187",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом 44 | События",
+     "author_url": "https://t.me/o_dom44news",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f46dcd6f96ce"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T12:30:00+03:00"
     },
     {
      "key": "353fcd59546c",
@@ -9159,6 +9192,33 @@
      "found": "2026-12-09T08:30:00+03:00"
     },
     {
+     "key": "eed4124d68d0",
+     "title": "Спектакль «Баба Шанель»",
+     "date": "2027-01-23",
+     "time": "18:00",
+     "place": "Театр «Два Мира», ул. Уральская, 1, корп. 2, лит. Б (БЦ UROK)",
+     "price": "850 ₽",
+     "link": "https://uchebnyy-teatr-dva-mira.timepad.ru/event/4355025/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://uchebnyy-teatr-dva-mira.timepad.ru/event/4355025/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр «Два Мира»",
+     "author_url": "https://uchebnyy-teatr-dva-mira.timepad.ru/",
+     "image": "https://ucare.timepad.ru/a716c027-8030-44fb-a5ed-609a5d924aef/-/crop/2560x1441/0,155/-/resize/1920x1080/",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "eed4124d68d0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T12:30:00+03:00"
+    },
+    {
      "key": "3118b4c31af5",
      "title": "Мастер-класс по акварели",
      "date": "2027-01-23",
@@ -9217,8 +9277,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-11T08:30:00+03:00",
-     "events": 194,
+     "last_post": "2026-12-11T12:30:00+03:00",
+     "events": 195,
      "cats": [
       "craft",
       "watch",
@@ -9234,7 +9294,7 @@
      "username": "sensualcafe",
      "kind": "folder",
      "last_post": "2026-12-11T08:03:11+03:00",
-     "events": 18,
+     "events": 17,
      "cats": [
       "body",
       "circles"
@@ -9263,7 +9323,7 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-10T21:37:28+03:00",
+     "last_post": "2026-12-11T12:20:26+03:00",
      "events": 13,
      "cats": [
       "watch"
@@ -9277,8 +9337,8 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-10T17:55:17+03:00",
-     "events": 11,
+     "last_post": "2026-12-11T11:59:58+03:00",
+     "events": 12,
      "cats": [
       "body",
       "calm"
@@ -9292,7 +9352,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-10T18:22:03+03:00",
+     "last_post": "2026-12-11T11:51:09+03:00",
      "events": 11,
      "cats": [
       "theatre",
@@ -9307,7 +9367,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-10T16:45:27+03:00",
+     "last_post": "2026-12-11T11:25:26+03:00",
      "events": 8,
      "cats": [
       "dance",
@@ -9429,6 +9489,23 @@
      "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
+     "title": "Дом 44 | События",
+     "username": "o_dom44news",
+     "kind": "extra",
+     "last_post": "2026-12-11T10:21:32+03:00",
+     "events": 4,
+     "cats": [
+      "music",
+      "watch",
+      "calm",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "• адрес - Московский проспект 57 Г, Санкт-Петербург музыка > концерты > квартирники > творческие мк › занятия вокалом, перкуссией, традиционным ансамблевым пением по всем вопросам: @bu_ba_ju",
+     "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
+    },
+    {
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
@@ -9458,23 +9535,6 @@
      "known": null,
      "about": "Внимание! 18+ Подписываясь на канал, Вы подтверждаете, что Вам есть 18. Канал клуба Playground (СПб). Новости и анонсы мероприятий🤗 Бот @playgroundclub_bot Запись: @pg_manager Инфо: www.vk.com/playground_public @playground_info #сообщения #анонсы",
      "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
-    },
-    {
-     "title": "Дом 44 | События",
-     "username": "o_dom44news",
-     "kind": "extra",
-     "last_post": "2026-12-10T13:48:30+03:00",
-     "events": 3,
-     "cats": [
-      "music",
-      "watch",
-      "calm",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "• адрес - Московский проспект 57 Г, Санкт-Петербург музыка > концерты > квартирники > творческие мк › занятия вокалом, перкуссией, традиционным ансамблевым пением по всем вопросам: @bu_ba_ju",
-     "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
     },
     {
      "title": "Каледонский Лес",
@@ -10015,7 +10075,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-07T14:04:45+03:00",
+     "last_post": "2026-12-11T10:39:57+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -10087,7 +10147,8 @@
      "keys": [
       "ec26e50ac57b",
       "3c99a5132758",
-      "626989a23a3a"
+      "626989a23a3a",
+      "42eba4beb3cd"
      ],
      "known": null,
      "about": "Обнимательная вечеринка в зале «Добролюбов Арт»: вечер в тишине, без спешки и экранов, чтобы приглушить шум рабочей недели.",
@@ -10164,14 +10225,14 @@
      "adult": false,
      "author": "Дом винтажной музыки",
      "author_url": "https://t.me/house_of_vintagemusic",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/2092a7f7ff9cdcf6.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "224d524d0764"
      ],
      "known": null,
-     "about": null,
+     "about": "На Нижней сцене выступают комики из Stand Up на ТНТ, Standup Club#1, Женского стендапа, Прожарки на ТНТ4, Labelcom и других ТВ- и YouTube-проектов. Возрастное ограничение 18+.",
      "found": "2026-12-11T11:00:03+03:00"
     },
     {
@@ -11971,7 +12032,8 @@
      "hot_reason": "",
      "keys": [
       "e707442e63bc",
-      "a79b3d65286f"
+      "a79b3d65286f",
+      "c2f3bf7a8a1b"
      ],
      "known": null,
      "about": "Встреча с пением, едой и напитками. Фото и видео без регистрации. Время: 16:00–20:00.",
@@ -12052,7 +12114,8 @@
      "signup_url": null,
      "cats": [
       "body",
-      "calm"
+      "calm",
+      "circles"
      ],
      "adult": true,
      "author": "Уютное пространство",
@@ -12064,7 +12127,8 @@
       "72dc60f92fce",
       "1489cbb20598",
       "700b9acd3746",
-      "5001dc15755d"
+      "5001dc15755d",
+      "82cb22d6e80c"
      ],
      "known": null,
      "about": "Вечер телесных практик: шибари, ваксплей, сенсориум, электроплей, болевые практики, гвоздестояние, массаж, свободные практики. Также чайная церемония, общение и маркет. Подходит новичкам.",
@@ -13587,7 +13651,8 @@
      "keys": [
       "78b6cb112804",
       "6c8181a0bf25",
-      "cef2cf62d343"
+      "cef2cf62d343",
+      "860e52a0fdce"
      ],
      "known": null,
      "about": "Практикум тактильного общения клуба LeMoor Cloob, 19:30–23:00.",
@@ -16622,6 +16687,32 @@
      "found": "2026-12-09T15:00:01+03:00"
     },
     {
+     "key": "52a260af56eb",
+     "title": "Душа поёт",
+     "date": "2026-12-26",
+     "time": "14:00",
+     "place": "м. Бутырская",
+     "price": "1800 ₽ / 3000 ₽ для пары",
+     "link": "https://t.me/lemoorcloob/1005",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "LeMoor Cloob инфо",
+     "author_url": "https://t.me/lemoorcloob",
+     "image": "https://piofant.github.io/pupa/img/79166a0e79c14485.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "52a260af56eb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T12:00:00+03:00"
+    },
+    {
      "key": "800093a2f26b",
      "title": "Фейковый корпоратив «Гламур Фэбрик»",
      "date": "2026-12-26",
@@ -19499,6 +19590,23 @@
      "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
+     "title": "LeMoor Cloob инфо",
+     "username": "lemoorcloob",
+     "kind": "folder",
+     "last_post": "2026-12-06T12:49:14+03:00",
+     "events": 4,
+     "cats": [
+      "music",
+      "body",
+      "circles",
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
+     "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
+    },
+    {
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
@@ -19513,23 +19621,6 @@
      "known": null,
      "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
      "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
-    },
-    {
-     "title": "LeMoor Cloob инфо",
-     "username": "lemoorcloob",
-     "kind": "folder",
-     "last_post": "2026-12-06T12:49:14+03:00",
-     "events": 3,
-     "cats": [
-      "body",
-      "circles",
-      "music",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
-     "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
     },
     {
      "title": "Sense Cuddle Канал",
