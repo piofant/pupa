@@ -1401,7 +1401,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "be9ae3e11012"
+      "be9ae3e11012",
+      "77d87d29bf10"
      ],
      "known": null,
      "about": null,
@@ -4322,6 +4323,32 @@
      "found": "2026-12-10T16:30:13+03:00"
     },
     {
+     "key": "c12304fbb463",
+     "title": "Практикум SensCafe",
+     "date": "2026-12-17",
+     "time": "19:00",
+     "place": "SensCafe",
+     "price": "2000 ₽",
+     "link": "https://t.me/sensualcafe/8922",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c12304fbb463"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T20:30:03+03:00"
+    },
+    {
      "key": "21ff5da33a21",
      "title": "Анти-кафе Playground и практикум «Шибари+»",
      "date": "2026-12-17",
@@ -6259,6 +6286,33 @@
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
+     "key": "b148ab41197f",
+     "title": "Вечер знакомств с мягкими телесными практиками",
+     "date": "2026-12-20",
+     "time": null,
+     "place": "Лофт в центре Санкт-Петербурга",
+     "price": null,
+     "link": "https://t.me/tantratime_spb/1899",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "body"
+     ],
+     "adult": false,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b148ab41197f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T20:30:03+03:00"
+    },
+    {
      "key": "40c5d48f1347",
      "title": "Мужчина и женщина: роли притяжения",
      "date": "2026-12-20",
@@ -6283,6 +6337,33 @@
      "known": null,
      "about": "Трёхчасовой практический тренинг о ролях в сексуальном притяжении: шесть ролевых моделей, ролевые и парные упражнения, смена партнёров.",
      "found": "2026-12-11T16:30:00+03:00"
+    },
+    {
+     "key": "4d543c905dff",
+     "title": "Зимний концерт оркестра Ensemble, Assemble! и хора Lumos",
+     "date": "2026-12-20",
+     "time": "18:00",
+     "place": "Ломоносова 9А, аудитория 2202 (Церковь)",
+     "price": null,
+     "link": "https://t.me/muzclubitmo/484",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Музклуб ИТМО",
+     "author_url": "https://t.me/muzclubitmo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4d543c905dff"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T20:30:03+03:00"
     },
     {
      "key": "fd9e460e9e64",
@@ -6334,11 +6415,38 @@
       "8d83a95bfbce",
       "3e84ca92bb00",
       "eae745fe537d",
-      "0e109329a6d8"
+      "0e109329a6d8",
+      "f6eaf3a03e56"
      ],
      "known": null,
      "about": "Практика свободного танца: можно танцевать, лежать или слушать музыку. Танцевальное пространство без оценки движений, с уважением к личным границам. Проводится третий год.",
      "found": "2026-12-03T16:30:08+03:00"
+    },
+    {
+     "key": "7d90159006d7",
+     "title": "Новогодний салон: подарок незнакомцу",
+     "date": "2026-12-20",
+     "time": "18:00",
+     "place": "Триглинки, Рузовская 21",
+     "price": "1500 ₽",
+     "link": "https://t.me/triglinki/10788",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7d90159006d7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T20:30:03+03:00"
     },
     {
      "key": "9bf5f68567bf",
@@ -9154,27 +9262,28 @@
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
-     "key": "dfcd771d368f",
-     "title": "Ecstatic New Year",
+     "key": "40505aa9198d",
+     "title": "Новый год в танце: Ecstatic Dance",
      "date": "2026-12-31",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/ecstaticdancespb/2397",
+     "time": "20:00",
+     "place": "Livebody, Кузнечный пер. 6, 3 этаж",
+     "price": "7900 ₽ (предоплата до 14 декабря)",
+     "link": "https://t.me/ecstaticdancespb/2431",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "dance",
-      "music",
-      "calm"
+      "calm",
+      "music"
      ],
      "adult": false,
      "author": "Ecstatic Dance Spb",
      "author_url": "https://t.me/ecstaticdancespb",
      "image": "https://piofant.github.io/pupa/img/6d6c218a579692b7.jpg",
      "hot": true,
-     "hot_reason": "раз в год, Новый год",
+     "hot_reason": "новогодняя ночь, раз в год, места ограничены",
      "keys": [
+      "40505aa9198d",
       "dfcd771d368f",
       "363c7d73e198",
       "98933b0e37b8"
@@ -9561,6 +9670,32 @@
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
+     "key": "b266b3a67287",
+     "title": "Новый год в советском стиле в Точке Импро",
+     "date": "2027-01-16",
+     "time": "18:00",
+     "place": "Резиденция «Точки», Большая Посадская 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5560",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b266b3a67287"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-11T20:30:03+03:00"
+    },
+    {
      "key": "b081826732c4",
      "title": "Неклассическая расстановка «Театр жизни»",
      "date": "2027-01-16",
@@ -9805,7 +9940,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-11T16:30:00+03:00",
+     "last_post": "2026-12-11T20:30:03+03:00",
      "events": 205,
      "cats": [
       "craft",
@@ -9821,8 +9956,8 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-11T13:54:27+03:00",
-     "events": 18,
+     "last_post": "2026-12-11T17:25:17+03:00",
+     "events": 19,
      "cats": [
       "body",
       "circles"
@@ -9836,8 +9971,8 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-11T14:09:09+03:00",
-     "events": 14,
+     "last_post": "2026-12-11T19:59:40+03:00",
+     "events": 15,
      "cats": [
       "watch"
      ],
@@ -9845,6 +9980,21 @@
      "known": null,
      "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
      "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
+    },
+    {
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
+     "kind": "extra",
+     "last_post": "2026-12-11T17:57:45+03:00",
+     "events": 14,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "Дом Радио",
@@ -9862,26 +10012,11 @@
      "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
     },
     {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
-     "kind": "extra",
-     "last_post": "2026-12-11T13:59:58+03:00",
-     "events": 13,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
-     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
-    },
-    {
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-11T11:51:09+03:00",
-     "events": 11,
+     "last_post": "2026-12-11T20:26:20+03:00",
+     "events": 12,
      "cats": [
       "theatre",
       "watch"
@@ -9988,7 +10123,7 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-10T16:57:16+03:00",
+     "last_post": "2026-12-11T18:05:30+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -10037,7 +10172,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-11T00:36:57+03:00",
+     "last_post": "2026-12-11T19:33:00+03:00",
      "events": 4,
      "cats": [
       "circles",
@@ -10068,7 +10203,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-10T19:02:57+03:00",
+     "last_post": "2026-12-11T19:52:13+03:00",
      "events": 3,
      "cats": [
       "craft"
@@ -10183,6 +10318,21 @@
      "image": "https://piofant.github.io/pupa/img/389b2826700d0759.jpg"
     },
     {
+     "title": "Музклуб ИТМО",
+     "username": "muzclubitmo",
+     "kind": "extra",
+     "last_post": "2026-12-11T17:06:43+03:00",
+     "events": 2,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "You can view and join @muzclubitmo right away.",
+     "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
+    },
+    {
      "title": "Kris | Тантра | Психотерапия",
      "username": "AradhanaPrema",
      "kind": "extra",
@@ -10201,7 +10351,7 @@
      "title": "SHADOW ECSTATIC DANCE SPB",
      "username": "shadow_ecstatic",
      "kind": "extra",
-     "last_post": "2026-12-08T18:16:43+03:00",
+     "last_post": "2026-12-11T19:40:51+03:00",
      "events": 1,
      "cats": [
       "dance",
@@ -10256,20 +10406,6 @@
      "known": null,
      "about": "Театрально-психологическая лаборатория МЕТА ТЕАТР Театр как путь к себе. Здесь где игра рождает глубину 🎭 https://metatheater.ru Тренинги, курсы, прогулки, ретриты и постановки в СПб @Metatheater_bot запись, инфо Основатель, куратор @olia_whynot",
      "image": "https://piofant.github.io/pupa/img/7ba19896093f2699.jpg"
-    },
-    {
-     "title": "Музклуб ИТМО",
-     "username": "muzclubitmo",
-     "kind": "extra",
-     "last_post": "2026-12-08T12:01:07+03:00",
-     "events": 1,
-     "cats": [
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "You can view and join @muzclubitmo right away.",
-     "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
     },
     {
      "title": "НОТАБЕНЕ — плейбэк-театр",
@@ -10404,7 +10540,7 @@
      "title": "Massage Band",
      "username": "sensmassagemasters",
      "kind": "folder",
-     "last_post": "2026-12-07T12:12:02+03:00",
+     "last_post": "2026-12-11T19:04:32+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -10584,7 +10720,7 @@
      "title": "Стендап и импро школа Меерсона",
      "username": "meerschool",
      "kind": "extra",
-     "last_post": "2026-12-09T20:06:39+03:00",
+     "last_post": "2026-12-11T20:03:06+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
