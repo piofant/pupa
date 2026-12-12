@@ -178,7 +178,9 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .foot .eye.on{color:var(--muted);letter-spacing:0}
 .foot .byline{display:flex;align-items:center;gap:8px}
 .foot .pio{width:22px;height:22px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1.5px var(--line)}
-.foot .blogcard{display:flex;align-items:center;gap:10px;width:max-content;max-width:100%;margin:14px 0 0 auto;padding:8px 14px 8px 8px;border:1px solid var(--line);border-radius:14px;color:var(--fg);text-decoration:none;background:var(--bg)}
+.foot .blogcard{display:flex;align-items:center;gap:10px;width:max-content;max-width:100%;margin:0 0 0 auto;padding:8px 14px 8px 8px;border:1px solid var(--line);border-radius:14px;color:var(--fg);text-decoration:none;background:var(--bg)}
+.foot .footrow{display:flex;align-items:center;gap:12px;margin-top:10px}
+.foot .footrow .eye{margin-top:0}
 .foot .blogcard:hover{background:var(--soft)}
 .foot .blogcard img{width:36px;height:36px;border-radius:50%;object-fit:cover}
 .foot .blogcard span{display:flex;flex-direction:column;line-height:1.25}
@@ -1169,13 +1171,14 @@ function footer(about) {
         ', пиши идеи, вопросы и свои места.')),
     h('div', null, 'Некоммерческая штука: без рекламы и платных размещений.'),
     PUPA ? h('div', null, 'Пупа — открытый MCP: ', h('a', { href: AI_URL, onclick: ev => { ev.preventDefault(); openUrl(AI_URL); } }, 'подключи афишу к своему ИИ-агенту'), '.') : null,
+    h('div', { class: 'footrow' },
     PUPA ? h('button', { class: 'eye' + (S.adult ? ' on' : ''), type: 'button', 'data-f': 'adult', onclick: toggleAdult,
       'aria-pressed': String(S.adult), 'aria-label': S.adult ? 'Скрыть события 18+' : 'Показать события 18+',
       title: S.adult ? 'Скрыть 18+' : 'Показать 18+' }, EYE(S.adult), S.adult ? h('span', null, '18+') : h('span', null, '* * *')) : null,
     // блог автора — блоком справа внизу подвала (Вова 12.12)
     h('a', { class: 'blogcard', href: BLOG_URL, onclick: ev => { ev.preventDefault(); openUrl(BLOG_URL); } },
       h('img', { src: BLOG_AVA, alt: '', width: '36', height: '36', loading: 'lazy' }),
-      h('span', null, h('b', null, 'Блог Вовы'), h('small', null, 'piofant.github.io')), h('i', { 'aria-hidden': 'true' }, '→')));
+      h('span', null, h('b', null, 'Блог Вовы'), h('small', null, 'piofant.github.io')), h('i', { 'aria-hidden': 'true' }, '→'))));
 }
 function renderAbout() {
   const cities = (S.raw && S.raw.cities) || {};
