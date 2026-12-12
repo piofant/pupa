@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Пупа для ИИ-ассистента — MCP-сервер и скилл</title>
+<meta name="description" content="Подключи живую афишу Пупы к Claude Code, Codex, Cursor и другим ассистентам: MCP-сервер в одном файле и скилл.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="32x32" href="https://piofant.github.io/pupa/icon-32.png">
+<link rel="apple-touch-icon" href="https://piofant.github.io/pupa/apple-touch-icon.png">
+<meta property="og:title" content="Пупа для ИИ-ассистента">
+<meta property="og:description" content="MCP-сервер и скилл: «куда сходить в Питере на выходных» — прямо из Claude Code, Codex или Cursor.">
+<meta property="og:image" content="https://piofant.github.io/pupa/og.jpg">
+<style>
+:root{--fg:#1d1d1f;--muted:#6e6e73;--line:#e8e6e1;--soft:#f5f4f1;--accent:#b9541a;--lime:#c5f02a;--lime-soft:#f6fbe2;--bg:#fff}
+@media (prefers-color-scheme:dark){:root{--fg:#ececef;--muted:#9c9ca5;--line:#303036;--soft:#26262b;--accent:#ff9d62;--lime-soft:#242d0c;--bg:#161618}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 18px 60px}
+a{color:var(--accent)}
+.back{font-size:14px;text-decoration:none}
+h1{font-size:28px;line-height:1.2;margin:18px 0 6px}
+h2{font-size:19px;margin:30px 0 8px}
+.lead{color:var(--muted);margin:0 0 18px}
+.box{background:var(--lime-soft);border-radius:14px;padding:12px 16px;margin:14px 0}
+pre{position:relative;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:34px 14px 12px;overflow:auto;font-size:13.5px;line-height:1.45;margin:8px 0 12px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+p code,li code{overflow-wrap:anywhere;background:var(--soft);padding:1px 5px;border-radius:5px;font-size:.92em}
+.cp{position:absolute;top:6px;right:8px;border:1px solid var(--line);background:var(--bg);color:var(--muted);border-radius:8px;font:12px system-ui;padding:3px 8px;cursor:pointer}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+td{border-top:1px solid var(--line);padding:8px 6px;vertical-align:top}
+td:first-child{white-space:nowrap;font-weight:600}
+ul{padding-left:20px}
+.muted{color:var(--muted);font-size:14px}
+</style></head><body><main>
+<a class="back" href="../">← к афише</a>
+<h1>Пупа для ИИ-ассистента</h1>
+<p class="lead">Спроси своего Claude, Codex или Cursor: «куда сходить в Питере на выходных, хочу что-то телесное», и он найдёт события в Пупе. Это бесплатно, без ключей и регистрации.</p>
+
+<div class="box">Есть два способа. <b>MCP-сервер</b> даёт ассистенту готовые инструменты поиска. <b>Скилл</b> — короткая инструкция, по которой ассистент сам читает афишу. Хватит любого одного.</div>
+
+<h2>1. MCP-сервер</h2>
+<p>Это один файл на Python, только стандартная библиотека. Нужен Python 3.9+, с <a href="https://docs.astral.sh/uv/">uv</a> ещё проще.</p>
+<p><b>Claude Code</b>:</p>
+<pre><code>claude mcp add pupa -- uv run https://piofant.github.io/pupa/mcp/pupa_mcp.py</code></pre>
+<p>Без uv скачай файл и подключи его:</p>
+<pre><code>curl -so ~/.pupa_mcp.py https://piofant.github.io/pupa/mcp/pupa_mcp.py
+claude mcp add pupa -- python3 ~/.pupa_mcp.py</code></pre>
+<p><b>Codex</b> (<code>~/.codex/config.toml</code>):</p>
+<pre><code>[mcp_servers.pupa]
+command = "uv"
+args = ["run", "https://piofant.github.io/pupa/mcp/pupa_mcp.py"]</code></pre>
+<p><b>Cursor, Claude Desktop, Windsurf и другие</b> (JSON-конфиг MCP):</p>
+<pre><code>{ "mcpServers": { "pupa": { "command": "uv", "args": ["run", "https://piofant.github.io/pupa/mcp/pupa_mcp.py"] } } }</code></pre>
+
+<p>Инструменты:</p>
+<table>
+<tr><td>search_events</td><td>Поиск по городу (Петербург или Москва) и времени: сегодня, завтра, выходные, неделя или конкретная дата. Ещё по категориям, словам и «только бесплатное». Повторяющиеся серии показываются один раз. События 18+ скрыты, пока их не попросят.</td></tr>
+<tr><td>get_event</td><td>Всё о событии: описание, место, цена, ссылки на источник и запись, кнопка «в Google Календарь» и ссылка с красивым превью, чтобы отправить другу.</td></tr>
+<tr><td>pupa_overview</td><td>Города, сколько событий впереди и категории: тактильное, джемы, театр и импро, тишина, выставки, движение, творчество, разговоры, лекции.</td></tr>
+</table>
+<p class="muted">Проверить без ассистента: <code>uv run https://piofant.github.io/pupa/mcp/pupa_mcp.py --search импро msk weekend</code></p>
+
+<h2>2. Скилл</h2>
+<p>Это для Claude Code, Codex и других агентов, которые понимают <code>SKILL.md</code>. Скилл учит ассистента читать открытый каталог афиши и правильно отвечать.</p>
+<pre><code>mkdir -p ~/.claude/skills/pupa &amp;&amp; curl -so ~/.claude/skills/pupa/SKILL.md https://piofant.github.io/pupa/mcp/SKILL.md</code></pre>
+<p class="muted">Для Codex вместо <code>~/.claude/skills</code> положи файл в <code>~/.codex/skills/pupa/</code>. Посмотреть: <a href="SKILL.md">SKILL.md</a>.</p>
+
+<h2>Что спросить</h2>
+<ul>
+<li>«Что телесного в Петербурге на этих выходных?»</li>
+<li>«Найди джем или квартирник в Москве завтра вечером, бесплатно»</li>
+<li>«Подбери на вечер вдвоём что-нибудь тихое на неделе»</li>
+<li>«Где поимпровизировать в субботу? Дай ссылки и добавь в календарь»</li>
+</ul>
+
+<h2>Данные</h2>
+<p>Открытый каталог <a href="../events.json">events.json</a> обновляется несколько раз в день. Источники для Пупы отбираются вручную. Есть ещё <a href="https://t.me/pupa_agent">бот в Telegram</a>: он присылает подборки под твой вкус.</p>
+</main>
+<script>
+document.querySelectorAll('pre').forEach(p => {
+  const b = document.createElement('button'); b.className = 'cp'; b.type = 'button'; b.textContent = 'копировать';
+  b.onclick = async () => { try { await navigator.clipboard.writeText(p.querySelector('code').innerText); b.textContent = 'скопировано'; setTimeout(() => b.textContent = 'копировать', 1500); } catch (_) {} };
+  p.appendChild(b);
+});
+</script>
+</body></html>

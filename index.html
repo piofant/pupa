@@ -249,6 +249,10 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .srcpop-about{font-size:15px;line-height:1.4;margin:12px 0;white-space:pre-line;word-break:break-word}
 .srcpop-cats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
 .srcpop .acts{margin-top:12px}
+.ailink{text-align:right;margin:2px 6px 0;font-size:12px}
+.ailink a{color:var(--muted);text-decoration:none;opacity:.85}
+.ailink a span{font-family:ui-monospace,Menlo,monospace;color:var(--accent-dark)}
+.ailink a:hover{opacity:1;text-decoration:underline}
 .ask{display:flex;align-items:center;gap:8px;margin:10px 0 2px;padding:6px 6px 6px 12px;border-radius:999px;background:var(--bg);box-shadow:inset 0 0 0 1.5px var(--line)}
 .ask:focus-within{box-shadow:inset 0 0 0 2px var(--accent)}
 .ask-ai{font-size:18px;flex:none}
@@ -1048,6 +1052,13 @@ function askBar() {
     input,
     h('button', { class: 'ask-go', type: 'submit', 'aria-label': 'Спросить у Пупы' }, 'Спросить', h('span', { class: 'ask-who' }, ' у Пупы')));
 }
+// Пупа для ИИ-ассистентов (MCP-сервер и скилл, страница /pupa/mcp/): тихая строка под «Спросить» (Вова 12.12)
+const AI_URL = PUPA_SITE + 'mcp/';
+function aiLink() {
+  if (!PUPA) return null;
+  return h('div', { class: 'ailink' }, h('a', { href: AI_URL, onclick: ev => { ev.preventDefault(); openUrl(AI_URL); } },
+    h('span', { 'aria-hidden': 'true' }, '{ } '), 'Пупа в Claude, Codex, Cursor'));
+}
 // вход в истории с календаря (Вова 06.12): один кружок справа от сводки; сами кружки историй — в ленте
 function storyEntry() {
   if (!STORIES || !PUPA) return null;
@@ -1147,6 +1158,7 @@ function footer(about) {
       h('a', { href: AUTHOR_URL, onclick: ev => { ev.preventDefault(); openUrl(AUTHOR_URL); } }, 'piofant'),
       ', пиши идеи, вопросы и свои места.'),
     h('div', null, 'Некоммерческая штука: без рекламы и платных размещений.'),
+    PUPA ? h('div', null, 'Подключить афишу к своему ИИ-ассистенту: ', h('a', { href: AI_URL, onclick: ev => { ev.preventDefault(); openUrl(AI_URL); } }, 'MCP-сервер и скилл'), '.') : null,
     PUPA ? h('button', { class: 'eye' + (S.adult ? ' on' : ''), type: 'button', 'data-f': 'adult', onclick: toggleAdult,
       'aria-pressed': String(S.adult), 'aria-label': S.adult ? 'Скрыть события 18+' : 'Показать события 18+',
       title: S.adult ? 'Скрыть 18+' : 'Показать 18+' }, EYE(S.adult), S.adult ? h('span', null, '18+') : h('span', null, '* * *')) : null);
@@ -1488,7 +1500,7 @@ function render(focusKey) {
   } else kids = S.tab === 'about' ? h('div', { class: 'feed' }, renderAbout())
     : S.tab === 'src' ? h('div', { class: 'feed' }, PUPA ? renderAbout() : renderSources())
     : S.tab === 'sources' ? h('div', { class: 'feed' }, renderSources())
-    : S.tab === 'cal' ? [summary(), askBar(), renderCal()]  // строка «Спросить» — перед календарём (Вова 07.12)  // истории — только в ленте (Вова 06.12)
+    : S.tab === 'cal' ? [summary(), askBar(), aiLink(), renderCal()]  // строка «Спросить» — перед календарём (Вова 07.12)  // истории — только в ленте (Вова 06.12)
     : h('div', { class: 'feed' }, storiesBar(), summary(), renderFeed());  // в ленте сводка — в той же колонке, что и карточки
   const a = document.activeElement, fk = focusKey || (a && a.dataset && a.dataset.f); // keep keyboard focus across re-renders
   if (PUPA && S.data) {  // подвал — в той же колонке, что и содержимое вкладки
