@@ -49,8 +49,11 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-appearance:none;appeara
 .src.err a{color:var(--err)}
 .brand b{font-size:20px;letter-spacing:-.2px}
 .brand span{font-size:13px;color:var(--muted)}
-.tabs{display:flex;max-width:480px;margin:6px auto 0}
-.tab{flex:1;min-height:44px;border:0;background:none;border-bottom:2px solid transparent;font-weight:600;color:var(--muted)}
+.tabs{display:flex;max-width:480px;margin:6px auto 0;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab:focus-visible{outline-offset:-2px}
+@media (max-width:400px){.tab{font-size:14px}}
+.tab{flex:1;white-space:nowrap;padding:0 3px;min-height:44px;border:0;background:none;border-bottom:2px solid transparent;font-weight:600;color:var(--muted)}
 .tab.on{color:var(--fg);border-bottom-color:var(--accent)}
 main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;margin:0 auto}
 .month h2{font-size:16px;font-weight:700;margin:14px 4px 6px}
@@ -153,6 +156,7 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .monthcut{display:block;width:100%;margin:14px 0 4px;padding:12px;border:1px dashed var(--cut-line);border-radius:12px;background:var(--accent-soft);color:var(--accent-dark);font-weight:600;font-size:14px}
 .foot{margin:28px 4px 8px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 .foot a,.about a{color:var(--accent-dark)}
+.card.trip .btn{text-decoration:none;color:var(--fg)}
 .trip-kind{font-size:12px;color:var(--muted);margin-bottom:4px}
 .trip-when{font-weight:600;color:var(--accent-dark)}
 .trip-about{margin:8px 0 0;line-height:1.45}
@@ -1238,38 +1242,45 @@ function openSource(x) {
   const b = card.querySelector('.btn.pri') || card.querySelector('.srcpop-x'); if (b) b.focus();
 }
 // ---------- поездки (Вова 12.12): выезды на несколько дней — Новый год и январь, лето; данные — trips.json, собраны вручную ----------
-const TRIP_REG = [['spb', 'В Петербурге'], ['msk', 'В Москве'], ['russia', 'Поехать по России'], ['abroad', 'За границу']];
+const TRIP_REG = [['spb', 'Петербург и рядом'], ['msk', 'Москва и рядом'], ['russia', 'Поехать по России'], ['abroad', 'За границу']];
 function loadTrips() {
   if (S.trips || S.tripsBusy) return;
   S.tripsBusy = true;
   fetch('trips.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.reject())
-    .then(j => { S.trips = j; }, () => { S.trips = { error: true }; })
+    .then(j => { S.trips = j && typeof j === 'object' && Array.isArray(j.seasons) ? j : { error: true }; }, () => { S.trips = { error: true }; })
     .finally(() => { S.tripsBusy = false; if (S.tab === 'trips') render(); });
 }
+const tripEnd = t => t.end || t.start || '';
 function tripCard(t) {
   const url = /^https?:\/\//i.test(t.url || '') ? t.url : '';
-  return h('div', { class: 'card trip' + (t.status === 'прошло' ? ' past' : '') },
+  return h('div', { class: 'card trip' },
     h('div', { class: 'trip-kind' }, [t.kind, t.status].filter(Boolean).join(' · ')),
     h('h3', null, t.title),
     h('div', { class: 'trip-when' }, t.dates || ''),
     h('div', { class: 'meta' }, [t.place, t.price].filter(Boolean).join(' · ')),
     t.about ? h('p', { class: 'trip-about' }, t.about) : null,
     t.note ? h('div', { class: 'meta trip-note' }, t.note) : null,
-    h('div', { class: 'badges' }, (t.tags || []).map(x => h('span', { class: 'badge' }, x))),
+    h('div', { class: 'badges' }, (Array.isArray(t.tags) ? t.tags : []).map(x => h('span', { class: 'badge' }, String(x)))),
     url ? h('div', { class: 'acts' }, h('a', { class: 'btn', href: url, onclick: ev => { ev.preventDefault(); openUrl(url); } }, 'Подробнее')) : null);
 }
 function renderTrips() {
   loadTrips();
   if (!S.trips) return h('div', { class: 'state' }, 'Загружаю…');
-  const seasons = (S.trips.seasons || []).filter(x => x.items && x.items.length);
-  if (S.trips.error || !seasons.length) return h('div', { class: 'state' }, 'Подборка поездок пока не собралась, загляни позже');
+  const today = (S.data && S.data.today) || iso(new Date());
+  // прошедшие выезды прячем сами, не дожидаясь ручной правки trips.json; сезон без будущих — не показываем
+  const seasons = (S.trips.seasons || []).map(x => ({ ...x, items: (Array.isArray(x.items) ? x.items : [])
+    .filter(t => t && t.title && !(tripEnd(t) && tripEnd(t) < today)) })).filter(x => x.items.length);
+  if (S.trips.error || !seasons.length) return h('div', { class: 'state' }, h('div', null, 'Подборка поездок не загрузилась'),
+    h('button', { class: 'btn pri', type: 'button', onclick: () => { S.trips = null; render(); } }, 'Повторить'));
   const cur = seasons.find(x => x.id === S.season) || seasons[0];
-  const groups = TRIP_REG.map(([code, name]) => [name, cur.items.filter(t => t.region === code)]).filter(([, l]) => l.length);
+  // свой город — первым
+  const order = [...TRIP_REG].sort((a, b) => (b[0] === S.city) - (a[0] === S.city));
+  const groups = order.map(([code, name]) => [name, cur.items.filter(t => t.region === code)]).filter(([, l]) => l.length);
   return [h('div', { class: 'about trips' },
     h('h2', null, 'Поездки'),
     h('p', { class: 'note' }, 'Выезды на несколько дней: лагеря контактной импровизации, ретриты, фестивали. Собираю вручную, даты и цены — со страниц организаторов' + (S.trips.updated ? `, проверено ${S.trips.updated}` : '') + '.'),
     seasons.length > 1 ? h('div', { class: 'chips' }, seasons.map(x => h('button', { type: 'button', class: 'chip' + (x === cur ? ' on' : ''),
-      'aria-pressed': String(x === cur), onclick: () => { S.season = x.id; render(); } }, x.title))) : null,
+      'data-f': 'season-' + x.id, 'aria-pressed': String(x === cur), onclick: () => { S.season = x.id; render('season-' + x.id); } }, x.title))) : null,
     cur.lead ? h('p', null, cur.lead) : null,
     groups.map(([name, list]) => [h('h3', null, name), list.map(tripCard)]))];
 }
