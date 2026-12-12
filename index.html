@@ -159,7 +159,16 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .trips-h{margin:4px 0 6px}
 .trips-lead{margin:4px 0 10px;line-height:1.45}
 .trips .month h2{font-size:18px}
-.trips .triplist{max-width:640px}
+.trips-h small{font-size:13px;font-weight:400;color:var(--muted)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.tcard{display:flex;gap:12px;align-items:center;text-align:left;width:100%;padding:8px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--fg);cursor:pointer;font:inherit}
+.tcard:hover{background:var(--soft)}
+.tcard img,.tcard .tc-emo{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none;background:var(--soft)}
+.tcard .tc-emo{display:flex;align-items:center;justify-content:center;font-size:30px}
+.tc-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.tc-txt b{font-size:15px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tc-when{font-size:13px;font-weight:600;color:var(--accent-dark)}
+.tc-where{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card.trip .thumb{cursor:pointer}
 .trips .undated{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:0 12px;align-items:start}
 @media (max-width:699px){.trips .undated{grid-template-columns:1fr}}
@@ -1272,23 +1281,16 @@ const tripStart = t => ISO_D.test(t.start || '') ? t.start : '';
 // конец: свой, если он не раньше начала; иначе начало (опечатка в end не прячет будущую поездку)
 const tripEnd = t => { const st = tripStart(t); return ISO_D.test(t.end || '') && t.end >= st ? t.end : st; };
 // карточка поездки — как карточка события; картинка и «Подробнее» открывают историю по поездкам из списка
+// карточка поездки — коротко: картинка, название, даты, где; вся карточка открывает историю, подробности — там (Вова 12.12)
 function tripCard(t, list) {
-  const url = /^https?:\/\//i.test(t.url || '') ? t.url : '';
   const story = () => openTripStory(list, t);
-  const thumb = t.image && IMG_OK(t.image) && !S.badImg.has(t.image)
-    ? h('img', { class: 'thumb', src: t.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer', title: 'Подробнее',
-        onclick: story, onerror: ev => { S.badImg.add(t.image); ev.target.remove(); } }) : null;
-  return h('article', { class: 'card trip' }, thumb,
-    h('div', { class: 'ch' }, h('h3', null, t.title)),
-    h('div', { class: 'meta' }, t.dates || ''),
-    t.place ? h('div', { class: 'sub' }, t.place) : null,
-    t.price ? h('div', { class: 'sub' }, t.price) : null,
-    h('div', { class: 'badges' }, [t.kind, t.status].filter(Boolean).map(x => h('span', { class: 'badge' }, String(x))),
-      tripTags(t).map(x => h('span', { class: 'badge' }, (TRIP_TAGS[x] || '') + ' ' + x))),
-    h('div', { class: 'acts' },
-      url ? h('button', { class: 'btn', type: 'button', onclick: () => openUrl(url) }, 'На сайт') : null,
-      h('button', { class: 'btn', type: 'button', 'data-f': 'trip:' + t.id, onclick: story }, 'Подробнее')));
+  const img = t.image && IMG_OK(t.image) && !S.badImg.has(t.image) ? t.image : null;
+  return h('button', { class: 'tcard', type: 'button', 'data-f': 'trip:' + t.id, onclick: story },
+    img ? h('img', { src: img, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer', onerror: ev => { S.badImg.add(img); ev.target.replaceWith(h('span', { class: 'tc-emo' }, tripEmoji(t))); } })
+      : h('span', { class: 'tc-emo' }, tripEmoji(t)),
+    h('span', { class: 'tc-txt' }, h('b', null, t.title), h('span', { class: 'tc-when' }, t.dates || ''), t.place ? h('span', { class: 'tc-where' }, t.place) : null));
 }
+const tripEmoji = t => TRIP_TAGS[tripTags(t)[0]] || '🧳';
 const TRIP_TAGS = { 'КИ': '🤸', 'телесное': '🫂', 'танец': '💃', 'тишина': '🧘', 'импро': '🎭', 'творчество': '🎨', 'тепло': '🌴', 'природа': '🌲' };
 const tripTags = t => (Array.isArray(t.tags) ? t.tags : []).map(String);
 // история по поездкам (как у событий): листается по списку, сам не перелистывает
@@ -1328,15 +1330,13 @@ function renderTrips() {
   const entry = flat.length ? h('button', { class: 'st st-entry', type: 'button', 'data-f': 'trip-stories', 'aria-label': 'Поездки историями',
     onclick: () => openTripStory(flat, flat[0]) },
     h('div', { class: 'st-ring' }, h('div', { class: 'st-in' }, h('img', { src: 'pupa.jpg', alt: '' }))), h('span', null, 'Истории')) : null;
-  return [h('h2', { class: 'trips-h' }, 'Поездки'),
-    h('p', { class: 'note' }, 'Выезды на несколько дней: лагеря контактной импровизации, ретриты, фестивали. Собираю вручную, даты и цены — со страниц организаторов' + (S.trips.updated ? `, проверено ${S.trips.updated}` : '') + '.'),
+  return [h('h2', { class: 'trips-h' }, 'Поездки', h('small', null, S.trips.updated ? ` · проверено ${S.trips.updated}` : '')),
     seasons.length > 1 ? h('div', { class: 'chips' }, seasons.map(x => h('button', { type: 'button', class: 'chip' + (x === cur ? ' on' : ''),
       'data-f': 'season-' + x.id, 'aria-pressed': String(x === cur), onclick: () => { S.season = x.id; S.tripTags = new Set(); syncUrl(true); render('season-' + x.id); } }, x.title))) : null,
     h('div', { class: 'weekrow' }, h('section', { class: 'sum' },
       h('h2', null, `${cur.title.replace(/^\S+\s/, '')}: ${S.tripTags.size ? `${shown.length} из ${all.length}` : all.length} ${plural(all.length, 'поездка', 'поездки', 'поездок')}`),
-      tiles.length ? h('div', { class: 'tiles' }, tiles) : null,
-      cur.lead ? h('div', { class: 'rec' }, cur.lead) : null), entry),
-    h('div', { class: 'triplist' }, groups.length ? groups.map(([name, l]) => [h('h3', { class: 'dh' }, name), l.map(t => tripCard(t, flat))])
+      tiles.length ? h('div', { class: 'tiles' }, tiles) : null), entry),
+    h('div', { class: 'triplist' }, groups.length ? groups.map(([name, l]) => [h('h3', { class: 'dh' }, name), h('div', { class: 'tgrid' }, l.map(t => tripCard(t, flat)))])
       : h('p', { class: 'note' }, 'По выбранным занятиям поездок нет'))];
 }
 function renderSources() {
@@ -1496,7 +1496,7 @@ function drawStory(dir) {
   const slide = h('div', { class: 'sv-slide', 'data-image-state': img ? 'loading' : 'fallback' },
     backdrop, emoji,
     e.trip ? h('div', { class: 'sv-text' },  // поездка: даты, место, цена, что внутри; кнопка — на сайт организатора
-      h('div', { class: 'sv-when' }, e.dates || ''),
+      h('div', { class: 'sv-when' }, [e.dates, e.kind, e.status].filter(Boolean).join(' · ')),
       h('h3', null, e.title),
       e.place ? h('div', { class: 'sv-sub' }, e.place) : null,
       e.price ? h('div', { class: 'sv-sub' }, e.price) : null,
