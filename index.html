@@ -153,6 +153,11 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .monthcut{display:block;width:100%;margin:14px 0 4px;padding:12px;border:1px dashed var(--cut-line);border-radius:12px;background:var(--accent-soft);color:var(--accent-dark);font-weight:600;font-size:14px}
 .foot{margin:28px 4px 8px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 .foot a,.about a{color:var(--accent-dark)}
+.trip-kind{font-size:12px;color:var(--muted);margin-bottom:4px}
+.trip-when{font-weight:600;color:var(--accent-dark)}
+.trip-about{margin:8px 0 0;line-height:1.45}
+.trip-note{font-style:italic}
+.trips h2{margin:4px 0 6px}
 .about{max-width:640px;margin:8px auto;line-height:1.5}
 .feed.col-about{max-width:640px}
 .feed .foot{margin:28px 0 8px}
@@ -379,6 +384,10 @@ if (PUBLIC && !LOCKED && !APP_KEY) {
     const b = document.createElement('button');
     b.className = 'tab'; b.type = 'button'; b.dataset.tab = 'sources'; b.textContent = 'Источники';
     t.before(b);
+    // поездки — длинные выезды: новогодние лагеря, ретриты, летние фестивали (Вова 12.12)
+    const tr = document.createElement('button');
+    tr.className = 'tab'; tr.type = 'button'; tr.dataset.tab = 'trips'; tr.textContent = 'Поездки';
+    b.before(tr);
   }
 }
 // открытое мини-приложение «Пупа» (piofant.github.io/pupa): events.json без шифра, интересы из #i=…&c=…, без действий
@@ -1228,6 +1237,42 @@ function openSource(x) {
   document.addEventListener('keydown', esc);
   const b = card.querySelector('.btn.pri') || card.querySelector('.srcpop-x'); if (b) b.focus();
 }
+// ---------- поездки (Вова 12.12): выезды на несколько дней — Новый год и январь, лето; данные — trips.json, собраны вручную ----------
+const TRIP_REG = [['spb', 'В Петербурге'], ['msk', 'В Москве'], ['russia', 'Поехать по России'], ['abroad', 'За границу']];
+function loadTrips() {
+  if (S.trips || S.tripsBusy) return;
+  S.tripsBusy = true;
+  fetch('trips.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.reject())
+    .then(j => { S.trips = j; }, () => { S.trips = { error: true }; })
+    .finally(() => { S.tripsBusy = false; if (S.tab === 'trips') render(); });
+}
+function tripCard(t) {
+  const url = /^https?:\/\//i.test(t.url || '') ? t.url : '';
+  return h('div', { class: 'card trip' + (t.status === 'прошло' ? ' past' : '') },
+    h('div', { class: 'trip-kind' }, [t.kind, t.status].filter(Boolean).join(' · ')),
+    h('h3', null, t.title),
+    h('div', { class: 'trip-when' }, t.dates || ''),
+    h('div', { class: 'meta' }, [t.place, t.price].filter(Boolean).join(' · ')),
+    t.about ? h('p', { class: 'trip-about' }, t.about) : null,
+    t.note ? h('div', { class: 'meta trip-note' }, t.note) : null,
+    h('div', { class: 'badges' }, (t.tags || []).map(x => h('span', { class: 'badge' }, x))),
+    url ? h('div', { class: 'acts' }, h('a', { class: 'btn', href: url, onclick: ev => { ev.preventDefault(); openUrl(url); } }, 'Подробнее')) : null);
+}
+function renderTrips() {
+  loadTrips();
+  if (!S.trips) return h('div', { class: 'state' }, 'Загружаю…');
+  const seasons = (S.trips.seasons || []).filter(x => x.items && x.items.length);
+  if (S.trips.error || !seasons.length) return h('div', { class: 'state' }, 'Подборка поездок пока не собралась, загляни позже');
+  const cur = seasons.find(x => x.id === S.season) || seasons[0];
+  const groups = TRIP_REG.map(([code, name]) => [name, cur.items.filter(t => t.region === code)]).filter(([, l]) => l.length);
+  return [h('div', { class: 'about trips' },
+    h('h2', null, 'Поездки'),
+    h('p', { class: 'note' }, 'Выезды на несколько дней: лагеря контактной импровизации, ретриты, фестивали. Собираю вручную, даты и цены — со страниц организаторов' + (S.trips.updated ? `, проверено ${S.trips.updated}` : '') + '.'),
+    seasons.length > 1 ? h('div', { class: 'chips' }, seasons.map(x => h('button', { type: 'button', class: 'chip' + (x === cur ? ' on' : ''),
+      'aria-pressed': String(x === cur), onclick: () => { S.season = x.id; render(); } }, x.title))) : null,
+    cur.lead ? h('p', null, cur.lead) : null,
+    groups.map(([name, list]) => [h('h3', null, name), list.map(tripCard)]))];
+}
 function renderSources() {
   let list = S.data.sources;
   if (!list || !list.length) return h('div', { class: 'state' }, 'Список источников появится после ближайшего сбора');
@@ -1509,11 +1554,12 @@ function render(focusKey) {
   } else kids = S.tab === 'about' ? h('div', { class: 'feed' }, renderAbout())
     : S.tab === 'src' ? h('div', { class: 'feed' }, PUPA ? renderAbout() : renderSources())
     : S.tab === 'sources' ? h('div', { class: 'feed' }, renderSources())
+    : S.tab === 'trips' ? h('div', { class: 'feed col-about' }, renderTrips())
     : S.tab === 'cal' ? [summary(), askBar(), renderCal()]  // строка «Спросить» — перед календарём (Вова 07.12)  // истории — только в ленте (Вова 06.12)
     : h('div', { class: 'feed' }, storiesBar(), summary(), renderFeed());  // в ленте сводка — в той же колонке, что и карточки
   const a = document.activeElement, fk = focusKey || (a && a.dataset && a.dataset.f); // keep keyboard focus across re-renders
   if (PUPA && S.data) {  // подвал — в той же колонке, что и содержимое вкладки
-    const about = S.tab === 'src' || S.tab === 'about';
+    const about = S.tab === 'src' || S.tab === 'about' || S.tab === 'trips';
     if (S.tab === 'cal') kids = [kids, footer(false)];
     else kids = h('div', { class: about ? 'feed col-about' : 'feed' }, kids, footer(about));
   }
