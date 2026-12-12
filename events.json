@@ -12099,7 +12099,7 @@
     },
     {
      "key": "1280a37fc978",
-     "title": "Каддл с горячим какао",
+     "title": "Каддл с какао",
      "date": "2026-12-13",
      "time": "17:30",
      "place": null,
@@ -13274,6 +13274,32 @@
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
+     "key": "0f399850d43b",
+     "title": "Показ фильма «Анабар»",
+     "date": "2026-12-15",
+     "time": "20:00",
+     "place": "Лампопо, кинорюмочная",
+     "price": "вход свободный",
+     "link": "https://t.me/lampopo_bar/668",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0f399850d43b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T20:45:03+03:00"
+    },
+    {
      "key": "eb1033917853",
      "title": "Концерт «Скрипичная феерия: танцы Европы»",
      "date": "2026-12-15",
@@ -13906,13 +13932,14 @@
      "author": "LeMoor Cloob инфо",
      "author_url": "https://t.me/lemoorcloob",
      "image": "https://piofant.github.io/pupa/img/e8350c2cba06e26f.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "последний в этом году",
      "keys": [
       "78b6cb112804",
       "6c8181a0bf25",
       "cef2cf62d343",
-      "860e52a0fdce"
+      "860e52a0fdce",
+      "d9b79bc01bda"
      ],
      "known": null,
      "about": "Практикум тактильного общения клуба LeMoor Cloob, 19:30–23:00.",
@@ -14131,6 +14158,32 @@
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
+     "key": "1ebbbae38276",
+     "title": "Роспись деревянных спилов",
+     "date": "2026-12-17",
+     "time": "19:00",
+     "place": "Студия «Волио», Москва",
+     "price": "3900 ₽",
+     "link": "https://volio.timepad.ru/event/4357367/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4357367/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/2578dcb2e9cfc73b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1ebbbae38276"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T20:45:03+03:00"
+    },
+    {
      "key": "358ede3d629c",
      "title": "Тиснение по фольге: армянские мотивы",
      "date": "2026-12-17",
@@ -14292,6 +14345,33 @@
      "known": null,
      "about": "Рок-квартирник со свободным микрофоном для музыкантов и желающих. Можно попросить сыграть рок-классику, спеть, выйти на сцену со своим инструментом и пообщаться с профессионалами.",
      "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
+     "key": "fe89d4d2fd37",
+     "title": "«Ананасы в шампанском»: поэтический бурлеск",
+     "date": "2026-12-18",
+     "time": null,
+     "place": "Дом Винтажной Музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7297",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fe89d4d2fd37"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T20:45:03+03:00"
     },
     {
      "key": "5cf71aeb050c",
@@ -14613,6 +14693,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-23T12:45:07+03:00"
+    },
+    {
+     "key": "c2d6584d2376",
+     "title": "Объёмная новогодняя картина с фигурками",
+     "date": "2026-12-18",
+     "time": "19:00",
+     "place": "Студия «Волио», Москва",
+     "price": "4200 ₽",
+     "link": "https://volio.timepad.ru/event/4357376/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4357376/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/5dd02a596b939a8f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c2d6584d2376"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T20:45:03+03:00"
     },
     {
      "key": "cd49689c71b0",
@@ -20247,8 +20353,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-12T16:45:00+03:00",
-     "events": 258,
+     "last_post": "2026-12-12T20:45:03+03:00",
+     "events": 260,
      "cats": [
       "craft",
       "watch"
@@ -20292,7 +20398,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-12T14:47:02+03:00",
+     "last_post": "2026-12-12T17:27:40+03:00",
      "events": 8,
      "cats": [
       "body"
@@ -20351,7 +20457,7 @@
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
-     "last_post": "2026-12-11T11:29:10+03:00",
+     "last_post": "2026-12-12T19:47:26+03:00",
      "events": 5,
      "cats": [
       "body",
@@ -20378,6 +20484,22 @@
      "known": null,
      "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
      "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
+    },
+    {
+     "title": "Лампопо | кинорюмочная",
+     "username": "lampopo_bar",
+     "kind": "extra",
+     "last_post": "2026-12-12T17:33:53+03:00",
+     "events": 4,
+     "cats": [
+      "watch",
+      "circles",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
+     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
      "title": "Sense Cuddle Канал",
@@ -20412,26 +20534,10 @@
      "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
-     "title": "Лампопо | кинорюмочная",
-     "username": "lampopo_bar",
-     "kind": "extra",
-     "last_post": "2026-12-10T14:35:33+03:00",
-     "events": 3,
-     "cats": [
-      "watch",
-      "circles",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
-     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
-    },
-    {
      "title": "Банка джема",
      "username": "banka_jam",
      "kind": "extra",
-     "last_post": "2026-12-10T11:56:21+03:00",
+     "last_post": "2026-12-12T18:17:18+03:00",
      "events": 2,
      "cats": [
       "music",
@@ -20442,6 +20548,21 @@
      "known": null,
      "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
      "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
+    },
+    {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-12T17:24:39+03:00",
+     "events": 2,
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Гитарник",
@@ -20456,20 +20577,6 @@
      "known": null,
      "about": "Гитарник собирает людей вокруг музыки: кто-то выходит играть, кто-то приходит послушать, а вместе получается самый уютный вечер 🫂 По всем вопросам: @julsrxo Мы есть во Вконтакте: https://vk.ru/gitarnik_moscow Наш английский клуб: https://t.me/engspbud",
      "image": "https://piofant.github.io/pupa/img/92be1ca4e9fa6ac5.jpg"
-    },
-    {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-12T14:20:35+03:00",
-     "events": 1,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Потанцуем полежим ⚪️",
@@ -20490,7 +20597,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-12T14:11:17+03:00",
+     "last_post": "2026-12-12T18:12:05+03:00",
      "events": 1,
      "cats": [
       "body",
@@ -20632,7 +20739,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-11T11:30:01+03:00",
+     "last_post": "2026-12-12T16:50:20+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
