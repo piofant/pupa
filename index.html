@@ -1195,7 +1195,7 @@ function footer(about) {
   return h('footer', { class: 'foot' },
     h('div', { class: 'fchips' },
       about ? null : chip(BOT_URL, ava('pupa.jpg'), 'Телеграм-бот Пупы', '@' + BOT + ', подборки в чат'),
-      chip(AUTHOR_URL, ava(BLOG_AVA), 'Сделал Вова', 'пиши идеи, вопросы и свои места'),
+      chip(AUTHOR_URL, ava('vova.jpg'), 'Сделал Вова', 'пиши идеи, вопросы и свои места'),
       PUPA ? chip(AI_URL, h('span', { class: 'fic', 'aria-hidden': 'true' }, '{ }'), 'Открытый MCP', 'Пупа в Claude, Codex, Cursor') : null,
       chip(BLOG_URL, ava(BLOG_AVA), 'Блог Вовы', 'piofant.github.io')),
     h('div', { class: 'footrow' },
