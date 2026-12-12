@@ -600,7 +600,9 @@
      "keys": [
       "8510c3a535c5",
       "d092999a069b",
-      "983a07e4dcd3"
+      "983a07e4dcd3",
+      "033280c79fe1",
+      "244680f82003"
      ],
      "known": null,
      "about": "Ecstatic Dance в ТОТ Сенная: танцевальный вечер с DJ Stasis, Юлей и Валерой, свободное движение под музыку.",
@@ -844,33 +846,6 @@
      "known": null,
      "about": null,
      "found": "2026-12-07T08:30:00+03:00"
-    },
-    {
-     "key": "033280c79fe1",
-     "title": "Экстатик-дэнс (перепродажа билета)",
-     "date": "2026-12-12",
-     "time": null,
-     "place": null,
-     "price": "1500 ₽",
-     "link": "https://t.me/lifeisecstatic/5794",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "LIFE IS ECSTATIC — чат",
-     "author_url": "https://t.me/LifeisEcstaticchat",
-     "image": "https://piofant.github.io/pupa/img/7395d1dabc770646.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "033280c79fe1",
-      "244680f82003"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-09T20:30:01+03:00"
     },
     {
      "key": "ba15285a83f4",
@@ -1484,13 +1459,13 @@
      "found": "2026-12-08T12:30:00+03:00"
     },
     {
-     "key": "c04da6ca0295",
-     "title": "Секси-игротека в SensCafe",
+     "key": "55014c5ef0ad",
+     "title": "Секси-нетворкинг-игротека с Томой",
      "date": "2026-12-13",
      "time": "14:00",
      "place": "SensCafe",
      "price": "тариф тайм-кафе + донат ведущей",
-     "link": "https://t.me/sensualcafe/8896",
+     "link": "https://t.me/sensualcafe/8926",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -1504,6 +1479,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "55014c5ef0ad",
       "c04da6ca0295"
      ],
      "known": null,
@@ -1590,7 +1566,8 @@
      "keys": [
       "1d6000d5cb3f",
       "d8ddd1a0cf52",
-      "4edede5950f1"
+      "4edede5950f1",
+      "57abe3fd9149"
      ],
      "known": null,
      "about": "Практика для девушек с элементами танца живота и трайбла: теория по психосоматике, обсуждение сексуальности, проработка мышц, этническая музыка, фотограф. Танцевальный опыт не нужен. Лимит 15 мест.",
@@ -1650,6 +1627,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-02T20:30:00+03:00"
+    },
+    {
+     "key": "12c3ae2a623b",
+     "title": "Телесный класс в обни-доме",
+     "date": "2026-12-13",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cuddlepiter/5609",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "12c3ae2a623b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T20:30:02+03:00"
     },
     {
      "key": "5de04607f70c",
@@ -2269,13 +2272,13 @@
      "found": "2026-12-11T08:30:00+03:00"
     },
     {
-     "key": "beb3c1f4a5ba",
-     "title": "Классические наброски",
+     "key": "aa2501bc2864",
+     "title": "Вечер набросков в Каледонском Лесу",
      "date": "2026-12-13",
      "time": "19:00",
      "place": "Каледонский Лес, средний зал",
-     "price": "вход и donation свободные",
-     "link": "https://t.me/kl_les/5513",
+     "price": "донейшн",
+     "link": "https://t.me/kl_les/5545",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -2288,6 +2291,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "aa2501bc2864",
       "beb3c1f4a5ba"
      ],
      "known": null,
@@ -5086,6 +5090,33 @@
      "found": "2026-12-11T16:30:00+03:00"
     },
     {
+     "key": "db2aced6ccde",
+     "title": "Открытый Диалог Бома — последний в этом году",
+     "date": "2026-12-19",
+     "time": "17:00",
+     "place": "Санкт-Петербург, Лиговский проспект, 83Г",
+     "price": "1000 ₽",
+     "link": "https://t.me/dialogboma/119",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "calm"
+     ],
+     "adult": false,
+     "author": "ГОВОРИ",
+     "author_url": "https://t.me/dialogboma",
+     "image": null,
+     "hot": true,
+     "hot_reason": "последний Диалог года, открытый формат",
+     "keys": [
+      "db2aced6ccde"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T20:30:02+03:00"
+    },
+    {
      "key": "827e8e833624",
      "title": "Книжный клуб: свободный микрофон",
      "date": "2026-12-19",
@@ -5907,6 +5938,33 @@
      "known": null,
      "about": "Зимний концерт оркестра Ensemble, Assemble! с хором Lumos. В программе «Полонез» Чайковского, «Зима» Вивальди, новогодний свинг и мелодии из кинофильмов.",
      "found": "2026-12-11T20:30:03+03:00"
+    },
+    {
+     "key": "3a39ee906a12",
+     "title": "Спектакль-альманах «Семь историй о чудесах»",
+     "date": "2026-12-20",
+     "time": "19:00",
+     "place": "Ломоносова, 9, актовый зал (аудитория 1222)",
+     "price": null,
+     "link": "https://t.me/muzclubitmo/485",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Музклуб ИТМО",
+     "author_url": "https://t.me/muzclubitmo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3a39ee906a12"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T20:30:02+03:00"
     },
     {
      "key": "fd9e460e9e64",
@@ -8197,6 +8255,35 @@
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
+     "key": "2fb9966c356b",
+     "title": "Ecstatic Woman: женская встреча с какао и танцем",
+     "date": "2026-12-27",
+     "time": "13:00",
+     "place": "лофт Хвоя (Севкабель)",
+     "price": "2300–3500 ₽",
+     "link": "https://t.me/ecstaticdancespb/2432",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "music",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Ecstatic Dance Spb",
+     "author_url": "https://t.me/ecstaticdancespb",
+     "image": "https://piofant.github.io/pupa/img/fb2b2c3b2898d920.jpg",
+     "hot": true,
+     "hot_reason": "праздник зимнего солнцестояния, мало мест по ранней цене",
+     "keys": [
+      "2fb9966c356b",
+      "cfa9cfc7dcce"
+     ],
+     "known": null,
+     "about": "Женская встреча с практиками, аутентичным звучанием и ecstatic dance в зале с видом на залив. Дресс-код — красный.",
+     "found": "2026-12-08T12:30:00+03:00"
+    },
+    {
      "key": "3ba1c73f294a",
      "title": "Книжный клуб Obni(me): «Бенджамин Баттон» под живую музыку",
      "date": "2026-12-27",
@@ -8274,32 +8361,6 @@
      "known": null,
      "about": "Лаборатория перформанса «Игры» режиссёра Никиты Васильева в Доме Радио. Участников отбирают заранее по видеовизитке до минуты.",
      "found": "2026-12-03T08:30:00+03:00"
-    },
-    {
-     "key": "cfa9cfc7dcce",
-     "title": "Ecstatic Woman: женская встреча",
-     "date": "2026-12-27",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/ecstaticdancespb/2422",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Ecstatic Dance Spb",
-     "author_url": "https://t.me/ecstaticdancespb",
-     "image": "https://piofant.github.io/pupa/img/fb2b2c3b2898d920.jpg",
-     "hot": true,
-     "hot_reason": "праздничный формат раз в сезон",
-     "keys": [
-      "cfa9cfc7dcce"
-     ],
-     "known": null,
-     "about": "Женская встреча с практиками, аутентичным звучанием и ecstatic dance в зале с видом на залив. Дресс-код — красный.",
-     "found": "2026-12-08T12:30:00+03:00"
     },
     {
      "key": "dfe008487a4b",
@@ -9614,6 +9675,33 @@
      "found": "2026-12-10T16:30:13+03:00"
     },
     {
+     "key": "973b19583d1a",
+     "title": "Комедийное шоу «Плохие свидания» в Триглинках",
+     "date": "2027-01-22",
+     "time": null,
+     "place": "Триглинки",
+     "price": null,
+     "link": "https://t.me/triglinki/10794",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "973b19583d1a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T20:30:02+03:00"
+    },
+    {
      "key": "d5e74176d87a",
      "title": "Практикум с йогой «Свидание с собой»",
      "date": "2027-01-23",
@@ -9726,7 +9814,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-12T16:30:03+03:00",
+     "last_post": "2026-12-12T20:30:02+03:00",
      "events": 204,
      "cats": [
       "craft",
@@ -9742,11 +9830,10 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-12T16:16:05+03:00",
-     "events": 16,
+     "last_post": "2026-12-12T20:06:48+03:00",
+     "events": 17,
      "cats": [
-      "watch",
-      "circles"
+      "watch"
      ],
      "adult": false,
      "known": null,
@@ -9757,7 +9844,7 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-12T09:27:01+03:00",
+     "last_post": "2026-12-12T18:52:18+03:00",
      "events": 15,
      "cats": [
       "body",
@@ -9817,8 +9904,8 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-12T15:18:25+03:00",
-     "events": 9,
+     "last_post": "2026-12-12T18:55:08+03:00",
+     "events": 10,
      "cats": [
       "body",
       "dance",
@@ -9849,7 +9936,7 @@
      "username": "lifeisecstatic",
      "kind": "extra",
      "last_post": "2026-12-12T08:01:54+03:00",
-     "events": 8,
+     "events": 7,
      "cats": [
       "dance",
       "calm",
@@ -9924,11 +10011,11 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-11T18:05:30+03:00",
+     "last_post": "2026-12-12T19:51:03+03:00",
      "events": 4,
      "cats": [
-      "dance",
       "calm",
+      "dance",
       "music",
       "circles"
      ],
@@ -9987,6 +10074,37 @@
      "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
     },
     {
+     "title": "ГОВОРИ",
+     "username": "dialogboma",
+     "kind": "extra",
+     "last_post": "2026-12-12T16:41:07+03:00",
+     "events": 3,
+     "cats": [
+      "circles",
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Исследование процесса мышления путём диалога. На основе методов, разработанных квантовым физиком Дэвидом Бомом. Живые встречи. Следите за расписанием. Куратор проекта — Андрей Черепанов @cherepashka",
+     "image": "https://piofant.github.io/pupa/img/389b2826700d0759.jpg"
+    },
+    {
+     "title": "Музклуб ИТМО",
+     "username": "muzclubitmo",
+     "kind": "extra",
+     "last_post": "2026-12-12T18:21:52+03:00",
+     "events": 3,
+     "cats": [
+      "music",
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "You can view and join @muzclubitmo right away.",
+     "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
+    },
+    {
      "title": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
      "username": "improschoolspb",
      "kind": "extra",
@@ -10016,21 +10134,6 @@
      "image": "https://piofant.github.io/pupa/img/2672203dbc202e97.jpg"
     },
     {
-     "title": "ГОВОРИ",
-     "username": "dialogboma",
-     "kind": "extra",
-     "last_post": "2026-12-10T20:47:07+03:00",
-     "events": 2,
-     "cats": [
-      "circles",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Исследование процесса мышления путём диалога. На основе методов, разработанных квантовым физиком Дэвидом Бомом. Живые встречи. Следите за расписанием. Куратор проекта — Андрей Черепанов @cherepashka",
-     "image": "https://piofant.github.io/pupa/img/389b2826700d0759.jpg"
-    },
-    {
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
@@ -10049,7 +10152,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-11T19:52:13+03:00",
+     "last_post": "2026-12-12T19:02:05+03:00",
      "events": 2,
      "cats": [
       "craft"
@@ -10058,21 +10161,6 @@
      "known": null,
      "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
      "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
-    },
-    {
-     "title": "Музклуб ИТМО",
-     "username": "muzclubitmo",
-     "kind": "extra",
-     "last_post": "2026-12-11T17:06:43+03:00",
-     "events": 2,
-     "cats": [
-      "music",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "You can view and join @muzclubitmo right away.",
-     "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
     },
     {
      "title": "Чаща Попроще",
@@ -10180,7 +10268,7 @@
      "title": "Гитарники СПб",
      "username": "gitarniki_spb",
      "kind": "extra",
-     "last_post": "2026-12-11T21:31:32+03:00",
+     "last_post": "2026-12-12T16:42:54+03:00",
      "events": 1,
      "cats": [
       "music",
@@ -10195,7 +10283,7 @@
      "title": "Импров+",
      "username": "improvplus",
      "kind": "folder",
-     "last_post": "2026-12-08T23:10:00+03:00",
+     "last_post": "2026-12-12T19:20:56+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -10546,7 +10634,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-12T12:00:55+03:00",
+     "last_post": "2026-12-12T18:03:50+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
