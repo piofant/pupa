@@ -476,8 +476,8 @@
      "author": "НОТАБЕНЕ — плейбэк-театр",
      "author_url": "https://t.me/playback_notabene",
      "image": "https://piofant.github.io/pupa/img/4b851aa7ab4f0ae7.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "последний перформанс в этом году",
      "keys": [
       "73580f6939e7",
       "b0355ac9644b",
@@ -489,7 +489,8 @@
       "34b4e498bec2",
       "8c16445bf6f5",
       "70a6868bbfa4",
-      "ba0852b9d1a8"
+      "ba0852b9d1a8",
+      "c442d54faa4c"
      ],
      "known": null,
      "about": null,
@@ -819,32 +820,6 @@
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
-     "key": "244680f82003",
-     "title": "Ecstatic dance Vankavanka",
-     "date": "2026-12-12",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/lifeisecstatic/5794",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
-     "author_url": "https://t.me/lifeisecstatic",
-     "image": "https://piofant.github.io/pupa/img/7395d1dabc770646.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "244680f82003"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-09T20:30:01+03:00"
-    },
-    {
      "key": "14ca5c55a865",
      "title": "Клуб пиздатых пацанов",
      "date": "2026-12-12",
@@ -869,6 +844,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-07T08:30:00+03:00"
+    },
+    {
+     "key": "033280c79fe1",
+     "title": "Экстатик-дэнс (перепродажа билета)",
+     "date": "2026-12-12",
+     "time": null,
+     "place": null,
+     "price": "1500 ₽",
+     "link": "https://t.me/lifeisecstatic/5794",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "LIFE IS ECSTATIC — чат",
+     "author_url": "https://t.me/LifeisEcstaticchat",
+     "image": "https://piofant.github.io/pupa/img/7395d1dabc770646.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "033280c79fe1",
+      "244680f82003"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-09T20:30:01+03:00"
     },
     {
      "key": "ba15285a83f4",
@@ -3200,6 +3202,32 @@
      "found": "2026-12-10T16:30:13+03:00"
     },
     {
+     "key": "1f1765077c35",
+     "title": "Чайная дегустация от «Спешалти»",
+     "date": "2026-12-15",
+     "time": "18:00",
+     "place": "Московский рынок, Решетникова 12, 1 этаж у корнера «Мой чай»",
+     "price": "бесплатно",
+     "link": "https://moskovskiy-rynok.timepad.ru/event/4355233/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://moskovskiy-rynok.timepad.ru/event/4355233/",
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "Московский Рынок",
+     "author_url": "https://moskovskiy-rynok.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/81d680b53b91ccb1.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1f1765077c35"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:30:03+03:00"
+    },
+    {
      "key": "b57e98cf67fb",
      "title": "Вышивка крестиком «Ёлочная игрушка»",
      "date": "2026-12-15",
@@ -3356,6 +3384,32 @@
      "known": null,
      "about": "Мастер-класс по упаковке подарков из подручных материалов: газет, обрезков бумаги, кружева, бусин, ореховой скорлупы. Показывают приёмы, участники упаковывают принесённые с собой подарки.",
      "found": "2026-11-21T20:30:00+03:00"
+    },
+    {
+     "key": "956fbcb74a62",
+     "title": "Мастер-класс: новогодний обвес из глины",
+     "date": "2026-12-15",
+     "time": "19:00",
+     "place": "Московский рынок, Решетникова 12, 2 этаж",
+     "price": "бесплатно",
+     "link": "https://moskovskiy-rynok.timepad.ru/event/4355170/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://moskovskiy-rynok.timepad.ru/event/4355170/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Московский Рынок",
+     "author_url": "https://moskovskiy-rynok.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/ed9e5c714edca484.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "956fbcb74a62"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:30:03+03:00"
     },
     {
      "key": "67534f94a5bd",
@@ -5301,6 +5355,33 @@
      "found": "2026-12-09T16:30:00+03:00"
     },
     {
+     "key": "4c5f42e545a1",
+     "title": "Спектакль «Две пьесы. Две эпохи»",
+     "date": "2026-12-19",
+     "time": "16:00",
+     "place": "Библиотека № 2 им. Л.Н. Толстого, 6-я линия В.О., 17",
+     "price": "бесплатно",
+     "link": "https://lib-tolstogo.timepad.ru/event/4350600/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://lib-tolstogo.timepad.ru/event/4350600/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Библиотека № 2 им. Л.Н. Толстого",
+     "author_url": "https://lib-tolstogo.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/710bc7189a70013e.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4c5f42e545a1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:30:03+03:00"
+    },
+    {
      "key": "73c89b760680",
      "title": "Демон театральности",
      "date": "2026-12-19",
@@ -5408,6 +5489,32 @@
      "known": null,
      "about": "Спектакль по мотивам пьесы Т. Авис «Горечь меда»: история девочки Нюши, её дружбы в глухой деревне и спасения молодого парня. Идёт 1 час 30 минут без антракта. 16+.",
      "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
+     "key": "b9d19598569e",
+     "title": "Мастерская вышивки: ёлочные игрушки",
+     "date": "2026-12-19",
+     "time": "12:00",
+     "place": "Библиотека «Полка», пр. Большевиков, 8",
+     "price": "бесплатно",
+     "link": "https://bibliotekapolka.timepad.ru/event/4357106/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://bibliotekapolka.timepad.ru/event/4357106/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека \"Полка\"",
+     "author_url": "https://bibliotekapolka.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/72bee7eddc0730e2.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b9d19598569e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:30:03+03:00"
     },
     {
      "key": "606749d0e0ec",
@@ -5828,6 +5935,32 @@
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
+     "key": "6859a5db3961",
+     "title": "Цианотипия: новогодняя открытка",
+     "date": "2026-12-20",
+     "time": "14:30",
+     "place": "Triglinki art-residence",
+     "price": "2100 ₽",
+     "link": "https://t.me/triglinki/10793",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6859a5db3961"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:30:03+03:00"
+    },
+    {
      "key": "8d83a95bfbce",
      "title": "Shadow Ecstatic Dance",
      "date": "2026-12-20",
@@ -6020,6 +6153,33 @@
      "found": "2026-12-05T12:30:03+03:00"
     },
     {
+     "key": "cdfc0a9fe699",
+     "title": "Премьера «Чайка. Чехов. Комедия»",
+     "date": "2026-12-20",
+     "time": "19:00",
+     "place": "Малый театр кукол, Лиговский пр., 267 к2",
+     "price": "бесплатно",
+     "link": "https://fgbou-vo-spbgmtu-korabelk.timepad.ru/event/4350139/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fgbou-vo-spbgmtu-korabelk.timepad.ru/event/4350139/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Отдел культурно-массовых мероприятий ФГБОУ ВО СПбГМТУ",
+     "author_url": "https://fgbou-vo-spbgmtu-korabelk.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a16c18f7d1bf07c3.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cdfc0a9fe699"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:30:03+03:00"
+    },
+    {
      "key": "434c932151d4",
      "title": "«ДаблДи»: новогодний импров-спектакль",
      "date": "2026-12-20",
@@ -6098,6 +6258,32 @@
      "known": null,
      "about": "Вязальная встреча и новогодний шеринг пряжи: можно принести лишнюю пряжу и взять другую. Участники свяжут «бабушкин квадратик» и превратят его в ёлочку с сюрпризом.",
      "found": "2026-12-03T20:30:06+03:00"
+    },
+    {
+     "key": "0387fde013fb",
+     "title": "Клуб корейской литературы «Ураган слов»",
+     "date": "2026-12-20",
+     "time": "13:00",
+     "place": "Библиотека № 2 им. Л.Н. Толстого, 6-я линия В.О., 17",
+     "price": "бесплатно",
+     "link": "https://lib-tolstogo.timepad.ru/event/4350605/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://lib-tolstogo.timepad.ru/event/4350605/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Библиотека № 2 им. Л.Н. Толстого",
+     "author_url": "https://lib-tolstogo.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/2fde7adcaa713898.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0387fde013fb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:30:03+03:00"
     },
     {
      "key": "2d5f5386f8be",
@@ -6520,6 +6706,34 @@
      "found": "2026-11-18T08:30:00+03:00"
     },
     {
+     "key": "5bf4ba9dea84",
+     "title": "Комиксотерапия страхов",
+     "date": "2026-12-23",
+     "time": "18:30",
+     "place": "Открытая гостиная",
+     "price": "бесплатно",
+     "link": "https://t.me/open_living/3264",
+     "source": "Пост в канале",
+     "signup_url": "https://otkrytaya-gostinaya.timepad.ru/event/4309301/",
+     "cats": [
+      "craft",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Гостиная: открыто",
+     "author_url": "https://t.me/open_living",
+     "image": "https://piofant.github.io/pupa/img/bac510090216f4ea.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5bf4ba9dea84",
+      "f9decf2117f2"
+     ],
+     "known": null,
+     "about": "Встреча о том, как творчество помогает справляться со стрессом. Участники создают мини-комикс о своём страхе. Ведёт поведенческий психолог Анастасия Лукьянова, навыки рисования не нужны, 6+.",
+     "found": "2026-11-16T20:30:04+03:00"
+    },
+    {
      "key": "0c4288baca9f",
      "title": "Интегральное исчисление, фильм 1: «Узоры интеграла»",
      "date": "2026-12-23",
@@ -6626,32 +6840,6 @@
      "known": null,
      "about": "Мастер-класс по сборке браслета из акриловых и хрустальных бусин, ракушек и подвесок (бабочки, звёздочки, сердечки). Объясняют сочетание цветов и форм и технику сборки. Опыт не нужен.",
      "found": "2026-12-11T16:30:00+03:00"
-    },
-    {
-     "key": "f9decf2117f2",
-     "title": "Комиксотерапия страхов",
-     "date": "2026-12-23",
-     "time": "18:30",
-     "place": "Открытая Гостиная, Литейный пр. 17-19",
-     "price": "бесплатно",
-     "link": "https://otkrytaya-gostinaya.timepad.ru/event/4309301/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://otkrytaya-gostinaya.timepad.ru/event/4309301/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Открытая Гостиная",
-     "author_url": "https://otkrytaya-gostinaya.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/bac510090216f4ea.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "f9decf2117f2"
-     ],
-     "known": null,
-     "about": "Встреча о том, как творчество помогает справляться со стрессом. Участники создают мини-комикс о своём страхе. Ведёт поведенческий психолог Анастасия Лукьянова, навыки рисования не нужны, 6+.",
-     "found": "2026-11-16T20:30:04+03:00"
     },
     {
      "key": "c668a1f48c2a",
@@ -7668,6 +7856,32 @@
      "found": "2026-12-06T16:30:03+03:00"
     },
     {
+     "key": "9faee41c05e5",
+     "title": "«Новогодняя отдушина» для ухаживающих за пожилыми родными",
+     "date": "2026-12-26",
+     "time": "12:00",
+     "place": "Библиотека Кировских островов, Кемская ул., 8/3",
+     "price": "бесплатно",
+     "link": "https://biblioteka-kirovskih-ostr.timepad.ru/event/4357108/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-kirovskih-ostr.timepad.ru/event/4357108/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Библиотека Кировских островов",
+     "author_url": "https://biblioteka-kirovskih-ostr.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/f5b1952aebb2014d.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9faee41c05e5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:30:03+03:00"
+    },
+    {
      "key": "bae0849f6302",
      "title": "Вязальный клуб на английском",
      "date": "2026-12-26",
@@ -7771,6 +7985,32 @@
      "known": null,
      "about": "Мастер-класс по изготовлению новогодней игрушки из фетра с помощью ниток и иголок. Игрушкой можно украсить елку, сумку или интерьер.",
      "found": "2026-12-04T16:30:00+03:00"
+    },
+    {
+     "key": "a9f10724ea0f",
+     "title": "Новогодний декупаж на баночках",
+     "date": "2026-12-26",
+     "time": "15:00",
+     "place": "Библиотека им. Ломоносова, ул. Нахимова, 8 к3",
+     "price": "бесплатно",
+     "link": "https://lomonosovlib.timepad.ru/event/4357211/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://lomonosovlib.timepad.ru/event/4357211/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Центральная районная библиотека им. М.В.Ломоносова",
+     "author_url": "https://lomonosovlib.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/91d77e28a7f0ec7c.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a9f10724ea0f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:30:03+03:00"
     },
     {
      "key": "6d51598c6f64",
@@ -7955,6 +8195,33 @@
      "known": null,
      "about": "Групповая расстановка с личным запросом: камерная группа до 12 человек, 3 часа. Ведёт системный расстановщик Галина Черкасова. Можно прийти заместителем.",
      "found": "2026-11-19T16:30:00+03:00"
+    },
+    {
+     "key": "3ba1c73f294a",
+     "title": "Книжный клуб Obni(me): «Бенджамин Баттон» под живую музыку",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "place": null,
+     "price": "1500 ₽",
+     "link": "https://t.me/cuddlepiter/5605",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "music"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3ba1c73f294a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:30:03+03:00"
     },
     {
      "key": "f46dcd6f96ce",
@@ -9459,8 +9726,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-12T12:30:00+03:00",
-     "events": 197,
+     "last_post": "2026-12-12T16:30:03+03:00",
+     "events": 204,
      "cats": [
       "craft",
       "watch",
@@ -9470,6 +9737,21 @@
      "known": null,
      "about": null,
      "image": null
+    },
+    {
+     "title": "Triglinki • art-residence",
+     "username": "triglinki",
+     "kind": "extra",
+     "last_post": "2026-12-12T16:16:05+03:00",
+     "events": 16,
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
+     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
     },
     {
      "title": "SensCafe 18+",
@@ -9485,21 +9767,6 @@
      "known": null,
      "about": "robots: noindex Питер, Театральная площадь. Место встреч секс-позитивных людей. Закрытый клуб. Как к нам попасть: @SensCafe Мастер-классы, секс-просвет, кинопросмотры, музыкальные вечера и многое другое. 18+ Правила https://t.me/sensualcafe/763",
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
-    },
-    {
-     "title": "Triglinki • art-residence",
-     "username": "triglinki",
-     "kind": "extra",
-     "last_post": "2026-12-11T21:10:39+03:00",
-     "events": 15,
-     "cats": [
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
-     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
     },
     {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
@@ -9520,7 +9787,7 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-10T20:30:02+03:00",
+     "last_post": "2026-12-12T14:43:54+03:00",
      "events": 12,
      "cats": [
       "watch",
@@ -9535,7 +9802,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-11T20:26:20+03:00",
+     "last_post": "2026-12-12T15:05:43+03:00",
      "events": 11,
      "cats": [
       "theatre",
@@ -9545,6 +9812,22 @@
      "known": null,
      "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
      "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
+    },
+    {
+     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "username": "cuddlepiter",
+     "kind": "folder",
+     "last_post": "2026-12-12T15:18:25+03:00",
+     "events": 9,
+     "cats": [
+      "body",
+      "dance",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
+     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
      "title": "Канал Just Friends коммьюнити",
@@ -9578,22 +9861,6 @@
      "image": "https://piofant.github.io/pupa/img/ffc00098a05952fa.jpg"
     },
     {
-     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "username": "cuddlepiter",
-     "kind": "folder",
-     "last_post": "2026-12-11T20:30:09+03:00",
-     "events": 8,
-     "cats": [
-      "body",
-      "dance",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
-     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
-    },
-    {
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
@@ -9623,6 +9890,20 @@
      "known": null,
      "about": "Экосистема игровых развивающих мероприятий в разных городах России. Чаты сообщества Play.Event: @playevent_chat Менеджер: @playevent_manager",
      "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
+    },
+    {
+     "title": "Гостиная: открыто",
+     "username": "open_living",
+     "kind": "folder",
+     "last_post": "2026-12-12T14:23:01+03:00",
+     "events": 5,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
+     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
      "title": "Школа КИ и Перфоманса СПБ",
@@ -9655,21 +9936,6 @@
      "known": null,
      "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
      "image": "https://piofant.github.io/pupa/img/9de4e3b1e7d8b80c.jpg"
-    },
-    {
-     "title": "Гостиная: открыто",
-     "username": "open_living",
-     "kind": "folder",
-     "last_post": "2026-12-12T11:17:17+03:00",
-     "events": 4,
-     "cats": [
-      "circles",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
-     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
      "title": "Дом 44 | События",
@@ -9959,7 +10225,7 @@
      "title": "НОТАБЕНЕ — плейбэк-театр",
      "username": "playback_notabene",
      "kind": "extra",
-     "last_post": "2026-12-10T19:26:49+03:00",
+     "last_post": "2026-12-12T12:47:44+03:00",
      "events": 1,
      "cats": [
       "theatre",
@@ -10172,7 +10438,7 @@
      "title": "Мари и кофе",
      "username": "mariicoffee",
      "kind": "extra",
-     "last_post": null,
+     "last_post": "2026-12-12T15:24:09+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -10184,7 +10450,7 @@
      "title": "Медитация в Санкт-Петербурге [ meditate.spb ]",
      "username": "meditatespb",
      "kind": "extra",
-     "last_post": "2026-12-05T13:13:10+03:00",
+     "last_post": "2026-12-12T12:47:43+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
