@@ -394,6 +394,22 @@ if (PUBLIC && !LOCKED && !APP_KEY) {
     b.before(tr);
   }
 }
+// раздел — в адресе (#t=trips&s=summer): обновление страницы и ссылка открывают тот же раздел (Вова 12.12)
+const hasTab = t => !!t && !!document.querySelector(`.tab[data-tab="${CSS.escape(t)}"]`);
+function urlTab() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  return { tab: hasTab(p.get('t')) ? p.get('t') : 'cal', season: p.get('s') || null };
+}
+function syncUrl(push) {
+  const p = new URLSearchParams(location.hash.slice(1));
+  if (S.tab && S.tab !== 'cal') p.set('t', S.tab); else p.delete('t');
+  if (S.tab === 'trips' && S.season) p.set('s', S.season); else p.delete('s');
+  const q = p.toString(), url = location.pathname + location.search + (q ? '#' + q : '');
+  if (url === location.pathname + location.search + location.hash) return;
+  try { history[push && !inTg ? 'pushState' : 'replaceState'](null, '', url); } catch (_) {}
+}
+{ const u = urlTab(); S.tab = u.tab; S.season = u.season; }
+window.addEventListener('popstate', () => { const u = urlTab(); S.tab = u.tab; S.season = u.season; S.cat = null; render(); });
 // открытое мини-приложение «Пупа» (piofant.github.io/pupa): events.json без шифра, интересы из #i=…&c=…, без действий
 const PUPA = PUBLIC && !LOCKED && !APP_KEY;
 const PUPA_EMPTY = 'В моих адресах на эти дни тихо. Загляну ещё — новые анонсы появляются каждый день.';
@@ -1303,7 +1319,7 @@ function renderTrips() {
   const head = [h('h2', { class: 'trips-h' }, 'Поездки'),
     h('p', { class: 'note' }, 'Выезды на несколько дней: лагеря контактной импровизации, ретриты, фестивали. Собираю вручную, даты и цены — со страниц организаторов' + (S.trips.updated ? `, проверено ${S.trips.updated}` : '') + '.'),
     seasons.length > 1 ? h('div', { class: 'chips' }, seasons.map(x => h('button', { type: 'button', class: 'chip' + (x === cur ? ' on' : ''),
-      'data-f': 'season-' + x.id, 'aria-pressed': String(x === cur), onclick: () => { S.season = x.id; render('season-' + x.id); } }, x.title))) : null,
+      'data-f': 'season-' + x.id, 'aria-pressed': String(x === cur), onclick: () => { S.season = x.id; syncUrl(true); render('season-' + x.id); } }, x.title))) : null,
     cur.lead ? h('p', { class: 'trips-lead' }, cur.lead) : null];
   const rest = undated.length ? [h('h3', { class: 'dh' }, cur.id === 'summer' ? 'Даты 2027 ещё не объявлены' : 'Без точных дат'),
     cur.id === 'summer' ? h('p', { class: 'note' }, 'Прошлогодние даты — в карточке, чтобы прикинуть заранее.') : null, h('div', { class: 'undated' }, undated.map(tripCard))] : null;
@@ -1587,6 +1603,7 @@ document.addEventListener('keydown', ev => {
 }, true);
 
 function render(focusKey) {
+  syncUrl(false);  // раздел мог смениться не кнопкой (событие из ссылки → календарь)
   hideTip();  // значок под подсказкой мог исчезнуть при перерисовке
   const $city = document.getElementById('city');
   if (S.cities && S.cities.length > 1) {
@@ -1620,12 +1637,12 @@ function render(focusKey) {
 // аватар и «пупа» в шапке — домой, на календарь
 document.querySelectorAll('.brand .ava, .brand b').forEach(el => {
   el.classList.add('home'); el.setAttribute('role', 'button'); el.setAttribute('tabindex', '0'); el.setAttribute('title', 'Календарь');
-  const open = () => { S.tab = 'cal'; S.cat = null; render(); window.scrollTo(0, 0); };
+  const open = () => { S.tab = 'cal'; S.cat = null; syncUrl(true); render(); window.scrollTo(0, 0); };
   el.addEventListener('click', open);
   el.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(); } });
 });
 document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
-  S.tab = b.dataset.tab; S.cat = null; render(); window.scrollTo(0, 0);
+  S.tab = b.dataset.tab; S.cat = null; syncUrl(true); render(); window.scrollTo(0, 0);
 }));
 document.addEventListener('keydown', ev => {
   if (S.tab !== 'cal' || !S.data || ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
