@@ -160,6 +160,8 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .trips-lead{margin:4px 0 10px;line-height:1.45}
 .trips .month h2{font-size:18px}
 .trips-h small{font-size:13px;font-weight:400;color:var(--muted)}
+.trips .weekrow:has(.st-entry) .sum{padding-right:76px}  /* кружок «Истории» в углу не налезает на плитки */
+@media (min-width:700px){.trips .weekrow:has(.st-entry) .sum{padding-right:14px}}
 .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
 .tcard{display:flex;gap:12px;align-items:center;text-align:left;width:100%;padding:8px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--fg);cursor:pointer;font:inherit}
 .tcard:hover{background:var(--soft)}
@@ -1334,7 +1336,9 @@ function renderTrips() {
     seasons.length > 1 ? h('div', { class: 'chips' }, seasons.map(x => h('button', { type: 'button', class: 'chip' + (x === cur ? ' on' : ''),
       'data-f': 'season-' + x.id, 'aria-pressed': String(x === cur), onclick: () => { S.season = x.id; S.tripTags = new Set(); syncUrl(true); render('season-' + x.id); } }, x.title))) : null,
     h('div', { class: 'weekrow' }, h('section', { class: 'sum' },
-      h('h2', null, `${cur.title.replace(/^\S+\s/, '')}: ${S.tripTags.size ? `${shown.length} из ${all.length}` : all.length} ${plural(all.length, 'поездка', 'поездки', 'поездок')}`),
+      // сезон уже назван чипом выше — в заголовке только число; «из 23 поездок» — родительный
+      h('h2', null, S.tripTags.size ? `${shown.length} из ${all.length} ${plural(all.length, 'поездки', 'поездок', 'поездок')}`
+        : `${all.length} ${plural(all.length, 'поездка', 'поездки', 'поездок')}`),
       tiles.length ? h('div', { class: 'tiles' }, tiles) : null), entry),
     h('div', { class: 'triplist' }, groups.length ? groups.map(([name, l]) => [h('h3', { class: 'dh' }, name), h('div', { class: 'tgrid' }, l.map(t => tripCard(t, flat)))])
       : h('p', { class: 'note' }, 'По выбранным занятиям поездок нет'))];
