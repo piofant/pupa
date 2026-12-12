@@ -156,12 +156,12 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .monthcut{display:block;width:100%;margin:14px 0 4px;padding:12px;border:1px dashed var(--cut-line);border-radius:12px;background:var(--accent-soft);color:var(--accent-dark);font-weight:600;font-size:14px}
 .foot{margin:28px 4px 8px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 .foot a,.about a{color:var(--accent-dark)}
-.card.trip .btn{text-decoration:none;color:var(--fg)}
-.trip-kind{font-size:12px;color:var(--muted);margin-bottom:4px}
-.trip-when{font-weight:600;color:var(--accent-dark)}
-.trip-about{margin:8px 0 0;line-height:1.45}
-.trip-note{font-style:italic}
-.trips h2{margin:4px 0 6px}
+.trips-h{margin:4px 0 6px}
+.trips-lead{margin:4px 0 10px;line-height:1.45}
+.trips .month h2{font-size:18px}
+.card.trip .thumb{cursor:pointer}
+.trips .undated{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:0 12px;align-items:start}
+@media (max-width:699px){.trips .undated{grid-template-columns:1fr}}
 .about{max-width:640px;margin:8px auto;line-height:1.5}
 .feed.col-about{max-width:640px}
 .feed .foot{margin:28px 0 8px}
@@ -849,7 +849,9 @@ function card(e, inFeed) {
 // Вова 07.12: дальше двух недель от сегодня дни приглушены (кликабельны); у конца месяца — хвост следующего в той же сетке
 const FAR_DAYS = 14;
 function farLimit(today) { const t = pd(today); t.setDate(t.getDate() + FAR_DAYS); return iso(t); }
-function monthGrid(y, m, by, today, tail, plain) {  // plain — месяц, открытый ссылкой «Январь →»: без приглушения
+function monthGrid(y, m, by, today, tail, plain, opt) {  // plain — месяц, открытый ссылкой «Январь →»: без приглушения
+  // opt — календарь поездок: свой выбранный день и обработчик, месяц целиком, без приглушения дальних дней
+  const sel = opt ? opt.sel : S.sel;
   const g = h('div', { class: 'grid' }, WD_MON.map((w, i) => h('div', { class: 'wd' + (i > 4 ? ' we' : '') }, w)));
   const off = (new Date(y, m, 1).getDay() + 6) % 7;
   const n = new Date(y, m + 1, 0).getDate();
@@ -868,14 +870,14 @@ function monthGrid(y, m, by, today, tail, plain) {  // plain — месяц, о�
     const cls = ['day'];
     if (k % 7 > 4) cls.push('we');
     if (ds < today) cls.push('past');
-    if (!plain && ds > lim && ds !== S.sel) cls.push('far');
+    if (!plain && !opt && ds > lim && ds !== sel) cls.push('far');
     if (ds === today) cls.push('today');
-    if (ds === S.sel) cls.push('sel');
+    if (ds === sel) cls.push('sel');
     const label = `${dayLabel(ds)}${evs.length ? `, событий: ${evs.length}` : ''}${going ? ', ты идёшь' : ''}`;
     const line = e => (e.time ? e.time + ' ' : '') + (e.title || '');
     const shown = evs.length > 3 ? 2 : 3;
-    g.append(h('button', { class: cls.join(' '), type: 'button', 'aria-label': label, 'data-f': 'day:' + ds,
-      title: evs.length ? evs.map(line).join('\n') : null, onclick: () => { S.sel = ds; render(); } },
+    g.append(h('button', { class: cls.join(' '), type: 'button', 'aria-label': label, 'data-f': (opt ? 'tday:' : 'day:') + ds,
+      title: evs.length ? evs.map(line).join('\n') : null, onclick: () => { if (opt) opt.pick(ds); else { S.sel = ds; render(); } } },
       h('span', null, other && d === 1 ? `1 ${MS[dt.getMonth()]}` : d),
       evs.length ? h('span', { class: 'mk' + (going ? ' go' : '') + (evs.length === 1 ? ' dot' : '') }, evs.length > 1 ? evs.length : '') : null,
       mqWide.matches ? evs.slice(0, shown).map(e => h('span', { class: 'ev' + (e.plan === 'going' ? ' go' : '') + (isTp(e) ? ' tp' : '') }, line(e), known(e))) : null,
@@ -1250,18 +1252,35 @@ function loadTrips() {
     .then(j => { S.trips = j && typeof j === 'object' && Array.isArray(j.seasons) ? j : { error: true }; }, () => { S.trips = { error: true }; })
     .finally(() => { S.tripsBusy = false; if (S.tab === 'trips') render(); });
 }
-const tripEnd = t => t.end || t.start || '';
+const ISO_D = /^\d{4}-\d\d-\d\d$/;
+const tripStart = t => ISO_D.test(t.start || '') ? t.start : '';
+// конец: свой, если он не раньше начала; иначе начало (опечатка в end не прячет будущую поездку)
+const tripEnd = t => { const st = tripStart(t); return ISO_D.test(t.end || '') && t.end >= st ? t.end : st; };
 function tripCard(t) {
   const url = /^https?:\/\//i.test(t.url || '') ? t.url : '';
-  return h('div', { class: 'card trip' },
-    h('div', { class: 'trip-kind' }, [t.kind, t.status].filter(Boolean).join(' · ')),
-    h('h3', null, t.title),
-    h('div', { class: 'trip-when' }, t.dates || ''),
-    h('div', { class: 'meta' }, [t.place, t.price].filter(Boolean).join(' · ')),
-    t.about ? h('p', { class: 'trip-about' }, t.about) : null,
-    t.note ? h('div', { class: 'meta trip-note' }, t.note) : null,
-    h('div', { class: 'badges' }, (Array.isArray(t.tags) ? t.tags : []).map(x => h('span', { class: 'badge' }, String(x)))),
-    url ? h('div', { class: 'acts' }, h('a', { class: 'btn', href: url, onclick: ev => { ev.preventDefault(); openUrl(url); } }, 'Подробнее')) : null);
+  const thumb = t.image && IMG_OK(t.image) && !S.badImg.has(t.image)
+    ? h('img', { class: 'thumb', src: t.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer',
+        onclick: url ? () => openUrl(url) : null, onerror: ev => { S.badImg.add(t.image); ev.target.remove(); } }) : null;
+  return h('article', { class: 'card trip' }, thumb,
+    h('div', { class: 'ch' }, h('h3', null, t.title)),
+    h('div', { class: 'meta' }, t.dates || ''),
+    t.place ? h('div', { class: 'sub' }, t.place) : null,
+    t.price ? h('div', { class: 'sub' }, t.price) : null,
+    t.about ? h('div', { class: 'why why-say' }, t.about) : null,
+    t.note ? h('div', { class: 'why' }, t.note) : null,
+    h('div', { class: 'badges' }, [t.kind, t.status].filter(Boolean).map(x => h('span', { class: 'badge' }, String(x))),
+      (Array.isArray(t.tags) ? t.tags : []).map(x => h('span', { class: 'badge' }, String(x)))),
+    url ? h('div', { class: 'acts' }, h('button', { class: 'btn', type: 'button', onclick: () => openUrl(url) }, 'Подробнее')) : null);
+}
+// поездка в календаре — на каждый свой день (не больше 62 дней, чтобы кривые даты не раздули сетку)
+function tripDays(items, today) {
+  const by = {};
+  for (const t of items) {
+    if (!tripStart(t)) continue;
+    const end = tripEnd(t), from = t.start < today.slice(0, 8) + '01' ? today.slice(0, 8) + '01' : t.start;  // идущую — с этого месяца
+    for (let d = pd(from), k = 0; iso(d) <= end && k < 62; d.setDate(d.getDate() + 1), k++) (by[iso(d)] = by[iso(d)] || []).push(t);
+  }
+  return by;
 }
 function renderTrips() {
   loadTrips();
@@ -1273,16 +1292,36 @@ function renderTrips() {
   if (S.trips.error || !seasons.length) return h('div', { class: 'state' }, h('div', null, 'Подборка поездок не загрузилась'),
     h('button', { class: 'btn pri', type: 'button', onclick: () => { S.trips = null; render(); } }, 'Повторить'));
   const cur = seasons.find(x => x.id === S.season) || seasons[0];
-  // свой город — первым
-  const order = [...TRIP_REG].sort((a, b) => (b[0] === S.city) - (a[0] === S.city));
-  const groups = order.map(([code, name]) => [name, cur.items.filter(t => t.region === code)]).filter(([, l]) => l.length);
-  return [h('div', { class: 'about trips' },
-    h('h2', null, 'Поездки'),
+  const by = tripDays(cur.items, today), days = Object.keys(by).sort();
+  const undated = cur.items.filter(t => !tripStart(t));
+  S.tripSel = S.tripSel || {};
+  const first = pd(days.find(d => d >= today.slice(0, 8) + '01') || days[0] || today), last = pd(days[days.length - 1] || today);
+  const lo = iso(new Date(first.getFullYear(), first.getMonth(), 1)), hi = iso(new Date(last.getFullYear(), last.getMonth() + 1, 0));
+  // выбранный день держим, пока он в показанных месяцах (пустой день — тоже: «поездок нет»)
+  let sel = S.tripSel[cur.id];
+  if (!sel || sel < lo || sel > hi) sel = days.find(d => d >= today) || days[0] || today;
+  const head = [h('h2', { class: 'trips-h' }, 'Поездки'),
     h('p', { class: 'note' }, 'Выезды на несколько дней: лагеря контактной импровизации, ретриты, фестивали. Собираю вручную, даты и цены — со страниц организаторов' + (S.trips.updated ? `, проверено ${S.trips.updated}` : '') + '.'),
     seasons.length > 1 ? h('div', { class: 'chips' }, seasons.map(x => h('button', { type: 'button', class: 'chip' + (x === cur ? ' on' : ''),
       'data-f': 'season-' + x.id, 'aria-pressed': String(x === cur), onclick: () => { S.season = x.id; render('season-' + x.id); } }, x.title))) : null,
-    cur.lead ? h('p', null, cur.lead) : null,
-    groups.map(([name, list]) => [h('h3', null, name), list.map(tripCard)]))];
+    cur.lead ? h('p', { class: 'trips-lead' }, cur.lead) : null];
+  const rest = undated.length ? [h('h3', { class: 'dh' }, cur.id === 'summer' ? 'Даты 2027 ещё не объявлены' : 'Без точных дат'),
+    cur.id === 'summer' ? h('p', { class: 'note' }, 'Прошлогодние даты — в карточке, чтобы прикинуть заранее.') : null, h('div', { class: 'undated' }, undated.map(tripCard))] : null;
+  if (!days.length) return [head, rest];
+  const side = mqSide.matches;
+  const list = (by[sel] || []).slice().sort((a, b) => tripStart(a).localeCompare(tripStart(b)));
+  const panel = h('section', { class: side ? 'side' : null }, h('h3', { class: 'dh' }, dayLabel(sel)),
+    list.length ? list.map(tripCard) : h('p', { class: 'note' }, 'В этот день поездок нет — выбери день с отметкой'));
+  const pick = ds => { S.tripSel[cur.id] = ds; render('tday:' + ds); };
+  const months = [];
+  let placed = false;
+  for (let y = first.getFullYear(), m = first.getMonth(); y < last.getFullYear() || (y === last.getFullYear() && m <= last.getMonth()); ) {
+    months.push(monthGrid(y, m, by, today, null, true, { sel, pick }));
+    if (!side && sel.slice(0, 7) === `${y}-${pad(m + 1)}`) { months.push(panel); placed = true; }
+    if (++m > 11) { m = 0; y++; }
+  }
+  if (!side && !placed) months.push(panel);
+  return [head, side ? h('div', { class: 'calwrap' }, h('div', null, months), panel) : months, rest];
 }
 function renderSources() {
   let list = S.data.sources;
@@ -1565,13 +1604,13 @@ function render(focusKey) {
   } else kids = S.tab === 'about' ? h('div', { class: 'feed' }, renderAbout())
     : S.tab === 'src' ? h('div', { class: 'feed' }, PUPA ? renderAbout() : renderSources())
     : S.tab === 'sources' ? h('div', { class: 'feed' }, renderSources())
-    : S.tab === 'trips' ? h('div', { class: 'feed col-about' }, renderTrips())
+    : S.tab === 'trips' ? h('div', { class: 'trips' }, renderTrips())
     : S.tab === 'cal' ? [summary(), askBar(), renderCal()]  // строка «Спросить» — перед календарём (Вова 07.12)  // истории — только в ленте (Вова 06.12)
     : h('div', { class: 'feed' }, storiesBar(), summary(), renderFeed());  // в ленте сводка — в той же колонке, что и карточки
   const a = document.activeElement, fk = focusKey || (a && a.dataset && a.dataset.f); // keep keyboard focus across re-renders
   if (PUPA && S.data) {  // подвал — в той же колонке, что и содержимое вкладки
-    const about = S.tab === 'src' || S.tab === 'about' || S.tab === 'trips';
-    if (S.tab === 'cal') kids = [kids, footer(false)];
+    const about = S.tab === 'src' || S.tab === 'about';
+    if (S.tab === 'cal' || S.tab === 'trips') kids = [kids, footer(false)];
     else kids = h('div', { class: about ? 'feed col-about' : 'feed' }, kids, footer(about));
   }
   $main.replaceChildren(...[kids].flat(Infinity).filter(x => x != null && x !== false));
