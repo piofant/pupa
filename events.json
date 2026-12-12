@@ -10389,13 +10389,13 @@
      "found": "2026-11-15T23:19:36+03:00"
     },
     {
-     "key": "a3382aaefff8",
-     "title": "Классическая обнимательная встреча Obni(me)",
+     "key": "2199dfe2eabe",
+     "title": "Классическая обни-встреча Obni(me)",
      "date": "2026-12-12",
      "time": "18:00",
      "place": null,
-     "price": "2900 ₽",
-     "link": "https://t.me/cuddle_moscow/4958",
+     "price": null,
+     "link": "https://t.me/cuddle_moscow/4976",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -10408,6 +10408,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "2199dfe2eabe",
       "a3382aaefff8",
       "64d5b329b391"
      ],
@@ -10446,11 +10447,11 @@
     },
     {
      "key": "94537102184c",
-     "title": "Большая GB-вечеринка Bizarre",
+     "title": "Большая GB вечеринка в Bizarre",
      "date": "2026-12-12",
      "time": null,
-     "place": "Москва, Ленинская Слобода, 19к2, клуб Bizarre",
-     "price": "от 8000 ₽ за столик (невозвратный депозит)",
+     "place": "Клуб Bizarre, Москва, Ленинская Слобода 19к2",
+     "price": "столик от 8000 ₽",
      "link": "https://t.me/bizarreclubmsk/8741",
      "source": "Пост в канале",
      "signup_url": null,
@@ -11304,6 +11305,32 @@
      "known": null,
      "about": "Мастер-класс по созданию рождественского венка из хвои, шишек, лент и декора. Разбор основ композиции, опыт не нужен. Проходит в творческом пространстве Пелегрина.",
      "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
+     "key": "01cfb52b242a",
+     "title": "Мастер-класс по скульптуре в «Объёме»",
+     "date": "2026-12-12",
+     "time": "13:00",
+     "place": "Москва, Люсиновская улица 48-50 к 10",
+     "price": "2890 ₽",
+     "link": "https://obem.timepad.ru/event/4356573/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://obem.timepad.ru/event/4356573/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Объём",
+     "author_url": "https://obem.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/79153187e7efca07.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "01cfb52b242a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T12:45:03+03:00"
     },
     {
      "key": "c568d938f138",
@@ -12312,6 +12339,32 @@
      "known": null,
      "about": "Керамический мастер-класс с художницей Александрой Шариковой: лепка кружки, бокала, боула, тарелки или мини-вазы из немецкой глины и роспись ангобами.",
      "found": "2026-12-10T19:00:09+03:00"
+    },
+    {
+     "key": "7925a44c90ed",
+     "title": "Мастер-класс по скульптуре в «Объёме»",
+     "date": "2026-12-13",
+     "time": "13:00",
+     "place": "Москва, Люсиновская улица 48-50 к 10",
+     "price": "2890 ₽",
+     "link": "https://obem.timepad.ru/event/4356573/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://obem.timepad.ru/event/4356573/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Объём",
+     "author_url": "https://obem.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/79153187e7efca07.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7925a44c90ed"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T12:45:03+03:00"
     },
     {
      "key": "f21bd923c895",
@@ -13617,6 +13670,32 @@
      "known": null,
      "about": "Премьера спектакля учебного театра семейной студии «Зигма Арт» по пьесе Шекспира «Ромео и Джульетта». Руководитель студии и режиссёр — Максим Зигизмунд.",
      "found": "2026-11-30T12:45:00+03:00"
+    },
+    {
+     "key": "ad580677a3b8",
+     "title": "Брошь-камея с козочкой: мастер-класс по батику",
+     "date": "2026-12-17",
+     "time": "19:00",
+     "place": "Москва, ул. Электрозаводская, 29с1",
+     "price": "2500 ₽",
+     "link": "https://batik.timepad.ru/event/4356848/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://batik.timepad.ru/event/4356848/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Школа Современного Батика",
+     "author_url": "https://batik.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/41fdaa3c9c74da71.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ad580677a3b8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T12:45:03+03:00"
     },
     {
      "key": "9968f1bb56d2",
@@ -14932,13 +15011,13 @@
      "found": "2026-11-22T12:45:19+03:00"
     },
     {
-     "key": "456aa904c027",
-     "title": "ORGIE SOFT: знакомство с культурой чувственности",
+     "key": "ddc88990eba6",
+     "title": "ORGIE SOFT",
      "date": "2026-12-20",
      "time": "16:00",
      "place": null,
-     "price": "девушка 3500 ₽, мужчина 8000 ₽, пара 9000 ₽",
-     "link": "https://t.me/residencia_chistych/186",
+     "price": null,
+     "link": "https://t.me/sram_sram18/3040",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -14946,12 +15025,13 @@
       "circles"
      ],
      "adult": true,
-     "author": "residencia_chistych",
-     "author_url": "https://t.me/residencia_chistych",
+     "author": "Срамота 18+",
+     "author_url": "https://t.me/sram_sram18",
      "image": "https://piofant.github.io/pupa/img/f530bda3f0e792dd.jpg",
      "hot": true,
-     "hot_reason": "нечастый формат, мягкий вариант вечеринки",
+     "hot_reason": "разовый формат, дневной старт",
      "keys": [
+      "ddc88990eba6",
       "456aa904c027"
      ],
      "known": null,
@@ -15208,6 +15288,32 @@
      "found": "2026-12-06T16:45:33+03:00"
     },
     {
+     "key": "6242dda3e320",
+     "title": "Роспись холстов на магнитах",
+     "date": "2026-12-20",
+     "time": "11:00",
+     "place": "Книжная гостиная «Маяк», Москва, Покровка 1/13/6с2",
+     "price": "600 ₽",
+     "link": "https://knizhnaya-gostinaya-mayak.timepad.ru/event/4356840/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://knizhnaya-gostinaya-mayak.timepad.ru/event/4356840/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Книжная гостиная \"Маяк\"",
+     "author_url": "https://knizhnaya-gostinaya-mayak.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/0cce96ed637dccd2.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6242dda3e320"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T12:45:03+03:00"
+    },
+    {
      "key": "aabc4856fa2c",
      "title": "Снежный маркет и своп «Под Ёлку»",
      "date": "2026-12-20",
@@ -15388,6 +15494,32 @@
      "known": null,
      "about": "Мастер-класс по рождественской икебане: за 2 часа собирают новогоднюю композицию из хвои, свечей, корицы, бархатных бантов, шаров и сушёных апельсинов. Материалы включены, во время работы — вино.",
      "found": "2026-12-04T12:45:03+03:00"
+    },
+    {
+     "key": "b0dc0131ac6d",
+     "title": "Тайны русского фарфора: учимся атрибуции",
+     "date": "2026-12-20",
+     "time": "15:00",
+     "place": "Особняк Барышникова, Москва, Мясницкая 42",
+     "price": "1000 ₽",
+     "link": "https://dommuzey.timepad.ru/event/4356875/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://dommuzey.timepad.ru/event/4356875/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Мосвинтаж",
+     "author_url": "https://dommuzey.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/198816d19425ac1f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b0dc0131ac6d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T12:45:03+03:00"
     },
     {
      "key": "d62ce94366fa",
@@ -17102,7 +17234,7 @@
      "title": "Масляная живопись: зимний натюрморт",
      "date": "2026-12-26",
      "time": "14:00",
-     "place": "Москва, Берсеневский переулок, 5с2",
+     "place": "Linda de La. Арт-центр, Москва, Берсеневский переулок 5с2",
      "price": "3000 ₽",
      "link": "https://lindadela-art-area.timepad.ru/event/4356749/",
      "source": "Страница на Таймпаде",
@@ -17816,6 +17948,32 @@
      "known": null,
      "about": "Мастер-класс «Деревянная гирлянда» от проекта «Каникулы на маяке».",
      "found": "2026-12-08T12:45:12+03:00"
+    },
+    {
+     "key": "664c7d9775ee",
+     "title": "Презентация зимнего номера журнала Seasons of Life",
+     "date": "2026-12-27",
+     "time": "12:00",
+     "place": "Усадьба Барышникова, Москва, Мясницкая 42, 2 этаж, Круглый зал",
+     "price": "бесплатно",
+     "link": "https://seasons-project.timepad.ru/event/4356947/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://seasons-project.timepad.ru/event/4356947/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Seasons of life",
+     "author_url": "https://seasons-project.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/fbd2a86a43c3e16b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "664c7d9775ee"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T12:45:03+03:00"
     },
     {
      "key": "1e5f6f25fd60",
@@ -19627,8 +19785,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-12T08:45:00+03:00",
-     "events": 250,
+     "last_post": "2026-12-12T12:45:03+03:00",
+     "events": 256,
      "cats": [
       "craft",
       "watch"
@@ -19658,7 +19816,7 @@
      "username": "residencia_chistych",
      "kind": "extra",
      "last_post": "2026-12-10T20:54:33+03:00",
-     "events": 11,
+     "events": 10,
      "cats": [
       "circles",
       "body"
@@ -19672,7 +19830,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-11T15:16:52+03:00",
+     "last_post": "2026-12-12T12:23:51+03:00",
      "events": 8,
      "cats": [
       "body"
@@ -19686,10 +19844,11 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-11T10:03:46+03:00",
-     "events": 6,
+     "last_post": "2026-12-12T12:05:14+03:00",
+     "events": 7,
      "cats": [
-      "body"
+      "body",
+      "circles"
      ],
      "adult": true,
      "known": null,
@@ -19839,7 +19998,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-11T19:51:38+03:00",
+     "last_post": "2026-12-12T12:44:08+03:00",
      "events": 1,
      "cats": [
       "theatre"
@@ -19884,7 +20043,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-11T09:15:12+03:00",
+     "last_post": "2026-12-12T09:15:12+03:00",
      "events": 1,
      "cats": [
       "body",
@@ -19899,7 +20058,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-11T16:16:07+03:00",
+     "last_post": "2026-12-12T09:35:20+03:00",
      "events": 1,
      "cats": [
       "watch",
