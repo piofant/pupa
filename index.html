@@ -159,6 +159,8 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .trips-h{margin:4px 0 6px}
 .trips-lead{margin:4px 0 10px;line-height:1.45}
 .trips .month h2{font-size:18px}
+.trips .tripview{margin:-4px 0 6px}
+.trips .triplist{max-width:640px}
 .card.trip .thumb{cursor:pointer}
 .trips .undated{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:0 12px;align-items:start}
 @media (max-width:699px){.trips .undated{grid-template-columns:1fr}}
@@ -398,18 +400,19 @@ if (PUBLIC && !LOCKED && !APP_KEY) {
 const hasTab = t => !!t && !!document.querySelector(`.tab[data-tab="${CSS.escape(t)}"]`);
 function urlTab() {
   const p = new URLSearchParams(location.hash.slice(1));
-  return { tab: hasTab(p.get('t')) ? p.get('t') : 'cal', season: p.get('s') || null };
+  return { tab: hasTab(p.get('t')) ? p.get('t') : 'cal', season: p.get('s') || null, view: p.get('v') === 'list' ? 'list' : null };
 }
 function syncUrl(push) {
   const p = new URLSearchParams(location.hash.slice(1));
   if (S.tab && S.tab !== 'cal') p.set('t', S.tab); else p.delete('t');
   if (S.tab === 'trips' && S.season) p.set('s', S.season); else p.delete('s');
+  if (S.tab === 'trips' && S.tripView) p.set('v', S.tripView); else p.delete('v');
   const q = p.toString(), url = location.pathname + location.search + (q ? '#' + q : '');
   if (url === location.pathname + location.search + location.hash) return;
   try { history[push && !inTg ? 'pushState' : 'replaceState'](null, '', url); } catch (_) {}
 }
-{ const u = urlTab(); S.tab = u.tab; S.season = u.season; }
-window.addEventListener('popstate', () => { const u = urlTab(); S.tab = u.tab; S.season = u.season; S.cat = null; render(); });
+{ const u = urlTab(); S.tab = u.tab; S.season = u.season; S.tripView = u.view; }
+window.addEventListener('popstate', () => { const u = urlTab(); S.tab = u.tab; S.season = u.season; S.tripView = u.view; S.cat = null; render(); });
 // открытое мини-приложение «Пупа» (piofant.github.io/pupa): events.json без шифра, интересы из #i=…&c=…, без действий
 const PUPA = PUBLIC && !LOCKED && !APP_KEY;
 const PUPA_EMPTY = 'В моих адресах на эти дни тихо. Загляну ещё — новые анонсы появляются каждый день.';
@@ -1320,7 +1323,22 @@ function renderTrips() {
     h('p', { class: 'note' }, 'Выезды на несколько дней: лагеря контактной импровизации, ретриты, фестивали. Собираю вручную, даты и цены — со страниц организаторов' + (S.trips.updated ? `, проверено ${S.trips.updated}` : '') + '.'),
     seasons.length > 1 ? h('div', { class: 'chips' }, seasons.map(x => h('button', { type: 'button', class: 'chip' + (x === cur ? ' on' : ''),
       'data-f': 'season-' + x.id, 'aria-pressed': String(x === cur), onclick: () => { S.season = x.id; syncUrl(true); render('season-' + x.id); } }, x.title))) : null,
-    cur.lead ? h('p', { class: 'trips-lead' }, cur.lead) : null];
+    cur.lead ? h('p', { class: 'trips-lead' }, cur.lead) : null,
+    // вид: календарь или лентой с картинками (Вова 12.12); выбор — в адресе (#…&v=list)
+    h('div', { class: 'chips tripview' }, [['cal', '📅 Календарь'], ['list', '☰ Списком']].map(([v, name]) => {
+      const on = (S.tripView || 'cal') === v;
+      return h('button', { type: 'button', class: 'chip' + (on ? ' on' : ''), 'data-f': 'tview-' + v, 'aria-pressed': String(on),
+        onclick: () => { S.tripView = v === 'cal' ? null : v; syncUrl(true); render('tview-' + v); } }, name);
+    }))];
+  if (S.tripView === 'list') {
+    // лентой: по месту (свой город первым), внутри — по дате; без дат — в конце группы
+    const order = [...TRIP_REG].sort((a, b) => (b[0] === S.city) - (a[0] === S.city));
+    const byDate = (a, b) => (tripStart(a) || '9999').localeCompare(tripStart(b) || '9999');
+    const groups = order.map(([code, name]) => [name, cur.items.filter(t => t.region === code).sort(byDate)]).filter(([, l]) => l.length);
+    const other = cur.items.filter(t => !TRIP_REG.some(([c]) => c === t.region)).sort(byDate);
+    if (other.length) groups.push(['Ещё', other]);
+    return [head, h('div', { class: 'triplist' }, groups.map(([name, l]) => [h('h3', { class: 'dh' }, name), l.map(tripCard)]))];
+  }
   const rest = undated.length ? [h('h3', { class: 'dh' }, cur.id === 'summer' ? 'Даты 2027 ещё не объявлены' : 'Без точных дат'),
     cur.id === 'summer' ? h('p', { class: 'note' }, 'Прошлогодние даты — в карточке, чтобы прикинуть заранее.') : null, h('div', { class: 'undated' }, undated.map(tripCard))] : null;
   if (!days.length) return [head, rest];
