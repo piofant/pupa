@@ -10676,6 +10676,7 @@
      "keys": [
       "2199dfe2eabe",
       "a3382aaefff8",
+      "c8dbe651f239",
       "64d5b329b391"
      ],
      "known": null,
@@ -10817,6 +10818,7 @@
       "dfc35619374e",
       "3cf0322f1d17",
       "d0de5c57187b",
+      "f5114149b52d",
       "8c3b01df0073",
       "3985f65b9473"
      ],
@@ -12008,17 +12010,18 @@
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
-     "key": "0fd7887b527d",
-     "title": "Каддл с Вовой в воскресенье",
+     "key": "1280a37fc978",
+     "title": "Каддл с горячим какао",
      "date": "2026-12-13",
      "time": "17:30",
      "place": null,
      "price": null,
-     "link": "https://t.me/da_budet_cuddle/1878",
+     "link": "https://t.me/da_budet_cuddle/1882",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "circles"
      ],
      "adult": false,
      "author": "Каддл пати Марии Зобниной и команды",
@@ -12027,8 +12030,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "0fd7887b527d",
-      "fdef36b4cea7"
+      "1280a37fc978",
+      "0fd7887b527d"
      ],
      "known": null,
      "about": "Каддл-пати, ведёт Вова. Ведущий рассказывает о своём подходе к ведению: опора на внутреннее спокойствие и доверие процессу.",
@@ -12234,6 +12237,30 @@
      "known": null,
      "about": "Предновогодняя встреча на английском: лёгкие закуски, рождественская музыка, обсуждение новогодних и рождественских традиций разных стран. Любой уровень языка. Ведёт Adrian из Великобритании, репетитор.",
      "found": "2026-12-06T14:42:50+03:00"
+    },
+    {
+     "key": "fdef36b4cea7",
+     "title": "Каддл с Вовой в воскресенье",
+     "date": "2026-12-13",
+     "time": "17:30",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/da_budet_cuddle/1878",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [],
+     "adult": false,
+     "author": "Каддл пати Марии Зобниной и команды",
+     "author_url": "https://t.me/da_budet_cuddle",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fdef36b4cea7"
+     ],
+     "known": null,
+     "about": null,
+     "found": null
     },
     {
      "key": "373ea27b649f",
@@ -14068,6 +14095,32 @@
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
+     "key": "c1d94eeb4b27",
+     "title": "Стендап в Панчо",
+     "date": "2026-12-17",
+     "time": "19:30",
+     "place": "Москва, Большая Якиманка, 52",
+     "price": "бесплатно",
+     "link": "https://stendap-tsekh.timepad.ru/event/4356564/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://stendap-tsekh.timepad.ru/event/4356564/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Стендап Цех",
+     "author_url": "https://stendap-tsekh.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/45e25901e4bec6c9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c1d94eeb4b27"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:45:00+03:00"
+    },
+    {
      "key": "f0bffd79e765",
      "title": "Курс Артёма Маркова «Точка перехода» (КИ, телесные практики)",
      "date": "2026-12-18",
@@ -14125,13 +14178,13 @@
      "found": "2026-12-06T12:45:13+03:00"
     },
     {
-     "key": "9b1fa0cf8bf7",
-     "title": "Рок-квартирник от Добролюбов Арт",
+     "key": "5752a4aaf233",
+     "title": "Рок-квартирник со свободным микрофоном",
      "date": "2026-12-18",
-     "time": "20:00",
-     "place": "Уютное пространство, Бутырская",
+     "time": "19:30",
+     "place": "Добролюбов Арт",
      "price": "1500 ₽",
-     "link": "https://t.me/uyutnoeprostranstvoo/774",
+     "link": "https://t.me/uyutnoeprostranstvoo/802",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -14145,6 +14198,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "5752a4aaf233",
       "9b1fa0cf8bf7"
      ],
      "known": null,
@@ -15710,6 +15764,32 @@
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
+     "key": "e5b2c25349ed",
+     "title": "Роспись ёлочных игрушек",
+     "date": "2026-12-20",
+     "time": "13:00",
+     "place": "м. Серпуховская, ул. Павла Андреева 23 с10, бывшая фабрика «Новая Заря»",
+     "price": "3500 ₽",
+     "link": "https://naivnaya-iva.timepad.ru/event/4357298/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://naivnaya-iva.timepad.ru/event/4357298/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Наивная Ива",
+     "author_url": "https://naivnaya-iva.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/87904db59f6f8e9e.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e5b2c25349ed"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:45:00+03:00"
+    },
+    {
      "key": "9d060b5ad1a9",
      "title": "Игра мнений",
      "date": "2026-12-20",
@@ -16936,13 +17016,13 @@
      "found": "2026-11-17T20:45:01+03:00"
     },
     {
-     "key": "89ce910c1bc1",
-     "title": "Выпускной Школы КИ",
+     "key": "1e0230037285",
+     "title": "Выпускной Школы КИ: динамика поддержек",
      "date": "2026-12-26",
      "time": "11:00",
      "place": "Москва",
      "price": null,
-     "link": "https://t.me/cimsk/7497",
+     "link": "https://t.me/cimsk/7549",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -16952,15 +17032,15 @@
      "adult": false,
      "author": "Контактная Импровизация в Москве",
      "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/a5d1f322bc4876bb.jpg",
+     "image": "https://piofant.github.io/pupa/img/8a69f465be6c7264.jpg",
      "hot": true,
-     "hot_reason": "выпускной раз в сезон",
+     "hot_reason": "двухдневный выпускной интенсив, раз в школу",
      "keys": [
-      "89ce910c1bc1",
-      "1e0230037285"
+      "1e0230037285",
+      "89ce910c1bc1"
      ],
      "known": null,
-     "about": "Выпускной Школы КИ (контактной импровизации) в последние выходные декабря. Для тех, кто знаком с базой КИ и был на тренинге по основам.",
+     "about": "Двухдневный выпускной тренинг Школы КИ с 11 до 18 часов. Тема: динамика поддержек и заходы на плечо. Для тех, кто знаком с базой КИ и был на тренинге по основам.",
      "found": "2026-12-05T16:45:00+03:00"
     },
     {
@@ -17950,6 +18030,32 @@
      "known": null,
      "about": "Совместное мероприятие Лампопо и Паяры: новогодний маркет, поэзия, кинопоказ и караоке. Подробности организаторы обещают объявить позже.",
      "found": "2026-12-09T16:45:09+03:00"
+    },
+    {
+     "key": "a81cf7ec67d2",
+     "title": "Выпускной Школы КИ: динамика поддержек",
+     "date": "2026-12-27",
+     "time": "11:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cimsk/7549",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": true,
+     "hot_reason": "двухдневный выпускной интенсив, раз в школу",
+     "keys": [
+      "a81cf7ec67d2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-12T16:45:00+03:00"
     },
     {
      "key": "d27aac01717c",
@@ -20053,8 +20159,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-12T12:45:03+03:00",
-     "events": 256,
+     "last_post": "2026-12-12T16:45:00+03:00",
+     "events": 258,
      "cats": [
       "craft",
       "watch"
@@ -20068,8 +20174,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-11T22:21:32+03:00",
-     "events": 36,
+     "last_post": "2026-12-12T15:16:11+03:00",
+     "events": 37,
      "cats": [
       "dance",
       "body"
@@ -20098,7 +20204,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-12T12:23:51+03:00",
+     "last_post": "2026-12-12T14:47:02+03:00",
      "events": 8,
      "cats": [
       "body"
@@ -20127,7 +20233,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-11T11:52:32+03:00",
+     "last_post": "2026-12-12T15:01:03+03:00",
      "events": 6,
      "cats": [
       "body",
@@ -20202,6 +20308,22 @@
      "image": "https://piofant.github.io/pupa/img/b7c4312bcfe17e63.jpg"
     },
     {
+     "title": "Каддл пати Марии Зобниной и команды",
+     "username": "da_budet_cuddle",
+     "kind": "extra",
+     "last_post": "2026-12-12T16:44:09+03:00",
+     "events": 3,
+     "cats": [
+      "body",
+      "circles",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
+     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
+    },
+    {
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
@@ -20234,21 +20356,6 @@
      "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
     },
     {
-     "title": "Каддл пати Марии Зобниной и команды",
-     "username": "da_budet_cuddle",
-     "kind": "extra",
-     "last_post": "2026-12-11T19:01:01+03:00",
-     "events": 2,
-     "cats": [
-      "body",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
-     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
-    },
-    {
      "title": "Гитарник",
      "username": "gitarnik_msk",
      "kind": "extra",
@@ -20266,7 +20373,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-12T12:44:08+03:00",
+     "last_post": "2026-12-12T14:20:35+03:00",
      "events": 1,
      "cats": [
       "theatre"
@@ -20295,7 +20402,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-11T19:01:13+03:00",
+     "last_post": "2026-12-12T14:11:17+03:00",
      "events": 1,
      "cats": [
       "body",
@@ -20449,7 +20556,7 @@
      "title": "Пятая Пятница",
      "username": "fifth_friday",
      "kind": "folder",
-     "last_post": "2026-12-10T22:47:31+03:00",
+     "last_post": "2026-12-12T16:04:15+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
