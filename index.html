@@ -187,20 +187,19 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .foot .eye svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 .foot .eye:hover,.foot .eye:focus-visible{opacity:1;color:var(--muted);background:var(--soft)}
 .foot .eye.on{color:var(--muted);letter-spacing:0}
-.foot .byline{display:flex;align-items:center;gap:8px}
-.foot .pio{width:22px;height:22px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1.5px var(--line)}
-.foot .blogcard{display:flex;align-items:center;gap:10px;width:max-content;max-width:100%;margin:0 0 0 auto;padding:8px 14px 8px 8px;border:1px solid var(--line);border-radius:14px;color:var(--fg);text-decoration:none;background:var(--bg)}
-.foot .footrow{display:flex;align-items:center;gap:12px;margin-top:10px}
-.foot .footrow .eye{margin-top:0}
-.foot .ailink span{font-family:ui-monospace,Menlo,monospace;color:var(--accent-dark)}
-.foot .blogcard:hover{background:var(--soft)}
-.foot .blogcard img{width:36px;height:36px;border-radius:50%;object-fit:cover}
-.foot .blogcard span{display:flex;flex-direction:column;line-height:1.25}
-.foot .blogcard small{color:var(--muted);font-size:12px}
-.foot .blogcard i{font-style:normal;color:var(--muted);margin-left:4px}
+.foot .footrow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.foot .fchips{display:flex;flex-wrap:wrap;gap:10px}
+.foot .fchip{display:flex;align-items:center;gap:10px;flex:1 1 220px;max-width:100%;padding:8px 14px 8px 8px;border:1px solid var(--line);border-radius:14px;color:var(--fg);text-decoration:none;background:var(--bg)}
+.foot .fchip:hover{background:var(--soft)}
+.foot .fchip img,.foot .fchip .fic{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none}
+.foot .fchip .fic{display:flex;align-items:center;justify-content:center;background:var(--soft);font:600 13px ui-monospace,Menlo,monospace;color:var(--fg)}
+.foot .fchip span{display:flex;flex-direction:column;line-height:1.25;min-width:0;flex:1}
+.foot .fchip b{font-size:14px}
+.foot .fchip small{color:var(--muted);font-size:12px}
+.foot .fchip i{font-style:normal;color:var(--muted);margin-left:4px}
+.foot .footrow .eye{margin-top:0;flex:none;white-space:nowrap}
 .foot .foot-lead{color:var(--fg);margin-bottom:6px}
 .foot>div+div{margin-top:2px}
-.foot .tglink{display:inline-block;margin-bottom:6px;font-weight:600;text-decoration:none}
 .sum{border-radius:14px;padding:12px 14px;margin:10px 0 4px;background:var(--lime-soft);box-shadow:inset 0 0 0 1.5px var(--lime-line)}
 .sum h2{margin:0 0 8px;font-size:15px}
 .tiles{display:flex;flex-wrap:wrap;gap:6px}
@@ -1189,22 +1188,21 @@ const BOT_URL = 'https://t.me/pupa_agent';
 const BLOG_URL = 'https://piofant.github.io/', BLOG_AVA = 'https://piofant.github.io/avatar_pio-96.webp';
 const AUTHOR_URL = 'https://t.me/piofant';
 function footer(about) {
+  // подвал чипами, как карточка блога (Вова 12.12): бот, Вова, MCP, блог; без цветных подчёркнутых ссылок
+  const chip = (url, pic, title, sub) => h('a', { class: 'fchip', href: url, onclick: ev => { ev.preventDefault(); openUrl(url); } },
+    pic, h('span', null, h('b', null, title), h('small', null, sub)), h('i', { 'aria-hidden': 'true' }, '→'));
+  const ava = src => h('img', { src, alt: '', width: '36', height: '36', loading: 'lazy' });
   return h('footer', { class: 'foot' },
-    about ? null : h('a', { class: 'tglink', href: BOT_URL, onclick: ev => { ev.preventDefault(); openUrl(BOT_URL); } }, 'Телеграм-бот пупы'),
-    h('div', { class: 'byline' }, h('img', { class: 'pio', src: BLOG_AVA, alt: '', width: '22', height: '22', loading: 'lazy' }),
-      h('span', null, 'Сделал Вова, ',
-        h('a', { href: AUTHOR_URL, onclick: ev => { ev.preventDefault(); openUrl(AUTHOR_URL); } }, 'piofant'),
-        ', пиши идеи, вопросы и свои места.')),
-    h('div', null, 'Некоммерческая штука: без рекламы и платных размещений.'),
-    PUPA ? h('div', { class: 'ailink' }, h('a', { href: AI_URL, onclick: ev => { ev.preventDefault(); openUrl(AI_URL); } }, h('span', { 'aria-hidden': 'true' }, '{ } '), 'Открытый MCP: Пупа в Claude, Codex, Cursor')) : null,
+    h('div', { class: 'fchips' },
+      about ? null : chip(BOT_URL, ava('pupa.jpg'), 'Телеграм-бот Пупы', '@' + BOT + ', подборки в чат'),
+      chip(AUTHOR_URL, ava(BLOG_AVA), 'Сделал Вова', 'пиши идеи, вопросы и свои места'),
+      PUPA ? chip(AI_URL, h('span', { class: 'fic', 'aria-hidden': 'true' }, '{ }'), 'Открытый MCP', 'Пупа в Claude, Codex, Cursor') : null,
+      chip(BLOG_URL, ava(BLOG_AVA), 'Блог Вовы', 'piofant.github.io')),
     h('div', { class: 'footrow' },
-    PUPA ? h('button', { class: 'eye' + (S.adult ? ' on' : ''), type: 'button', 'data-f': 'adult', onclick: toggleAdult,
-      'aria-pressed': String(S.adult), 'aria-label': S.adult ? 'Скрыть события 18+' : 'Показать события 18+',
-      title: S.adult ? 'Скрыть 18+' : 'Показать 18+' }, EYE(S.adult), S.adult ? h('span', null, '18+') : h('span', null, '* * *')) : null,
-    // блог автора — блоком справа внизу подвала (Вова 12.12)
-    h('a', { class: 'blogcard', href: BLOG_URL, onclick: ev => { ev.preventDefault(); openUrl(BLOG_URL); } },
-      h('img', { src: BLOG_AVA, alt: '', width: '36', height: '36', loading: 'lazy' }),
-      h('span', null, h('b', null, 'Блог Вовы'), h('small', null, 'piofant.github.io')), h('i', { 'aria-hidden': 'true' }, '→'))));
+      h('span', null, 'Некоммерческая штука: без рекламы и платных размещений.'),
+      PUPA ? h('button', { class: 'eye' + (S.adult ? ' on' : ''), type: 'button', 'data-f': 'adult', onclick: toggleAdult,
+        'aria-pressed': String(S.adult), 'aria-label': S.adult ? 'Скрыть события 18+' : 'Показать события 18+',
+        title: S.adult ? 'Скрыть 18+' : 'Показать 18+' }, EYE(S.adult), S.adult ? h('span', null, '18+') : h('span', null, '* * *')) : null));
 }
 function renderAbout() {
   const cities = (S.raw && S.raw.cities) || {};
