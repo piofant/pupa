@@ -180,7 +180,7 @@
       "209ea40dab63"
      ],
      "known": null,
-     "about": null,
+     "about": "Классическая обнимательная встреча.",
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
@@ -307,7 +307,7 @@
      "adult": false,
      "author": "Гитарники СПб",
      "author_url": "https://t.me/gitarniki_spb",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/085d97f342bc6c57.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
@@ -6163,14 +6163,14 @@
      "adult": false,
      "author": "Triglinki • art-residence",
      "author_url": "https://t.me/triglinki",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/71712de465f03863.jpg",
      "hot": true,
      "hot_reason": "разовая встреча в конце года",
      "keys": [
       "5325fc6eada7"
      ],
      "known": null,
-     "about": null,
+     "about": "Встреча для подведения итогов года и знакомства. Участники обсудят события года, личные ценности и поддержку в сложных ситуациях; в основе — идеи терапии принятия и ответственности (ACT).",
      "found": "2026-12-12T08:30:00+03:00"
     },
     {
@@ -6427,14 +6427,14 @@
      "adult": false,
      "author": "Massage Band",
      "author_url": "https://t.me/sensmassagemasters",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/82c58ae27409397b.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "39e0a9b48a2a"
      ],
      "known": "Massage Band",
-     "about": null,
+     "about": "Телесная встреча с медитацией и практиками расслабления: сначала общая настройка, затем упражнения в парах и небольших группах.",
      "found": "2026-12-12T08:30:00+03:00"
     },
     {
@@ -10382,6 +10382,33 @@
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
+     "key": "94537102184c",
+     "title": "Большая GB-вечеринка Bizarre",
+     "date": "2026-12-12",
+     "time": null,
+     "place": "Москва, Ленинская Слобода, 19к2, клуб Bizarre",
+     "price": "от 8000 ₽ за столик (невозвратный депозит)",
+     "link": "https://t.me/bizarreclubmsk/8741",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": true,
+     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "author_url": "https://t.me/bizarreclubmsk",
+     "image": "https://piofant.github.io/pupa/img/cadb785e3d1a756d.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "94537102184c"
+     ],
+     "known": null,
+     "about": "Вечеринка в свингер-клубе с форматами МЖМ и МЖММ, выступлением Go-Go и зонами для взаимодействия.",
+     "found": "2026-12-12T10:00:02+03:00"
+    },
+    {
      "key": "f4bc0c4332a5",
      "title": "Будуар",
      "date": "2026-12-12",
@@ -10438,11 +10465,11 @@
     },
     {
      "key": "dfc35619374e",
-     "title": "Класс КИ с Еленой Завальской и джем",
+     "title": "Класс КИ и джем: движение и контакт",
      "date": "2026-12-12",
      "time": "19:00",
-     "place": "Йогаплатформа",
-     "price": "1600 ₽ класс + джем, 700 ₽ только джем",
+     "place": "Yogaplatform, Спартаковский пер., 2, стр. 1, подъезд 6, этаж 3",
+     "price": "1600 ₽ класс + джем; 700 ₽ только джем",
      "link": "https://t.me/cimsk/7508",
      "source": "Пост в канале",
      "signup_url": null,
@@ -10460,7 +10487,8 @@
       "dfc35619374e",
       "3cf0322f1d17",
       "d0de5c57187b",
-      "8c3b01df0073"
+      "8c3b01df0073",
+      "3985f65b9473"
      ],
      "known": "КИ в Йогаплатформе",
      "about": "Класс по КИ с Еленой Завальской, затем джем. Для всех.",
@@ -10546,11 +10574,39 @@
      "found": "2026-12-07T16:45:13+03:00"
     },
     {
-     "key": "737cd17811c9",
-     "title": "Арома-саундхилинг перед Новым годом",
+     "key": "6ffdf49e9926",
+     "title": "Подведение итогов года через тело и творчество",
      "date": "2026-12-12",
      "time": "12:00",
-     "place": "Олимпийский пр. 22",
+     "place": "Ленинградский проспект, 12",
+     "price": "2500 ₽",
+     "link": "https://psikholog-alena-bedoeva.timepad.ru/event/4343052/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://psikholog-alena-bedoeva.timepad.ru/event/4343052/",
+     "cats": [
+      "body",
+      "calm",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Психолог Алена Бедоева",
+     "author_url": "https://psikholog-alena-bedoeva.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/f4f8d39dfc4ca092.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6ffdf49e9926"
+     ],
+     "known": null,
+     "about": "Практикум для подведения итогов года: движение под музыку, телесные практики, медитация, метафорические карты, рисование. Группа до 10 человек, уметь танцевать и рисовать не нужно. Не психотерапия.",
+     "found": "2026-12-05T16:45:00+03:00"
+    },
+    {
+     "key": "737cd17811c9",
+     "title": "Арома-саундхилинг с живым хангом",
+     "date": "2026-12-12",
+     "time": "12:00",
+     "place": "Олимпийский проспект, 22",
      "price": "5000 ₽",
      "link": "https://nhoc-handpans.timepad.ru/event/4317160/",
      "source": "Страница на Таймпаде",
@@ -10563,8 +10619,8 @@
      "author": "Саундхил",
      "author_url": "https://nhoc-handpans.timepad.ru/",
      "image": "https://piofant.github.io/pupa/img/2da02f107319caa4.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "Разовая встреча перед Новым годом",
      "keys": [
       "737cd17811c9"
      ],
@@ -10709,10 +10765,10 @@
     },
     {
      "key": "e3a468085ce3",
-     "title": "Открытая репетиция плейбек-театра «Своими глазами»",
+     "title": "Открытая репетиция плейбэк-театра",
      "date": "2026-12-12",
      "time": "17:00",
-     "place": "Центр «Мир», Арбат 24",
+     "place": "Арбат, 24, Центр «Мир», зал «Театр»",
      "price": "1000 ₽",
      "link": "https://teatr-svoimi-glazami.timepad.ru/event/4321595/",
      "source": "Страница на Таймпаде",
@@ -10727,9 +10783,10 @@
      "author_url": "https://teatr-svoimi-glazami.timepad.ru/",
      "image": "https://piofant.github.io/pupa/img/98af89b544c900b8.jpg",
      "hot": true,
-     "hot_reason": "открытая репетиция, узкий круг гостей",
+     "hot_reason": "Редкая открытая репетиция плейбэк-театра",
      "keys": [
-      "e3a468085ce3"
+      "e3a468085ce3",
+      "ed74fc7f1f02"
      ],
      "known": null,
      "about": "Открытая репетиция плейбэк-театра «Своими глазами»: актёрские практики и разминки, отыгрыш историй на сцене в импровизации, приёмы реакции на жизненные ситуации.",
@@ -10740,22 +10797,22 @@
      "title": "Плейбэк-перформанс «Истории с антресолей»",
      "date": "2026-12-12",
      "time": "17:30",
-     "place": "студия Интер-фото, Дубининская 41с1",
+     "place": "Дубининская ул., 41с1, студия «Интер-фото», зал 2",
      "price": "1200 ₽",
      "link": "https://playback-brusnika.timepad.ru/event/4323093/",
      "source": "Страница на Таймпаде",
      "signup_url": "https://playback-brusnika.timepad.ru/event/4323093/",
      "cats": [
       "theatre",
-      "watch",
-      "circles"
+      "circles",
+      "watch"
      ],
      "adult": false,
      "author": "Плейбэк-театр Брусника",
      "author_url": "https://playback-brusnika.timepad.ru/",
      "image": "https://piofant.github.io/pupa/img/f1c1df6624763c75.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "Разовый зимний плейбэк-перформанс",
      "keys": [
       "25c9d85150c3"
      ],
@@ -10819,10 +10876,10 @@
     },
     {
      "key": "91981b9df02a",
-     "title": "«Антикринж + Импровизация»",
+     "title": "Антикринж: игра и импровизация",
      "date": "2026-12-12",
      "time": "18:30",
-     "place": "ул. Сергия Радонежского 15-17с28",
+     "place": "ул. Сергия Радонежского, 15–17с28, 2 этаж",
      "price": "990 ₽",
      "link": "https://improvhome.timepad.ru/event/3598525/",
      "source": "Страница на Таймпаде",
@@ -10845,17 +10902,17 @@
     },
     {
      "key": "e7f2127edc0d",
-     "title": "Вечер импровизации «Вишнёвое варенье» и (НЕ)БО",
+     "title": "Вечер театральной импровизации",
      "date": "2026-12-12",
      "time": "19:00",
-     "place": "Арт-центр «Мир», Арбат 24",
+     "place": "Арт-центр «МИР», ул. Арбат, 24",
      "price": "900 ₽",
      "link": "https://spektakli-improvizatsii.timepad.ru/event/4351855/",
      "source": "Страница на Таймпаде",
      "signup_url": "https://spektakli-improvizatsii.timepad.ru/event/4351855/",
      "cats": [
-      "watch",
-      "theatre"
+      "theatre",
+      "watch"
      ],
      "adult": false,
      "author": "Спектакли Импровизации",
@@ -10923,34 +10980,6 @@
      "known": null,
      "about": null,
      "found": "2026-11-16T12:45:07+03:00"
-    },
-    {
-     "key": "6ffdf49e9926",
-     "title": "«Мой год»: движение, медитация, рисование",
-     "date": "2026-12-12",
-     "time": "12:00",
-     "place": "Ленинградский пр. 12",
-     "price": "2500 ₽",
-     "link": "https://psikholog-alena-bedoeva.timepad.ru/event/4343052/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://psikholog-alena-bedoeva.timepad.ru/event/4343052/",
-     "cats": [
-      "calm",
-      "dance",
-      "craft"
-     ],
-     "adult": false,
-     "author": "Психолог Алена Бедоева",
-     "author_url": "https://psikholog-alena-bedoeva.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/f4f8d39dfc4ca092.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "6ffdf49e9926"
-     ],
-     "known": null,
-     "about": "Практикум для подведения итогов года: движение под музыку, телесные практики, медитация, метафорические карты, рисование. Группа до 10 человек, уметь танцевать и рисовать не нужно. Не психотерапия.",
-     "found": "2026-12-05T16:45:00+03:00"
     },
     {
      "key": "14ff4d9429d0",
@@ -11476,17 +11505,17 @@
     },
     {
      "key": "6b2cf653a4a7",
-     "title": "«Внутренний свет»: бодиворк и танец с закрытыми глазами",
+     "title": "«Внутренний свет»: бодиворк и танец",
      "date": "2026-12-13",
      "time": "14:00",
-     "place": "центр Басманов (Бауманская)",
+     "place": null,
      "price": null,
      "link": "https://t.me/cimsk/7529",
      "source": "Пост в канале",
      "signup_url": "https://www.contactimprovisation.ru/events/vnutrennij-svet-kontaktnaya-improvizacziya-i-autentichnoe-dvizhenie-master-klass-s-kseniej-isaevoj/",
      "cats": [
-      "dance",
-      "body"
+      "body",
+      "dance"
      ],
      "adult": false,
      "author": "Контактная Импровизация в Москве",
@@ -11506,11 +11535,11 @@
     },
     {
      "key": "e707442e63bc",
-     "title": "«Душа поёт» от LeMoor",
+     "title": "«Душа поёт»",
      "date": "2026-12-13",
      "time": "14:00",
      "place": "м. Бутырская",
-     "price": "1800 ₽ соло, 3000 ₽ пара",
+     "price": "1800 ₽",
      "link": "https://t.me/lemoorcloob/1004",
      "source": "Пост в канале",
      "signup_url": null,
@@ -11599,7 +11628,7 @@
     },
     {
      "key": "72dc60f92fce",
-     "title": "Отличное воскресенье. Вечер практик",
+     "title": "Вечер телесных практик",
      "date": "2026-12-13",
      "time": "18:30",
      "place": "Уютное пространство, м. Бутырская",
@@ -11630,10 +11659,10 @@
     },
     {
      "key": "52ce7eb8f2ab",
-     "title": "КИ «Движение из Скольжения» и джем",
+     "title": "Класс КИ и джем: скольжение",
      "date": "2026-12-13",
      "time": "19:00",
-     "place": "центр Басманов",
+     "place": "Басманов, Доброслободская, 3",
      "price": null,
      "link": "https://t.me/cimsk/7508",
      "source": "Пост в канале",
@@ -11652,7 +11681,8 @@
       "52ce7eb8f2ab",
       "a7b30f7076ee",
       "c8eaf959246c",
-      "1a570665f823"
+      "1a570665f823",
+      "06380833bd47"
      ],
      "known": null,
      "about": "Класс по КИ «Движение из Скольжения» с Ксенией Исаевой, затем джем. Для всех.",
@@ -11851,6 +11881,32 @@
      "found": "2026-12-10T19:00:09+03:00"
     },
     {
+     "key": "ef4a229ea9d0",
+     "title": "Групповое занятие по игре на ханге",
+     "date": "2026-12-13",
+     "time": "18:00",
+     "place": "Олимпийский проспект, 22",
+     "price": "2000 ₽",
+     "link": "https://nhoc-handpans.timepad.ru/event/3431219/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://nhoc-handpans.timepad.ru/event/3431219/",
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Саундхил",
+     "author_url": "https://nhoc-handpans.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/744c0dfbdae16701.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ef4a229ea9d0"
+     ],
+     "known": null,
+     "about": "Групповое занятие для начинающих: участники осваивают игру на ханге, пробуют разные инструменты и создают импровизации.",
+     "found": "2026-12-12T10:00:43+03:00"
+    },
+    {
      "key": "553b4cc1753b",
      "title": "«Диссипация»: 8-часовой перформанс",
      "date": "2026-12-13",
@@ -11960,16 +12016,17 @@
     },
     {
      "key": "6ba040fb600f",
-     "title": "Открытые чайные церемонии T.FRAME",
+     "title": "Открытая чайная церемония",
      "date": "2026-12-13",
      "time": "11:00",
-     "place": "Карманицкий переулок 3",
+     "place": "Карманицкий переулок, 3",
      "price": "849 ₽",
      "link": "https://tifreym.timepad.ru/event/3071441/",
      "source": "Страница на Таймпаде",
      "signup_url": "https://tifreym.timepad.ru/event/3071441/",
      "cats": [
-      "calm"
+      "calm",
+      "circles"
      ],
      "adult": false,
      "author": "Тифрейм",
@@ -15528,14 +15585,14 @@
      "adult": true,
      "author": "18+ Канал Шибаришной",
      "author_url": "https://t.me/shibarish",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/46d49a447299c78d.jpg",
      "hot": true,
      "hot_reason": "разовая новогодняя ночь",
      "keys": [
       "4d544ee45ad1"
      ],
      "known": null,
-     "about": null,
+     "about": "Тематическая вечеринка в формате новогоднего отеля с этикетной зоной, лобби, шале и квестом за закрытыми дверями.",
      "found": "2026-12-12T09:00:00+03:00"
     },
     {
@@ -19210,7 +19267,7 @@
       "fe48f22852f7"
      ],
      "known": null,
-     "about": null,
+     "about": "Спектакль о жизни уральской деревни, в которую приходит война, и о людях, пытающихся сохранить веру, принципы и человечность.",
      "found": "2026-12-12T08:45:00+03:00"
     },
     {
@@ -19430,7 +19487,7 @@
      "username": null,
      "kind": "timepad",
      "last_post": "2026-12-12T08:45:00+03:00",
-     "events": 246,
+     "events": 247,
      "cats": [
       "craft",
       "watch",
@@ -19684,6 +19741,21 @@
      "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
     },
     {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-12-11T09:15:12+03:00",
+     "events": 1,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
+    },
+    {
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
@@ -19829,18 +19901,6 @@
      "known": null,
      "about": "Подполье культурных событий в центре столицы! •Как нас найти: t.me/random_culture/1538 Код от ворот: 5984 Поддержать нашу деятельность: +7 (995) 301-79-67 (Т-Банк) Алексей К. •РанДом — это event-коммуна. Больше о нас: t.me/random_culture/605",
      "image": "https://piofant.github.io/pupa/img/fab6f988e1d7cf69.jpg"
-    },
-    {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-12-11T09:15:12+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
-     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "Тактильный Дом (пространство чувственного опыта)",
