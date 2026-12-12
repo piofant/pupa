@@ -188,6 +188,8 @@ main{padding:8px 12px calc(80px + env(safe-area-inset-bottom));max-width:480px;m
 .foot .eye:hover,.foot .eye:focus-visible{opacity:1;color:var(--muted);background:var(--soft)}
 .foot .eye.on{color:var(--muted);letter-spacing:0}
 .foot .footrow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.foot .hush{color:inherit;text-decoration:none;border-bottom:1px dotted var(--line)}
+.foot .hush:hover{color:var(--fg)}
 .foot .fchips{display:flex;flex-wrap:wrap;gap:10px}
 .foot .fchip{display:flex;align-items:center;gap:10px;flex:1 1 220px;max-width:100%;padding:8px 14px 8px 8px;border:1px solid var(--line);border-radius:14px;color:var(--fg);text-decoration:none;background:var(--bg)}
 .foot .fchip:hover{background:var(--soft)}
@@ -389,14 +391,11 @@ if (PUBLIC && !LOCKED && !APP_KEY) {
     const b = document.createElement('button');
     b.className = 'tab'; b.type = 'button'; b.dataset.tab = 'sources'; b.textContent = 'Источники';
     t.before(b);
-    // поездки — длинные выезды: новогодние лагеря, ретриты, летние фестивали (Вова 12.12)
-    const tr = document.createElement('button');
-    tr.className = 'tab'; tr.type = 'button'; tr.dataset.tab = 'trips'; tr.textContent = 'Поездки';
-    b.before(tr);
   }
 }
 // раздел — в адресе (#t=trips&s=summer): обновление страницы и ссылка открывают тот же раздел (Вова 12.12)
-const hasTab = t => !!t && !!document.querySelector(`.tab[data-tab="${CSS.escape(t)}"]`);
+// поездки — без кнопки в шапке (Вова 12.12: «спрячем, чтобы сложнее найти»): вход — тихой ссылкой в подвале и по адресу #t=trips
+const hasTab = t => !!t && (t === 'trips' ? PUBLIC && !LOCKED && !APP_KEY : !!document.querySelector(`.tab[data-tab="${CSS.escape(t)}"]`));
 function urlTab() {
   const p = new URLSearchParams(location.hash.slice(1));
   return { tab: hasTab(p.get('t')) ? p.get('t') : 'cal', season: p.get('s') || null, view: p.get('v') === 'list' ? 'list' : null };
@@ -1199,7 +1198,8 @@ function footer(about) {
       PUPA ? chip(AI_URL, h('span', { class: 'fic', 'aria-hidden': 'true' }, '{ }'), 'Открытый MCP', 'Пупа в Claude, Codex, Cursor') : null,
       chip(BLOG_URL, ava(BLOG_AVA), 'Блог Вовы', 'piofant.github.io')),
     h('div', { class: 'footrow' },
-      h('span', null, 'Некоммерческая штука: без рекламы и платных размещений.'),
+      h('span', null, 'Некоммерческая штука: без рекламы и платных размещений.',
+        PUPA && S.tab !== 'trips' ? [' ', h('a', { class: 'hush', href: '#t=trips', onclick: ev => { ev.preventDefault(); S.tab = 'trips'; S.cat = null; syncUrl(true); render(); window.scrollTo(0, 0); } }, 'А ещё бывают поездки.')] : null),
       PUPA ? h('button', { class: 'eye' + (S.adult ? ' on' : ''), type: 'button', 'data-f': 'adult', onclick: toggleAdult,
         'aria-pressed': String(S.adult), 'aria-label': S.adult ? 'Скрыть события 18+' : 'Показать события 18+',
         title: S.adult ? 'Скрыть 18+' : 'Показать 18+' }, EYE(S.adult), S.adult ? h('span', null, '18+') : h('span', null, '* * *')) : null));
