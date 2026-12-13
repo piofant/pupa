@@ -10043,7 +10043,8 @@
       "1489cbb20598",
       "700b9acd3746",
       "5001dc15755d",
-      "82cb22d6e80c"
+      "82cb22d6e80c",
+      "adb04a3b88ce"
      ],
      "known": null,
      "about": "Вечер телесных практик: шибари, ваксплей, сенсориум, электроплей, болевые практики, гвоздестояние, массаж, свободные практики. Также чайная церемония, общение и маркет. Подходит новичкам.",
@@ -11115,6 +11116,33 @@
      "found": "2026-11-25T20:45:14+03:00"
     },
     {
+     "key": "5514dc77b022",
+     "title": "Показ ораторской группы и бесплатный тренинг",
+     "date": "2026-12-14",
+     "time": "20:00",
+     "place": "Арт-пространство «Сияние», ул. Советской армии, 8",
+     "price": "бесплатно",
+     "link": "https://art-prostranstvo-siyanie.timepad.ru/event/4357393/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://art-prostranstvo-siyanie.timepad.ru/event/4357393/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Арт-пространство \"Сияние\"",
+     "author_url": "https://art-prostranstvo-siyanie.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/0c1bd95da7f8d514.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5514dc77b022"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:45:03+03:00"
+    },
+    {
      "key": "29cff72c9a91",
      "title": "Аромасвечи в стиле хюгге",
      "date": "2026-12-14",
@@ -11139,6 +11167,32 @@
      "known": null,
      "about": "Мастер-класс в магазине «Флаувау» по изготовлению ароматических свечей. Участники украшают гипсовые подсвечники кружевом, джутом, еловыми ветками, выбирают аромат и заливают воск с деревянным фитилём. Длится 1 час, свечу забирают домой.",
      "found": "2026-11-22T16:45:16+03:00"
+    },
+    {
+     "key": "898af1b8f8f0",
+     "title": "Мастер-класс: новогодние игрушки из фольги",
+     "date": "2026-12-14",
+     "time": "19:00",
+     "place": "ИмпроКультура, ул. Сергия Радонежского, 15-17с28",
+     "price": "750 ₽",
+     "link": "https://improvhome.timepad.ru/event/4357469/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://improvhome.timepad.ru/event/4357469/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "ИмпроКультура",
+     "author_url": "https://improvhome.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/4d12eb9c94fafe2f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "898af1b8f8f0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:45:03+03:00"
     },
     {
      "key": "0ec5fcafa345",
@@ -12778,13 +12832,13 @@
      "found": "2026-12-12T20:45:03+03:00"
     },
     {
-     "key": "cd49689c71b0",
-     "title": "Каддл Sense Cuddle с фильмом",
+     "key": "80bfc303aaa9",
+     "title": "Каддл с кино Sense Cuddle",
      "date": "2026-12-19",
      "time": null,
-     "place": null,
+     "place": "Sense Cuddle",
      "price": null,
-     "link": "https://t.me/sensecuddle/1745",
+     "link": "https://t.me/sensecuddle/1750",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -12798,6 +12852,7 @@
      "hot": true,
      "hot_reason": "редкий формат, давно не проводили",
      "keys": [
+      "80bfc303aaa9",
       "cd49689c71b0",
       "f8914a2dfc0c",
       "5072570f4a45",
@@ -13661,7 +13716,8 @@
       "f055045910b5",
       "3ad2ac98ee32",
       "a692edaf21d7",
-      "bb4f8e317858"
+      "bb4f8e317858",
+      "0fddd1811ea5"
      ],
      "known": null,
      "about": null,
@@ -14472,6 +14528,34 @@
      "found": "2026-11-29T16:45:06+03:00"
     },
     {
+     "key": "87fd1dc3f722",
+     "title": "Арт-раут «Тайны Рождества»",
+     "date": "2026-12-22",
+     "time": "20:00",
+     "place": "Дом винтажной музыки, ул. Орджоникидзе, 1",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7299",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "craft",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "87fd1dc3f722"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:45:03+03:00"
+    },
+    {
      "key": "d13139635ca4",
      "title": "Иммерсивный новогодний квартирник «Снимается Голубой огонёк!»",
      "date": "2026-12-22",
@@ -14793,6 +14877,32 @@
      "known": null,
      "about": "Новогодняя игра с картами и сказкой: участницы собирают колесо баланса, сочиняют сказку о пути в новый год и рисуют карту желаний на 2027. Свечи, карты, коллаж.",
      "found": "2026-12-11T16:45:02+03:00"
+    },
+    {
+     "key": "8861192a17aa",
+     "title": "Мастер-класс: мандариновая конфетница",
+     "date": "2026-12-23",
+     "time": "19:00",
+     "place": "Студия «Волио», Москва",
+     "price": "5000 ₽",
+     "link": "https://volio.timepad.ru/event/4357380/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4357380/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a4cbf518365e110b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8861192a17aa"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:45:03+03:00"
     },
     {
      "key": "676f2bcb9311",
@@ -17449,6 +17559,59 @@
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
+     "key": "39e584f1db39",
+     "title": "Новогодний тактильник",
+     "date": "2026-12-31",
+     "time": null,
+     "place": "Тактильный Дом",
+     "price": null,
+     "link": "https://t.me/feel_family_studio/1071",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Тактильный Дом (пространство чувственного опыта)",
+     "author_url": "https://t.me/feel_family_studio",
+     "image": null,
+     "hot": true,
+     "hot_reason": "новогодняя вечеринка раз в год",
+     "keys": [
+      "39e584f1db39"
+     ],
+     "known": "Тактильный Дом",
+     "about": null,
+     "found": "2026-12-13T16:45:03+03:00"
+    },
+    {
+     "key": "8a9b2db93944",
+     "title": "Новогодний отель: шибари-вечеринка",
+     "date": "2026-12-31",
+     "time": null,
+     "place": null,
+     "price": "2000 ₽ с персоны, 3500 ₽ с пары (после 13.12 дороже на 1000…",
+     "link": "https://t.me/shibarish/4984",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8a9b2db93944"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:45:03+03:00"
+    },
+    {
      "key": "dbb2b4d623e0",
      "title": "КИ Новый год: встреча 2027 в танце",
      "date": "2026-12-31",
@@ -18495,8 +18658,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-13T12:45:00+03:00",
-     "events": 227,
+     "last_post": "2026-12-13T16:45:03+03:00",
+     "events": 230,
      "cats": [
       "craft",
       "watch"
@@ -18510,7 +18673,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-13T12:22:34+03:00",
+     "last_post": "2026-12-13T13:16:38+03:00",
      "events": 37,
      "cats": [
       "dance",
@@ -18540,7 +18703,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-12T22:36:24+03:00",
+     "last_post": "2026-12-13T14:57:53+03:00",
      "events": 7,
      "cats": [
       "body"
@@ -18554,7 +18717,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-12T15:01:03+03:00",
+     "last_post": "2026-12-13T13:24:10+03:00",
      "events": 6,
      "cats": [
       "body",
@@ -18569,7 +18732,7 @@
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-10T23:31:01+03:00",
+     "last_post": "2026-12-13T15:20:31+03:00",
      "events": 5,
      "cats": [
       "watch",
@@ -18614,8 +18777,8 @@
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-12T21:35:56+03:00",
-     "events": 3,
+     "last_post": "2026-12-13T16:32:43+03:00",
+     "events": 4,
      "cats": [
       "body",
       "watch",
@@ -18630,12 +18793,13 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-13T11:01:53+03:00",
-     "events": 3,
+     "last_post": "2026-12-13T16:05:09+03:00",
+     "events": 4,
      "cats": [
       "watch",
+      "music",
       "theatre",
-      "music"
+      "craft"
      ],
      "adult": false,
      "known": null,
@@ -18646,7 +18810,7 @@
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2026-12-12T16:44:09+03:00",
+     "last_post": "2026-12-13T16:09:11+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -18662,7 +18826,7 @@
      "title": "Sense Cuddle Канал",
      "username": "sensecuddle",
      "kind": "folder",
-     "last_post": "2026-12-08T17:51:45+03:00",
+     "last_post": "2026-12-13T16:39:02+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -18694,7 +18858,7 @@
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-12T17:33:53+03:00",
+     "last_post": "2026-12-13T15:35:43+03:00",
      "events": 2,
      "cats": [
       "watch",
@@ -18779,6 +18943,21 @@
      "known": null,
      "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
      "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
+    },
+    {
+     "title": "Тактильный Дом (пространство чувственного опыта)",
+     "username": "feel_family_studio",
+     "kind": "folder",
+     "last_post": "2026-12-13T14:53:36+03:00",
+     "events": 1,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": false,
+     "known": "Тактильный Дом",
+     "about": "(дом, в котором тебя обнимут) ⦙развиваем тактильность ⦙раскрываем чувственность ⇢ проводим: • телесные практики и терапию, • сессии внимательных прикосновений • тактильные вечеринки ⇢ @tactil_dom (карта) связь: @mseverjan",
+     "image": "https://piofant.github.io/pupa/img/edcf57836e9fec8b.jpg"
     },
     {
      "title": "Шамина шарит — дайджест импрова",
@@ -18883,7 +19062,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-12T16:50:20+03:00",
+     "last_post": "2026-12-13T14:38:32+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -18914,18 +19093,6 @@
      "known": null,
      "about": "Подполье культурных событий в центре столицы! •Как нас найти: t.me/random_culture/1538 Код от ворот: 5984 Поддержать нашу деятельность: +7 (995) 301-79-67 (Т-Банк) Алексей К. •РанДом — это event-коммуна. Больше о нас: t.me/random_culture/605",
      "image": "https://piofant.github.io/pupa/img/fab6f988e1d7cf69.jpg"
-    },
-    {
-     "title": "Тактильный Дом (пространство чувственного опыта)",
-     "username": "feel_family_studio",
-     "kind": "folder",
-     "last_post": "2026-12-09T13:55:24+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": "Тактильный Дом",
-     "about": "(дом, в котором тебя обнимут) ⦙развиваем тактильность ⦙раскрываем чувственность ⇢ проводим: • телесные практики и терапию, • сессии внимательных прикосновений • тактильные вечеринки ⇢ @tactil_dom (карта) связь: @mseverjan",
-     "image": "https://piofant.github.io/pupa/img/edcf57836e9fec8b.jpg"
     },
     {
      "title": "ТЕНЬ",
