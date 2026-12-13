@@ -414,13 +414,31 @@ function syncUrl(push) {
   const p = new URLSearchParams(location.hash.slice(1));
   if (S.tab && S.tab !== 'cal') p.set('t', S.tab); else p.delete('t');
   if (S.tab === 'trips' && S.season) p.set('s', S.season); else p.delete('s');
+  // открытая пупа: плитки и город — тоже в адресе (Вова 13.12: «ссылка на массажки в Москве»): #i=body&c=msk, без c — город читателя
+  if (PUPA && S.tab !== 'trips') {
+    const i = [...S.interests].sort().join(',');
+    if (i) p.set('i', i); else p.delete('i');
+    if (S.city && S.urlCity) p.set('c', S.city); else p.delete('c');
+  }
+  if (PUPA && !S.adult) p.delete('a');  // #a=1 — ссылка сразу с 18+ (Вова 13.12); глаз выключил — из адреса убираем
   p.delete('v');  // вид календарём убран (Вова 12.12): старые ссылки с &v=list просто открывают список
-  const q = p.toString(), url = location.pathname + location.search + (q ? '#' + q : '');
+  const q = p.toString().replace(/%2C/g, ','), url = location.pathname + location.search + (q ? '#' + q : '');
   if (url === location.pathname + location.search + location.hash) return;
   try { history[push && !inTg ? 'pushState' : 'replaceState'](null, '', url); } catch (_) {}
 }
 { const u = urlTab(); S.tab = u.tab; S.season = u.season; }
-window.addEventListener('popstate', () => { const u = urlTab(); S.tab = u.tab; S.season = u.season; S.cat = null; render(); });
+window.addEventListener('popstate', () => {
+  const u = urlTab(); S.tab = u.tab; S.season = u.season; S.cat = null;
+  if (PUPA && S.raw) {  // «назад» возвращает и плитки, и город из адреса
+    const q = new URLSearchParams(location.hash.slice(1)), hc = q.get('c');
+    if (q.has('i')) S.interests = new Set(q.get('i').split(',').map(x => x.trim()).filter(catId));  // нет i — плитки не трогаем
+    if (hc && catId(hc) && hc !== S.city) { S.city = hc; S.sel = null; }
+    S.urlCity = !!(hc && catId(hc));
+    if (q.get('a') === '1' && !S.adult) { S.adult = true; try { localStorage.setItem('pupa_adult', '1'); } catch (_) {} }
+    setData(S.raw);
+  }
+  render();
+});
 // открытое мини-приложение «Пупа» (piofant.github.io/pupa): events.json без шифра, интересы из #i=…&c=…, без действий
 const PUPA = PUBLIC && !LOCKED && !APP_KEY;
 const PUPA_EMPTY = 'В моих адресах на эти дни тихо. Загляну ещё — новые анонсы появляются каждый день.';
@@ -446,7 +464,7 @@ if (PUPA) {
   }
   else try { const a = JSON.parse(localStorage.getItem('pupa_interests') || '[]'); if (Array.isArray(a)) S.interests = new Set(a.filter(catId)); } catch (_) {}
   const hc = HASH.get('c');
-  if (hc && catId(hc)) { S.city = hc; try { sessionStorage.setItem('pupa_city', hc); localStorage.setItem('pupa_city', hc); localStorage.setItem('pupa_city_asked', '1'); } catch (_) {} }
+  if (hc && catId(hc)) { S.city = hc; S.urlCity = true; try { sessionStorage.setItem('pupa_city', hc); localStorage.setItem('pupa_city', hc); localStorage.setItem('pupa_city_asked', '1'); } catch (_) {} }
 }
 function saveInterests() { try { localStorage.setItem('pupa_interests', JSON.stringify([...S.interests])); } catch (_) {} }
 // «Бесплатно»: по строке цены (свободный вход, донат, 0 ₽); цены нет — не знаем, не показываем как бесплатное
@@ -1153,16 +1171,16 @@ function toggleInterest(c) {
   const apply = () => {
     if (on) S.interests.delete(c.id); else S.interests.add(c.id);
     const y = window.scrollY;
-    saveInterests(); setData(S.raw); render('int:' + c.id);
+    saveInterests(); setData(S.raw); syncUrl(true); render('int:' + c.id);  // своя запись в истории: «назад» снимает плитку
     window.scrollTo(0, y);
   };
   apply();
 }
 function switchCity(code) {
-  S.city = code; S.cat = null; S.sel = null;
+  S.city = code; S.cat = null; S.sel = null; S.urlCity = true;
   try { sessionStorage.setItem('pupa_city', code); if (PUPA) { localStorage.setItem('pupa_city', code); localStorage.setItem('pupa_city_asked', '1'); } } catch (_) {}
   closeCityAsk();
-  setData(S.raw); render();
+  setData(S.raw); syncUrl(true); render();
 }
 // плашка «Ты в Петербурге?» для нового человека (Вова 06.12) — один раз на браузер, как на городских сайтах
 const CITY_IN = { spb: 'Петербурге', msk: 'Москве' };
