@@ -12299,6 +12299,32 @@
      "found": "2026-11-30T12:45:00+03:00"
     },
     {
+     "key": "dbe8fa19e60d",
+     "title": "Мастер-класс «Картины текстурной пастой»",
+     "date": "2026-12-17",
+     "time": "18:00",
+     "place": "Москва, проспект Андропова, 10, фудхолл «Дружба Парк», 2 этаж",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-park.timepad.ru/event/4358154/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-park.timepad.ru/event/4358154/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Парк\"",
+     "author_url": "https://fudkholl-druzhba-park.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/563ad3d55f5308c9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "dbe8fa19e60d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T20:45:03+03:00"
+    },
+    {
      "key": "ad580677a3b8",
      "title": "Брошь-камея с козочкой: мастер-класс по батику",
      "date": "2026-12-17",
@@ -14283,6 +14309,32 @@
      "found": "2026-11-27T12:45:00+03:00"
     },
     {
+     "key": "d074648ea7ac",
+     "title": "Мастер-класс «Роспись снеговика»",
+     "date": "2026-12-20",
+     "time": "14:00",
+     "place": "Москва, проспект Андропова, 10, фудхолл «Дружба Парк», 2 этаж",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-park.timepad.ru/event/4358158/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-park.timepad.ru/event/4358158/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Парк\"",
+     "author_url": "https://fudkholl-druzhba-park.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/9239d8f08c9d7ea1.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d074648ea7ac"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T20:45:03+03:00"
+    },
+    {
      "key": "53180ac971b8",
      "title": "Рождественская икебана",
      "date": "2026-12-20",
@@ -15409,6 +15461,33 @@
      "found": "2026-12-05T12:45:23+03:00"
     },
     {
+     "key": "3c2afb50a283",
+     "title": "Перформанс «Сюр Приз»",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "place": "Москва, Большая Грузинская улица, 40к1",
+     "price": "1500 ₽",
+     "link": "https://teatr-chetyre-chetv-event.timepad.ru/event/4358198/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-chetyre-chetv-event.timepad.ru/event/4358198/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр \"Четыре четверти\"",
+     "author_url": "https://teatr-chetyre-chetv-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/fc985fde74cc670e.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3c2afb50a283"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T20:45:03+03:00"
+    },
+    {
      "key": "2ccfd54410fb",
      "title": "Китайская чайная церемония",
      "date": "2026-12-25",
@@ -15914,6 +15993,33 @@
      "known": null,
      "about": "Групповая дыхательная практика «Энергодыхание» под музыку: семь активных фаз, окна интеграции и около полутора часов основного дыхания.",
      "found": "2026-11-15T23:28:44+03:00"
+    },
+    {
+     "key": "e9d7f263630c",
+     "title": "Предновогодний интенсив по актёрскому мастерству и пластике",
+     "date": "2026-12-26",
+     "time": "12:00",
+     "place": "Москва, улица Скаковая, 9",
+     "price": "1799–2199 ₽",
+     "link": "https://brio.timepad.ru/event/4358216/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://brio.timepad.ru/event/4358216/",
+     "cats": [
+      "theatre",
+      "dance"
+     ],
+     "adult": false,
+     "author": "Творческая лаборатория BRIO",
+     "author_url": "https://brio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/9fb0a8653cb548ce.jpg",
+     "hot": true,
+     "hot_reason": "разовый предновогодний интенсив",
+     "keys": [
+      "e9d7f263630c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T20:45:03+03:00"
     },
     {
      "key": "ccc31933bb19",
@@ -18818,8 +18924,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-13T16:45:03+03:00",
-     "events": 230,
+     "last_post": "2026-12-13T20:45:03+03:00",
+     "events": 234,
      "cats": [
       "craft",
       "watch"
@@ -18833,7 +18939,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-13T13:16:38+03:00",
+     "last_post": "2026-12-13T19:05:19+03:00",
      "events": 37,
      "cats": [
       "dance",
@@ -18863,7 +18969,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-13T14:57:53+03:00",
+     "last_post": "2026-12-13T17:03:50+03:00",
      "events": 7,
      "cats": [
       "body"
@@ -18877,7 +18983,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-13T13:24:10+03:00",
+     "last_post": "2026-12-13T17:16:38+03:00",
      "events": 6,
      "cats": [
       "body",
@@ -19002,7 +19108,7 @@
      "title": "Банка джема",
      "username": "banka_jam",
      "kind": "extra",
-     "last_post": "2026-12-12T18:17:18+03:00",
+     "last_post": "2026-12-13T19:58:55+03:00",
      "events": 2,
      "cats": [
       "music",
@@ -19077,7 +19183,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-12T18:12:05+03:00",
+     "last_post": "2026-12-13T17:16:36+03:00",
      "events": 1,
      "cats": [
       "body",
@@ -19093,7 +19199,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-13T09:15:11+03:00",
+     "last_post": "2026-12-13T18:04:45+03:00",
      "events": 1,
      "cats": [
       "body",
