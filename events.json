@@ -2868,6 +2868,33 @@
      "found": "2026-11-19T20:30:00+03:00"
     },
     {
+     "key": "4c4b4c636e07",
+     "title": "Вечер групповых знакомств (SensCafe)",
+     "date": "2026-12-18",
+     "time": "19:00",
+     "place": "Санкт-Петербург, м. Сенная/Садовая, точный адрес сообщат",
+     "price": null,
+     "link": "https://t.me/sensualcafe/8927",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4c4b4c636e07"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T08:30:03+03:00"
+    },
+    {
      "key": "1a45c0e06de4",
      "title": "Танцевально-двигательный класс с Настей",
      "date": "2026-12-18",
@@ -3693,13 +3720,13 @@
      "found": "2026-12-03T16:30:08+03:00"
     },
     {
-     "key": "5d6d2cada061",
-     "title": "Новогодний огонёк эМпров Театра",
+     "key": "567db4178a91",
+     "title": "Новогодний огонёк в эМпров Театре",
      "date": "2026-12-19",
      "time": "17:00",
      "place": "эМпров Театр, Малый пр. П.С., 89, 2 этаж",
-     "price": "600 ₽ по регистрации, 800 ₽ на входе",
-     "link": "https://t.me/mprovtheatre/1619",
+     "price": "600 ₽ по регистрации до 18 декабря, 800 ₽ на входе",
+     "link": "https://t.me/mprovtheatre/1623",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -3713,6 +3740,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "567db4178a91",
       "5d6d2cada061"
      ],
      "known": null,
@@ -8332,6 +8360,33 @@
      "found": "2026-12-10T16:30:13+03:00"
     },
     {
+     "key": "70733e6e6d7e",
+     "title": "True Blood: большая тактильная вечеринка",
+     "date": "2027-01-22",
+     "time": "23:30",
+     "place": "Центр Петербурга, большая локация с зонами",
+     "price": "соло 4500 ₽, пара 8000 ₽; после 16.01 — 5500/9000 ₽",
+     "link": "https://t.me/sensualcafe/8928",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": true,
+     "hot_reason": "большая тематическая вечеринка раз в сезон",
+     "keys": [
+      "70733e6e6d7e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T08:30:03+03:00"
+    },
+    {
      "key": "973b19583d1a",
      "title": "Комедийное шоу «Плохие свидания» в Триглинках",
      "date": "2027-01-22",
@@ -8464,6 +8519,84 @@
      "known": null,
      "about": "Моноспектакль по произведениям Иосифа Бродского, основанный на его автобиографических эссе. Темы: самоанализ, самоопределение, внутренняя свобода.",
      "found": "2026-12-10T08:30:00+03:00"
+    },
+    {
+     "key": "5076bd74cb9e",
+     "title": "Лекция «Блокадная история Купчинской земли»",
+     "date": "2027-01-27",
+     "time": "16:00",
+     "place": "Библиотека №8, Загребский бульвар, 21",
+     "price": "бесплатно",
+     "link": "https://biblioteka8-org.timepad.ru/event/4353587/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka8-org.timepad.ru/event/4353587/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Библиотека№8",
+     "author_url": "https://biblioteka8-org.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/5ec883ed9be73ca7.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5076bd74cb9e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T08:30:03+03:00"
+    },
+    {
+     "key": "792c61c88977",
+     "title": "Презентация блокадного альбома «Дневники. Хроники»",
+     "date": "2027-01-27",
+     "time": "16:00",
+     "place": "Библиотека «Малоохтинская», Новочеркасский проспект 49/20",
+     "price": "бесплатно",
+     "link": "https://biblioteka-malookhtinskay.timepad.ru/event/4356753/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-malookhtinskay.timepad.ru/event/4356753/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Библиотека «Малоохтинская»",
+     "author_url": "https://biblioteka-malookhtinskay.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/2fb5c115a5264dff.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "792c61c88977"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T08:30:03+03:00"
+    },
+    {
+     "key": "7f3b000c331e",
+     "title": "Иллюстрация. Коллажная среда",
+     "date": "2027-01-27",
+     "time": "19:00",
+     "place": "Маяковка. Молодёжная библиотека, Гражданский проспект, 121/100",
+     "price": "бесплатно",
+     "link": "https://molodyozhka.timepad.ru/event/4355101/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://molodyozhka.timepad.ru/event/4355101/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Маяковка. Молодёжная библиотека",
+     "author_url": "https://molodyozhka.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/9bb539b3bca38dc3.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7f3b000c331e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T08:30:03+03:00"
     }
    ],
    "sources": [
@@ -8471,8 +8604,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-12T20:30:02+03:00",
-     "events": 183,
+     "last_post": "2026-12-13T08:30:03+03:00",
+     "events": 186,
      "cats": [
       "craft",
       "watch",
@@ -8499,6 +8632,21 @@
      "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
     },
     {
+     "title": "SensCafe 18+",
+     "username": "sensualcafe",
+     "kind": "folder",
+     "last_post": "2026-12-12T23:03:12+03:00",
+     "events": 14,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "robots: noindex Питер, Театральная площадь. Место встреч секс-позитивных людей. Закрытый клуб. Как к нам попасть: @SensCafe Мастер-классы, секс-просвет, кинопросмотры, музыкальные вечера и многое другое. 18+ Правила https://t.me/sensualcafe/763",
+     "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
+    },
+    {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
@@ -8512,21 +8660,6 @@
      "known": null,
      "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
      "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
-    },
-    {
-     "title": "SensCafe 18+",
-     "username": "sensualcafe",
-     "kind": "folder",
-     "last_post": "2026-12-12T18:52:18+03:00",
-     "events": 12,
-     "cats": [
-      "body",
-      "circles"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "robots: noindex Питер, Театральная площадь. Место встреч секс-позитивных людей. Закрытый клуб. Как к нам попасть: @SensCafe Мастер-классы, секс-просвет, кинопросмотры, музыкальные вечера и многое другое. 18+ Правила https://t.me/sensualcafe/763",
-     "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
      "title": "Дом Радио",
@@ -8547,7 +8680,7 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-12T18:55:08+03:00",
+     "last_post": "2026-12-12T22:19:59+03:00",
      "events": 9,
      "cats": [
       "body",
@@ -8675,7 +8808,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-11T12:49:26+03:00",
+     "last_post": "2026-12-12T23:44:40+03:00",
      "events": 4,
      "cats": [
       "body",
@@ -8751,7 +8884,7 @@
      "title": "Sacred Jam — междисциплинарный джем",
      "username": "sacredjam",
      "kind": "extra",
-     "last_post": "2026-12-12T10:08:29+03:00",
+     "last_post": "2026-12-13T03:01:09+03:00",
      "events": 2,
      "cats": [
       "music",
@@ -8843,7 +8976,7 @@
      "title": "Випассана СПб",
      "username": "spb_vipassana",
      "kind": "folder",
-     "last_post": "2026-12-11T16:08:43+03:00",
+     "last_post": "2026-12-12T21:00:34+03:00",
      "events": 1,
      "cats": [
       "calm"
@@ -8886,7 +9019,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-11T19:33:00+03:00",
+     "last_post": "2026-12-12T22:32:28+03:00",
      "events": 1,
      "cats": [
       "dance"
@@ -8972,7 +9105,7 @@
      "title": "эМпров Театр",
      "username": "mprovtheatre",
      "kind": "extra",
-     "last_post": "2026-12-11T16:01:51+03:00",
+     "last_post": "2026-12-12T21:41:22+03:00",
      "events": 1,
      "cats": [
       "theatre",
@@ -9119,7 +9252,7 @@
      "title": "Гитарники СПб",
      "username": "gitarniki_spb",
      "kind": "extra",
-     "last_post": "2026-12-12T16:42:54+03:00",
+     "last_post": "2026-12-12T23:59:16+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -11267,11 +11400,11 @@
     },
     {
      "key": "78b6cb112804",
-     "title": "Трогательный практикум (LeMoor Cloob)",
+     "title": "Трогательный Практикум в LeMoor",
      "date": "2026-12-17",
      "time": "19:30",
-     "place": "м. Бауманская",
-     "price": "2500 ₽ соло / 4000 ₽ пара",
+     "place": "м. Бауманская, LeMoor Cloob",
+     "price": "2500 ₽ / 4000 ₽ для пары",
      "link": "https://t.me/lemoorcloob/993",
      "source": "Пост в канале",
      "signup_url": null,
@@ -11283,13 +11416,14 @@
      "author_url": "https://t.me/lemoorcloob",
      "image": "https://piofant.github.io/pupa/img/e8350c2cba06e26f.jpg",
      "hot": true,
-     "hot_reason": "последний в этом году",
+     "hot_reason": "последний в году",
      "keys": [
       "78b6cb112804",
       "6c8181a0bf25",
       "cef2cf62d343",
       "860e52a0fdce",
-      "d9b79bc01bda"
+      "d9b79bc01bda",
+      "40f2cc09e699"
      ],
      "known": null,
      "about": "Практикум тактильного общения клуба LeMoor Cloob, 19:30–23:00.",
@@ -11612,6 +11746,32 @@
      "found": "2026-12-12T16:45:00+03:00"
     },
     {
+     "key": "7bba0ef02ba7",
+     "title": "Обнимательная вечеринка Sumerki",
+     "date": "2026-12-18",
+     "time": "19:10",
+     "place": ", у м. Чистые пруды",
+     "price": "1400 ₽",
+     "link": "https://t.me/sumerki_cuddles/124",
+     "source": "Пост в канале",
+     "signup_url": "https://forms.gle/etTPN5V3EUiw8DN16",
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Sumerki: cuddles (Москва)",
+     "author_url": "https://t.me/sumerki_cuddles",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7bba0ef02ba7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T09:00:01+03:00"
+    },
+    {
      "key": "f0bffd79e765",
      "title": "Курс Артёма Маркова «Точка перехода» (КИ, телесные практики)",
      "date": "2026-12-18",
@@ -11670,7 +11830,7 @@
     },
     {
      "key": "5752a4aaf233",
-     "title": "Рок-квартирник со свободным микрофоном",
+     "title": "Рок-квартирник в Добролюбов Арт",
      "date": "2026-12-18",
      "time": "19:30",
      "place": "Добролюбов Арт",
@@ -11698,10 +11858,10 @@
     },
     {
      "key": "fe89d4d2fd37",
-     "title": "«Ананасы в шампанском»: поэтический бурлеск",
+     "title": "Поэтический бурлеск «Ананасы в шампанском»",
      "date": "2026-12-18",
      "time": null,
-     "place": "Дом Винтажной Музыки",
+     "place": "Дом винтажной музыки, ул. Орджоникидзе, 1",
      "price": null,
      "link": "https://t.me/house_of_vintagemusic/7297",
      "source": "Пост в канале",
@@ -13707,13 +13867,13 @@
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
-     "key": "4d544ee45ad1",
-     "title": "Новогодний Отель",
+     "key": "3ad016f54229",
+     "title": "Горячее зимнее шале: вечеринка Шибаришной",
      "date": "2026-12-22",
      "time": null,
-     "place": null,
+     "place": "Отель Шибаришной (Москва)",
      "price": null,
-     "link": "https://t.me/shibarish/4982",
+     "link": "https://t.me/shibarish/4983",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -13724,8 +13884,9 @@
      "author_url": "https://t.me/shibarish",
      "image": "https://piofant.github.io/pupa/img/46d49a447299c78d.jpg",
      "hot": true,
-     "hot_reason": "разовая новогодняя ночь",
+     "hot_reason": "разовая новогодняя тематическая вечеринка",
      "keys": [
+      "3ad016f54229",
       "4d544ee45ad1"
      ],
      "known": null,
@@ -17696,6 +17857,33 @@
      "known": null,
      "about": "Лекция из цикла «Психология гармоничной жизни» о творчестве: любопытство, страх ошибки, внутренняя критика, эксперименты. Лектор — психолог Татьяна Мунн, преподаватель МГУ.",
      "found": "2026-12-11T08:45:18+03:00"
+    },
+    {
+     "key": "f6a3c4bdb28b",
+     "title": "Мастер-класс «Будущее, дайте светлого»",
+     "date": "2027-01-27",
+     "time": "19:00",
+     "place": "Москва, Старомонетный переулок, д. 9, стр. 2 (МИГИП)",
+     "price": "1000 ₽",
+     "link": "https://migip.timepad.ru/event/4315160/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://migip.timepad.ru/event/4315160/",
+     "cats": [
+      "theatre",
+      "circles"
+     ],
+     "adult": false,
+     "author": "МИГИП",
+     "author_url": "https://migip.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/3ae9e25b75ff38b0.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f6a3c4bdb28b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T08:45:01+03:00"
     }
    ],
    "sources": [
@@ -17703,8 +17891,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-12T20:45:03+03:00",
-     "events": 223,
+     "last_post": "2026-12-13T08:45:01+03:00",
+     "events": 224,
      "cats": [
       "craft",
       "watch"
@@ -17748,7 +17936,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-12T17:27:40+03:00",
+     "last_post": "2026-12-12T22:36:24+03:00",
      "events": 7,
      "cats": [
       "body"
@@ -17808,7 +17996,7 @@
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-11T14:31:10+03:00",
+     "last_post": "2026-12-12T21:35:56+03:00",
      "events": 4,
      "cats": [
       "body",
@@ -17915,6 +18103,20 @@
      "known": null,
      "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
      "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
+    },
+    {
+     "title": "Sumerki: cuddles (Москва)",
+     "username": "sumerki_cuddles",
+     "kind": "folder",
+     "last_post": "2026-12-10T08:47:57+03:00",
+     "events": 1,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "обнимательные мероприятия в Москве сообщество вк: https://vk.com/sumerki_cuddles записаться и задать вопросы можно в личку @s90963",
+     "image": "https://piofant.github.io/pupa/img/75f991d1be1752ec.jpg"
     },
     {
      "title": "Гитарник",
@@ -18025,18 +18227,6 @@
      "image": "https://piofant.github.io/pupa/img/9d966b2a4ac9be66.jpg"
     },
     {
-     "title": "Sumerki: cuddles (Москва)",
-     "username": "sumerki_cuddles",
-     "kind": "folder",
-     "last_post": "2026-12-10T08:47:57+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "обнимательные мероприятия в Москве сообщество вк: https://vk.com/sumerki_cuddles записаться и задать вопросы можно в личку @s90963",
-     "image": "https://piofant.github.io/pupa/img/75f991d1be1752ec.jpg"
-    },
-    {
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
@@ -18112,7 +18302,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-12T09:15:12+03:00",
+     "last_post": "2026-12-12T22:36:11+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
