@@ -231,13 +231,13 @@
      "found": "2026-12-07T08:30:00+03:00"
     },
     {
-     "key": "da77d4bc471d",
+     "key": "1f6ee3ead485",
      "title": "Йога на гвоздях с Олегом Задорожным",
      "date": "2026-12-13",
-     "time": null,
-     "place": "ТОТ ЙОГА ЦЕНТР",
-     "price": null,
-     "link": "https://t.me/totyoga/3070",
+     "time": "19:30",
+     "place": "ТОТ Йога центр, Коломенская, 14",
+     "price": "1800 ₽",
+     "link": "https://t.me/totyoga/3083",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -248,9 +248,10 @@
      "author": "ТОТ ЙОГА ЦЕНТР",
      "author_url": "https://t.me/totyoga",
      "image": "https://piofant.github.io/pupa/img/713cc3945fee6f5c.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "разовая практика, 17 досок",
      "keys": [
+      "1f6ee3ead485",
       "da77d4bc471d"
      ],
      "known": null,
@@ -395,6 +396,33 @@
      "known": null,
      "about": "Сольный концерт-медитация Андрея Танзю «Ритмы чакр»: авторская программа, где каждой чакре соответствует свой ритмический размер. Андрей более 25 лет занимается перкуссией.",
      "found": "2026-12-06T14:33:45+03:00"
+    },
+    {
+     "key": "f3d1f4e1e111",
+     "title": "Sacred Jam: первый зимний джем",
+     "date": "2026-12-13",
+     "time": "20:00",
+     "place": "Блохина, 21 (м. Спортивная)",
+     "price": "свободный донат",
+     "link": "https://t.me/sacredjam/3977",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "dance"
+     ],
+     "adult": false,
+     "author": "Sacred Jam — междисциплинарный джем",
+     "author_url": "https://t.me/sacredjam",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f3d1f4e1e111"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T12:30:02+03:00"
     },
     {
      "key": "a308066060c8",
@@ -1785,13 +1813,13 @@
      "found": "2026-12-09T16:30:00+03:00"
     },
     {
-     "key": "e0a87b2d67e7",
-     "title": "Импровизация с основателем Точки: старт группы 1 этапа",
+     "key": "f80c8ab356d7",
+     "title": "Импровизация 1 этапа с Виталием Козловским",
      "date": "2026-12-15",
      "time": "19:30",
      "place": "Большая Посадская, 24/2",
      "price": null,
-     "link": "https://t.me/tochkabest/5543",
+     "link": "https://t.me/tochkabest/5563",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -1804,6 +1832,7 @@
      "hot": true,
      "hot_reason": "старт новой группы курса",
      "keys": [
+      "f80c8ab356d7",
       "e0a87b2d67e7"
      ],
      "known": null,
@@ -2184,6 +2213,32 @@
      "found": "2026-12-07T16:30:00+03:00"
     },
     {
+     "key": "8f18bea5d6f0",
+     "title": "Искусство прикосновения: сакральный массаж и йони-массаж",
+     "date": "2026-12-16",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tantratime_spb/1900",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8f18bea5d6f0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T12:30:02+03:00"
+    },
+    {
      "key": "127355c4d61e",
      "title": "Музыкальный квартирник с Антоном Шаховым",
      "date": "2026-12-16",
@@ -2237,13 +2292,13 @@
      "found": "2026-11-18T08:30:00+03:00"
     },
     {
-     "key": "16e4a4ce5231",
-     "title": "Книжный клуб «Спичка»: «Автобиография красного»",
+     "key": "dc194a818ff3",
+     "title": "Книжный клуб: «Автобиография красного» Энн Карсон",
      "date": "2026-12-16",
      "time": "18:30",
      "place": "Открытая гостиная",
      "price": null,
-     "link": "https://t.me/open_living/3258",
+     "link": "https://t.me/open_living/3265",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -2256,6 +2311,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "dc194a818ff3",
       "16e4a4ce5231"
      ],
      "known": null,
@@ -3050,7 +3106,8 @@
      "hot_reason": "последний Lab года, до весны не будет",
      "keys": [
       "4436f2b96801",
-      "6a5b2c7e9d76"
+      "6a5b2c7e9d76",
+      "6226157cd7b6"
      ],
      "known": "Манеры",
      "about": "Экстатический танец под музыку DJ Vankavanka: без разговоров, обуви и телефонов, без правил движения. Финальная лаборатория года.",
@@ -3802,13 +3859,13 @@
      "found": "2026-12-12T20:30:02+03:00"
     },
     {
-     "key": "827e8e833624",
-     "title": "Книжный клуб: свободный микрофон",
+     "key": "47e4d3718f41",
+     "title": "Предновогодняя встреча книжного клуба: свободный микрофон",
      "date": "2026-12-19",
      "time": "12:00",
      "place": "Открытая гостиная",
      "price": null,
-     "link": "https://t.me/open_living/3260",
+     "link": "https://t.me/open_living/3265",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -3821,6 +3878,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "47e4d3718f41",
       "827e8e833624"
      ],
      "known": null,
@@ -4735,13 +4793,13 @@
      "found": "2026-12-03T16:30:08+03:00"
     },
     {
-     "key": "7d90159006d7",
+     "key": "b52b74e61c2e",
      "title": "Новогодний салон: подарок незнакомцу",
      "date": "2026-12-20",
      "time": "18:00",
-     "place": "Триглинки, Рузовская 21",
+     "place": "Триглинки, Рузовская, 21",
      "price": "1500 ₽",
-     "link": "https://t.me/triglinki/10788",
+     "link": "https://t.me/triglinki/10795",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -4754,6 +4812,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "b52b74e61c2e",
       "7d90159006d7"
      ],
      "known": null,
@@ -8123,6 +8182,32 @@
      "found": "2026-12-01T20:30:01+03:00"
     },
     {
+     "key": "e80c97298a87",
+     "title": "Игровой френдинг Play.Communication",
+     "date": "2027-01-12",
+     "time": "19:30",
+     "place": "пространство ВСмысле, м. Сенная площадь",
+     "price": null,
+     "link": "https://t.me/play_events/1642",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Play.Event - общение и саморазвитие",
+     "author_url": "https://t.me/play_events",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e80c97298a87"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T12:30:02+03:00"
+    },
+    {
      "key": "43283f913045",
      "title": "Коллажная среда: День печати",
      "date": "2027-01-13",
@@ -8604,7 +8689,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-13T08:30:03+03:00",
+     "last_post": "2026-12-13T12:30:02+03:00",
      "events": 186,
      "cats": [
       "craft",
@@ -8620,7 +8705,7 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-12T20:06:48+03:00",
+     "last_post": "2026-12-13T10:03:10+03:00",
      "events": 16,
      "cats": [
       "watch",
@@ -8650,8 +8735,8 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-11T17:57:45+03:00",
-     "events": 13,
+     "last_post": "2026-12-13T10:41:56+03:00",
+     "events": 14,
      "cats": [
       "body",
       "calm"
@@ -8712,7 +8797,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-12T15:05:43+03:00",
+     "last_post": "2026-12-13T11:43:52+03:00",
      "events": 7,
      "cats": [
       "theatre",
@@ -8727,7 +8812,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-12T08:01:54+03:00",
+     "last_post": "2026-12-13T11:02:24+03:00",
      "events": 6,
      "cats": [
       "dance",
@@ -8738,6 +8823,21 @@
      "known": null,
      "about": "В закрепах: О НАС и актуальное расписание событий. Канал всех экстатичных мероприятий от @vankavanka в Санкт-Петербурге и не только. ⚡️ Ecstatic dance и многое другое 😋 Никакого трепа: только анонсы 🤐 ну и музыка для вас 🥰",
      "image": "https://piofant.github.io/pupa/img/ffc00098a05952fa.jpg"
+    },
+    {
+     "title": "Play.Event - общение и саморазвитие",
+     "username": "play_events",
+     "kind": "folder",
+     "last_post": "2026-12-13T10:07:02+03:00",
+     "events": 5,
+     "cats": [
+      "circles",
+      "body"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Экосистема игровых развивающих мероприятий в разных городах России. Чаты сообщества Play.Event: @playevent_chat Менеджер: @playevent_manager",
+     "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
     },
     {
      "title": "Ecstatic Dance Spb",
@@ -8757,25 +8857,10 @@
      "image": "https://piofant.github.io/pupa/img/9de4e3b1e7d8b80c.jpg"
     },
     {
-     "title": "Play.Event - общение и саморазвитие",
-     "username": "play_events",
-     "kind": "folder",
-     "last_post": "2026-12-10T07:56:02+03:00",
-     "events": 4,
-     "cats": [
-      "circles",
-      "body"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Экосистема игровых развивающих мероприятий в разных городах России. Чаты сообщества Play.Event: @playevent_chat Менеджер: @playevent_manager",
-     "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
-    },
-    {
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
-     "last_post": "2026-12-12T14:23:01+03:00",
+     "last_post": "2026-12-13T12:07:35+03:00",
      "events": 4,
      "cats": [
       "circles",
@@ -8808,7 +8893,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-12T23:44:40+03:00",
+     "last_post": "2026-12-13T10:50:39+03:00",
      "events": 4,
      "cats": [
       "body",
@@ -8851,6 +8936,23 @@
      "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
     },
     {
+     "title": "Sacred Jam — междисциплинарный джем",
+     "username": "sacredjam",
+     "kind": "extra",
+     "last_post": "2026-12-13T09:43:14+03:00",
+     "events": 3,
+     "cats": [
+      "music",
+      "theatre",
+      "dance",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Мой путь: https://t.me/sacredjam/3528 Междисциплинарный джем Синтез всех видов искусств через настоящий момент Ремонтники реальности забыли что они ремонтники и у них украли инструменты. Им нужно вспомнить кто они, найти свои инструменты и заняться делом",
+     "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
+    },
+    {
      "title": "ГОВОРИ",
      "username": "dialogboma",
      "kind": "extra",
@@ -8879,23 +8981,6 @@
      "known": null,
      "about": "Школа стендапа и импровизации Антона Захарьина и Анастасии Меттус 📍Санкт-Петербург, Тамбовская, 63 (м. Обводный канал) По всем вопросам: @improschool_admin Сайт: http://improschoolspb.ru",
      "image": "https://piofant.github.io/pupa/img/74426e36dfd0449e.jpg"
-    },
-    {
-     "title": "Sacred Jam — междисциплинарный джем",
-     "username": "sacredjam",
-     "kind": "extra",
-     "last_post": "2026-12-13T03:01:09+03:00",
-     "events": 2,
-     "cats": [
-      "music",
-      "theatre",
-      "watch",
-      "dance"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Мой путь: https://t.me/sacredjam/3528 Междисциплинарный джем Синтез всех видов искусств через настоящий момент Ремонтники реальности забыли что они ремонтники и у них украли инструменты. Им нужно вспомнить кто они, найти свои инструменты и заняться делом",
-     "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
     },
     {
      "title": "Музклуб ИТМО",
@@ -9192,7 +9277,7 @@
      "title": "OWG Youth",
      "username": "owgyouth",
      "kind": "folder",
-     "last_post": "2026-12-12T12:01:03+03:00",
+     "last_post": "2026-12-13T12:04:53+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -9420,7 +9505,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-12T18:03:50+03:00",
+     "last_post": "2026-12-13T12:13:10+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -11054,6 +11139,33 @@
      "found": "2026-12-04T09:00:00+03:00"
     },
     {
+     "key": "065d71566041",
+     "title": "В поисках предела: концерт о голосе и диалоге струнных",
+     "date": "2026-12-16",
+     "time": "19:00",
+     "place": "Москва, Милютинский пер., 10, стр. 1, Французский институт, медиатека",
+     "price": "бесплатно",
+     "link": "https://ifrussiemoscou.timepad.ru/event/4263368/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://ifrussiemoscou.timepad.ru/event/4263368/",
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Французский институт в Москве",
+     "author_url": "https://ifrussiemoscou.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/11c18fa4280ae865.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "065d71566041"
+     ],
+     "known": null,
+     "about": "Второй концерт цикла «В поисках предела» о камерной музыке первой половины XX века. Звучат сонаты для скрипки и виолончели Равеля и Онеггера и Соната для скрипки соло Бацевич.",
+     "found": "2026-12-13T12:00:23+03:00"
+    },
+    {
      "key": "7662b13b97d4",
      "title": "Спектакль «Раис»",
      "date": "2026-12-16",
@@ -11508,6 +11620,33 @@
      "known": null,
      "about": "Концерт Молодежного хора Сретенского монастыря: рождественская музыка, духовные произведения, колядки, хоровая музыка русских композиторов XVIII–XXI веков. Хор любительский, в нём поют люди разных профессий.",
      "found": "2026-12-08T12:45:12+03:00"
+    },
+    {
+     "key": "1888fbb3067b",
+     "title": "Музыка как ресурс: встреча-лекция о музыкальной терапии",
+     "date": "2026-12-17",
+     "time": "19:00",
+     "place": "Москва, Николоямская ул., 1, Малый зал Библиотеки иностранной литературы",
+     "price": "бесплатно",
+     "link": "https://rossiyskaya-gosudarstvenn.timepad.ru/event/4356276/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://rossiyskaya-gosudarstvenn.timepad.ru/event/4356276/",
+     "cats": [
+      "circles",
+      "music"
+     ],
+     "adult": false,
+     "author": "Российская государственная библиотека искусств",
+     "author_url": "https://rossiyskaya-gosudarstvenn.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/4d6270307a990907.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1888fbb3067b"
+     ],
+     "known": null,
+     "about": "Встреча-лекция о музыкальной терапии. Обсуждение личных плейлистов, практика: слушание музыки, пение и игра на инструментах, исполнение рождественских мелодий. Ведущая — музыкальный терапевт Мария Латышева.",
+     "found": "2026-12-13T12:00:23+03:00"
     },
     {
      "key": "861c23632ba9",
@@ -13865,6 +14004,32 @@
      "known": null,
      "about": "Класс контактной импровизации и психологии на тему границ: здоровая агрессия, право говорить «нет» и выдерживать чужое «нет». Три часа, серия из 8 классов, подходит начинающим и продолжающим.",
      "found": "2026-11-15T23:28:44+03:00"
+    },
+    {
+     "key": "6ea6e0784a44",
+     "title": "Новогодний Отель — вечеринка Шибаришной",
+     "date": "2026-12-22",
+     "time": "20:00",
+     "place": "Москва, центр (Шибаришная)",
+     "price": "от 2000 ₽",
+     "link": "https://t.me/sram_sram18/3041",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Срамота 18+",
+     "author_url": "https://t.me/sram_sram18",
+     "image": "https://piofant.github.io/pupa/img/f2ba398b1c5350f0.jpg",
+     "hot": true,
+     "hot_reason": "разовая новогодняя ночь, билеты ограничены",
+     "keys": [
+      "6ea6e0784a44"
+     ],
+     "known": null,
+     "about": "Новогодняя вечеринка Шибаришной в формате отеля: этикетная зона, квест, украшение ёлки, камин, латексный куб, конкурс костюмов, аквариум с подарками, шоу-экшены. Возрастное ограничение 18+.",
+     "found": "2026-12-13T12:00:23+03:00"
     },
     {
      "key": "3ad016f54229",
@@ -17892,7 +18057,7 @@
      "username": null,
      "kind": "timepad",
      "last_post": "2026-12-13T08:45:01+03:00",
-     "events": 224,
+     "events": 226,
      "cats": [
       "craft",
       "watch"
@@ -17993,6 +18158,20 @@
      "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
     },
     {
+     "title": "Срамота 18+",
+     "username": "sram_sram18",
+     "kind": "folder",
+     "last_post": "2026-12-12T12:05:14+03:00",
+     "events": 5,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Мероприятия 18+ 💕 По вопросам размещения объявлений в канале — @adm_sram",
+     "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
+    },
+    {
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
@@ -18007,23 +18186,6 @@
      "known": null,
      "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
      "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
-    },
-    {
-     "title": "Срамота 18+",
-     "username": "sram_sram18",
-     "kind": "folder",
-     "last_post": "2026-12-12T12:05:14+03:00",
-     "events": 4,
-     "cats": [
-      "body",
-      "calm",
-      "circles",
-      "watch"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Мероприятия 18+ 💕 По вопросам размещения объявлений в канале — @adm_sram",
-     "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
     },
     {
      "title": "Каддл пати Марии Зобниной и команды",
