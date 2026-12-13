@@ -1566,7 +1566,8 @@
       "1e068baf4bbc",
       "3041ca28ab73",
       "508c3dd12623",
-      "1c53bbe5ff10"
+      "1c53bbe5ff10",
+      "924a75d6c0b2"
      ],
      "known": null,
      "about": "Банный вечер с 19:00 до 23:00 в бане «Правильная»: коллективное и индивидуальное парение, парная, хамам, ледяная купель, общая зона со столом. Играет DJ, работают пармастера, доступен массаж.",
@@ -1705,6 +1706,33 @@
      "known": null,
      "about": "Театрализованный концерт жестовой песни группы ХЭНД по мотивам сновидений. Обновлённый спектакль из жестовых песен с театральными приёмами, 23 сна на сцене. Для знающих РЖЯ и для тех, кто с ним не знаком.",
      "found": "2026-11-19T16:30:00+03:00"
+    },
+    {
+     "key": "69daba77a5c2",
+     "title": "Спектакль «Морожены сказки»",
+     "date": "2026-12-14",
+     "time": "19:00",
+     "place": "1-ая линия В.О., 52",
+     "price": "бесплатно",
+     "link": "https://masterskaya-kl-dateshidze.timepad.ru/event/4357972/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://masterskaya-kl-dateshidze.timepad.ru/event/4357972/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Мастерская К.Л. Датешидзе",
+     "author_url": "https://masterskaya-kl-dateshidze.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/863e137447dc5a63.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "69daba77a5c2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
     },
     {
      "key": "69b8a2ea0155",
@@ -1890,6 +1918,33 @@
      "known": null,
      "about": "Двухчасовой практический мастер-класс по самомассажу лица. Ведёт мастер массажа Ирина Корнеева. Участники разбирают техники для жевательных мышц, лба, области глаз и шеи и повторяют движения за специалистом.",
      "found": "2026-12-10T16:30:13+03:00"
+    },
+    {
+     "key": "6058296342fb",
+     "title": "Открытый урок по режиссуре «Под снегом — тепло»",
+     "date": "2026-12-15",
+     "time": "19:00",
+     "place": "Учебный театр им. О. Л. Орлова, Миллионная, 7",
+     "price": "бесплатно",
+     "link": "https://theatre-up.timepad.ru/event/4350249/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://theatre-up.timepad.ru/event/4350249/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр «АП!»",
+     "author_url": "https://theatre-up.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/772e79828396f887.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6058296342fb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
     },
     {
      "key": "1f1765077c35",
@@ -2528,13 +2583,13 @@
      "found": "2026-12-11T20:30:03+03:00"
     },
     {
-     "key": "21ff5da33a21",
+     "key": "95b98e121c94",
      "title": "Анти-кафе Playground и практикум «Шибари+»",
      "date": "2026-12-17",
      "time": "20:00",
-     "place": null,
-     "price": "М 1200 / Ж 800 ₽",
-     "link": "https://t.me/playground_spb/4398",
+     "place": "Анти-кафе «Playground»",
+     "price": "М 1200 ₽ / Ж 800 ₽ (в день встречи +200 ₽)",
+     "link": "https://t.me/playground_spb/4404",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -2548,6 +2603,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "95b98e121c94",
       "21ff5da33a21"
      ],
      "known": null,
@@ -2976,6 +3032,32 @@
      "known": null,
      "about": "Танцево-двигательный класс с Настей: микс танцевально-двигательной терапии и контактной импровизации. Уровень подготовки любой.",
      "found": "2026-11-30T12:30:13+03:00"
+    },
+    {
+     "key": "51ea20918dba",
+     "title": "Kinky night в SensCafe",
+     "date": "2026-12-18",
+     "time": "23:00",
+     "place": "SensCafe",
+     "price": null,
+     "link": "https://t.me/sensualcafe/8929",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "51ea20918dba"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
     },
     {
      "key": "279f38c15ff5",
@@ -3636,36 +3718,12 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "ed6fdf22eb90"
+      "ed6fdf22eb90",
+      "cc41c42cf76d",
+      "b5b3c938443c"
      ],
      "known": null,
      "about": "Тематическая вечеринка по «Алисе в стране чудес» с эротическим квестом, электро-сэтом, коктейлями и фуршетом. Практики мастеров: порка, шибари, массаж, бандаж. Дресс-код: открытые тела с аксессуарами.",
-     "found": "2026-12-04T20:30:03+03:00"
-    },
-    {
-     "key": "cc41c42cf76d",
-     "title": "«Подарок для Королевы»: вечер партнёров Playground",
-     "date": "2026-12-19",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/playground_spb/4398",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "Playground.SPb 18+",
-     "author_url": "https://t.me/playground_spb",
-     "image": "https://piofant.github.io/pupa/img/c6cd36e771852373.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "cc41c42cf76d"
-     ],
-     "known": null,
-     "about": null,
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
@@ -3743,7 +3801,8 @@
      "hot_reason": "праздник солнцестояния раз в год",
      "keys": [
       "8860eb76c6fb",
-      "4531a9626551"
+      "4531a9626551",
+      "f73a4a64210d"
      ],
      "known": null,
      "about": "Празднование зимнего солнцестояния: какао-церемония, ритуал перехода, Ecstatic Dance от Оли Бородиной и Егора Клевцова, welcome dance от Паши VSADU и Medicine Songs.",
@@ -4021,6 +4080,33 @@
      "found": "2026-12-09T16:30:00+03:00"
     },
     {
+     "key": "4a67e76d37ff",
+     "title": "Новогодний мастер-класс по гитаре",
+     "date": "2026-12-19",
+     "time": "16:30",
+     "place": "Галерея Мольберт, Большая Конюшенная 11 Б, Дворы Капеллы",
+     "price": "500 ₽",
+     "link": "https://artvue.timepad.ru/event/4357435/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://artvue.timepad.ru/event/4357435/",
+     "cats": [
+      "music",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Ассоциация художников Art Vue Творческий взгляд",
+     "author_url": "https://artvue.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e6ae18fc83f68d52.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4a67e76d37ff"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
      "key": "2c0977404e46",
      "title": "Предновогодний квартирник у Ани и Асель",
      "date": "2026-12-19",
@@ -4263,6 +4349,33 @@
      "known": null,
      "about": "Спектакль по мотивам пьесы Т. Авис «Горечь меда»: история девочки Нюши, её дружбы в глухой деревне и спасения молодого парня. Идёт 1 час 30 минут без антракта. 16+.",
      "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
+     "key": "fd59c4616b83",
+     "title": "Спектакль «Дорогая Елена Сергеевна»",
+     "date": "2026-12-19",
+     "time": "21:00",
+     "place": "Музей Бомжей, Гороховая, 31",
+     "price": "800 ₽",
+     "link": "https://muzey-bomzhey.timepad.ru/event/4357364/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://muzey-bomzhey.timepad.ru/event/4357364/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Музей Бомжей",
+     "author_url": "https://muzey-bomzhey.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/416896c5b07590c2.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fd59c4616b83"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
     },
     {
      "key": "b9d19598569e",
@@ -5644,6 +5757,33 @@
      "found": "2026-12-11T16:30:00+03:00"
     },
     {
+     "key": "4323517cb228",
+     "title": "Книжный Новый год: обмен книгами вслепую",
+     "date": "2026-12-23",
+     "time": "18:00",
+     "place": "Библиотека «Космос», ул. Типанова, 27/39, ТК «Космос», 2-й этаж, секция 203",
+     "price": "бесплатно",
+     "link": "https://biblioteka-kosmos-event.timepad.ru/event/4259018/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-kosmos-event.timepad.ru/event/4259018/",
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека «Космос»",
+     "author_url": "https://biblioteka-kosmos-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/68fdd3162e0e3586.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4323517cb228"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
      "key": "c668a1f48c2a",
      "title": "Дискуссия «Социальные роли»",
      "date": "2026-12-23",
@@ -5697,17 +5837,18 @@
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
-     "key": "85754d6e27d1",
-     "title": "Племенная банька",
+     "key": "18e3eeede04c",
+     "title": "Племенная банька Ecstatic Tribe",
      "date": "2026-12-24",
      "time": null,
      "place": null,
      "price": null,
-     "link": "https://t.me/ecstaticdancespb/2422",
+     "link": "https://t.me/ecstaticdancespb/2438",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "calm",
+      "dance",
       "circles"
      ],
      "adult": false,
@@ -5715,8 +5856,9 @@
      "author_url": "https://t.me/ecstaticdancespb",
      "image": "https://piofant.github.io/pupa/img/fb2b2c3b2898d920.jpg",
      "hot": true,
-     "hot_reason": "нечастая банная встреча круга",
+     "hot_reason": "нечастая банька сообщества",
      "keys": [
+      "18e3eeede04c",
       "85754d6e27d1"
      ],
      "known": null,
@@ -6393,6 +6535,33 @@
      "found": "2026-12-11T12:30:00+03:00"
     },
     {
+     "key": "8f4504305dbb",
+     "title": "Неофолк концерт-перформанс MEY",
+     "date": "2026-12-26",
+     "time": "19:00",
+     "place": "Дом 44",
+     "price": "вход свободный",
+     "link": "https://t.me/o_dom44news/189",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом 44 | События",
+     "author_url": "https://t.me/o_dom44news",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8f4504305dbb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
      "key": "c5e408409dcf",
      "title": "Хоровой концерт «Музыкальные миры Дмитрия Смирнова»",
      "date": "2026-12-26",
@@ -6418,6 +6587,32 @@
      "known": null,
      "about": "Концерт Хоровой коллегии Санкт-Петербурга с актёром Ильёй Делем: хоровые сочинения Дмитрия Смирнова на стихи Блока, Мандельштама и Анненского, между ними чтение стихов Серебряного века.",
      "found": "2026-11-25T20:30:01+03:00"
+    },
+    {
+     "key": "67c593fcb952",
+     "title": "Белый новогодний экстатик",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Загородный комплекс «Русская Красавица»",
+     "price": null,
+     "link": "https://t.me/ecstaticdancespb/2438",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Ecstatic Dance Spb",
+     "author_url": "https://t.me/ecstaticdancespb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "выездной двухдневный экстатик",
+     "keys": [
+      "67c593fcb952"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
     },
     {
      "key": "bce5cf80b13e",
@@ -7021,7 +7216,8 @@
      "hot_reason": "праздник зимнего солнцестояния, мало мест по ранней цене",
      "keys": [
       "2fb9966c356b",
-      "cfa9cfc7dcce"
+      "cfa9cfc7dcce",
+      "f8c0934dd94a"
      ],
      "known": null,
      "about": "Женская встреча с какао-церемонией, практиками, распевками и экстатическим танцем в зале с видом на залив. Дресс-код: оттенки красного. Участников фотографируют.",
@@ -7131,6 +7327,58 @@
      "known": null,
      "about": null,
      "found": "2026-12-10T20:30:04+03:00"
+    },
+    {
+     "key": "a28c872a52e1",
+     "title": "Белый новогодний экстатик, второй день",
+     "date": "2026-12-27",
+     "time": null,
+     "place": "Загородный комплекс «Русская Красавица»",
+     "price": null,
+     "link": "https://t.me/ecstaticdancespb/2438",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Ecstatic Dance Spb",
+     "author_url": "https://t.me/ecstaticdancespb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "выездной двухдневный экстатик",
+     "keys": [
+      "a28c872a52e1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
+     "key": "63225b82efad",
+     "title": "Экстатик-дэнс / Stop Dance 27.12",
+     "date": "2026-12-27",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/ecstaticdancespb/2438",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "LIFE IS ECSTATIC — чат",
+     "author_url": "https://t.me/LifeisEcstaticchat",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "63225b82efad"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
     },
     {
      "key": "cda698987ef4",
@@ -8154,6 +8402,33 @@
      "found": "2026-12-06T16:30:03+03:00"
     },
     {
+     "key": "412e19dcfac5",
+     "title": "Спектакль «Дорогая Елена Сергеевна»",
+     "date": "2027-01-08",
+     "time": "21:00",
+     "place": "Музей Бомжей, Гороховая, 31",
+     "price": "800 ₽",
+     "link": "https://muzey-bomzhey.timepad.ru/event/4357364/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://muzey-bomzhey.timepad.ru/event/4357364/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Музей Бомжей",
+     "author_url": "https://muzey-bomzhey.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/416896c5b07590c2.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "412e19dcfac5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
      "key": "aaaee1ef73f4",
      "title": "Экстатичная поэзия",
      "date": "2027-01-09",
@@ -8180,6 +8455,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-01T20:30:01+03:00"
+    },
+    {
+     "key": "312e043f636c",
+     "title": "Спектакль «Дорогая Елена Сергеевна»",
+     "date": "2027-01-09",
+     "time": "21:00",
+     "place": "Музей Бомжей, Гороховая, 31",
+     "price": "800 ₽",
+     "link": "https://muzey-bomzhey.timepad.ru/event/4357364/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://muzey-bomzhey.timepad.ru/event/4357364/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Музей Бомжей",
+     "author_url": "https://muzey-bomzhey.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/416896c5b07590c2.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "312e043f636c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
     },
     {
      "key": "e80c97298a87",
@@ -8417,6 +8719,32 @@
      "known": null,
      "about": "Лекция психолога Анны Беляевой о связи эмоций и здоровья: что происходит с телом при подавлении эмоций, психосоматические заболевания по версии ВОЗ, алекситимия, биохимия эмоций.",
      "found": "2026-12-09T16:30:00+03:00"
+    },
+    {
+     "key": "fe0bc5f4b94c",
+     "title": "Трансформационная игра «Лила»",
+     "date": "2027-01-17",
+     "time": "15:00",
+     "place": "ул. Мебельная, 35/2, студия Nord Stars",
+     "price": "3500 ₽",
+     "link": "https://rozhdenie-sverkhnovoy.timepad.ru/event/4356542/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://rozhdenie-sverkhnovoy.timepad.ru/event/4356542/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Сообщество для самопознания «Рождение СверхНовой»",
+     "author_url": "https://rozhdenie-sverkhnovoy.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/3459a342199b6308.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fe0bc5f4b94c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-13T16:30:00+03:00"
     },
     {
      "key": "28a9e0d35683",
@@ -8689,8 +9017,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-13T12:30:02+03:00",
-     "events": 186,
+     "last_post": "2026-12-13T16:30:00+03:00",
+     "events": 194,
      "cats": [
       "craft",
       "watch",
@@ -8705,7 +9033,7 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-13T10:03:10+03:00",
+     "last_post": "2026-12-13T14:37:47+03:00",
      "events": 16,
      "cats": [
       "watch",
@@ -8720,8 +9048,8 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-12T23:03:12+03:00",
-     "events": 14,
+     "last_post": "2026-12-13T14:50:03+03:00",
+     "events": 15,
      "cats": [
       "body",
       "circles"
@@ -8735,7 +9063,7 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-13T10:41:56+03:00",
+     "last_post": "2026-12-13T13:59:57+03:00",
      "events": 14,
      "cats": [
       "body",
@@ -8765,7 +9093,7 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-12T22:19:59+03:00",
+     "last_post": "2026-12-13T14:56:42+03:00",
      "events": 9,
      "cats": [
       "body",
@@ -8778,10 +9106,26 @@
      "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
+     "title": "Ecstatic Dance Spb",
+     "username": "ecstaticdancespb",
+     "kind": "extra",
+     "last_post": "2026-12-13T14:03:02+03:00",
+     "events": 7,
+     "cats": [
+      "dance",
+      "calm",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
+     "image": "https://piofant.github.io/pupa/img/9de4e3b1e7d8b80c.jpg"
+    },
+    {
      "title": "Канал Just Friends коммьюнити",
      "username": "jf_festival",
      "kind": "folder",
-     "last_post": "2026-12-11T13:38:24+03:00",
+     "last_post": "2026-12-13T12:55:10+03:00",
      "events": 7,
      "cats": [
       "craft",
@@ -8812,7 +9156,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-13T11:02:24+03:00",
+     "last_post": "2026-12-13T13:53:40+03:00",
      "events": 6,
      "cats": [
       "dance",
@@ -8840,21 +9184,19 @@
      "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
     },
     {
-     "title": "Ecstatic Dance Spb",
-     "username": "ecstaticdancespb",
+     "title": "Дом 44 | События",
+     "username": "o_dom44news",
      "kind": "extra",
-     "last_post": "2026-12-12T19:51:03+03:00",
-     "events": 4,
+     "last_post": "2026-12-13T13:46:23+03:00",
+     "events": 5,
      "cats": [
-      "calm",
-      "dance",
       "music",
-      "circles"
+      "watch"
      ],
      "adult": false,
      "known": null,
-     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
-     "image": "https://piofant.github.io/pupa/img/9de4e3b1e7d8b80c.jpg"
+     "about": "• адрес - Московский проспект 57 Г, Санкт-Петербург музыка > концерты > квартирники > творческие мк › занятия вокалом, перкуссией, традиционным ансамблевым пением по всем вопросам: @bu_ba_ju",
+     "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
     },
     {
      "title": "Гостиная: открыто",
@@ -8871,23 +9213,6 @@
      "known": null,
      "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
      "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
-    },
-    {
-     "title": "Дом 44 | События",
-     "username": "o_dom44news",
-     "kind": "extra",
-     "last_post": "2026-12-11T16:14:46+03:00",
-     "events": 4,
-     "cats": [
-      "music",
-      "watch",
-      "calm",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "• адрес - Московский проспект 57 Г, Санкт-Петербург музыка > концерты > квартирники > творческие мк › занятия вокалом, перкуссией, традиционным ансамблевым пением по всем вопросам: @bu_ba_ju",
-     "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
     },
     {
      "title": "ТОТ ЙОГА ЦЕНТР",
@@ -8919,21 +9244,6 @@
      "known": "КИ по средам",
      "about": "12-13 декабря Интенсив! Годовая программа интенсивов, классов и джемов ci-spb.ru",
      "image": "https://piofant.github.io/pupa/img/112c5b8ccb1f0978.jpg"
-    },
-    {
-     "title": "Playground.SPb 18+",
-     "username": "playground_spb",
-     "kind": "folder",
-     "last_post": "2026-12-04T19:44:54+03:00",
-     "events": 3,
-     "cats": [
-      "body",
-      "circles"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Внимание! 18+ Подписываясь на канал, Вы подтверждаете, что Вам есть 18. Канал клуба Playground (СПб). Новости и анонсы мероприятий🤗 Бот @playgroundclub_bot Запись: @pg_manager Инфо: www.vk.com/playground_public @playground_info #сообщения #анонсы",
-     "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
     },
     {
      "title": "Sacred Jam — междисциплинарный джем",
@@ -8981,6 +9291,21 @@
      "known": null,
      "about": "Школа стендапа и импровизации Антона Захарьина и Анастасии Меттус 📍Санкт-Петербург, Тамбовская, 63 (м. Обводный канал) По всем вопросам: @improschool_admin Сайт: http://improschoolspb.ru",
      "image": "https://piofant.github.io/pupa/img/74426e36dfd0449e.jpg"
+    },
+    {
+     "title": "Playground.SPb 18+",
+     "username": "playground_spb",
+     "kind": "folder",
+     "last_post": "2026-12-13T14:46:43+03:00",
+     "events": 2,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Внимание! 18+ Подписываясь на канал, Вы подтверждаете, что Вам есть 18. Канал клуба Playground (СПб). Новости и анонсы мероприятий🤗 Бот @playgroundclub_bot Запись: @pg_manager Инфо: www.vk.com/playground_public @playground_info #сообщения #анонсы",
+     "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
     },
     {
      "title": "Музклуб ИТМО",
@@ -9075,7 +9400,7 @@
      "title": "Галерея «Автограф Сквер»",
      "username": "autographlife",
      "kind": "extra",
-     "last_post": "2026-12-07T20:48:06+03:00",
+     "last_post": "2026-12-13T15:33:42+03:00",
      "events": 1,
      "cats": [
       "craft"
@@ -9147,7 +9472,7 @@
      "title": "Открытый Диктофон | Open mic & Jam",
      "username": "opendiktofon",
      "kind": "extra",
-     "last_post": "2026-12-09T20:40:28+03:00",
+     "last_post": "2026-12-13T15:50:32+03:00",
      "events": 1,
      "cats": [
       "music"
@@ -9337,7 +9662,7 @@
      "title": "Гитарники СПб",
      "username": "gitarniki_spb",
      "kind": "extra",
-     "last_post": "2026-12-12T23:59:16+03:00",
+     "last_post": "2026-12-13T14:51:16+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
