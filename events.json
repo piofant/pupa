@@ -97,13 +97,13 @@
      "found": "2026-12-01T20:30:01+03:00"
     },
     {
-     "key": "5911a4977598",
-     "title": "Приём Юлии Гаури: тантрический массаж",
+     "key": "c698ad10ac20",
+     "title": "Тантрический и чувственный массаж у Юлии Гаури",
      "date": "2026-12-14",
      "time": null,
-     "place": null,
+     "place": "Санкт-Петербург",
      "price": null,
-     "link": "https://t.me/tantratime_spb/1886",
+     "link": "https://t.me/tantratime_spb/1903",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -114,8 +114,9 @@
      "author_url": "https://t.me/tantratime_spb",
      "image": "https://piofant.github.io/pupa/img/848c268f19c451c8.jpg",
      "hot": true,
-     "hot_reason": "приём только одну неделю",
+     "hot_reason": "приезжий мастер, только неделя приёма",
      "keys": [
+      "c698ad10ac20",
       "5911a4977598"
      ],
      "known": null,
@@ -2577,7 +2578,8 @@
      "keys": [
       "8860eb76c6fb",
       "4531a9626551",
-      "f73a4a64210d"
+      "f73a4a64210d",
+      "f7cca985c45e"
      ],
      "known": null,
      "about": "Празднование зимнего солнцестояния: какао-церемония, ритуал перехода, Ecstatic Dance от Оли Бородиной и Егора Клевцова, welcome dance от Паши VSADU и Medicine Songs.",
@@ -2739,7 +2741,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "dc11f9f438f7"
+      "dc11f9f438f7",
+      "936be927827d"
      ],
      "known": null,
      "about": "Импровизационный стендап «Сет-лист»: комики шутят на темы, появляющиеся на экране, без заготовок. Зрительские реакции через Tutsmeshno.ru определяют лучшего комика.",
@@ -3233,6 +3236,32 @@
      "found": "2026-12-13T16:30:00+03:00"
     },
     {
+     "key": "1c86b3396398",
+     "title": "Звезда желаний: мастер-класс по плетению мандалы",
+     "date": "2026-12-19",
+     "time": "11:30",
+     "place": "ЦДБ им. Внукова, пр. Просвещения, 36/141",
+     "price": "бесплатно",
+     "link": "https://tsdb-im-na-vnukova-event.timepad.ru/event/4361355/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tsdb-im-na-vnukova-event.timepad.ru/event/4361355/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "ЦДБ им. Н.А. Внукова",
+     "author_url": "https://tsdb-im-na-vnukova-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/ddf1b2f635277538.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1c86b3396398"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:30:00+03:00"
+    },
+    {
      "key": "b9d19598569e",
      "title": "Мастерская вышивки: ёлочные игрушки",
      "date": "2026-12-19",
@@ -3283,6 +3312,32 @@
      "known": null,
      "about": "Мастер-класс по сборке новогодней композиции из нобилиса в кашпо. Группа 10–12 человек: лекция, работа под присмотром преподавателя, украшение декором, разбор работ.",
      "found": "2026-11-24T16:30:26+03:00"
+    },
+    {
+     "key": "cfd4daf09af3",
+     "title": "Бисероплетение: кольцо-цветок",
+     "date": "2026-12-19",
+     "time": "12:20",
+     "place": "Набережная Фонтанки, 99Б",
+     "price": "2500 ₽",
+     "link": "https://dmitriy-kozyukov--english.timepad.ru/event/4327021/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://dmitriy-kozyukov--english.timepad.ru/event/4327021/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Сообщество SayYesClub - \"Скажи Да\" | Дмитрий К.",
+     "author_url": "https://dmitriy-kozyukov--english.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/8306009e34589e9e.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cfd4daf09af3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:30:00+03:00"
     },
     {
      "key": "089da14aa074",
@@ -3571,6 +3626,61 @@
      "found": "2026-12-05T16:30:02+03:00"
     },
     {
+     "key": "bf3116e414d6",
+     "title": "Клуб общения (тренинг)",
+     "date": "2026-12-19",
+     "time": "19:00",
+     "place": "Санкт-Петербург",
+     "price": "1000 ₽",
+     "link": "https://psikholog-trener.timepad.ru/event/4358379/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://psikholog-trener.timepad.ru/event/4358379/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "психолог-тренер",
+     "author_url": "https://psikholog-trener.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a7a8d26d46e80a2f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bf3116e414d6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:30:00+03:00"
+    },
+    {
+     "key": "8acf43b6ba3c",
+     "title": "Новогодняя гейм-массажка",
+     "date": "2026-12-20",
+     "time": "18:30",
+     "place": "Сенс-кафе",
+     "price": "тариф тайм-кафе + донат от 300 ₽ ведущим",
+     "link": "https://t.me/sensualcafe/8934",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": "https://piofant.github.io/pupa/img/ebf5ac80fea5b80f.jpg",
+     "hot": true,
+     "hot_reason": "последняя вечеринка года, камерный формат",
+     "keys": [
+      "8acf43b6ba3c",
+      "0c0114e1bd8a",
+      "128dad7c4767"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T08:30:00+03:00"
+    },
+    {
      "key": "b148ab41197f",
      "title": "Вечер знакомств с мягкими телесными практиками",
      "date": "2026-12-20",
@@ -3622,33 +3732,6 @@
      "known": null,
      "about": "Трёхчасовой практический тренинг о ролях в сексуальном притяжении: шесть ролевых моделей, ролевые и парные упражнения, смена партнёров.",
      "found": "2026-12-11T16:30:00+03:00"
-    },
-    {
-     "key": "0c0114e1bd8a",
-     "title": "Новогодняя гейм-массажка",
-     "date": "2026-12-20",
-     "time": null,
-     "place": "SensCafe",
-     "price": "по тарифу тайм-кафе + донат",
-     "link": "https://t.me/sensualcafe/8932",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensualcafe",
-     "image": "https://piofant.github.io/pupa/img/ebf5ac80fea5b80f.jpg",
-     "hot": true,
-     "hot_reason": "новогодний выпуск, нечастый формат",
-     "keys": [
-      "0c0114e1bd8a",
-      "128dad7c4767"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-14T08:30:00+03:00"
     },
     {
      "key": "4d543c905dff",
@@ -3758,6 +3841,34 @@
      "found": "2026-12-12T20:30:02+03:00"
     },
     {
+     "key": "57c3eeefbc29",
+     "title": "Экстаз: иммерсивная вечеринка-перформанс",
+     "date": "2026-12-20",
+     "time": "19:00",
+     "place": "Рузовская, 21 (Triglinki)",
+     "price": null,
+     "link": "https://t.me/triglinki/10808",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовая иммерсивная вечеринка, мест ограничено",
+     "keys": [
+      "57c3eeefbc29"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:30:00+03:00"
+    },
+    {
      "key": "fd9e460e9e64",
      "title": "Баня с кело в большом доме (север)",
      "date": "2026-12-20",
@@ -3860,7 +3971,8 @@
       "3e84ca92bb00",
       "eae745fe537d",
       "0e109329a6d8",
-      "f6eaf3a03e56"
+      "f6eaf3a03e56",
+      "f58b77f8d9f1"
      ],
      "known": null,
      "about": "Практика свободного танца: можно танцевать, лежать или слушать музыку. Танцевальное пространство без оценки движений, с уважением к личным границам. Проводится третий год.",
@@ -7445,6 +7557,32 @@
      "found": "2026-11-30T16:30:01+03:00"
     },
     {
+     "key": "1920d3df1eac",
+     "title": "Угадай, кто? Вечер чужих секретов",
+     "date": "2027-01-08",
+     "time": "18:00",
+     "place": "Triglinki, art-residence",
+     "price": "1200 ₽",
+     "link": "https://t.me/triglinki/10811",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1920d3df1eac"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:30:00+03:00"
+    },
+    {
      "key": "eb15b0680341",
      "title": "Психологический эксперимент «Отражение»",
      "date": "2027-01-08",
@@ -7524,6 +7662,33 @@
      "known": null,
      "about": "Психологическая драма о границе между принципами, совестью и соблазном. Спектакль коллектива «Мастерская народного артиста В.В. Лобанова».",
      "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
+     "key": "179ab42a2ca8",
+     "title": "Рождественский концерт «Утро Большого Города»",
+     "date": "2027-01-09",
+     "time": "19:00",
+     "place": "ул. Таллинская, 9",
+     "price": "вход свободный",
+     "link": "https://t.me/wolspb/2843",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Церковь Большого Города («Слово Жизни») СПб",
+     "author_url": "https://t.me/wolspb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "179ab42a2ca8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:30:00+03:00"
     },
     {
      "key": "aaaee1ef73f4",
@@ -8114,8 +8279,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-14T12:30:00+03:00",
-     "events": 177,
+     "last_post": "2026-12-14T16:30:00+03:00",
+     "events": 180,
      "cats": [
       "craft",
       "watch",
@@ -8127,10 +8292,25 @@
      "image": null
     },
     {
+     "title": "Triglinki • art-residence",
+     "username": "triglinki",
+     "kind": "extra",
+     "last_post": "2026-12-14T15:20:29+03:00",
+     "events": 16,
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
+     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
+    },
+    {
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-14T10:10:44+03:00",
+     "last_post": "2026-12-14T14:00:30+03:00",
      "events": 14,
      "cats": [
       "body",
@@ -8142,25 +8322,10 @@
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
-     "title": "Triglinki • art-residence",
-     "username": "triglinki",
-     "kind": "extra",
-     "last_post": "2026-12-13T14:37:47+03:00",
-     "events": 14,
-     "cats": [
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
-     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
-    },
-    {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-14T10:30:37+03:00",
+     "last_post": "2026-12-14T14:14:22+03:00",
      "events": 12,
      "cats": [
       "body",
@@ -8222,7 +8387,7 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-13T14:03:02+03:00",
+     "last_post": "2026-12-14T15:15:36+03:00",
      "events": 6,
      "cats": [
       "dance",
@@ -8284,7 +8449,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-13T19:43:28+03:00",
+     "last_post": "2026-12-14T14:03:49+03:00",
      "events": 5,
      "cats": [
       "craft",
@@ -8299,7 +8464,7 @@
      "title": "Канал Just Friends коммьюнити",
      "username": "jf_festival",
      "kind": "folder",
-     "last_post": "2026-12-13T18:32:57+03:00",
+     "last_post": "2026-12-14T15:50:59+03:00",
      "events": 5,
      "cats": [
       "calm"
@@ -8403,7 +8568,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-14T09:10:17+03:00",
+     "last_post": "2026-12-14T14:42:18+03:00",
      "events": 2,
      "cats": [
       "calm",
@@ -8465,7 +8630,7 @@
      "title": "SHADOW ECSTATIC DANCE SPB",
      "username": "shadow_ecstatic",
      "kind": "extra",
-     "last_post": "2026-12-11T19:40:51+03:00",
+     "last_post": "2026-12-14T16:02:02+03:00",
      "events": 1,
      "cats": [
       "dance",
@@ -8522,10 +8687,25 @@
      "image": "https://piofant.github.io/pupa/img/808848f9a4eba0ac.jpg"
     },
     {
+     "title": "Церковь Большого Города («Слово Жизни») СПб",
+     "username": "wolspb",
+     "kind": "folder",
+     "last_post": "2026-12-14T13:04:12+03:00",
+     "events": 1,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Молодежное служение: @owgyouth Воскресные богослужения: ➡️ 11:00 — Льва Толстого, 1–3 (коворкинг «Ясная Поляна», вход справа от арки) ➡️ 13:00 — Льва Толстого, 1–3 (коворкинг «Ясная Поляна», вход справа от арки) ➡️ 17:00 — Таллинская, 9",
+     "image": "https://piofant.github.io/pupa/img/0bdb673f25dac45a.jpg"
+    },
+    {
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-12T09:35:20+03:00",
+     "last_post": "2026-12-14T13:05:01+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -8910,18 +9090,6 @@
      "known": null,
      "about": "Deep Dark Fantasies Творческий блог. Запись на массаж @Pr3tor Скажу ребенку \"Вырастешь - поймёшь\" Потом подумаю \"Прости, на самом деле, нет\"",
      "image": "https://piofant.github.io/pupa/img/bd696982ef0e1357.jpg"
-    },
-    {
-     "title": "Церковь Большого Города («Слово Жизни») СПб",
-     "username": "wolspb",
-     "kind": "folder",
-     "last_post": "2026-12-14T12:02:13+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Молодежное служение: @owgyouth Воскресные богослужения: ➡️ 11:00 — Льва Толстого, 1–3 (коворкинг «Ясная Поляна», вход справа от арки) ➡️ 13:00 — Льва Толстого, 1–3 (коворкинг «Ясная Поляна», вход справа от арки) ➡️ 17:00 — Таллинская, 9",
-     "image": "https://piofant.github.io/pupa/img/0bdb673f25dac45a.jpg"
     },
     {
      "title": "Я 2.0",
