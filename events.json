@@ -9398,7 +9398,7 @@
      "date": "2026-12-15",
      "time": "20:00",
      "place": "Лампопо, кинорюмочная",
-     "price": "вход свободный",
+     "price": null,
      "link": "https://t.me/lampopo_bar/670",
      "source": "Пост в канале",
      "signup_url": null,
@@ -9499,6 +9499,32 @@
      "known": null,
      "about": "Спектакль СДТ по мотивам «Гамлета», где главную роль занимает принцесса Ханна. После смерти отца и смены короля она наблюдает за придворными и ищет ответ на вопрос, кому выгодно, чтобы всё осталось как есть.",
      "found": "2026-11-20T16:45:15+03:00"
+    },
+    {
+     "key": "bdfca253045d",
+     "title": "Вязание квадратов для пледов",
+     "date": "2026-12-15",
+     "time": "12:00",
+     "place": "Нижняя Радищевская, 10 стр. 3 (м. Таганская)",
+     "price": "бесплатно",
+     "link": "https://yutka.timepad.ru/event/4360099/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://yutka.timepad.ru/event/4360099/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Благотворительный фонд «Лавка радостей»",
+     "author_url": "https://yutka.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/492688902d406055.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bdfca253045d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:45:23+03:00"
     },
     {
      "key": "f5d7d9d47afd",
@@ -10253,8 +10279,34 @@
      "found": "2026-12-14T12:45:01+03:00"
     },
     {
+     "key": "bd4893c232a1",
+     "title": "Контактная импровизация: спиралевидные движения",
+     "date": "2026-12-17",
+     "time": "19:00",
+     "place": "Центр Хронос, Кожевнический проезд, 3 (м. Павелецкая)",
+     "price": "1800 ₽ при оплате до среды, 2100 ₽ в четверг",
+     "link": "https://t.me/cimsk/7565",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bd4893c232a1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:45:23+03:00"
+    },
+    {
      "key": "68707124ae3f",
-     "title": "Поэтический вечер",
+     "title": "Поэтический вечер в Лампопо",
      "date": "2026-12-17",
      "time": "19:00",
      "place": "Лампопо, кинорюмочная",
@@ -10735,7 +10787,7 @@
     },
     {
      "key": "c3881066ee9b",
-     "title": "Гитарник",
+     "title": "Гитарник в подвале Лампопо",
      "date": "2026-12-18",
      "time": "20:00",
      "place": "Лампопо, кинорюмочная",
@@ -10761,7 +10813,7 @@
     },
     {
      "key": "546000d7a1e1",
-     "title": "Ночное караоке",
+     "title": "Ночное караоке в Лампопо",
      "date": "2026-12-18",
      "time": "23:30",
      "place": "Лампопо, кинорюмочная",
@@ -11028,6 +11080,32 @@
      "found": "2026-11-16T08:45:01+03:00"
     },
     {
+     "key": "a882c49f1ed1",
+     "title": "Волонтёрские посиделки в Лавке радостей",
+     "date": "2026-12-18",
+     "time": "14:00",
+     "place": "Прямой переулок, 5 стр. 1",
+     "price": "бесплатно",
+     "link": "https://yutka.timepad.ru/event/4360106/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://yutka.timepad.ru/event/4360106/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Благотворительный фонд «Лавка радостей»",
+     "author_url": "https://yutka.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/61051d9d0ae5719f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a882c49f1ed1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:45:23+03:00"
+    },
+    {
      "key": "4738b92ef207",
      "title": "Мастер-класс «Рисуем мемы»",
      "date": "2026-12-18",
@@ -11078,6 +11156,32 @@
      "known": null,
      "about": "Интерактивный психологический тренинг в формате путешествия на «Полярном экспрессе»: подведение итогов года, поиск внутренних ресурсов, образ желаемого будущего. Ведёт Елена Мельникова, психолог и арт-терапевт.",
      "found": "2026-11-28T20:45:04+03:00"
+    },
+    {
+     "key": "04f0ea1c7cc5",
+     "title": "Шитьё ночных сорочек с Сергеем Аркадьевым",
+     "date": "2026-12-18",
+     "time": "18:00",
+     "place": "Прямой переулок, 5 стр. 1",
+     "price": "бесплатно",
+     "link": "https://yutka.timepad.ru/event/4360101/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://yutka.timepad.ru/event/4360101/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Благотворительный фонд «Лавка радостей»",
+     "author_url": "https://yutka.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/d27b21a1cafbc43f.jpg",
+     "hot": true,
+     "hot_reason": "последняя встреча в этом году",
+     "keys": [
+      "04f0ea1c7cc5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:45:23+03:00"
     },
     {
      "key": "27523cb00ada",
@@ -11403,7 +11507,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "93d2cde99d0d"
+      "93d2cde99d0d",
+      "1b2d2dd095b9"
      ],
      "known": null,
      "about": "Импровизационный стендап «Сет-лист»: комики шутят на темы, появляющиеся на экране, без заготовок. Зрительские реакции через Tutsmeshno.ru определяют лучшего комика.",
@@ -12097,6 +12202,32 @@
      "found": "2026-12-14T09:00:00+03:00"
     },
     {
+     "key": "0c993d03b2e6",
+     "title": "Семинар по играм с огнём",
+     "date": "2026-12-20",
+     "time": "15:00",
+     "place": "Студия у м. Калужская / Проспект Вернадского",
+     "price": "3000 ₽ для пары",
+     "link": "https://t.me/sram_sram18/3044",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Срамота 18+",
+     "author_url": "https://t.me/sram_sram18",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый семинар по огню",
+     "keys": [
+      "0c993d03b2e6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:45:23+03:00"
+    },
+    {
      "key": "ddc88990eba6",
      "title": "ORGIE SOFT",
      "date": "2026-12-20",
@@ -12178,7 +12309,8 @@
       "3ad2ac98ee32",
       "a692edaf21d7",
       "bb4f8e317858",
-      "0fddd1811ea5"
+      "0fddd1811ea5",
+      "fa3829192c9c"
      ],
      "known": null,
      "about": null,
@@ -13524,6 +13656,33 @@
      "known": null,
      "about": "Тихий предновогодний квартирник: организаторы, слушатели и друзья Банки джема провожают уходящий год, общаются и слушают музыку.",
      "found": "2026-12-06T14:34:23+03:00"
+    },
+    {
+     "key": "44e44c6b4759",
+     "title": "Стихуй",
+     "date": "2026-12-24",
+     "time": null,
+     "place": null,
+     "price": "платный вход",
+     "link": "https://t.me/shamina_sharit/3841",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Шамина шарит — дайджест импрова",
+     "author_url": "https://t.me/shamina_sharit",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "44e44c6b4759"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:45:23+03:00"
     },
     {
      "key": "5980dede8fb9",
@@ -14939,6 +15098,34 @@
      "known": null,
      "about": "Второй день третьего модуля Школы КИ: техника верхних поддержек на плечо, поддержки в среднем уровне, динамические поддержки на крестец, контрбалансы, джем. Для имеющих опыт в контактной импровизации.",
      "found": "2026-12-09T16:45:09+03:00"
+    },
+    {
+     "key": "3f63d1ab0deb",
+     "title": "«Мишура»: новогодние чтения, маркет и караоке",
+     "date": "2026-12-27",
+     "time": "17:30",
+     "place": "Лампопо, кинорюмочная",
+     "price": null,
+     "link": "https://t.me/lampopo_bar/672",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": true,
+     "hot_reason": "новогодний ивент, последний в году",
+     "keys": [
+      "3f63d1ab0deb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T16:45:23+03:00"
     },
     {
      "key": "b5b747195ff1",
@@ -17259,12 +17446,11 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-14T12:45:01+03:00",
-     "events": 207,
+     "last_post": "2026-12-14T16:45:23+03:00",
+     "events": 210,
      "cats": [
       "craft",
-      "watch",
-      "theatre"
+      "watch"
      ],
      "adult": false,
      "known": null,
@@ -17275,8 +17461,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-14T12:03:38+03:00",
-     "events": 40,
+     "last_post": "2026-12-14T14:01:01+03:00",
+     "events": 41,
      "cats": [
       "dance",
       "body"
@@ -17290,8 +17476,8 @@
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-14T12:43:27+03:00",
-     "events": 8,
+     "last_post": "2026-12-14T16:37:14+03:00",
+     "events": 9,
      "cats": [
       "watch",
       "music",
@@ -17335,8 +17521,8 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-14T10:01:45+03:00",
-     "events": 5,
+     "last_post": "2026-12-14T14:57:30+03:00",
+     "events": 6,
      "cats": [
       "body"
      ],
@@ -17349,7 +17535,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-14T10:01:47+03:00",
+     "last_post": "2026-12-14T16:00:02+03:00",
      "events": 5,
      "cats": [
       "body"
@@ -17439,6 +17625,22 @@
      "known": null,
      "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
      "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
+    },
+    {
+     "title": "Шамина шарит — дайджест импрова",
+     "username": "shamina_sharit",
+     "kind": "extra",
+     "last_post": "2026-12-14T16:31:36+03:00",
+     "events": 2,
+     "cats": [
+      "watch",
+      "theatre",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Все о мире рус.импрова - дайджесты, полезные материалы, история, развитие в регионах, заметки с шоу🫰и мЭмы😜 Весь контент 18+ и не менее🔞 Связь - @ira_shamrock Исполнительный продюсер; импров-суетолог; живу ради прикола, сцены и денег. И похвалы😄",
+     "image": "https://piofant.github.io/pupa/img/5816b4aa1e60bbd2.jpg"
     },
     {
      "title": "Sumerki: cuddles (Москва)",
@@ -17544,21 +17746,6 @@
      "known": "Тактильный Дом",
      "about": "(дом, в котором тебя обнимут) ⦙развиваем тактильность ⦙раскрываем чувственность ⇢ проводим: • телесные практики и терапию, • сессии внимательных прикосновений • тактильные вечеринки ⇢ @tactil_dom (карта) связь: @mseverjan",
      "image": "https://piofant.github.io/pupa/img/edcf57836e9fec8b.jpg"
-    },
-    {
-     "title": "Шамина шарит — дайджест импрова",
-     "username": "shamina_sharit",
-     "kind": "extra",
-     "last_post": "2026-12-12T09:35:20+03:00",
-     "events": 1,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Все о мире рус.импрова - дайджесты, полезные материалы, история, развитие в регионах, заметки с шоу🫰и мЭмы😜 Весь контент 18+ и не менее🔞 Связь - @ira_shamrock Исполнительный продюсер; импров-суетолог; живу ради прикола, сцены и денег. И похвалы😄",
-     "image": "https://piofant.github.io/pupa/img/5816b4aa1e60bbd2.jpg"
     },
     {
      "title": "FLUR",
