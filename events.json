@@ -8975,11 +8975,38 @@
      "keys": [
       "76d8e67ac61a",
       "f6d27c2a094d",
+      "ff2982c9dc67",
       "3c37c7bf781d"
      ],
      "known": "Йогаплатформа",
      "about": "Класс по контактной импровизации «Полёты» с Юрой Львовым: как взлетать в танце и поддерживать полёт партнёра. Динамичный формат, варианты зависят от опыта. Уровень любой.",
      "found": "2026-12-06T20:45:00+03:00"
+    },
+    {
+     "key": "04d6e9da64a5",
+     "title": "Кинопоказ «Остров» Ким Ки Дука",
+     "date": "2026-12-14",
+     "time": "20:00",
+     "place": "Лампопо, кинорюмочная",
+     "price": null,
+     "link": "https://t.me/lampopo_bar/670",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "04d6e9da64a5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
     },
     {
      "key": "adacc00735f5",
@@ -9141,6 +9168,34 @@
      "found": "2026-12-06T14:42:04+03:00"
     },
     {
+     "key": "130459016abf",
+     "title": "КИ + психология «Огонь внутри»",
+     "date": "2026-12-15",
+     "time": "19:00",
+     "place": "Альфа Зет, м. Достоевская, 3-й Самотечный пер. 11/1",
+     "price": "от 1800 ₽ (2100 ₽ во вторник)",
+     "link": "https://t.me/cimsk/7562",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "130459016abf"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
      "key": "afeb9ffa5af0",
      "title": "КИ + психология: «Границы» (Усов)",
      "date": "2026-12-15",
@@ -9170,13 +9225,13 @@
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
-     "key": "0f399850d43b",
-     "title": "Показ фильма «Анабар»",
+     "key": "6e608fa90e05",
+     "title": "Кинопоказ «Анабар»",
      "date": "2026-12-15",
      "time": "20:00",
      "place": "Лампопо, кинорюмочная",
      "price": "вход свободный",
-     "link": "https://t.me/lampopo_bar/668",
+     "link": "https://t.me/lampopo_bar/670",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -9189,6 +9244,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "6e608fa90e05",
       "0f399850d43b"
      ],
      "known": null,
@@ -9384,18 +9440,18 @@
      "found": "2026-11-15T23:19:36+03:00"
     },
     {
-     "key": "35627fe815c2",
+     "key": "86c0040ba8de",
      "title": "Практикум по шибари",
      "date": "2026-12-16",
      "time": "19:00",
-     "place": "Уютное пространство, м. Бутырская",
+     "place": "м. Бутырская, Уютное пространство",
      "price": "4000 ₽ пара, 2500 ₽ соло",
-     "link": "https://t.me/uyutnoeprostranstvoo/799",
+     "link": "https://t.me/uyutnoeprostranstvoo/805",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "craft"
+      "craft",
+      "body"
      ],
      "adult": true,
      "author": "Уютное пространство",
@@ -9404,6 +9460,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "86c0040ba8de",
       "35627fe815c2"
      ],
      "known": null,
@@ -9439,6 +9496,84 @@
      "known": null,
      "about": null,
      "found": "2026-11-23T20:45:06+03:00"
+    },
+    {
+     "key": "ba30d69875a0",
+     "title": "Лаборатория КИ с Артёмом Марковым",
+     "date": "2026-12-16",
+     "time": "19:30",
+     "place": "Рипа",
+     "price": null,
+     "link": "https://t.me/cimsk/7562",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ba30d69875a0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
+     "key": "d8e395f6de54",
+     "title": "Кинопоказ «Безумный бог»",
+     "date": "2026-12-16",
+     "time": "20:00",
+     "place": "Лампопо, кинорюмочная",
+     "price": null,
+     "link": "https://t.me/lampopo_bar/670",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d8e395f6de54"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
+     "key": "64167898a7ac",
+     "title": "КИ-джем в Рипе",
+     "date": "2026-12-16",
+     "time": "21:00",
+     "place": "Рипа",
+     "price": null,
+     "link": "https://t.me/cimsk/7562",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "64167898a7ac"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
     },
     {
      "key": "ab8dc0d6baa5",
@@ -9812,13 +9947,40 @@
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
-     "key": "836c10d7acf1",
-     "title": "Контактная импровизация для начинающих, класс",
+     "key": "2b4df07727c7",
+     "title": "КИ-класс «Бодиворк — это не работа»",
+     "date": "2026-12-17",
+     "time": "11:00",
+     "place": "Йогаплатформа",
+     "price": null,
+     "link": "https://t.me/cimsk/7562",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2b4df07727c7"
+     ],
+     "known": "Йогаплатформа",
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
+     "key": "82aaa64cd797",
+     "title": "КИ для начинающих: основы",
      "date": "2026-12-17",
      "time": "19:00",
-     "place": "Центр Хронос, Кожевнический проезд, 3, м. Павелецкая",
+     "place": "центр Хронос",
      "price": null,
-     "link": "https://t.me/cimsk/7530",
+     "link": "https://t.me/cimsk/7562",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -9832,6 +9994,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "82aaa64cd797",
       "836c10d7acf1"
      ],
      "known": null,
@@ -9894,6 +10057,58 @@
      "known": null,
      "about": null,
      "found": "2026-11-25T12:45:00+03:00"
+    },
+    {
+     "key": "6d49e49e4fe7",
+     "title": "КИ-джем на Йогаплатформе",
+     "date": "2026-12-17",
+     "time": "12:30",
+     "place": "Йогаплатформа",
+     "price": null,
+     "link": "https://t.me/cimsk/7562",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6d49e49e4fe7"
+     ],
+     "known": "Йогаплатформа",
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
+     "key": "68707124ae3f",
+     "title": "Поэтический вечер",
+     "date": "2026-12-17",
+     "time": "19:00",
+     "place": "Лампопо, кинорюмочная",
+     "price": null,
+     "link": "https://t.me/lampopo_bar/670",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "68707124ae3f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
     },
     {
      "key": "473167787384",
@@ -10351,6 +10566,58 @@
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
+     "key": "c3881066ee9b",
+     "title": "Гитарник",
+     "date": "2026-12-18",
+     "time": "20:00",
+     "place": "Лампопо, кинорюмочная",
+     "price": null,
+     "link": "https://t.me/lampopo_bar/670",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c3881066ee9b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
+     "key": "546000d7a1e1",
+     "title": "Ночное караоке",
+     "date": "2026-12-18",
+     "time": "23:30",
+     "place": "Лампопо, кинорюмочная",
+     "price": null,
+     "link": "https://t.me/lampopo_bar/670",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "546000d7a1e1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
      "key": "fe89d4d2fd37",
      "title": "Поэтический бурлеск «Ананасы в шампанском»",
      "date": "2026-12-18",
@@ -10591,6 +10858,32 @@
      "known": null,
      "about": "Камерный бранч «Слово и дело»: чтение и обсуждение философских текстов о досуге, лепка кружки или блюда из глины с личным посланием на год. Ведущая — Марина Мамедова, редактор и текстотерапевт.",
      "found": "2026-11-16T08:45:01+03:00"
+    },
+    {
+     "key": "4738b92ef207",
+     "title": "Мастер-класс «Рисуем мемы»",
+     "date": "2026-12-18",
+     "time": "18:00",
+     "place": "Фудмолл «ПРИВОЗ», ул. Авиаконструктора Миля, 3А",
+     "price": "бесплатно",
+     "link": "https://foodmall-privoz.timepad.ru/event/4360105/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://foodmall-privoz.timepad.ru/event/4360105/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудмолл ПРИВОЗ",
+     "author_url": "https://foodmall-privoz.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/3c8b5ba43c0a607a.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4738b92ef207"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
     },
     {
      "key": "6ec50fd4f965",
@@ -10834,7 +11127,8 @@
      "keys": [
       "9d05ba174456",
       "933bf04887cf",
-      "97158bff1d93"
+      "97158bff1d93",
+      "4fd78eebc6d1"
      ],
      "known": null,
      "about": "Банный ретрит в ночь зимнего солнцестояния. Программа: круг и знакомство, лекция о Карачуне, хвойные и полынные парения, контрастные процедуры, телесные практики, сенсорная разгрузка, саундхилинг. Хозяева: Полина Блис и Марк Катар.",
@@ -10894,13 +11188,13 @@
      "found": "2026-12-09T12:45:01+03:00"
     },
     {
-     "key": "050f32adf1bb",
-     "title": "Будуар: гедонистический лаунж",
+     "key": "5d35f92fe45c",
+     "title": "Будуар",
      "date": "2026-12-19",
      "time": null,
-     "place": "Отель 5* в центре Москвы, номер с конём",
+     "place": "гостиничный номер (адрес не указан)",
      "price": null,
-     "link": "https://t.me/sram_sram18/3011",
+     "link": "https://t.me/sram_sram18/3042",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -10913,6 +11207,7 @@
      "hot": true,
      "hot_reason": "закрытая встреча на 30–40 гостей",
      "keys": [
+      "5d35f92fe45c",
       "050f32adf1bb"
      ],
      "known": null,
@@ -10975,6 +11270,84 @@
      "known": null,
      "about": "Спектакль «Цианистый калий: с молоком или без?» в FoShoo.",
      "found": "2026-11-17T20:45:01+03:00"
+    },
+    {
+     "key": "386054fcf3f5",
+     "title": "КИ-класс «Ткань целого»",
+     "date": "2026-12-19",
+     "time": "19:00",
+     "place": "Йогаплатформа",
+     "price": null,
+     "link": "https://t.me/cimsk/7562",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "386054fcf3f5"
+     ],
+     "known": "КИ в Йогаплатформе",
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
+     "key": "edc0f339e881",
+     "title": "КИ-джем на Йогаплатформе",
+     "date": "2026-12-19",
+     "time": "20:30",
+     "place": "Йогаплатформа",
+     "price": null,
+     "link": "https://t.me/cimsk/7562",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "edc0f339e881"
+     ],
+     "known": "КИ в Йогаплатформе",
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
+     "key": "53d586325150",
+     "title": "Плохой русский лекторий",
+     "date": "2026-12-19",
+     "time": "15:00",
+     "place": "Лампопо, кинорюмочная",
+     "price": null,
+     "link": "https://t.me/lampopo_bar/670",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "53d586325150"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
     },
     {
      "key": "80a6fc47f893",
@@ -11577,7 +11950,8 @@
      "hot_reason": "разовый формат, дневной старт",
      "keys": [
       "ddc88990eba6",
-      "456aa904c027"
+      "456aa904c027",
+      "4bafa9525e51"
      ],
      "known": null,
      "about": "Камерная дневная вечеринка ORGIE SOFT для знакомства с эротической культурой, с 16:00. Программа: круг знакомств, шелковые фанты, шибари, массаж в четыре руки, электроплей.",
@@ -11671,6 +12045,58 @@
      "known": null,
      "about": "Спектакль «Любовь Громова» в FoShoo.",
      "found": "2026-11-17T08:45:00+03:00"
+    },
+    {
+     "key": "a02a68f5d647",
+     "title": "КИ-класс «Скользящие истории»",
+     "date": "2026-12-20",
+     "time": "19:00",
+     "place": "центр Басманов",
+     "price": null,
+     "link": "https://t.me/cimsk/7562",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a02a68f5d647"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
+     "key": "df2242ce45b0",
+     "title": "КИ-джем в Басманове",
+     "date": "2026-12-20",
+     "time": "20:30",
+     "place": "центр Басманов",
+     "price": null,
+     "link": "https://t.me/cimsk/7562",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "df2242ce45b0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-14T12:45:01+03:00"
     },
     {
      "key": "6c2e287f2f3c",
@@ -12441,7 +12867,8 @@
       "d355725d8717",
       "05a8cf48f3a6",
       "e34834af23b4",
-      "fe5e9afaaf27"
+      "fe5e9afaaf27",
+      "5919c1882c5c"
      ],
      "known": null,
      "about": "Новогодняя вечеринка Шибаришной в формате отеля: этикетная зона, квест, украшение ёлки, камин, латексный куб, конкурс костюмов, аквариум с подарками, шоу-экшены. Возрастное ограничение 18+.",
@@ -13392,7 +13819,8 @@
      "signup_url": null,
      "cats": [
       "body",
-      "watch"
+      "watch",
+      "dance"
      ],
      "adult": true,
      "author": "Срамота 18+",
@@ -13401,7 +13829,8 @@
      "hot": true,
      "hot_reason": "заключительное шоу года",
      "keys": [
-      "341d6e87418f"
+      "341d6e87418f",
+      "f6f8224dd42f"
      ],
      "known": null,
      "about": "Вечер в формате бродячего цирка от Le Jeu: артисты приглашают гостей в шатры, предлагают игры и необычные ощущения. В течение вечера разыгрываются билеты на закрытое представление в Шатре звезды. 18+.",
@@ -14235,7 +14664,7 @@
      "title": "Каддл-утренник с музыкальным джемом",
      "date": "2026-12-27",
      "time": "17:00",
-     "place": null,
+     "place": "Пространство Нора, Москва",
      "price": "6500 ₽",
      "link": "https://t.me/da_budet_cuddle/1864",
      "source": "Пост в канале",
@@ -14252,37 +14681,12 @@
      "hot_reason": "новогодний утренник",
      "keys": [
       "650b5d5e7e20",
-      "113d51ae5572"
+      "113d51ae5572",
+      "84a8067795b1"
      ],
      "known": null,
      "about": "Новогодний утренник для каддл-сообщества: музыкальный джем, конкурсы от ведущих, шуточные гадания на картах, раскрашивание имбирных печений, обмен подарками, просмотр мультфильмов, угощения.",
      "found": "2026-12-05T20:45:23+03:00"
-    },
-    {
-     "key": "84a8067795b1",
-     "title": "Каддл-утренник в Норе",
-     "date": "2026-12-27",
-     "time": null,
-     "place": "Пространство Нора, Москва",
-     "price": null,
-     "link": "https://t.me/da_budet_cuddle/1883",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Каддл пати Марии Зобниной и команды",
-     "author_url": "https://t.me/da_budet_cuddle",
-     "image": "https://piofant.github.io/pupa/img/abfd50c5368f4723.jpg",
-     "hot": true,
-     "hot_reason": "разовый новогодний каддл-утренник",
-     "keys": [
-      "84a8067795b1"
-     ],
-     "known": null,
-     "about": "Каддл-утренник 27 декабря с проектором: участники лежат одной большой кучкой перед экраном, смотрят фильм, мультфильмы или нарезку видеофрагментов.",
-     "found": "2026-12-14T09:00:00+03:00"
     },
     {
      "key": "35b4d73e2edf",
@@ -16687,8 +17091,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-14T08:45:00+03:00",
-     "events": 206,
+     "last_post": "2026-12-14T12:45:01+03:00",
+     "events": 207,
      "cats": [
       "craft",
       "watch",
@@ -16703,8 +17107,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-13T19:05:19+03:00",
-     "events": 31,
+     "last_post": "2026-12-14T12:03:38+03:00",
+     "events": 40,
      "cats": [
       "dance",
       "body"
@@ -16713,6 +17117,22 @@
      "known": "КИ в Йогаплатформе",
      "about": "ВСЕ НОВОСТИ Контактной Импровизации в МОСКВЕ Чат/Вопросы? t.me/cimsk/10 Комменты t.me/cimskgroup @YuraLvov для публикации МСК КИ события Расписание ContactImprovisation.ru Контакты t.me/cimsk/5978 Ограничение ответственности t.me/cimsk/5109",
      "image": "https://piofant.github.io/pupa/img/f8170858fdb993a0.jpg"
+    },
+    {
+     "title": "Лампопо | кинорюмочная",
+     "username": "lampopo_bar",
+     "kind": "extra",
+     "last_post": "2026-12-14T12:43:27+03:00",
+     "events": 8,
+     "cats": [
+      "watch",
+      "music",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
+     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
      "title": "Obni(me) Москва",
@@ -16747,7 +17167,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-13T11:02:30+03:00",
+     "last_post": "2026-12-14T10:01:45+03:00",
      "events": 5,
      "cats": [
       "body"
@@ -16761,7 +17181,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-13T17:16:38+03:00",
+     "last_post": "2026-12-14T10:01:47+03:00",
      "events": 5,
      "cats": [
       "body"
@@ -16807,7 +17227,7 @@
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-13T16:32:43+03:00",
+     "last_post": "2026-12-14T12:04:08+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -16853,37 +17273,6 @@
      "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
-     "title": "Каддл пати Марии Зобниной и команды",
-     "username": "da_budet_cuddle",
-     "kind": "extra",
-     "last_post": "2026-12-13T16:09:11+03:00",
-     "events": 2,
-     "cats": [
-      "body",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
-     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
-    },
-    {
-     "title": "Лампопо | кинорюмочная",
-     "username": "lampopo_bar",
-     "kind": "extra",
-     "last_post": "2026-12-13T15:35:43+03:00",
-     "events": 2,
-     "cats": [
-      "watch",
-      "circles",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
-     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
-    },
-    {
      "title": "Sumerki: cuddles (Москва)",
      "username": "sumerki_cuddles",
      "kind": "folder",
@@ -16925,6 +17314,21 @@
      "known": null,
      "about": "Гитарник собирает людей вокруг музыки: кто-то выходит играть, кто-то приходит послушать, а вместе получается самый уютный вечер 🫂 По всем вопросам: @julsrxo Мы есть во Вконтакте: https://vk.ru/gitarnik_moscow Наш английский клуб: https://t.me/engspbud",
      "image": "https://piofant.github.io/pupa/img/92be1ca4e9fa6ac5.jpg"
+    },
+    {
+     "title": "Каддл пати Марии Зобниной и команды",
+     "username": "da_budet_cuddle",
+     "kind": "extra",
+     "last_post": "2026-12-13T16:09:11+03:00",
+     "events": 1,
+     "cats": [
+      "body",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
+     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
      "title": "Потанцуем полежим ⚪️",
@@ -17040,7 +17444,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-13T12:00:34+03:00",
+     "last_post": "2026-12-14T11:02:53+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -17112,7 +17516,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-13T18:04:45+03:00",
+     "last_post": "2026-12-14T10:00:53+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
