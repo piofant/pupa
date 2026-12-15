@@ -9614,6 +9614,33 @@
      "found": "2026-12-10T20:45:12+03:00"
     },
     {
+     "key": "6d83b52fbc5e",
+     "title": "Женский каддл",
+     "date": "2026-12-16",
+     "time": "19:30",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/da_budet_cuddle/1885",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "craft"
+     ],
+     "adult": false,
+     "author": "Каддл пати Марии Зобниной и команды",
+     "author_url": "https://t.me/da_budet_cuddle",
+     "image": null,
+     "hot": true,
+     "hot_reason": "женский каддл, следующий в феврале",
+     "keys": [
+      "6d83b52fbc5e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T16:45:16+03:00"
+    },
+    {
      "key": "b8fe0c2fc508",
      "title": "Контактная импровизация: класс и джем",
      "date": "2026-12-16",
@@ -10206,6 +10233,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-25T12:45:00+03:00"
+    },
+    {
+     "key": "a33d522465c7",
+     "title": "Утренние танцы и джем КИ",
+     "date": "2026-12-17",
+     "time": "11:00",
+     "place": "Йогаплатформа, Спартаковский пер. 2с1",
+     "price": "1600 ₽ класс и джем, 700 ₽ только джем",
+     "link": "https://t.me/cimsk/7571",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a33d522465c7"
+     ],
+     "known": "Йогаплатформа",
+     "about": null,
+     "found": "2026-12-15T16:45:16+03:00"
     },
     {
      "key": "6d49e49e4fe7",
@@ -11284,7 +11337,7 @@
      "date": "2026-12-19",
      "time": "14:00",
      "place": "Клуб Bizarre, Ленинская Слобода 19к2",
-     "price": null,
+     "price": "бесплатно",
      "link": "https://t.me/shibarish/4980",
      "source": "Пост в канале",
      "signup_url": null,
@@ -11301,7 +11354,8 @@
      "hot_reason": "разовый фестиваль, нужна запись",
      "keys": [
       "5f07f27b9a2c",
-      "87f753bf69c0"
+      "87f753bf69c0",
+      "9693093f0b86"
      ],
      "known": null,
      "about": "Дневной фестиваль чувственного просвещения: лекции, мастер-классы, тематический маркет и практики.",
@@ -11715,6 +11769,33 @@
      "found": "2026-12-03T12:45:14+03:00"
     },
     {
+     "key": "b14f3f23f350",
+     "title": "Спектакль «Синхронизация в Биркенвальде»",
+     "date": "2026-12-19",
+     "time": "19:00",
+     "place": "Московский институт психоанализа, Кутузовский пр-т 34 стр. 14",
+     "price": "бесплатно",
+     "link": "https://moskovskiy-institut-psiho.timepad.ru/event/4323680/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://moskovskiy-institut-psiho.timepad.ru/event/4323680/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Московский институт психоанализа",
+     "author_url": "https://moskovskiy-institut-psiho.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/3204b56f14ac9b4a.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b14f3f23f350"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T16:45:16+03:00"
+    },
+    {
      "key": "efe3123abdc9",
      "title": "Лекция-дегустация «Ароматы баланса»",
      "date": "2026-12-19",
@@ -11924,6 +12005,32 @@
      "known": null,
      "about": "Часовой мастер-класс в магазине «Флаувау»: украшение гипсового подсвечника кружевом, джутом, веточками и апельсиновыми дольками, выбор аромата, заливка воска с деревянным фитилём. Свечу забирают домой.",
      "found": "2026-11-22T16:45:16+03:00"
+    },
+    {
+     "key": "276ef09d218d",
+     "title": "Университетская суббота: где заканчивается норма",
+     "date": "2026-12-19",
+     "time": "13:00",
+     "place": "Московский институт психоанализа, Кутузовский пр-т 34 стр. 14",
+     "price": "бесплатно",
+     "link": "https://moskovskiy-institut-psiho.timepad.ru/event/4340808/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://moskovskiy-institut-psiho.timepad.ru/event/4340808/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Московский институт психоанализа",
+     "author_url": "https://moskovskiy-institut-psiho.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/3204b56f14ac9b4a.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "276ef09d218d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T16:45:16+03:00"
     },
     {
      "key": "37a89f881f58",
@@ -13296,6 +13403,32 @@
      "found": "2026-11-22T16:45:16+03:00"
     },
     {
+     "key": "44ffc1bd0eb2",
+     "title": "Мастер-класс по ёлочной игрушке «Бутерброд с икрой»",
+     "date": "2026-12-22",
+     "time": "19:00",
+     "place": "Specifica Espresso Bar, Марксистская ул. 14",
+     "price": "1900 ₽",
+     "link": "https://pushisto.timepad.ru/event/4358305/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pushisto.timepad.ru/event/4358305/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Мастер-классы «Пушисто»",
+     "author_url": "https://pushisto.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/98058e90e05caaac.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "44ffc1bd0eb2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T16:45:16+03:00"
+    },
+    {
      "key": "ab3ccf0d1660",
      "title": "Мастерская самопознания «Как ты?»",
      "date": "2026-12-22",
@@ -14262,6 +14395,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-11T12:00:00+03:00"
+    },
+    {
+     "key": "7535b74c639c",
+     "title": "Иммерсивная вечеринка «Верни свой 2007»",
+     "date": "2026-12-26",
+     "time": "18:00",
+     "place": "Дом винтажной музыки",
+     "price": "6 500 ₽",
+     "link": "https://t.me/house_of_vintagemusic/7304",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовая иммерсивная вечеринка",
+     "keys": [
+      "7535b74c639c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T16:45:16+03:00"
     },
     {
      "key": "800093a2f26b",
@@ -17567,8 +17726,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-15T12:45:00+03:00",
-     "events": 211,
+     "last_post": "2026-12-15T16:45:16+03:00",
+     "events": 214,
      "cats": [
       "craft",
       "watch"
@@ -17582,8 +17741,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-15T12:02:21+03:00",
-     "events": 41,
+     "last_post": "2026-12-15T14:32:12+03:00",
+     "events": 42,
      "cats": [
       "dance",
       "body"
@@ -17654,6 +17813,22 @@
      "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
     },
     {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-15T15:05:31+03:00",
+     "events": 5,
+     "cats": [
+      "watch",
+      "theatre",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
+    },
+    {
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
@@ -17700,27 +17875,10 @@
      "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
     },
     {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-15T12:39:55+03:00",
-     "events": 4,
-     "cats": [
-      "watch",
-      "music",
-      "theatre",
-      "craft"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
-    },
-    {
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-14T21:09:14+03:00",
+     "last_post": "2026-12-15T12:50:18+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -17749,10 +17907,26 @@
      "image": "https://piofant.github.io/pupa/img/b7c4312bcfe17e63.jpg"
     },
     {
+     "title": "Каддл пати Марии Зобниной и команды",
+     "username": "da_budet_cuddle",
+     "kind": "extra",
+     "last_post": "2026-12-15T13:02:19+03:00",
+     "events": 2,
+     "cats": [
+      "body",
+      "craft",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
+     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
+    },
+    {
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-14T19:13:59+03:00",
+     "last_post": "2026-12-15T16:18:58+03:00",
      "events": 2,
      "cats": [
       "watch",
@@ -17784,7 +17958,7 @@
      "title": "Гитарник",
      "username": "gitarnik_msk",
      "kind": "extra",
-     "last_post": "2026-12-09T18:19:22+03:00",
+     "last_post": "2026-12-15T15:20:46+03:00",
      "events": 1,
      "cats": [
       "music"
@@ -17793,21 +17967,6 @@
      "known": null,
      "about": "Гитарник собирает людей вокруг музыки: кто-то выходит играть, кто-то приходит послушать, а вместе получается самый уютный вечер 🫂 По всем вопросам: @julsrxo Мы есть во Вконтакте: https://vk.ru/gitarnik_moscow Наш английский клуб: https://t.me/engspbud",
      "image": "https://piofant.github.io/pupa/img/92be1ca4e9fa6ac5.jpg"
-    },
-    {
-     "title": "Каддл пати Марии Зобниной и команды",
-     "username": "da_budet_cuddle",
-     "kind": "extra",
-     "last_post": "2026-12-14T20:52:10+03:00",
-     "events": 1,
-     "cats": [
-      "body",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
-     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
      "title": "Потанцуем полежим ⚪️",
@@ -17934,7 +18093,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-14T11:02:53+03:00",
+     "last_post": "2026-12-15T15:39:01+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
