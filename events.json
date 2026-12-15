@@ -9843,11 +9843,12 @@
      "author": "Obni(me) Москва",
      "author_url": "https://t.me/cuddle_moscow",
      "image": "https://piofant.github.io/pupa/img/f4389163366d4df0.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "гости из Питера, 2 места для мужчин",
      "keys": [
       "c31a4ed886ce",
-      "80ee039c4cc3"
+      "80ee039c4cc3",
+      "fdcc23dbd461"
      ],
      "known": null,
      "about": "Классическая обнимательная встреча с бережным тактильным контактом. Подходит новичкам. Ведёт Лера.",
@@ -12145,6 +12146,32 @@
      "found": "2026-12-11T16:45:02+03:00"
     },
     {
+     "key": "10eb57f40de6",
+     "title": "Женский клуб «День & Ночь»",
+     "date": "2026-12-19",
+     "time": "11:00",
+     "place": "Москва, Маросейка 15",
+     "price": "1500 ₽",
+     "link": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Мастерская вкуса",
+     "author_url": "https://masterskaya-vkusa.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/eee7ee71618e5770.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "10eb57f40de6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
      "key": "84bae56d7375",
      "title": "Снежный маркет и своп «Под Ёлку»",
      "date": "2026-12-19",
@@ -12377,6 +12404,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-16T08:45:01+03:00"
+    },
+    {
+     "key": "75b7fbaaea59",
+     "title": "Символы в украшениях Древнего Египта",
+     "date": "2026-12-19",
+     "time": "15:00",
+     "place": "Особняк Барышникова, Мясницкая 42",
+     "price": "500 ₽",
+     "link": "https://dommuzey.timepad.ru/event/4362773/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://dommuzey.timepad.ru/event/4362773/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Мосвинтаж",
+     "author_url": "https://dommuzey.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/c4811eab781f3bc1.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "75b7fbaaea59"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
     },
     {
      "key": "f8883f727bdf",
@@ -12894,6 +12947,32 @@
      "found": "2026-12-06T16:45:33+03:00"
     },
     {
+     "key": "d66258c1bacd",
+     "title": "Лекция о семейных отношениях «Мы в браке»",
+     "date": "2026-12-20",
+     "time": "11:00",
+     "place": "Рублево-Успенское шоссе 207, д. Жуковка",
+     "price": "бесплатно",
+     "link": "https://jcczhukovka.timepad.ru/event/4362945/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://jcczhukovka.timepad.ru/event/4362945/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Еврейский религиозно-культурный центр \"Жуковка\"",
+     "author_url": "https://jcczhukovka.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/8f067fb5c48c5af7.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d66258c1bacd"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
      "key": "6242dda3e320",
      "title": "Роспись холстов на магнитах",
      "date": "2026-12-20",
@@ -13180,6 +13259,32 @@
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
+     "key": "70dc5cc0c45f",
+     "title": "Мастер-класс «Психологическая пружина»",
+     "date": "2026-12-20",
+     "time": "15:00",
+     "place": "Москва, Сретенский бульвар 6/1 стр. 1, 4 этаж",
+     "price": "бесплатно",
+     "link": "https://shalganov.timepad.ru/event/4363563/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://shalganov.timepad.ru/event/4363563/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Вячеслав Шалганов",
+     "author_url": "https://shalganov.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/c4a051482facdb92.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "70dc5cc0c45f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
      "key": "b0dc0131ac6d",
      "title": "Тайны русского фарфора: учимся атрибуции",
      "date": "2026-12-20",
@@ -13419,6 +13524,33 @@
      "found": "2026-11-25T20:45:14+03:00"
     },
     {
+     "key": "5670047278c1",
+     "title": "Джем плейбэк «Гудбай 2026 г.»",
+     "date": "2026-12-21",
+     "time": "20:00",
+     "place": "Москва, Покровка 31 стр. 2",
+     "price": "1200–2000 ₽",
+     "link": "https://playback-theatre-dvazhdy.timepad.ru/event/4362794/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://playback-theatre-dvazhdy.timepad.ru/event/4362794/",
+     "cats": [
+      "theatre",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Плейбэк-театр \"Дважды\"",
+     "author_url": "https://playback-theatre-dvazhdy.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/d1bc2e52fd89fc5a.jpg",
+     "hot": true,
+     "hot_reason": "всего 25 мест, разовый джем",
+     "keys": [
+      "5670047278c1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
      "key": "4069fe3de9fc",
      "title": "Спектакль «Медея»",
      "date": "2026-12-21",
@@ -13471,6 +13603,32 @@
      "known": null,
      "about": "Спектакль театральной студии «Сцена без правил» о жизни и творчестве художника Уильяма Тёрнера, его детстве и расцвете таланта. Автор и режиссёр — Виктор Алфёров, в составе девять актёров.",
      "found": "2026-12-09T16:45:09+03:00"
+    },
+    {
+     "key": "02b040884702",
+     "title": "Мастер-класс «Карта желаний»",
+     "date": "2026-12-21",
+     "time": "18:00",
+     "place": "Москва, ул. Николоямская, 1, Малый зал",
+     "price": "бесплатно",
+     "link": "https://rossiyskaya-gosudarstvenn.timepad.ru/event/4362600/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://rossiyskaya-gosudarstvenn.timepad.ru/event/4362600/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Российская государственная библиотека искусств",
+     "author_url": "https://rossiyskaya-gosudarstvenn.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/bde1c6d78403c4a3.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "02b040884702"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
     },
     {
      "key": "22fa33148d82",
@@ -13561,6 +13719,32 @@
      "known": null,
      "about": "Новогодняя вечеринка Шибаришной в формате отеля: этикетная зона, квест, украшение ёлки, камин, латексный куб, конкурс костюмов, аквариум с подарками, шоу-экшены. Возрастное ограничение 18+.",
      "found": "2026-11-29T16:45:06+03:00"
+    },
+    {
+     "key": "f3a54bc537bb",
+     "title": "Этикетный салон: вечеринка Шибаришной",
+     "date": "2026-12-22",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/shibarish/4992",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f3a54bc537bb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
     },
     {
      "key": "87fd1dc3f722",
@@ -13722,6 +13906,32 @@
      "known": null,
      "about": "Встреча Лектория Московского института гештальта и психодрамы с арт-практиками для тех, кому не близка идея итогов года. Участники говорят о своём состоянии и делятся переживаниями. Навыки не нужны.",
      "found": "2026-12-09T16:45:09+03:00"
+    },
+    {
+     "key": "9ab88fca17c7",
+     "title": "Новогодние коллажи из старых журналов",
+     "date": "2026-12-22",
+     "time": "19:00",
+     "place": "Экоцентр «Сборка», Потаповский пер. 5 с2",
+     "price": "800 ₽",
+     "link": "https://roseco.timepad.ru/event/4363835/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://roseco.timepad.ru/event/4363835/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Экоцентр \"Сборка\"",
+     "author_url": "https://roseco.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/c9b36739f1f08e18.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9ab88fca17c7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
     },
     {
      "key": "48628fea963d",
@@ -13966,6 +14176,32 @@
      "found": "2026-12-13T16:45:03+03:00"
     },
     {
+     "key": "2fda9ed21b26",
+     "title": "Новогодние коллажи из старых журналов",
+     "date": "2026-12-23",
+     "time": "19:00",
+     "place": "Экоцентр «Сборка», Потаповский пер. 5 с2",
+     "price": "800 ₽",
+     "link": "https://roseco.timepad.ru/event/4363835/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://roseco.timepad.ru/event/4363835/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Экоцентр \"Сборка\"",
+     "author_url": "https://roseco.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/c9b36739f1f08e18.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2fda9ed21b26"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
      "key": "676f2bcb9311",
      "title": "Мастер-класс Тайного Санты",
      "date": "2026-12-23",
@@ -14126,6 +14362,33 @@
      "known": null,
      "about": "Спектакль по пьесе Гоголя: чиновники провинциального города принимают случайного человека за ревизора. Комедия о страхе перед властью и человеческих пороках.",
      "found": "2026-12-04T12:45:03+03:00"
+    },
+    {
+     "key": "2c778f74bb4c",
+     "title": "Плейбэк-спектакль «Чемодан без ручки»",
+     "date": "2026-12-24",
+     "time": "20:00",
+     "place": "Москва, Покровка 31с2",
+     "price": "1500–2500 ₽",
+     "link": "https://9zhiz.timepad.ru/event/4363894/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://9zhiz.timepad.ru/event/4363894/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Плейбэк театр \"Девять Жизней\"",
+     "author_url": "https://9zhiz.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/83b45bfeb963125e.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2c778f74bb4c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
     },
     {
      "key": "86ab746bf24b",
@@ -15038,6 +15301,58 @@
      "found": "2026-11-26T16:45:00+03:00"
     },
     {
+     "key": "cfb006699bb6",
+     "title": "Женский клуб «День & Ночь»",
+     "date": "2026-12-26",
+     "time": "11:00",
+     "place": "Москва, Маросейка 15",
+     "price": "1500 ₽",
+     "link": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Мастерская вкуса",
+     "author_url": "https://masterskaya-vkusa.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/eee7ee71618e5770.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cfb006699bb6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
+     "key": "2150c51ef912",
+     "title": "Лекция «Хозяйки советской Москвы»",
+     "date": "2026-12-26",
+     "time": "11:00",
+     "place": "Котельническая набережная 1/15, корпус Б",
+     "price": "4000 ₽",
+     "link": "https://walk-moscow.timepad.ru/event/4363401/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://walk-moscow.timepad.ru/event/4363401/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Культ Крыш",
+     "author_url": "https://walk-moscow.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/aba8bd6989b76e78.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2150c51ef912"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
      "key": "a74fb4cb88b4",
      "title": "Мастер-класс «Деревянная гирлянда»",
      "date": "2026-12-26",
@@ -15192,6 +15507,32 @@
      "known": null,
      "about": "Мастер-класс по изготовлению светильника «Снегопад» от проекта «Каникулы на маяке».",
      "found": "2026-12-08T12:45:12+03:00"
+    },
+    {
+     "key": "e8c2e04d2bd6",
+     "title": "Новогодние коллажи из старых журналов",
+     "date": "2026-12-26",
+     "time": "14:30",
+     "place": "Экоцентр «Сборка», Потаповский пер. 5 с2",
+     "price": "800 ₽",
+     "link": "https://roseco.timepad.ru/event/4363835/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://roseco.timepad.ru/event/4363835/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Экоцентр \"Сборка\"",
+     "author_url": "https://roseco.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/c9b36739f1f08e18.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e8c2e04d2bd6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
     },
     {
      "key": "3c9bfce4c3da",
@@ -16018,6 +16359,32 @@
      "known": null,
      "about": "Коммуникативная игра: знакомство, вопросы о себе, итоги уходящего года, творческие командные задания, разговор о планах и мечтах, придумывание подарков друг для друга и их вручение.",
      "found": "2026-11-17T16:45:01+03:00"
+    },
+    {
+     "key": "61d7f6ce05d9",
+     "title": "Ёлочные игрушки: игристое, икра, колбаска",
+     "date": "2026-12-27",
+     "time": "15:00",
+     "place": "Specifica Espresso Bar, Марксистская ул., 14",
+     "price": "2500 ₽",
+     "link": "https://pushisto.timepad.ru/event/4358297/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pushisto.timepad.ru/event/4358297/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Мастер-классы «Пушисто»",
+     "author_url": "https://pushisto.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/46b0b40c86f7c446.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "61d7f6ce05d9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
     },
     {
      "key": "8dca77cf2f33",
@@ -16867,6 +17234,32 @@
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
+     "key": "4943585da52a",
+     "title": "Женский клуб «День & Ночь»",
+     "date": "2027-01-02",
+     "time": "11:00",
+     "place": "Москва, Маросейка 15",
+     "price": "1500 ₽",
+     "link": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Мастерская вкуса",
+     "author_url": "https://masterskaya-vkusa.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/eee7ee71618e5770.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4943585da52a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
      "key": "7cb3ebe2c451",
      "title": "Лемурник: новогодний утренник",
      "date": "2027-01-03",
@@ -17299,6 +17692,32 @@
      "found": "2026-11-29T16:45:06+03:00"
     },
     {
+     "key": "34b013bfbcff",
+     "title": "Женский клуб «День & Ночь»",
+     "date": "2027-01-09",
+     "time": "11:00",
+     "place": "Москва, Маросейка 15",
+     "price": "1500 ₽",
+     "link": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Мастерская вкуса",
+     "author_url": "https://masterskaya-vkusa.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/eee7ee71618e5770.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "34b013bfbcff"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
      "key": "31b680b4d037",
      "title": "Контактная импровизация, большой класс",
      "date": "2027-01-11",
@@ -17457,6 +17876,32 @@
      "known": null,
      "about": "Трёхчасовой мастер-класс по бурлеску: пластика, основы сценических движений и приёмы жанра. Ведёт артистка бурлеска Тамасинушка, хозяйка объединения «Сахарная Фабрика».",
      "found": "2026-12-06T16:45:33+03:00"
+    },
+    {
+     "key": "f1dc5fa4c60c",
+     "title": "Женский клуб «День & Ночь»",
+     "date": "2027-01-16",
+     "time": "11:00",
+     "place": "Москва, Маросейка 15",
+     "price": "1500 ₽",
+     "link": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Мастерская вкуса",
+     "author_url": "https://masterskaya-vkusa.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/eee7ee71618e5770.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f1dc5fa4c60c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
     },
     {
      "key": "ba11cd2a688b",
@@ -17805,6 +18250,32 @@
      "found": "2026-12-11T16:45:02+03:00"
     },
     {
+     "key": "afd8a25a1ae7",
+     "title": "Женский клуб «День & Ночь»",
+     "date": "2027-01-23",
+     "time": "11:00",
+     "place": "Москва, Маросейка 15",
+     "price": "1500 ₽",
+     "link": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://masterskaya-vkusa.timepad.ru/event/4362918/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Мастерская вкуса",
+     "author_url": "https://masterskaya-vkusa.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/eee7ee71618e5770.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "afd8a25a1ae7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
      "key": "fc373543a6c4",
      "title": "Фестиваль трансформационных игр ЗвезДА",
      "date": "2027-01-24",
@@ -17994,8 +18465,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-15T16:45:16+03:00",
-     "events": 214,
+     "last_post": "2026-12-15T20:45:00+03:00",
+     "events": 231,
      "cats": [
       "craft",
       "watch"
@@ -18039,7 +18510,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-12T22:36:24+03:00",
+     "last_post": "2026-12-15T19:42:31+03:00",
      "events": 7,
      "cats": [
       "body"
@@ -18053,7 +18524,7 @@
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-14T16:37:14+03:00",
+     "last_post": "2026-12-15T20:37:54+03:00",
      "events": 7,
      "cats": [
       "watch",
@@ -18069,7 +18540,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-14T18:01:28+03:00",
+     "last_post": "2026-12-15T18:02:01+03:00",
      "events": 6,
      "cats": [
       "body",
@@ -18084,7 +18555,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-15T15:05:31+03:00",
+     "last_post": "2026-12-15T19:26:34+03:00",
      "events": 5,
      "cats": [
       "watch",
@@ -18109,6 +18580,22 @@
      "known": null,
      "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
      "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
+    },
+    {
+     "title": "18+ Канал Шибаришной",
+     "username": "shibarish",
+     "kind": "folder",
+     "last_post": "2026-12-15T20:44:09+03:00",
+     "events": 4,
+     "cats": [
+      "body",
+      "watch",
+      "circles"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
+     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "FoShoo — любительский театр",
@@ -18141,22 +18628,6 @@
      "known": null,
      "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
      "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
-    },
-    {
-     "title": "18+ Канал Шибаришной",
-     "username": "shibarish",
-     "kind": "folder",
-     "last_post": "2026-12-15T12:50:18+03:00",
-     "events": 3,
-     "cats": [
-      "body",
-      "watch",
-      "circles"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
-     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "Sense Cuddle Канал",
@@ -18194,7 +18665,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-15T16:18:58+03:00",
+     "last_post": "2026-12-15T19:37:34+03:00",
      "events": 2,
      "cats": [
       "watch",
@@ -18313,7 +18784,7 @@
      "title": "Poly-datings | Поли-знакомства",
      "username": "PolyDatings",
      "kind": "folder",
-     "last_post": "2026-12-14T18:10:10+03:00",
+     "last_post": "2026-12-15T18:39:26+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -18397,7 +18868,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-13T14:38:32+03:00",
+     "last_post": "2026-12-15T18:02:01+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
