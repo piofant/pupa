@@ -573,13 +573,13 @@
      "found": "2026-11-24T08:30:14+03:00"
     },
     {
-     "key": "1055a64c55e0",
-     "title": "Обнимательная встреча",
+     "key": "78691b9adb40",
+     "title": "Обнимательная встреча Obni(me)",
      "date": "2026-12-16",
      "time": "19:00",
      "place": null,
      "price": "2900₽",
-     "link": "https://t.me/cuddlepiter/5561",
+     "link": "https://t.me/cuddlepiter/5620",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -592,6 +592,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "78691b9adb40",
       "1055a64c55e0"
      ],
      "known": null,
@@ -1794,7 +1795,8 @@
      "keys": [
       "4436f2b96801",
       "6a5b2c7e9d76",
-      "6226157cd7b6"
+      "6226157cd7b6",
+      "8fab369f1111"
      ],
      "known": "Манеры",
      "about": "Экстатический танец под музыку DJ Vankavanka: без разговоров, обуви и телефонов, без правил движения. Финальная лаборатория года.",
@@ -2493,7 +2495,8 @@
       "8860eb76c6fb",
       "4531a9626551",
       "f73a4a64210d",
-      "f7cca985c45e"
+      "f7cca985c45e",
+      "c4d58ba6884e"
      ],
      "known": null,
      "about": "Празднование зимнего солнцестояния: какао-церемония, ритуал перехода, Ecstatic Dance от Оли Бородиной и Егора Клевцова, welcome dance от Паши VSADU и Medicine Songs.",
@@ -3888,7 +3891,8 @@
       "eae745fe537d",
       "0e109329a6d8",
       "f6eaf3a03e56",
-      "f58b77f8d9f1"
+      "f58b77f8d9f1",
+      "c006d93a3fa8"
      ],
      "known": null,
      "about": "Практика свободного танца: можно танцевать, лежать или слушать музыку. Танцевальное пространство без оценки движений, с уважением к личным границам. Проводится третий год.",
@@ -3974,6 +3978,32 @@
      "known": null,
      "about": "Первый сольный поэтический концерт Лады Ладушки: 60 минут стихов, затем чаепитие и общение со зрителями.",
      "found": "2026-12-06T14:33:45+03:00"
+    },
+    {
+     "key": "2d11aee4d484",
+     "title": "Кино-ночь «Гарри Поттер» 1 и 2 части",
+     "date": "2026-12-20",
+     "time": "22:00",
+     "place": "Triglinki, арт-резиденция (особняк)",
+     "price": "900 ₽",
+     "link": "https://t.me/triglinki/10823",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2d11aee4d484"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T16:30:00+03:00"
     },
     {
      "key": "dd034d82606b",
@@ -4958,27 +4988,28 @@
      "found": "2026-12-14T12:30:00+03:00"
     },
     {
-     "key": "18e3eeede04c",
-     "title": "Племенная банька Ecstatic Tribe",
+     "key": "3de91ffa19c9",
+     "title": "Ecstatic Dance в бане «Артишок»",
      "date": "2026-12-24",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/ecstaticdancespb/2438",
+     "time": "19:00",
+     "place": "Артиллерийская 1, баня Артишок",
+     "price": "3500 ₽",
+     "link": "https://t.me/ecstaticdancespb/2442",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "calm",
-      "dance",
-      "circles"
+      "music",
+      "dance"
      ],
      "adult": false,
      "author": "Ecstatic Dance Spb",
      "author_url": "https://t.me/ecstaticdancespb",
      "image": "https://piofant.github.io/pupa/img/fb2b2c3b2898d920.jpg",
      "hot": true,
-     "hot_reason": "нечастая банька сообщества",
+     "hot_reason": "банный вечер, нечастый формат",
      "keys": [
+      "3de91ffa19c9",
       "18e3eeede04c",
       "85754d6e27d1"
      ],
@@ -6397,6 +6428,33 @@
      "known": null,
      "about": "Групповая расстановка с личным запросом: камерная группа до 12 человек, 3 часа. Ведёт системный расстановщик Галина Черкасова. Можно прийти заместителем.",
      "found": "2026-11-19T16:30:00+03:00"
+    },
+    {
+     "key": "24f6d1743008",
+     "title": "Just Friends Somatic: массажный бодиворк",
+     "date": "2026-12-27",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/jf_festival/1333",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Канал Just Friends коммьюнити",
+     "author_url": "https://t.me/jf_festival",
+     "image": null,
+     "hot": true,
+     "hot_reason": "новый формат, разовое событие",
+     "keys": [
+      "24f6d1743008"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T16:30:00+03:00"
     },
     {
      "key": "338c8ead1b20",
@@ -8305,7 +8363,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-15T12:30:33+03:00",
+     "last_post": "2026-12-15T16:30:00+03:00",
      "events": 174,
      "cats": [
       "craft",
@@ -8316,6 +8374,21 @@
      "known": null,
      "about": null,
      "image": null
+    },
+    {
+     "title": "Triglinki • art-residence",
+     "username": "triglinki",
+     "kind": "extra",
+     "last_post": "2026-12-15T14:20:30+03:00",
+     "events": 17,
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
+     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
     },
     {
      "title": "SensCafe 18+",
@@ -8333,25 +8406,10 @@
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
-     "title": "Triglinki • art-residence",
-     "username": "triglinki",
-     "kind": "extra",
-     "last_post": "2026-12-15T12:13:17+03:00",
-     "events": 16,
-     "cats": [
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
-     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
-    },
-    {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-15T09:59:57+03:00",
+     "last_post": "2026-12-15T14:59:20+03:00",
      "events": 13,
      "cats": [
       "body",
@@ -8397,7 +8455,7 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-13T21:21:10+03:00",
+     "last_post": "2026-12-15T15:32:18+03:00",
      "events": 7,
      "cats": [
       "body",
@@ -8413,7 +8471,7 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-14T15:15:36+03:00",
+     "last_post": "2026-12-15T15:22:34+03:00",
      "events": 6,
      "cats": [
       "dance",
@@ -8441,10 +8499,26 @@
      "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
+     "title": "Канал Just Friends коммьюнити",
+     "username": "jf_festival",
+     "kind": "folder",
+     "last_post": "2026-12-15T16:08:31+03:00",
+     "events": 6,
+     "cats": [
+      "calm",
+      "circles",
+      "body"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Канал комьюнити тревэл-энтузиастов, цифровых кочевников и просто ценителей природы, саморазвития и глубоких связей — с сердцем в Петербурге ❤️ Just Friends Fest (СПб,мир); Коливинг на Саперном (СПб) https://jf-fest.ru/winter_2027 пиши: @jf_fest_admin",
+     "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
+    },
+    {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-14T11:14:05+03:00",
+     "last_post": "2026-12-15T14:43:53+03:00",
      "events": 5,
      "cats": [
       "dance"
@@ -8486,25 +8560,10 @@
      "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
     },
     {
-     "title": "Канал Just Friends коммьюнити",
-     "username": "jf_festival",
-     "kind": "folder",
-     "last_post": "2026-12-15T09:15:17+03:00",
-     "events": 5,
-     "cats": [
-      "circles",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Канал комьюнити тревэл-энтузиастов, цифровых кочевников и просто ценителей природы, саморазвития и глубоких связей — с сердцем в Петербурге ❤️ Just Friends Fest (СПб,мир); Коливинг на Саперном (СПб) https://jf-fest.ru/winter_2027 пиши: @jf_fest_admin",
-     "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
-    },
-    {
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-15T08:51:01+03:00",
+     "last_post": "2026-12-15T15:44:55+03:00",
      "events": 4,
      "cats": [
       "calm",
@@ -8671,7 +8730,7 @@
      "title": "SHADOW ECSTATIC DANCE SPB",
      "username": "shadow_ecstatic",
      "kind": "extra",
-     "last_post": "2026-12-14T22:19:24+03:00",
+     "last_post": "2026-12-15T13:01:16+03:00",
      "events": 1,
      "cats": [
       "dance",
@@ -8715,7 +8774,7 @@
      "title": "Стендап и импро школа Меерсона",
      "username": "meerschool",
      "kind": "extra",
-     "last_post": "2026-12-14T23:21:41+03:00",
+     "last_post": "2026-12-15T16:01:49+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -8745,7 +8804,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-14T19:13:59+03:00",
+     "last_post": "2026-12-15T16:18:58+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -8811,7 +8870,7 @@
      "title": "Ecstatic Events SPb",
      "username": "ecstaticeventsspb",
      "kind": "extra",
-     "last_post": "2026-12-12T11:51:02+03:00",
+     "last_post": "2026-12-15T13:22:47+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8991,7 +9050,7 @@
      "title": "Мари и кофе",
      "username": "mariicoffee",
      "kind": "extra",
-     "last_post": "2026-12-12T15:24:09+03:00",
+     "last_post": "2026-12-15T15:59:26+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -9063,7 +9122,7 @@
      "title": "Плейбек-театр \"ЭХО\"",
      "username": "playback_812",
      "kind": "extra",
-     "last_post": "2026-12-09T19:14:19+03:00",
+     "last_post": "2026-12-15T13:45:55+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
