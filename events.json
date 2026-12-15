@@ -621,7 +621,8 @@
      "hot_reason": "",
      "keys": [
       "3feb99eeb148",
-      "bb6ecdef8690"
+      "bb6ecdef8690",
+      "1089b1bf9937"
      ],
      "known": null,
      "about": "Лекция с вопросами и практикой о проявленности: о страхе быть увиденным, здоровой смелости и способах заявить о себе без пафоса. Формат — разговор и обмен переживаниями.",
@@ -735,13 +736,13 @@
      "found": "2026-12-15T12:30:33+03:00"
     },
     {
-     "key": "1cdb82320fd7",
-     "title": "Лекция о чайной церемонии в Японии и Китае",
+     "key": "8ec01bb033ce",
+     "title": "Лекция о чайных церемониях Японии и Китая",
      "date": "2026-12-16",
      "time": "19:00",
      "place": "Каледонский Лес, звёздный зал",
-     "price": "вход и донейшн свободные",
-     "link": "https://t.me/kl_les/5553",
+     "price": "донейшн",
+     "link": "https://t.me/kl_les/5568",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -755,6 +756,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "8ec01bb033ce",
       "1cdb82320fd7"
      ],
      "known": null,
@@ -1988,6 +1990,33 @@
      "known": null,
      "about": "Иммерсивное шоу о рождественских традициях: колядки, гадания, легенды. Зрители участвуют в обрядах, театрализованных играх и народном гулянье. Напитки и угощения.",
      "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
+     "key": "eecf7ac5a794",
+     "title": "Моноспектакль «Любовь во время чумы»",
+     "date": "2026-12-18",
+     "time": "19:00",
+     "place": "Ленфильм, Каменноостровский пр., 10 (сбор в 18:40)",
+     "price": "2000 ₽",
+     "link": "https://klassicheskiy-teatr.timepad.ru/event/4363640/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://klassicheskiy-teatr.timepad.ru/event/4363640/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Санкт-Петербургский Классический театр",
+     "author_url": "https://klassicheskiy-teatr.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e751bf643eaa3f0b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "eecf7ac5a794"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:30:13+03:00"
     },
     {
      "key": "cff6cf1f1468",
@@ -3259,6 +3288,32 @@
      "found": "2026-12-08T12:30:00+03:00"
     },
     {
+     "key": "80f5ceaa4896",
+     "title": "Чеканка по фольге: ленинградский хрусталь",
+     "date": "2026-12-19",
+     "time": "14:00",
+     "place": "«Краеведческий штаб», пр. Обуховской Обороны, 13",
+     "price": "900 ₽",
+     "link": "https://glass-gorodok.timepad.ru/event/4363268/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://glass-gorodok.timepad.ru/event/4363268/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "«Стеклянный городок»",
+     "author_url": "https://glass-gorodok.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/ad82d3082fba7db7.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "80f5ceaa4896"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:30:13+03:00"
+    },
+    {
      "key": "954925ae5263",
      "title": "«Символ на счастье»: мастер-класс по нейрографике",
      "date": "2026-12-19",
@@ -3545,6 +3600,32 @@
      "found": "2026-12-14T16:30:00+03:00"
     },
     {
+     "key": "e5da51823300",
+     "title": "Новогодние бумажные гирлянды",
+     "date": "2026-12-19",
+     "time": "19:00",
+     "place": "«Краеведческий штаб», пр. Обуховской Обороны, 13",
+     "price": "900 ₽",
+     "link": "https://glass-gorodok.timepad.ru/event/4363276/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://glass-gorodok.timepad.ru/event/4363276/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "«Стеклянный городок»",
+     "author_url": "https://glass-gorodok.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/156868f786049ac6.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e5da51823300"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:30:13+03:00"
+    },
+    {
      "key": "8acf43b6ba3c",
      "title": "Новогодняя гейм-массажка",
      "date": "2026-12-20",
@@ -3786,6 +3867,32 @@
      "known": null,
      "about": "Иммерсивная вечеринка-перформанс по мотивам фильма Гаспара Ноэ «Экстаз». Диджеи играют эмбиент-техно, french techno, хаус и берлинское техно. Театрализованные перформансы с актёрами и танцорами, в которых могут участвовать гости.",
      "found": "2026-12-14T16:30:00+03:00"
+    },
+    {
+     "key": "72adafe5d1c7",
+     "title": "Новая импро-группа у Натали Талейко",
+     "date": "2026-12-20",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tochkabest/5578",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "72adafe5d1c7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:30:13+03:00"
     },
     {
      "key": "fd9e460e9e64",
@@ -4401,6 +4508,32 @@
      "known": null,
      "about": "Знакомство с пространством и людьми для новичков и тех, кто был пару раз. Ведёт Даша, кураторка Лектория Сенс: ответы на вопросы о форматах вечеринок, ценностях и принципах комьюнити.",
      "found": "2026-12-15T12:30:33+03:00"
+    },
+    {
+     "key": "8fd91b43718d",
+     "title": "Плетение китайских узелков на удачу",
+     "date": "2026-12-21",
+     "time": "17:00",
+     "place": "Triglinki, Рузовская, 21",
+     "price": "1400 ₽, парный 2300 ₽",
+     "link": "https://t.me/triglinki/10824",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8fd91b43718d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:30:13+03:00"
     },
     {
      "key": "5325fc6eada7",
@@ -6062,6 +6195,33 @@
      "found": "2026-12-06T16:30:03+03:00"
     },
     {
+     "key": "0d9e36abafbd",
+     "title": "Синхробуффонада: зачёт по актёрскому мастерству",
+     "date": "2026-12-26",
+     "time": "19:00",
+     "place": "Московский проспект, 216А",
+     "price": "бесплатно",
+     "link": "https://molodezhnyy-teatr-respect.timepad.ru/event/4362787/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://molodezhnyy-teatr-respect.timepad.ru/event/4362787/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Молодежный театр-студия РеСпект",
+     "author_url": "https://molodezhnyy-teatr-respect.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/8785b165f76ace57.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0d9e36abafbd"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:30:13+03:00"
+    },
+    {
      "key": "0634c2cb361e",
      "title": "Спектакль «Ангелочек»",
      "date": "2026-12-26",
@@ -6430,6 +6590,35 @@
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
+     "key": "5813b78f2c8f",
+     "title": "Santa Beat Ecstatic Dance",
+     "date": "2026-12-27",
+     "time": "17:00",
+     "place": "Санкт-Петербург",
+     "price": "от 1600 ₽",
+     "link": "https://t.me/lifeisecstatic/5821",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": true,
+     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
+     "author_url": "https://t.me/lifeisecstatic",
+     "image": "https://piofant.github.io/pupa/img/7395d1dabc770646.jpg",
+     "hot": true,
+     "hot_reason": "главное событие года, раз в год",
+     "keys": [
+      "5813b78f2c8f",
+      "dfe008487a4b",
+      "6a738996e97b"
+     ],
+     "known": null,
+     "about": "Вечер экстатических танцев в конце года: проводы уходящего года общим танцем.",
+     "found": "2026-12-10T20:30:04+03:00"
+    },
+    {
      "key": "24f6d1743008",
      "title": "Just Friends Somatic: массажный бодиворк",
      "date": "2026-12-27",
@@ -6618,33 +6807,6 @@
      "known": null,
      "about": "Лаборатория перформанса «Игры» режиссёра Никиты Васильева в Доме Радио. Участников отбирают заранее по видеовизитке до минуты.",
      "found": "2026-12-03T08:30:00+03:00"
-    },
-    {
-     "key": "5813b78f2c8f",
-     "title": "Santa Beat Ecstatic Dance",
-     "date": "2026-12-27",
-     "time": "17:00",
-     "place": "Санкт-Петербург",
-     "price": "от 1600 ₽",
-     "link": "https://t.me/lifeisecstatic/5821",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
-     "author_url": "https://t.me/lifeisecstatic",
-     "image": "https://piofant.github.io/pupa/img/7395d1dabc770646.jpg",
-     "hot": true,
-     "hot_reason": "главное событие года, раз в год",
-     "keys": [
-      "5813b78f2c8f",
-      "dfe008487a4b"
-     ],
-     "known": null,
-     "about": "Вечер экстатических танцев в конце года: проводы уходящего года общим танцем.",
-     "found": "2026-12-10T20:30:04+03:00"
     },
     {
      "key": "a28c872a52e1",
@@ -6992,6 +7154,32 @@
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
+     "key": "166a80a94681",
+     "title": "Соломенный «паук» Himmeli",
+     "date": "2026-12-27",
+     "time": "19:00",
+     "place": "«Краеведческий штаб», пр. Обуховской Обороны, 13",
+     "price": "900 ₽",
+     "link": "https://glass-gorodok.timepad.ru/event/4363334/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://glass-gorodok.timepad.ru/event/4363334/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "«Стеклянный городок»",
+     "author_url": "https://glass-gorodok.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a167717afd678def.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "166a80a94681"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:30:13+03:00"
+    },
+    {
      "key": "7c5bbd31615a",
      "title": "Вечер заботы о мужчинах",
      "date": "2026-12-28",
@@ -7016,6 +7204,33 @@
      "known": null,
      "about": null,
      "found": "2026-11-19T20:30:00+03:00"
+    },
+    {
+     "key": "5824fe09c486",
+     "title": "Ламповый вечер Театра танца Саши Кукина",
+     "date": "2026-12-28",
+     "time": "19:00",
+     "place": "Black Box Theatre, Казанская ул. 7В, 3 этаж",
+     "price": "1000 ₽",
+     "link": "https://blackbox-theatre.timepad.ru/event/4362227/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://blackbox-theatre.timepad.ru/event/4362227/",
+     "cats": [
+      "watch",
+      "dance"
+     ],
+     "adult": false,
+     "author": "BlackBox Theatre",
+     "author_url": "https://blackbox-theatre.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e961a93ad42dce58.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5824fe09c486"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:30:13+03:00"
     },
     {
      "key": "54b52bf36b88",
@@ -7748,6 +7963,32 @@
      "found": "2026-12-13T16:30:00+03:00"
     },
     {
+     "key": "4c0c4355b3f8",
+     "title": "Роспись шкатулки-неваляшки с чаепитием",
+     "date": "2027-01-08",
+     "time": "16:00",
+     "place": "ресторан «Гуси-Лебеди», Коломяжский пр., 19, корп. 2",
+     "price": "3500 ₽",
+     "link": "https://muzey-art-i-fact.timepad.ru/event/4362764/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://muzey-art-i-fact.timepad.ru/event/4362764/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Музей МАФ",
+     "author_url": "https://muzey-art-i-fact.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/c31b5087180740d6.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4c0c4355b3f8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:30:13+03:00"
+    },
+    {
      "key": "179ab42a2ca8",
      "title": "Рождественский концерт «Утро Большого Города»",
      "date": "2027-01-09",
@@ -7828,6 +8069,32 @@
      "known": null,
      "about": "Психологическая драма о границе между принципами, совестью и соблазном. Спектакль коллектива «Мастерская народного артиста В.В. Лобанова».",
      "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
+     "key": "458028116bbc",
+     "title": "Роспись шкатулки-неваляшки с чаепитием",
+     "date": "2027-01-09",
+     "time": "16:00",
+     "place": "ресторан «Гуси-Лебеди», Коломяжский пр., 19, корп. 2",
+     "price": "3500 ₽",
+     "link": "https://muzey-art-i-fact.timepad.ru/event/4362764/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://muzey-art-i-fact.timepad.ru/event/4362764/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Музей МАФ",
+     "author_url": "https://muzey-art-i-fact.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/c31b5087180740d6.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "458028116bbc"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-15T20:30:13+03:00"
     },
     {
      "key": "e80c97298a87",
@@ -8363,8 +8630,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-15T16:30:00+03:00",
-     "events": 174,
+     "last_post": "2026-12-15T20:30:13+03:00",
+     "events": 182,
      "cats": [
       "craft",
       "watch",
@@ -8379,8 +8646,8 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-15T14:20:30+03:00",
-     "events": 17,
+     "last_post": "2026-12-15T17:29:15+03:00",
+     "events": 18,
      "cats": [
       "watch",
       "circles"
@@ -8394,7 +8661,7 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-15T11:48:43+03:00",
+     "last_post": "2026-12-15T19:02:35+03:00",
      "events": 16,
      "cats": [
       "body",
@@ -8424,8 +8691,8 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-14T16:50:08+03:00",
-     "events": 9,
+     "last_post": "2026-12-15T19:20:25+03:00",
+     "events": 10,
      "cats": [
       "theatre",
       "watch"
@@ -8518,10 +8785,11 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-15T14:43:53+03:00",
+     "last_post": "2026-12-15T17:09:08+03:00",
      "events": 5,
      "cats": [
-      "dance"
+      "dance",
+      "body"
      ],
      "adult": false,
      "known": null,
@@ -8532,7 +8800,7 @@
      "title": "Play.Event - общение и саморазвитие",
      "username": "play_events",
      "kind": "folder",
-     "last_post": "2026-12-13T10:07:02+03:00",
+     "last_post": "2026-12-15T18:46:02+03:00",
      "events": 5,
      "cats": [
       "circles",
@@ -8547,7 +8815,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-14T19:02:14+03:00",
+     "last_post": "2026-12-15T19:27:13+03:00",
      "events": 5,
      "cats": [
       "craft",
@@ -8804,7 +9072,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-15T16:18:58+03:00",
+     "last_post": "2026-12-15T19:37:34+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -9026,7 +9294,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-14T19:29:56+03:00",
+     "last_post": "2026-12-15T19:50:56+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
