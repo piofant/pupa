@@ -9877,13 +9877,13 @@
      "found": "2026-11-27T16:45:00+03:00"
     },
     {
-     "key": "2b4df07727c7",
-     "title": "КИ-класс «Бодиворк — это не работа»",
+     "key": "a33d522465c7",
+     "title": "Утренний класс и джем КИ на Йогаплатформе",
      "date": "2026-12-17",
      "time": "11:00",
-     "place": "Йогаплатформа",
-     "price": null,
-     "link": "https://t.me/cimsk/7562",
+     "place": "Йогаплатформа, Спартаковский пер. 2с1",
+     "price": "1600 ₽ класс и джем, 700 ₽ только джем",
+     "link": "https://t.me/cimsk/7571",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -9893,14 +9893,16 @@
      "adult": false,
      "author": "Контактная Импровизация в Москве",
      "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/ba71865f8d17a20a.jpg",
+     "image": "https://piofant.github.io/pupa/img/c110ec5afa8ac1d7.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "2b4df07727c7"
+      "a33d522465c7",
+      "2b4df07727c7",
+      "e59bf1c8fca0"
      ],
      "known": "Йогаплатформа",
-     "about": "Класс по КИ с Ксенией Исаевой и Мариам Нагайчук «Бодиворк — это не работа», затем джем. Для начинающих и продолжающих.",
+     "about": "Утренние танцы с Ксенией Исаевой и Мариам Нагайчук: класс с разминкой от Мариам (11:00–12:30), затем час практики контактной импровизации — джем (12:30–13:30).",
      "found": "2026-12-14T12:45:01+03:00"
     },
     {
@@ -9990,33 +9992,6 @@
      "found": "2026-11-25T12:45:00+03:00"
     },
     {
-     "key": "a33d522465c7",
-     "title": "Утренний класс и джем КИ на Йогаплатформе",
-     "date": "2026-12-17",
-     "time": "11:00",
-     "place": "Йогаплатформа, Спартаковский пер. 2с1",
-     "price": "1600 ₽ класс и джем, 700 ₽ только джем",
-     "link": "https://t.me/cimsk/7571",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/c110ec5afa8ac1d7.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "a33d522465c7",
-      "e59bf1c8fca0"
-     ],
-     "known": "Йогаплатформа",
-     "about": "Утренние танцы с Ксенией Исаевой и Мариам Нагайчук: класс с разминкой от Мариам (11:00–12:30), затем час практики контактной импровизации — джем (12:30–13:30).",
-     "found": "2026-12-15T16:45:16+03:00"
-    },
-    {
      "key": "6d49e49e4fe7",
      "title": "КИ-джем на Йогаплатформе",
      "date": "2026-12-17",
@@ -10043,13 +10018,13 @@
      "found": "2026-12-14T12:45:01+03:00"
     },
     {
-     "key": "bd4893c232a1",
+     "key": "3f101d531ef3",
      "title": "Контактная импровизация: спиралевидные движения",
      "date": "2026-12-17",
      "time": "19:00",
-     "place": "Центр Хронос, Кожевнический проезд, 3 (м. Павелецкая)",
-     "price": "1800 ₽ при оплате до среды, 2100 ₽ в четверг",
-     "link": "https://t.me/cimsk/7565",
+     "place": "Хронос, Кожевнический проезд, 3, м. Павелецкая",
+     "price": "1800 ₽ при оплате до среды, 2100 ₽ в четверг; абонемент 620…",
+     "link": "https://t.me/cimsk/7572",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -10062,6 +10037,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "3f101d531ef3",
       "bd4893c232a1"
      ],
      "known": null,
@@ -11471,6 +11447,33 @@
      "found": "2026-11-17T16:45:01+03:00"
     },
     {
+     "key": "b9ee0c57b3d5",
+     "title": "Спектакль «А.П. Чехов. Водевили»",
+     "date": "2026-12-19",
+     "time": "18:00",
+     "place": "Культурный центр «Нега», Дмитровское шоссе, 33, стр. 5",
+     "price": "бесплатно",
+     "link": "https://teatr-studiya-stary-arbat.timepad.ru/event/4362992/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-studiya-stary-arbat.timepad.ru/event/4362992/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр-студия \"Старый Арбат\"",
+     "author_url": "https://teatr-studiya-stary-arbat.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/2b8024aad7b38aa0.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b9ee0c57b3d5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T12:45:03+03:00"
+    },
+    {
      "key": "aed25de995e4",
      "title": "«Непрошенная» Метерлинка, студия «Пикколо»",
      "date": "2026-12-19",
@@ -11943,6 +11946,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-23T12:45:07+03:00"
+    },
+    {
+     "key": "dc8ee101b1ae",
+     "title": "Рисуем зимний пейзаж акварелью",
+     "date": "2026-12-19",
+     "time": "16:00",
+     "place": "Культурный центр имени В.Я. Вульфа, Банный переулок, 4, стр. 2, библиотека",
+     "price": "бесплатно",
+     "link": "https://kulturnyy-tsentr-imeni-vy.timepad.ru/event/4363924/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://kulturnyy-tsentr-imeni-vy.timepad.ru/event/4363924/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Культурный центр имени В.Я. Вульфа",
+     "author_url": "https://kulturnyy-tsentr-imeni-vy.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/eae996569ad92a1c.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "dc8ee101b1ae"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T12:45:03+03:00"
     },
     {
      "key": "fc121b0ca39d",
@@ -12982,6 +13011,32 @@
      "known": "Йогаплатформа",
      "about": "Класс по контактной импровизации «Полёты» с Юрой Львовым: как взлетать в танце и поддерживать полёт партнёра. Динамичный формат, варианты зависят от опыта. Уровень любой.",
      "found": "2026-12-06T20:45:00+03:00"
+    },
+    {
+     "key": "19ce89a9a204",
+     "title": "Ботанический новогодний декор: венки и гирлянды",
+     "date": "2026-12-21",
+     "time": "13:00",
+     "place": "Пространство Нора",
+     "price": "3300 ₽, для семей 2500 ₽",
+     "link": "https://t.me/LoftNora/1647",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Пространство Нора",
+     "author_url": "https://t.me/LoftNora",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "19ce89a9a204"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T12:45:03+03:00"
     },
     {
      "key": "ee1d83025b7d",
@@ -17982,8 +18037,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-16T08:45:13+03:00",
-     "events": 225,
+     "last_post": "2026-12-16T12:45:03+03:00",
+     "events": 227,
      "cats": [
       "craft",
       "watch"
@@ -17997,8 +18052,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-15T14:32:12+03:00",
-     "events": 40,
+     "last_post": "2026-12-16T11:23:30+03:00",
+     "events": 39,
      "cats": [
       "dance",
       "body"
@@ -18057,7 +18112,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-15T18:02:01+03:00",
+     "last_post": "2026-12-16T11:02:48+03:00",
      "events": 6,
      "cats": [
       "body",
@@ -18072,7 +18127,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-15T10:04:53+03:00",
+     "last_post": "2026-12-16T12:18:06+03:00",
      "events": 5,
      "cats": [
       "body"
@@ -18180,6 +18235,22 @@
      "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
+     "title": "Пространство Нора",
+     "username": "LoftNora",
+     "kind": "folder",
+     "last_post": "2026-12-16T09:03:02+03:00",
+     "events": 2,
+     "cats": [
+      "craft",
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "🪩 м. Бауманская/Комсомольская 🤗 Регулярные душевные мероприятия ☕ Аренда для частных мероприятий ✏️ Для психологов/тренеров/массажистов 🕯️114м², несколько зон, мягкий пол, кухня, душ ▫️комфортно для групп до 45 человек Бронирование у @Nora_admin_space",
+     "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
+    },
+    {
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
@@ -18239,22 +18310,6 @@
      "known": null,
      "about": "Танцевальные связки и музыка с классов Мариам Нагайчук 🤍",
      "image": "https://piofant.github.io/pupa/img/b2f486e7a8df52d6.jpg"
-    },
-    {
-     "title": "Пространство Нора",
-     "username": "LoftNora",
-     "kind": "folder",
-     "last_post": "2026-12-13T17:16:36+03:00",
-     "events": 1,
-     "cats": [
-      "body",
-      "calm",
-      "craft"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "🪩 м. Бауманская/Комсомольская 🤗 Регулярные душевные мероприятия ☕ Аренда для частных мероприятий ✏️ Для психологов/тренеров/массажистов 🕯️114м², несколько зон, мягкий пол, кухня, душ ▫️комфортно для групп до 45 человек Бронирование у @Nora_admin_space",
-     "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
     },
     {
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
