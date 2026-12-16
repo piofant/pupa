@@ -616,7 +616,8 @@
      "hot_reason": "",
      "keys": [
       "95b98e121c94",
-      "21ff5da33a21"
+      "21ff5da33a21",
+      "6dff33a127c2"
      ],
      "known": null,
      "about": null,
@@ -1392,7 +1393,8 @@
       "4436f2b96801",
       "6a5b2c7e9d76",
       "6226157cd7b6",
-      "8fab369f1111"
+      "8fab369f1111",
+      "53b8004f03ce"
      ],
      "known": "Манеры",
      "about": "Экстатический танец под музыку DJ Vankavanka: без разговоров, обуви и телефонов, без правил движения. Финальная лаборатория года.",
@@ -2145,7 +2147,8 @@
       "4531a9626551",
       "f73a4a64210d",
       "f7cca985c45e",
-      "c4d58ba6884e"
+      "c4d58ba6884e",
+      "2c71f3b803f9"
      ],
      "known": null,
      "about": "Празднование зимнего солнцестояния: какао-церемония, ритуал перехода, Ecstatic Dance от Оли Бородиной и Егора Клевцова, welcome dance от Паши VSADU и Medicine Songs.",
@@ -2287,6 +2290,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-14T12:30:00+03:00"
+    },
+    {
+     "key": "5b5ef48ea9f6",
+     "title": "Dating Mafia в Точке Импро",
+     "date": "2026-12-19",
+     "time": "19:30",
+     "place": "Точка Импро",
+     "price": "1000 ₽",
+     "link": "https://t.me/tochkabest/5585",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5b5ef48ea9f6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T20:30:03+03:00"
     },
     {
      "key": "dc11f9f438f7",
@@ -3356,13 +3386,13 @@
      "found": "2026-12-11T20:30:03+03:00"
     },
     {
-     "key": "40c5d48f1347",
+     "key": "86cffc2443ea",
      "title": "Мужчина и женщина: роли притяжения",
      "date": "2026-12-20",
      "time": null,
-     "place": "Санкт-Петербург, адрес сообщит организатор",
+     "place": "Санкт-Петербург, точное место сообщит организатор",
      "price": null,
-     "link": "https://t.me/tantratime_spb/1898",
+     "link": "https://t.me/tantratime_spb/1911",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -3375,6 +3405,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "86cffc2443ea",
       "40c5d48f1347"
      ],
      "known": null,
@@ -3512,6 +3543,34 @@
      "known": null,
      "about": null,
      "found": "2026-12-14T12:30:00+03:00"
+    },
+    {
+     "key": "8d9e90416c12",
+     "title": "День тепла и творчества Wild Art Camp",
+     "date": "2026-12-20",
+     "time": "15:00",
+     "place": "Коливинг Just Friends, Сапёрный пер.",
+     "price": "3500 ₽, для JF 3150 ₽",
+     "link": "https://t.me/jf_festival/1337",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft",
+      "theatre",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Канал Just Friends коммьюнити",
+     "author_url": "https://t.me/jf_festival",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8d9e90416c12"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T20:30:03+03:00"
     },
     {
      "key": "3a39ee906a12",
@@ -4445,6 +4504,59 @@
      "known": null,
      "about": "Занятие по иммерсивному стретчингу в особняке XIX века: мягкая растяжка без спешки, фоном сериал и затем его обсуждение.",
      "found": "2026-12-09T16:30:00+03:00"
+    },
+    {
+     "key": "470915b27f7a",
+     "title": "Бункер-5 новогодний в SensCafe",
+     "date": "2026-12-22",
+     "time": "19:00",
+     "place": "SensCafe",
+     "price": "тариф кафе + свободный донат",
+     "link": "https://t.me/sensualcafe/8950",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "470915b27f7a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T20:30:03+03:00"
+    },
+    {
+     "key": "ea3d8726c25b",
+     "title": "Аниме-вечер: «5 сантиметров в секунду»",
+     "date": "2026-12-22",
+     "time": "19:30",
+     "place": "Triglinki, Рузовская, 21",
+     "price": "349 ₽, парный 599 ₽",
+     "link": "https://t.me/triglinki/10840",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ea3d8726c25b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T20:30:03+03:00"
     },
     {
      "key": "e0edef835c09",
@@ -6548,7 +6660,8 @@
       "5813b78f2c8f",
       "dfe008487a4b",
       "6a738996e97b",
-      "e3106618ce99"
+      "e3106618ce99",
+      "15d724b17335"
      ],
      "known": null,
      "about": "Вечер экстатических танцев в конце года: проводы уходящего года общим танцем.",
@@ -7327,6 +7440,34 @@
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
+     "key": "39f2305a1d00",
+     "title": "Планетарный танец",
+     "date": "2026-12-30",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/lifeisecstatic/5832",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "calm"
+     ],
+     "adult": false,
+     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
+     "author_url": "https://t.me/lifeisecstatic",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый ритуал в конце года",
+     "keys": [
+      "39f2305a1d00",
+      "de9d5913ebe4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-10T20:30:04+03:00"
+    },
+    {
      "key": "789ef4cdc7e3",
      "title": "Джем контактной импровизации по средам",
      "date": "2026-12-30",
@@ -7351,32 +7492,6 @@
      "known": "КИ по средам",
      "about": null,
      "found": "2026-11-18T08:30:00+03:00"
-    },
-    {
-     "key": "de9d5913ebe4",
-     "title": "Планетарный танец с Vankavanka",
-     "date": "2026-12-30",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/lifeisecstatic/5807",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
-     "author_url": "https://t.me/lifeisecstatic",
-     "image": null,
-     "hot": true,
-     "hot_reason": "ритуал раз в год",
-     "keys": [
-      "de9d5913ebe4"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-10T20:30:04+03:00"
     },
     {
      "key": "9733e184f3ce",
@@ -7949,7 +8064,8 @@
      "keys": [
       "759a8d7f11e2",
       "aaaee1ef73f4",
-      "c18697e3dc39"
+      "c18697e3dc39",
+      "adfa8ee46bb9"
      ],
      "known": null,
      "about": "Встреча экстатичной поэзии: участники читают стихи, рассказывают истории, поют. Организатор и конферансье — ВанкаВанка, на фортепиано играет Саша Вериш. Можно выступать или слушать.",
@@ -8486,6 +8602,32 @@
      "found": "2026-12-10T08:30:00+03:00"
     },
     {
+     "key": "a4c2509ebc07",
+     "title": "Мастер-класс по интерьерной съёмке на телефон",
+     "date": "2027-01-26",
+     "time": "12:00",
+     "place": "Санкт-Петербург",
+     "price": "8500 ₽",
+     "link": "https://anastasiya-kutyrina.timepad.ru/event/2968871/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://anastasiya-kutyrina.timepad.ru/event/2968871/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "ИП Кутырина Анастасия Михайловна",
+     "author_url": "https://anastasiya-kutyrina.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/099c1c51ca0b4e0a.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a4c2509ebc07"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T20:30:03+03:00"
+    },
+    {
      "key": "5076bd74cb9e",
      "title": "Лекция «Блокадная история Купчинской земли»",
      "date": "2027-01-27",
@@ -8622,8 +8764,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-16T16:30:06+03:00",
-     "events": 182,
+     "last_post": "2026-12-16T20:30:03+03:00",
+     "events": 183,
      "cats": [
       "craft",
       "watch",
@@ -8638,7 +8780,7 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-16T15:59:58+03:00",
+     "last_post": "2026-12-16T18:11:49+03:00",
      "events": 18,
      "cats": [
       "body",
@@ -8653,8 +8795,8 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-16T15:09:46+03:00",
-     "events": 17,
+     "last_post": "2026-12-16T18:35:43+03:00",
+     "events": 18,
      "cats": [
       "watch",
       "circles"
@@ -8668,8 +8810,8 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-16T13:36:18+03:00",
-     "events": 15,
+     "last_post": "2026-12-16T20:26:06+03:00",
+     "events": 16,
      "cats": [
       "body",
       "circles"
@@ -8683,8 +8825,8 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-16T12:52:13+03:00",
-     "events": 9,
+     "last_post": "2026-12-16T20:26:29+03:00",
+     "events": 10,
      "cats": [
       "theatre",
       "watch"
@@ -8698,7 +8840,7 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-14T18:43:07+03:00",
+     "last_post": "2026-12-16T18:35:04+03:00",
      "events": 8,
      "cats": [
       "watch",
@@ -8714,7 +8856,7 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-16T12:38:11+03:00",
+     "last_post": "2026-12-16T19:25:18+03:00",
      "events": 7,
      "cats": [
       "dance",
@@ -8758,14 +8900,31 @@
      "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
+     "title": "Канал Just Friends коммьюнити",
+     "username": "jf_festival",
+     "kind": "folder",
+     "last_post": "2026-12-16T18:49:09+03:00",
+     "events": 6,
+     "cats": [
+      "calm",
+      "circles",
+      "body"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Канал комьюнити тревэл-энтузиастов, цифровых кочевников и просто ценителей природы, саморазвития и глубоких связей — с сердцем в Петербурге ❤️ Just Friends Fest (СПб,мир); Коливинг на Саперном (СПб) https://jf-fest.ru/winter_2027 пиши: @jf_fest_admin",
+     "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
+    },
+    {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-16T14:08:06+03:00",
+     "last_post": "2026-12-16T18:01:46+03:00",
      "events": 5,
      "cats": [
       "dance",
-      "body"
+      "body",
+      "calm"
      ],
      "adult": false,
      "known": null,
@@ -8786,21 +8945,6 @@
      "known": null,
      "about": "Экосистема игровых развивающих мероприятий в разных городах России. Чаты сообщества Play.Event: @playevent_chat Менеджер: @playevent_manager",
      "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
-    },
-    {
-     "title": "Канал Just Friends коммьюнити",
-     "username": "jf_festival",
-     "kind": "folder",
-     "last_post": "2026-12-15T16:08:31+03:00",
-     "events": 5,
-     "cats": [
-      "calm",
-      "body"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Канал комьюнити тревэл-энтузиастов, цифровых кочевников и просто ценителей природы, саморазвития и глубоких связей — с сердцем в Петербурге ❤️ Just Friends Fest (СПб,мир); Коливинг на Саперном (СПб) https://jf-fest.ru/winter_2027 пиши: @jf_fest_admin",
-     "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
     },
     {
      "title": "Чаща Попроще",
@@ -8836,7 +8980,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-16T14:03:15+03:00",
+     "last_post": "2026-12-16T19:01:31+03:00",
      "events": 3,
      "cats": [
       "watch",
@@ -8899,7 +9043,7 @@
      "title": "Playground.SPb 18+",
      "username": "playground_spb",
      "kind": "folder",
-     "last_post": "2026-12-13T14:46:43+03:00",
+     "last_post": "2026-12-16T18:33:44+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -9063,7 +9207,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-14T13:04:12+03:00",
+     "last_post": "2026-12-16T18:05:19+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -9192,7 +9336,7 @@
      "title": "OWG Youth",
      "username": "owgyouth",
      "kind": "folder",
-     "last_post": "2026-12-13T12:04:53+03:00",
+     "last_post": "2026-12-16T18:30:01+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -9288,7 +9432,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-15T19:50:56+03:00",
+     "last_post": "2026-12-16T19:29:56+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
