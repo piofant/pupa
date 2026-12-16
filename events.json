@@ -9779,37 +9779,12 @@
      "keys": [
       "8c54b1edb02d",
       "ba30d69875a0",
+      "fd0b07b35ea0",
       "7888401d6b1c"
      ],
      "known": null,
      "about": "Ежемесячная лаборатория контактной импровизации для участников с опытом: разминка, постановка задачи, практика с наблюдением и обсуждение. После неё джем.",
      "found": "2026-12-14T12:45:01+03:00"
-    },
-    {
-     "key": "fd0b07b35ea0",
-     "title": "Лаборатория контактной импровизации",
-     "date": "2026-12-16",
-     "time": "19:30",
-     "place": "Центр Рипа, Аптекарский пер. 9",
-     "price": null,
-     "link": "https://t.me/cimsk/7577",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/a452024f06906702.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "fd0b07b35ea0"
-     ],
-     "known": null,
-     "about": "Лаборатория контактной импровизации для участников с опытом. Формат равноправной коллаборации, где участники совместно исследуют техники и учат друг друга.",
-     "found": "2026-12-16T16:45:08+03:00"
     },
     {
      "key": "d8e395f6de54",
@@ -10374,6 +10349,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-25T12:45:00+03:00"
+    },
+    {
+     "key": "d3b1099859e2",
+     "title": "Вторая лаборатория FoShoo",
+     "date": "2026-12-17",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/fo_shoo/1452",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "FoShoo — любительский театр",
+     "author_url": "https://t.me/fo_shoo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d3b1099859e2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T20:45:06+03:00"
     },
     {
      "key": "6d49e49e4fe7",
@@ -11556,7 +11557,8 @@
      "hot_reason": "особый формат для опытных",
      "keys": [
       "8e9084befb32",
-      "1f2eff0f8a06"
+      "1f2eff0f8a06",
+      "df98259e3c84"
      ],
      "known": null,
      "about": "Обнимательная встреча для опытных участников: нежность, романтика и флирт, исследование чувственности деликатно и осторожно. Правила свободнее классических, разрешены деликатные поцелуи. Ведёт Лера.",
@@ -13725,7 +13727,8 @@
       "5919c1882c5c",
       "bc72863f5e91",
       "1b01763770c3",
-      "f3a54bc537bb"
+      "f3a54bc537bb",
+      "92717582efaf"
      ],
      "known": null,
      "about": "Новогодняя вечеринка Шибаришной в формате отеля: этикетная зона, квест, украшение ёлки, камин, латексный куб, конкурс костюмов, аквариум с подарками, шоу-экшены. Возрастное ограничение 18+.",
@@ -14492,9 +14495,10 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "calm"
      ],
-     "adult": false,
+     "adult": true,
      "author": "Уютное пространство",
      "author_url": "https://t.me/uyutnoeprostranstvoo",
      "image": "https://piofant.github.io/pupa/img/3412e0715d3ed752.jpg",
@@ -14502,7 +14506,8 @@
      "hot_reason": "новогодний каддл раз в год",
      "keys": [
       "bdae352c61b7",
-      "20a9121b1e18"
+      "20a9121b1e18",
+      "fafc5b81b2ee"
      ],
      "known": null,
      "about": null,
@@ -15095,6 +15100,32 @@
      "known": null,
      "about": "Спектакль «Фрекен Жюли» в FoShoo.",
      "found": "2026-12-01T12:45:20+03:00"
+    },
+    {
+     "key": "9adeeffac915",
+     "title": "Школа КИ, модуль 3: полёты и динамика (день 1)",
+     "date": "2026-12-26",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cimsk/7579",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": true,
+     "hot_reason": "двухдневный модуль школы КИ",
+     "keys": [
+      "9adeeffac915"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T20:45:06+03:00"
     },
     {
      "key": "467c990b4ef0",
@@ -16028,6 +16059,32 @@
      "known": null,
      "about": "Второй день новогоднего модуля Школы КИ для среднего и продолжающего уровня: техника танца и композиция, джем, дуэты, трио, группы, поддержки. Ведут Юлия Бодрова, Игорь Хализев, Дмитрий Усов, Вера Максимова, Ксения Исаева.",
      "found": "2026-12-02T20:45:23+03:00"
+    },
+    {
+     "key": "b6c17fffb0bc",
+     "title": "Школа КИ, модуль 3: полёты и динамика (день 2)",
+     "date": "2026-12-27",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cimsk/7579",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": true,
+     "hot_reason": "двухдневный модуль школы КИ",
+     "keys": [
+      "b6c17fffb0bc"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T20:45:06+03:00"
     },
     {
      "key": "1425dfddeffc",
@@ -17033,6 +17090,32 @@
      "known": null,
      "about": "Предновогодняя встреча КМС-обни с минимумом упражнений, 4 часа. Для тех, кто хотя бы раз был на классических обнимательных встречах.",
      "found": "2026-11-30T12:45:00+03:00"
+    },
+    {
+     "key": "4fc75266d80c",
+     "title": "Показ «Крепкого орешка» в Лампопо",
+     "date": "2026-12-30",
+     "time": "20:00",
+     "place": "Лампопо, кинорюмочная",
+     "price": "вход свободный",
+     "link": "https://t.me/lampopo_bar/675",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4fc75266d80c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-16T20:45:06+03:00"
     },
     {
      "key": "69a283d96ed1",
@@ -18689,7 +18772,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-16T16:45:08+03:00",
+     "last_post": "2026-12-16T20:45:06+03:00",
      "events": 234,
      "cats": [
       "craft",
@@ -18704,8 +18787,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-16T14:44:14+03:00",
-     "events": 41,
+     "last_post": "2026-12-16T19:05:17+03:00",
+     "events": 42,
      "cats": [
       "dance",
       "body"
@@ -18734,7 +18817,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-16T12:48:51+03:00",
+     "last_post": "2026-12-16T19:57:54+03:00",
      "events": 7,
      "cats": [
       "body"
@@ -18743,6 +18826,22 @@
      "known": null,
      "about": "Обнимательные встречи в Москве 🤍 ЗАПИСЬ: @obnime_msk_bot Мы в Питере: https://t.me/cuddlepiter Мы в ВК: https://vk.com/cuddle_moscow 🤍",
      "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
+    },
+    {
+     "title": "Лампопо | кинорюмочная",
+     "username": "lampopo_bar",
+     "kind": "extra",
+     "last_post": "2026-12-16T18:10:40+03:00",
+     "events": 7,
+     "cats": [
+      "watch",
+      "music",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
+     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
      "title": "Срамота 18+",
@@ -18761,26 +18860,25 @@
      "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
     },
     {
-     "title": "Лампопо | кинорюмочная",
-     "username": "lampopo_bar",
+     "title": "FoShoo — любительский театр",
+     "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-16T14:24:39+03:00",
-     "events": 6,
+     "last_post": "2026-12-16T17:20:37+03:00",
+     "events": 5,
      "cats": [
-      "watch",
-      "music",
-      "circles"
+      "theatre",
+      "watch"
      ],
      "adult": false,
      "known": null,
-     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
-     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
+     "about": "Театр, студия и творческое комьюнити в Москве 🫂 Под руководством актеров и педагогов Ивана Фоминова и Александра Шульгина 🎭 http://foshoo-theatre.ru 📲 foshoo.theatre — в той самой соцсети 📩 по вопросам обучения — @foshoo 📍Ленинградский пр 26к1",
+     "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
     },
     {
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-16T13:05:54+03:00",
+     "last_post": "2026-12-16T19:25:27+03:00",
      "events": 5,
      "cats": [
       "watch",
@@ -18795,30 +18893,16 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-16T15:16:34+03:00",
+     "last_post": "2026-12-16T18:57:35+03:00",
      "events": 5,
      "cats": [
-      "body"
+      "body",
+      "calm"
      ],
-     "adult": false,
+     "adult": true,
      "known": null,
      "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
      "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
-    },
-    {
-     "title": "FoShoo — любительский театр",
-     "username": "fo_shoo",
-     "kind": "extra",
-     "last_post": "2026-12-15T22:09:23+03:00",
-     "events": 4,
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Театр, студия и творческое комьюнити в Москве 🫂 Под руководством актеров и педагогов Ивана Фоминова и Александра Шульгина 🎭 http://foshoo-theatre.ru 📲 foshoo.theatre — в той самой соцсети 📩 по вопросам обучения — @foshoo 📍Ленинградский пр 26к1",
-     "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
     },
     {
      "title": "LeMoor Cloob инфо",
@@ -18841,7 +18925,7 @@
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-15T20:44:09+03:00",
+     "last_post": "2026-12-16T18:34:45+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -19022,7 +19106,7 @@
      "title": "Postдрама — театр-школа",
      "username": "postdrama",
      "kind": "extra",
-     "last_post": "2026-12-11T20:26:19+03:00",
+     "last_post": "2026-12-16T18:30:53+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -19118,7 +19202,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-16T13:11:02+03:00",
+     "last_post": "2026-12-16T16:57:02+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
