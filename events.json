@@ -704,6 +704,33 @@
      "found": "2026-12-15T08:30:02+03:00"
     },
     {
+     "key": "85cdac552b14",
+     "title": "Контактная импровизация в обни-домике",
+     "date": "2026-12-18",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cuddlepiter/5624",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "85cdac552b14"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T19:00:00+03:00"
+    },
+    {
      "key": "7296bfd735a1",
      "title": "Тантра освобождения: Тени, ретрит с Аруном",
      "date": "2026-12-18",
@@ -895,11 +922,11 @@
     },
     {
      "key": "4436f2b96801",
-     "title": "Ecstatic Lab: финальный в году",
+     "title": "Ecstatic Lab: свободный танец",
      "date": "2026-12-18",
      "time": "18:30",
-     "place": "Пространство «Манеры», Тележная 8-10",
-     "price": null,
+     "place": "пространство «Манеры», Тележная 8-10",
+     "price": "от 1700 ₽",
      "link": "https://t.me/lifeisecstatic/5760",
      "source": "Пост в канале",
      "signup_url": "https://cbiletom.ru/event.php?event=15910&utm_source=tg",
@@ -911,7 +938,7 @@
      "author_url": "https://t.me/lifeisecstatic",
      "image": "https://piofant.github.io/pupa/img/0435cc1cbaa614e2.jpg",
      "hot": true,
-     "hot_reason": "последний до весны, 5 мест",
+     "hot_reason": "последний лаб до весны, осталось 5 мест",
      "keys": [
       "4436f2b96801",
       "6a5b2c7e9d76",
@@ -977,6 +1004,32 @@
      "known": null,
      "about": "Встреча о близости и одиночестве: знакомство, разговоры в парах и небольших группах со сменой собеседников, обсуждение вопросов о доверии, дистанции и отношениях.",
      "found": "2026-12-10T20:30:04+03:00"
+    },
+    {
+     "key": "2be6c9023414",
+     "title": "Лепка глиняных окарин",
+     "date": "2026-12-18",
+     "time": "20:00",
+     "place": null,
+     "price": "донейшн от 400 ₽",
+     "link": "https://t.me/kl_les/5581",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Каледонский Лес",
+     "author_url": "https://t.me/kl_les",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2be6c9023414"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T19:00:00+03:00"
     },
     {
      "key": "b2fd230baa22",
@@ -1650,32 +1703,33 @@
     },
     {
      "key": "8860eb76c6fb",
-     "title": "Ecstatic Tribe: зимнее солнцестояние",
+     "title": "Ecstatic Tribe: празднование зимнего солнцестояния",
      "date": "2026-12-19",
      "time": "17:00",
-     "place": "Зал Мутокукай, наб. Обводного канала 134-136-138Б",
-     "price": "2400 ₽ (в день 2600 ₽)",
+     "place": "наб. Обводного канала 134-136-138Б, зал Мутокукай",
+     "price": "от 2400 ₽",
      "link": "https://t.me/ecstaticdancespb/2424",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "dance",
-      "music",
-      "calm"
+      "calm",
+      "music"
      ],
      "adult": false,
      "author": "Ecstatic Dance Spb",
      "author_url": "https://t.me/ecstaticdancespb",
      "image": "https://piofant.github.io/pupa/img/95d15bed9f2974ce.jpg",
      "hot": true,
-     "hot_reason": "раз в сезон, мало билетов",
+     "hot_reason": "бывает только 4 раза в год",
      "keys": [
       "8860eb76c6fb",
       "4531a9626551",
       "f73a4a64210d",
       "f7cca985c45e",
       "c4d58ba6884e",
-      "2c71f3b803f9"
+      "2c71f3b803f9",
+      "c2a67fb60e92"
      ],
      "known": null,
      "about": "Празднование зимнего солнцестояния: какао-церемония, ритуал перехода, Ecstatic Dance от Оли Бородиной и Егора Клевцова, welcome dance от Паши VSADU и Medicine Songs.",
@@ -1875,10 +1929,10 @@
     },
     {
      "key": "db2aced6ccde",
-     "title": "Открытый Диалог Бома — последний в этом году",
+     "title": "Диалог Бома: открытый новогодний диалог",
      "date": "2026-12-19",
      "time": "17:00",
-     "place": "Санкт-Петербург, Лиговский проспект, 83Г",
+     "place": "Санкт-Петербург, Лиговский пр-т, 83Г",
      "price": "1000 ₽",
      "link": "https://t.me/dialogboma/119",
      "source": "Пост в канале",
@@ -1888,14 +1942,15 @@
       "calm"
      ],
      "adult": false,
-     "author": "ГОВОРИ",
+     "author": "Путь театра | Андрей Черепанов",
      "author_url": "https://t.me/dialogboma",
      "image": "https://piofant.github.io/pupa/img/d798c33e998212c1.jpg",
      "hot": true,
-     "hot_reason": "последний Диалог года, открытый формат",
+     "hot_reason": "последний диалог в этом году",
      "keys": [
       "db2aced6ccde",
-      "bcf7aa8caada"
+      "bcf7aa8caada",
+      "c050c0ab60ca"
      ],
      "known": null,
      "about": "Открытый Диалог Бома для всех желающих. Сам диалог длится 3 часа, в перерыве праздничное чаепитие. Последний диалог в этом году.",
@@ -2916,8 +2971,8 @@
      "title": "Новогодняя гейм-массажка",
      "date": "2026-12-20",
      "time": "18:30",
-     "place": "Сенс-кафе",
-     "price": "тариф тайм-кафе + донат от 300 ₽ ведущим",
+     "place": null,
+     "price": "по тарифу тайм-кафе + донат от 300 ₽",
      "link": "https://t.me/sensualcafe/8934",
      "source": "Пост в канале",
      "signup_url": null,
@@ -2994,6 +3049,32 @@
      "known": null,
      "about": "Трёхчасовой практический тренинг о сексуальном притяжении: шесть ролевых моделей, смена ролей, парные упражнения, смена партнёров, разные способы флирта и соблазнения.",
      "found": "2026-12-11T16:30:00+03:00"
+    },
+    {
+     "key": "d2d2267d556b",
+     "title": "Нежный романтический кисс-каддл",
+     "date": "2026-12-20",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cuddlepiter/5624",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d2d2267d556b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T19:00:00+03:00"
     },
     {
      "key": "5f7b38282997",
@@ -3157,11 +3238,11 @@
     },
     {
      "key": "8d9e90416c12",
-     "title": "День тепла и творчества Wild Art Camp",
+     "title": "Предновогодняя встреча Wild Art Camp",
      "date": "2026-12-20",
      "time": "15:00",
-     "place": "Коливинг Just Friends, Сапёрный пер.",
-     "price": "3500 ₽, для JF 3150 ₽",
+     "place": "Сапёрный пер., м. Чернышевская",
+     "price": "3500 ₽",
      "link": "https://t.me/jf_festival/1337",
      "source": "Пост в канале",
      "signup_url": null,
@@ -3367,6 +3448,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-14T12:30:00+03:00"
+    },
+    {
+     "key": "0f1ba74c2439",
+     "title": "Shadow Ecstatic Dance: «Время танцует нами»",
+     "date": "2026-12-20",
+     "time": "17:30",
+     "place": "OSHO-Centr, ул. Чапаева, 17",
+     "price": "1500–1900 ₽",
+     "link": "https://t.me/shadow_ecstatic/459",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "SHADOW ECSTATIC DANCE SPB",
+     "author_url": "https://t.me/shadow_ecstatic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0f1ba74c2439"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T19:00:00+03:00"
     },
     {
      "key": "8d83a95bfbce",
@@ -8974,6 +9081,22 @@
      "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
     },
     {
+     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "username": "cuddlepiter",
+     "kind": "folder",
+     "last_post": "2026-12-17T00:12:28+03:00",
+     "events": 8,
+     "cats": [
+      "body",
+      "dance",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
+     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
+    },
+    {
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
@@ -8997,29 +9120,13 @@
      "events": 7,
      "cats": [
       "dance",
-      "music",
-      "calm"
+      "calm",
+      "music"
      ],
      "adult": false,
      "known": null,
      "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
      "image": "https://piofant.github.io/pupa/img/5248f7c5906505d7.jpg"
-    },
-    {
-     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "username": "cuddlepiter",
-     "kind": "folder",
-     "last_post": "2026-12-17T00:12:28+03:00",
-     "events": 6,
-     "cats": [
-      "body",
-      "music",
-      "dance"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
-     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -9083,6 +9190,22 @@
      "known": null,
      "about": "• адрес - Московский проспект 57 Г, Санкт-Петербург музыка > концерты > квартирники > творческие мк › занятия вокалом, перкуссией, традиционным ансамблевым пением по всем вопросам: @bu_ba_ju",
      "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
+    },
+    {
+     "title": "Каледонский Лес",
+     "username": "kl_les",
+     "kind": "folder",
+     "last_post": "2026-12-17T13:32:24+03:00",
+     "events": 3,
+     "cats": [
+      "craft",
+      "music",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
+     "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
     },
     {
      "title": "Музклуб ИТМО",
@@ -9163,6 +9286,21 @@
      "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
     },
     {
+     "title": "SHADOW ECSTATIC DANCE SPB",
+     "username": "shadow_ecstatic",
+     "kind": "extra",
+     "last_post": "2026-12-15T13:01:16+03:00",
+     "events": 2,
+     "cats": [
+      "dance",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Анонсы мероприятий Shadow Ecstatic Dance Экстатик-сеты от наших проводников: 🎧 https://t.me/shadow_ecstatic_sets 🗣️ Чат для общения: https://t.me/shadowecstatic",
+     "image": "https://piofant.github.io/pupa/img/58453e4263a15bc0.jpg"
+    },
+    {
      "title": "ГОВОРИ",
      "username": "dialogboma",
      "kind": "extra",
@@ -9194,22 +9332,6 @@
      "image": "https://piofant.github.io/pupa/img/b984d59b52cfc417.jpg"
     },
     {
-     "title": "Каледонский Лес",
-     "username": "kl_les",
-     "kind": "folder",
-     "last_post": "2026-12-17T13:32:24+03:00",
-     "events": 2,
-     "cats": [
-      "craft",
-      "music",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
-     "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
-    },
-    {
      "title": "Школа КИ и Перфоманса СПБ",
      "username": "cischoolspb",
      "kind": "extra",
@@ -9237,21 +9359,6 @@
      "known": null,
      "about": "Психолог, Сертифицированный Мастер телесных, психоэнергетических, тантрических практик. 🕉️Групповые трипы 🕉️Индивидуальный коучинг/ психотерапия 🕉️Тантра для пар (искусство близости) 🕉️Тантрический массаж(искусство прикосновений) @KristinaAgahanova",
      "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
-    },
-    {
-     "title": "SHADOW ECSTATIC DANCE SPB",
-     "username": "shadow_ecstatic",
-     "kind": "extra",
-     "last_post": "2026-12-15T13:01:16+03:00",
-     "events": 1,
-     "cats": [
-      "dance",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Анонсы мероприятий Shadow Ecstatic Dance Экстатик-сеты от наших проводников: 🎧 https://t.me/shadow_ecstatic_sets 🗣️ Чат для общения: https://t.me/shadowecstatic",
-     "image": "https://piofant.github.io/pupa/img/58453e4263a15bc0.jpg"
     },
     {
      "title": "Галерея «Автограф Сквер»",
