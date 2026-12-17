@@ -9445,6 +9445,32 @@
      "found": "2026-11-15T23:28:44+03:00"
     },
     {
+     "key": "68f4efd4373f",
+     "title": "SW & GB вечер в клубе Bizarre",
+     "date": "2026-12-17",
+     "time": null,
+     "place": "Клуб Bizarre, Москва, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/bizarreclubmsk/8754",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "author_url": "https://t.me/bizarreclubmsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "68f4efd4373f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T12:45:00+03:00"
+    },
+    {
      "key": "9d141c0165d0",
      "title": "Старт актёрской лаборатории FoShoo",
      "date": "2026-12-17",
@@ -11783,13 +11809,13 @@
      "found": "2026-12-16T16:45:08+03:00"
     },
     {
-     "key": "480463f6c471",
-     "title": "Спектакль «Любовь Громова» в FoShoo",
+     "key": "ec34f835fdec",
+     "title": "Спектакль «Любовь Громова»",
      "date": "2026-12-20",
-     "time": null,
+     "time": "19:00",
      "place": "Театр-студия FoShoo",
      "price": null,
-     "link": "https://t.me/fo_shoo/1420",
+     "link": "https://t.me/fo_shoo/1453",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -11803,6 +11829,7 @@
      "hot": true,
      "hot_reason": "показ спектакля 20 декабря",
      "keys": [
+      "ec34f835fdec",
       "480463f6c471",
       "01e4c7c41592",
       "e006b7508657",
@@ -13961,7 +13988,7 @@
      "price": null,
      "link": "https://t.me/cimsk/7549",
      "source": "Пост в канале",
-     "signup_url": null,
+     "signup_url": "https://www.contactimprovisation.ru/events/shkola-ki-intermediate/",
      "cats": [
       "dance",
       "body"
@@ -13974,7 +14001,9 @@
      "hot_reason": "двухдневный выпускной интенсив, раз в школу",
      "keys": [
       "1e0230037285",
-      "89ce910c1bc1"
+      "89ce910c1bc1",
+      "9adeeffac915",
+      "a8990c538263"
      ],
      "known": null,
      "about": "Двухдневный выпускной тренинг Школы КИ с 11 до 18 часов. Тема: динамика поддержек и заходы на плечо. Для тех, кто знаком с базой КИ и был на тренинге по основам.",
@@ -14065,33 +14094,6 @@
      "known": null,
      "about": null,
      "found": "2026-11-20T12:45:23+03:00"
-    },
-    {
-     "key": "a8990c538263",
-     "title": "Школа КИ, третий модуль: верхние поддержки (день 1)",
-     "date": "2026-12-26",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cimsk/7525",
-     "source": "Пост в канале",
-     "signup_url": "https://www.contactimprovisation.ru/events/shkola-ki-intermediate/",
-     "cats": [
-      "dance",
-      "body"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/15845e2ff7bead97.jpg",
-     "hot": true,
-     "hot_reason": "модуль школы раз в полугодие",
-     "keys": [
-      "a8990c538263"
-     ],
-     "known": null,
-     "about": "Третий модуль школы контактной импровизации: верхние поддержки на плечо, поддержки в среднем уровне, динамические на крестец, контрабалансы, джем. Для знакомых с азами КИ.",
-     "found": "2026-12-09T15:00:01+03:00"
     },
     {
      "key": "52a260af56eb",
@@ -14275,32 +14277,6 @@
      "known": null,
      "about": "Спектакль «Фрекен Жюли» в FoShoo.",
      "found": "2026-12-01T12:45:20+03:00"
-    },
-    {
-     "key": "9adeeffac915",
-     "title": "Школа КИ, модуль 3: полёты и динамика (день 1)",
-     "date": "2026-12-26",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cimsk/7579",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/1750e292e1f63dbd.jpg",
-     "hot": true,
-     "hot_reason": "двухдневный модуль школы КИ",
-     "keys": [
-      "9adeeffac915"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-16T20:45:06+03:00"
     },
     {
      "key": "467c990b4ef0",
@@ -14988,6 +14964,35 @@
      "found": "2026-12-08T12:45:12+03:00"
     },
     {
+     "key": "a81cf7ec67d2",
+     "title": "Выпускной Школы КИ: динамика поддержек",
+     "date": "2026-12-27",
+     "time": "11:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cimsk/7549",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://piofant.github.io/pupa/img/8a69f465be6c7264.jpg",
+     "hot": true,
+     "hot_reason": "двухдневный выпускной интенсив, раз в школу",
+     "keys": [
+      "a81cf7ec67d2",
+      "b6c17fffb0bc",
+      "d7a22e58f05c"
+     ],
+     "known": null,
+     "about": "Выпускной Школы КИ на два полных дня: динамика поддержек и заходы на плечо. Для знакомых с базой КИ и бывших на тренинге по основам.",
+     "found": "2026-12-09T16:45:09+03:00"
+    },
+    {
      "key": "7537cd8d62fc",
      "title": "Телесный тренинг про отдых и ресурс",
      "date": "2026-12-27",
@@ -15102,33 +15107,6 @@
      "found": "2026-11-20T12:45:23+03:00"
     },
     {
-     "key": "d7a22e58f05c",
-     "title": "Школа КИ, третий модуль: верхние поддержки (день 2)",
-     "date": "2026-12-27",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cimsk/7525",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "body"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/15845e2ff7bead97.jpg",
-     "hot": true,
-     "hot_reason": "модуль школы раз в полугодие",
-     "keys": [
-      "d7a22e58f05c"
-     ],
-     "known": null,
-     "about": "Второй день третьего модуля Школы КИ: техника верхних поддержек на плечо, поддержки в среднем уровне, динамические поддержки на крестец, контрбалансы, джем. Для имеющих опыт в контактной импровизации.",
-     "found": "2026-12-09T16:45:09+03:00"
-    },
-    {
      "key": "3f63d1ab0deb",
      "title": "«Мишура»: новогодние чтения, маркет и караоке",
      "date": "2026-12-27",
@@ -15156,32 +15134,6 @@
      "known": null,
      "about": "Большое новогоднее мероприятие совместно с «Паярой»: новогодний маркет, поэзия, кинопоказ и караоке.",
      "found": "2026-12-09T16:45:09+03:00"
-    },
-    {
-     "key": "a81cf7ec67d2",
-     "title": "Выпускной Школы КИ: динамика поддержек",
-     "date": "2026-12-27",
-     "time": "11:00",
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cimsk/7549",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/8a69f465be6c7264.jpg",
-     "hot": true,
-     "hot_reason": "двухдневный выпускной интенсив, раз в школу",
-     "keys": [
-      "a81cf7ec67d2"
-     ],
-     "known": null,
-     "about": "Выпускной Школы КИ на два полных дня: динамика поддержек и заходы на плечо. Для знакомых с базой КИ и бывших на тренинге по основам.",
-     "found": "2026-12-12T16:45:00+03:00"
     },
     {
      "key": "d27aac01717c",
@@ -15234,32 +15186,6 @@
      "known": null,
      "about": "Второй день новогоднего модуля Школы КИ для среднего и продолжающего уровня: техника танца и композиция, джем, дуэты, трио, группы, поддержки. Ведут Юлия Бодрова, Игорь Хализев, Дмитрий Усов, Вера Максимова, Ксения Исаева.",
      "found": "2026-12-02T20:45:23+03:00"
-    },
-    {
-     "key": "b6c17fffb0bc",
-     "title": "Школа КИ, модуль 3: полёты и динамика (день 2)",
-     "date": "2026-12-27",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cimsk/7579",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/1750e292e1f63dbd.jpg",
-     "hot": true,
-     "hot_reason": "двухдневный модуль школы КИ",
-     "keys": [
-      "b6c17fffb0bc"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-16T20:45:06+03:00"
     },
     {
      "key": "1425dfddeffc",
@@ -17947,7 +17873,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-17T08:45:03+03:00",
+     "last_post": "2026-12-17T12:45:00+03:00",
      "events": 220,
      "cats": [
       "craft",
@@ -17962,8 +17888,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-16T19:05:17+03:00",
-     "events": 39,
+     "last_post": "2026-12-17T11:13:28+03:00",
+     "events": 35,
      "cats": [
       "dance",
       "body"
@@ -17992,7 +17918,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-16T16:12:24+03:00",
+     "last_post": "2026-12-17T12:03:14+03:00",
      "events": 7,
      "cats": [
       "body",
@@ -18038,7 +17964,7 @@
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-16T17:20:37+03:00",
+     "last_post": "2026-12-17T09:55:26+03:00",
      "events": 5,
      "cats": [
       "theatre",
@@ -18136,7 +18062,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-16T13:54:50+03:00",
+     "last_post": "2026-12-17T11:47:09+03:00",
      "events": 3,
      "cats": [
       "watch",
@@ -18226,6 +18152,20 @@
      "image": "https://piofant.github.io/pupa/img/b2f486e7a8df52d6.jpg"
     },
     {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-12-17T09:15:13+03:00",
+     "events": 1,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
+    },
+    {
      "title": "Тактильный Дом (пространство чувственного опыта)",
      "username": "feel_family_studio",
      "kind": "folder",
@@ -18305,7 +18245,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-16T14:22:54+03:00",
+     "last_post": "2026-12-17T12:39:19+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -18372,18 +18312,6 @@
      "known": null,
      "about": "Подполье культурных событий в центре столицы! •Как нас найти: t.me/random_culture/1538 Код от ворот: 5984 Поддержать нашу деятельность: +7 (995) 301-79-67 (Т-Банк) Алексей К. •РанДом — это event-коммуна. Больше о нас: t.me/random_culture/605",
      "image": "https://piofant.github.io/pupa/img/fab6f988e1d7cf69.jpg"
-    },
-    {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-12-16T22:47:44+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
-     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "ТЕНЬ",
