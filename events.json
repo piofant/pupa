@@ -11083,7 +11083,8 @@
      "keys": [
       "8e9084befb32",
       "1f2eff0f8a06",
-      "df98259e3c84"
+      "df98259e3c84",
+      "a87cdc865097"
      ],
      "known": null,
      "about": "Обнимательная встреча для опытных участников: нежность, романтика и флирт, исследование чувственности деликатно и осторожно. Правила свободнее классических, разрешены деликатные поцелуи. Ведёт Лера.",
@@ -11731,6 +11732,32 @@
      "found": "2026-12-15T16:45:16+03:00"
     },
     {
+     "key": "6fb2bfd16841",
+     "title": "ЭкоТворчество: птичья столовая",
+     "date": "2026-12-19",
+     "time": "13:00",
+     "place": "Экоцентр «Приемочная №1», Калужское шоссе, 21-й км",
+     "price": "бесплатно",
+     "link": "https://priemochnaya-n1.timepad.ru/event/4365302/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://priemochnaya-n1.timepad.ru/event/4365302/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Приемочная N1",
+     "author_url": "https://priemochnaya-n1.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e9f5529ee089e291.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6fb2bfd16841"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
+    },
+    {
      "key": "37a89f881f58",
      "title": "Мастер-класс по изготовлению игрушек",
      "date": "2026-12-19",
@@ -11807,6 +11834,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-16T08:45:01+03:00"
+    },
+    {
+     "key": "d0cdf700df40",
+     "title": "Ремонтная мастерская: головоломки и вторая жизнь вещей",
+     "date": "2026-12-19",
+     "time": "15:00",
+     "place": "Экоцентр «Приемочная №1», Калужское шоссе, 21-й км",
+     "price": "бесплатно",
+     "link": "https://priemochnaya-n1.timepad.ru/event/4365027/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://priemochnaya-n1.timepad.ru/event/4365027/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Приемочная N1",
+     "author_url": "https://priemochnaya-n1.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/df6d06b44ad7dd8b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d0cdf700df40"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
     },
     {
      "key": "75b7fbaaea59",
@@ -12088,10 +12141,11 @@
      "author": "Каддл пати Марии Зобниной и команды",
      "author_url": "https://t.me/da_budet_cuddle",
      "image": "https://piofant.github.io/pupa/img/b03aa56e914d5945.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "удлинённый формат, у парней вейтлист",
      "keys": [
-      "51c31aa75c0d"
+      "51c31aa75c0d",
+      "49c4abd60d79"
      ],
      "known": null,
      "about": null,
@@ -12663,6 +12717,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-23T12:45:07+03:00"
+    },
+    {
+     "key": "87767710fe3d",
+     "title": "Роспись птички из папье-маше",
+     "date": "2026-12-20",
+     "time": "13:00",
+     "place": "Галерея «Нагорная», ул. Ремизова, 10",
+     "price": "бесплатно",
+     "link": "https://galereya-nagornaya-event.timepad.ru/event/4365832/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://galereya-nagornaya-event.timepad.ru/event/4365832/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Галерея Нагорная",
+     "author_url": "https://galereya-nagornaya-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/2ab280d5f3c1e9c4.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "87767710fe3d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
     },
     {
      "key": "e5b2c25349ed",
@@ -13663,6 +13743,33 @@
      "found": "2026-11-16T12:45:07+03:00"
     },
     {
+     "key": "7553dc2d64b6",
+     "title": "Французский вечер «Однажды в Париже»",
+     "date": "2026-12-23",
+     "time": "19:30",
+     "place": "Кафе «Баловень», ул. Валовая, 11/19",
+     "price": "1950–5950 ₽",
+     "link": "https://gotonight.timepad.ru/event/4354867/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://gotonight.timepad.ru/event/4354867/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театральный ужин \"Каменный гость\"",
+     "author_url": "https://gotonight.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a5ea247e6562363f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7553dc2d64b6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
+    },
+    {
      "key": "e0fe6ff96875",
      "title": "Плейбек-спектакль «Дарить тепло»",
      "date": "2026-12-23",
@@ -13823,6 +13930,33 @@
      "found": "2026-12-01T16:45:18+03:00"
     },
     {
+     "key": "3d7017a3ea95",
+     "title": "Тантрический массаж: мастер-класс",
+     "date": "2026-12-24",
+     "time": "18:30",
+     "place": "Резиденция на Чистых",
+     "price": "женщины 3 000 ₽, мужчины 6 000 ₽, пара 8 000 ₽",
+     "link": "https://t.me/residencia_chistych/193",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Резиденция на Чистых",
+     "author_url": "https://t.me/residencia_chistych",
+     "image": "https://piofant.github.io/pupa/img/228f40b799e8e7a4.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3d7017a3ea95",
+      "2f702093b266"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-06T14:42:50+03:00"
+    },
+    {
      "key": "69e015302de8",
      "title": "Контактная импровизация для начинающих, класс",
      "date": "2026-12-24",
@@ -13850,32 +13984,6 @@
      "found": "2026-12-10T12:45:00+03:00"
     },
     {
-     "key": "2f702093b266",
-     "title": "Тантрический массаж",
-     "date": "2026-12-24",
-     "time": null,
-     "place": "Резиденция на Чистых (Москва)",
-     "price": null,
-     "link": "https://t.me/residencia_chistych/180",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "Резиденция на Чистых",
-     "author_url": "https://t.me/residencia_chistych",
-     "image": "https://piofant.github.io/pupa/img/228f40b799e8e7a4.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "2f702093b266"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-06T14:42:50+03:00"
-    },
-    {
      "key": "c99396ccb7fa",
      "title": "Новогодний квартирник Банки джема",
      "date": "2026-12-24",
@@ -13898,7 +14006,8 @@
      "hot_reason": "предновогодний формат раз в год",
      "keys": [
       "c99396ccb7fa",
-      "c7dacced7315"
+      "c7dacced7315",
+      "fb77449c05b6"
      ],
      "known": null,
      "about": "Тихий предновогодний квартирник: организаторы, слушатели и друзья Банки джема провожают уходящий год, общаются и слушают музыку.",
@@ -14087,7 +14196,8 @@
      "keys": [
       "bdae352c61b7",
       "20a9121b1e18",
-      "fafc5b81b2ee"
+      "fafc5b81b2ee",
+      "35ff9524e3c4"
      ],
      "known": null,
      "about": null,
@@ -14898,6 +15008,32 @@
      "known": null,
      "about": "Встречи женского сообщества: общение, групповые и индивидуальные практики, трансформационные программы. Участвовать в практиках необязательно, можно просто побыть за общим столом.",
      "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
+     "key": "9af64941854d",
+     "title": "Игра «Лила» с Анной Белокаменской",
+     "date": "2026-12-26",
+     "time": "11:00",
+     "place": "ул. Мясницкая, 21/8с5, м. Чистые пруды",
+     "price": "12000 ₽",
+     "link": "https://belokamenskaya.timepad.ru/event/4364727/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://belokamenskaya.timepad.ru/event/4364727/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Пространство глубинной терапии «Сердцевина» Анны Белокаменской",
+     "author_url": "https://belokamenskaya.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b382529c35ec4851.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9af64941854d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
     },
     {
      "key": "2150c51ef912",
@@ -17080,6 +17216,32 @@
      "found": "2026-11-20T08:45:00+03:00"
     },
     {
+     "key": "1daffabedf58",
+     "title": "Игра «Лила» с Анной Белокаменской",
+     "date": "2027-01-04",
+     "time": "11:00",
+     "place": "м. Пушкинская",
+     "price": "12000 ₽",
+     "link": "https://belokamenskaya.timepad.ru/event/4364737/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://belokamenskaya.timepad.ru/event/4364737/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Пространство глубинной терапии «Сердцевина» Анны Белокаменской",
+     "author_url": "https://belokamenskaya.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b382529c35ec4851.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1daffabedf58"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
+    },
+    {
      "key": "0371dd03b11c",
      "title": "Мастерская печатной графики: рождественские открытки",
      "date": "2027-01-04",
@@ -17160,6 +17322,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-08T12:45:12+03:00"
+    },
+    {
+     "key": "b8708e94e44c",
+     "title": "Игра «Лила» с Анной Белокаменской",
+     "date": "2027-01-05",
+     "time": "11:00",
+     "place": "м. Пушкинская",
+     "price": "12000 ₽",
+     "link": "https://belokamenskaya.timepad.ru/event/4364737/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://belokamenskaya.timepad.ru/event/4364737/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Пространство глубинной терапии «Сердцевина» Анны Белокаменской",
+     "author_url": "https://belokamenskaya.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b382529c35ec4851.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b8708e94e44c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
     },
     {
      "key": "3ca43976f9bc",
@@ -17346,6 +17534,32 @@
      "found": "2026-12-15T20:45:00+03:00"
     },
     {
+     "key": "84c522fc4773",
+     "title": "Игра «Лила» с Анной Белокаменской",
+     "date": "2027-01-09",
+     "time": "11:00",
+     "place": "м. Пушкинская",
+     "price": "12000 ₽",
+     "link": "https://belokamenskaya.timepad.ru/event/4364737/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://belokamenskaya.timepad.ru/event/4364737/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Пространство глубинной терапии «Сердцевина» Анны Белокаменской",
+     "author_url": "https://belokamenskaya.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b382529c35ec4851.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "84c522fc4773"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
+    },
+    {
      "key": "d8caff6978e3",
      "title": "Мастер-класс «Шаг за шагом к харизме»",
      "date": "2027-01-10",
@@ -17370,6 +17584,32 @@
      "known": null,
      "about": "Авторский практический мастер-класс по речи и харизме с теоретической и практической частями. Ведёт Екатерина Рохинская, выпускница ГИТИСа. Для предпринимателей, руководителей и экспертов, ведущих блоги.",
      "found": "2026-12-16T16:45:08+03:00"
+    },
+    {
+     "key": "2ee00cb6b2b6",
+     "title": "Игра «Лила» с Анной Белокаменской",
+     "date": "2027-01-10",
+     "time": "11:00",
+     "place": "м. Пушкинская",
+     "price": "12000 ₽",
+     "link": "https://belokamenskaya.timepad.ru/event/4364737/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://belokamenskaya.timepad.ru/event/4364737/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Пространство глубинной терапии «Сердцевина» Анны Белокаменской",
+     "author_url": "https://belokamenskaya.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b382529c35ec4851.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2ee00cb6b2b6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
     },
     {
      "key": "31b680b4d037",
@@ -17424,6 +17664,61 @@
      "known": null,
      "about": "Класс и джем по контактной импровизации, проходят каждую среду.",
      "found": "2026-11-29T12:45:00+03:00"
+    },
+    {
+     "key": "51cdb76c3240",
+     "title": "Практикум «Хакоми»: телесная терапия осознанностью",
+     "date": "2027-01-13",
+     "time": "19:00",
+     "place": "Дербеневская наб., 11кА, вход со двора",
+     "price": "1000 ₽",
+     "link": "https://mipinstitute.timepad.ru/event/4363430/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mipinstitute.timepad.ru/event/4363430/",
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Московский институт психологии",
+     "author_url": "https://mipinstitute.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/6065d6f8c9e39c09.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "51cdb76c3240"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
+    },
+    {
+     "key": "e19b6dc0f4f9",
+     "title": "«Ужин в Неаполе» — музыкальный моноспектакль",
+     "date": "2027-01-14",
+     "time": "19:00",
+     "place": "ул. Троицкая, 7, стр. 4А, м. Цветной бульвар",
+     "price": "5000 ₽",
+     "link": "https://ip-sorokin-ilya-aleksandr.timepad.ru/event/4358189/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://ip-sorokin-ilya-aleksandr.timepad.ru/event/4358189/",
+     "cats": [
+      "watch",
+      "music",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "ИП Сорокин Илья Александрович",
+     "author_url": "https://ip-sorokin-ilya-aleksandr.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/766ffafab8fe44f2.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e19b6dc0f4f9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
     },
     {
      "key": "2f2f9cf6f2fe",
@@ -17609,6 +17904,32 @@
      "known": null,
      "about": "Встреча женского сообщества за общим столом: общение, обмен опытом и инструментами помощи себе, групповые и индивидуальные практики. Участие в практиках необязательно.",
      "found": "2026-12-15T20:45:00+03:00"
+    },
+    {
+     "key": "b9ff65656d0b",
+     "title": "Трансформационная игра «Билет в новую жизнь»",
+     "date": "2027-01-17",
+     "time": "12:00",
+     "place": "Садовая-Каретная ул., 32А с9",
+     "price": "3500 ₽",
+     "link": "https://psycheya.timepad.ru/event/4365948/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://psycheya.timepad.ru/event/4365948/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Психологический Клуб \"Психея\"",
+     "author_url": "https://psycheya.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/cece8c65be5e0a38.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b9ff65656d0b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
     },
     {
      "key": "ba11cd2a688b",
@@ -18141,6 +18462,61 @@
      "found": "2026-12-13T08:45:01+03:00"
     },
     {
+     "key": "2027c7a3ce6b",
+     "title": "Тихий квартирник в Белом свитере",
+     "date": "2027-01-28",
+     "time": "19:00",
+     "place": "Белый свитер",
+     "price": "700 ₽",
+     "link": "https://t.me/banka_jam/2019",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Банка джема",
+     "author_url": "https://t.me/banka_jam",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2027c7a3ce6b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
+    },
+    {
+     "key": "8374ccce0df5",
+     "title": "«Ужин в Неаполе» — музыкальный моноспектакль",
+     "date": "2027-01-28",
+     "time": "19:00",
+     "place": "ул. Троицкая, 7, стр. 4А, м. Цветной бульвар",
+     "price": "5000 ₽",
+     "link": "https://ip-sorokin-ilya-aleksandr.timepad.ru/event/4358189/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://ip-sorokin-ilya-aleksandr.timepad.ru/event/4358189/",
+     "cats": [
+      "watch",
+      "music",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "ИП Сорокин Илья Александрович",
+     "author_url": "https://ip-sorokin-ilya-aleksandr.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/766ffafab8fe44f2.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8374ccce0df5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T16:45:00+03:00"
+    },
+    {
      "key": "138d011303d1",
      "title": "Лекция Алины Стрельцовой о комьюнити-стратегиях в российском искусстве",
      "date": "2027-01-28",
@@ -18251,8 +18627,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-17T12:45:00+03:00",
-     "events": 220,
+     "last_post": "2026-12-17T16:45:00+03:00",
+     "events": 233,
      "cats": [
       "craft",
       "watch"
@@ -18266,7 +18642,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-17T11:13:28+03:00",
+     "last_post": "2026-12-17T14:41:04+03:00",
      "events": 35,
      "cats": [
       "dance",
@@ -18281,7 +18657,7 @@
      "title": "Резиденция на Чистых",
      "username": "residencia_chistych",
      "kind": "extra",
-     "last_post": "2026-12-16T22:55:55+03:00",
+     "last_post": "2026-12-17T15:39:06+03:00",
      "events": 9,
      "cats": [
       "circles",
@@ -18312,7 +18688,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-16T23:46:49+03:00",
+     "last_post": "2026-12-17T16:23:20+03:00",
      "events": 6,
      "cats": [
       "body"
@@ -18326,7 +18702,7 @@
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-16T18:10:40+03:00",
+     "last_post": "2026-12-17T14:40:12+03:00",
      "events": 6,
      "cats": [
       "music",
@@ -18374,7 +18750,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-16T19:25:27+03:00",
+     "last_post": "2026-12-17T12:49:49+03:00",
      "events": 4,
      "cats": [
       "theatre",
@@ -18454,10 +18830,26 @@
      "image": "https://piofant.github.io/pupa/img/5816b4aa1e60bbd2.jpg"
     },
     {
+     "title": "Банка джема",
+     "username": "banka_jam",
+     "kind": "extra",
+     "last_post": "2026-12-17T12:52:27+03:00",
+     "events": 2,
+     "cats": [
+      "music",
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
+     "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
+    },
+    {
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2026-12-17T08:19:01+03:00",
+     "last_post": "2026-12-17T14:45:10+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -18472,7 +18864,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-16T09:03:02+03:00",
+     "last_post": "2026-12-17T13:10:06+03:00",
      "events": 2,
      "cats": [
       "craft",
@@ -18483,22 +18875,6 @@
      "known": null,
      "about": "🪩 м. Бауманская/Комсомольская 🤗 Регулярные душевные мероприятия ☕ Аренда для частных мероприятий ✏️ Для психологов/тренеров/массажистов 🕯️114м², несколько зон, мягкий пол, кухня, душ ▫️комфортно для групп до 45 человек Бронирование у @Nora_admin_space",
      "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
-    },
-    {
-     "title": "Банка джема",
-     "username": "banka_jam",
-     "kind": "extra",
-     "last_post": "2026-12-14T20:32:13+03:00",
-     "events": 1,
-     "cats": [
-      "music",
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
-     "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
     },
     {
      "title": "Гитарник",
@@ -18659,7 +19035,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-16T13:34:29+03:00",
+     "last_post": "2026-12-17T15:32:52+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
