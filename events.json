@@ -11240,21 +11240,22 @@
      "date": "2026-12-19",
      "time": "15:30",
      "place": "Москва, Ленинская Слобода, 19к2, клуб Bizarre, VIP-зал",
-     "price": null,
+     "price": "вход на фестиваль свободный, по регистрации",
      "link": "https://t.me/uyutnoeprostranstvoo/759",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "body"
      ],
-     "adult": false,
+     "adult": true,
      "author": "Уютное пространство",
      "author_url": "https://t.me/uyutnoeprostranstvoo",
      "image": "https://piofant.github.io/pupa/img/b4d26a6b192c30f2.jpg",
      "hot": true,
      "hot_reason": "разовый практикум на фестивале",
      "keys": [
-      "37d5f7e966fe"
+      "37d5f7e966fe",
+      "2b70305f17e2"
      ],
      "known": null,
      "about": "Практикум о тактильном взаимодействии, 45 минут: объятия и прикосновения, активное согласие, границы, лёгкие групповые практики и игры. Участие добровольное, подходит парам и одиночным гостям. Ведущая Наталка.",
@@ -11339,7 +11340,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "dd45db096bd1"
+      "dd45db096bd1",
+      "057061a60764"
      ],
      "known": null,
      "about": "Вечеринка с тематическими зонами: палатка, стиральная машина, комната тинейджера и марионетки (0:00–1:30).",
@@ -11456,6 +11458,32 @@
      "known": "КИ в Йогаплатформе",
      "about": "Класс по КИ с Еленой Завальской «Ткань целого. От внутренней связанности к совместному движению», затем джем. Для всех.",
      "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
+     "key": "3ba7356eb8fe",
+     "title": "Класс и джем по контактной импровизации",
+     "date": "2026-12-19",
+     "time": "19:00",
+     "place": null,
+     "price": "класс + джем 1600 ₽, только джем 700 ₽",
+     "link": "https://t.me/cimsk/7583",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3ba7356eb8fe"
+     ],
+     "known": "КИ в Йогаплатформе",
+     "about": null,
+     "found": "2026-12-17T20:45:01+03:00"
     },
     {
      "key": "edc0f339e881",
@@ -13505,6 +13533,32 @@
      "found": "2026-12-09T16:45:09+03:00"
     },
     {
+     "key": "13e159aa038e",
+     "title": "Медитация «Путешествие во времени»",
+     "date": "2026-12-21",
+     "time": "19:00",
+     "place": "Москва, Трёхпрудный переулок 11/13 с2",
+     "price": "5000 ₽",
+     "link": "https://psyholog-ya.timepad.ru/event/4355346/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://psyholog-ya.timepad.ru/event/4355346/",
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "Психолог",
+     "author_url": "https://psyholog-ya.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/7e516bbb7e2737f5.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "13e159aa038e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T20:45:01+03:00"
+    },
+    {
      "key": "02b040884702",
      "title": "Мастер-класс «Карта желаний»",
      "date": "2026-12-21",
@@ -13622,6 +13676,33 @@
      "known": null,
      "about": "Новогодняя вечеринка Шибаришной в формате отеля: этикетная зона, квест, украшение ёлки, камин, латексный куб, конкурс костюмов, аквариум с подарками, шоу-экшены. Возрастное ограничение 18+.",
      "found": "2026-11-29T16:45:06+03:00"
+    },
+    {
+     "key": "4923f65bdcc4",
+     "title": "Конкурс костюмов на вечеринке «Новогодний Отель»",
+     "date": "2026-12-22",
+     "time": "22:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/shibarish/4994",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4923f65bdcc4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T20:45:01+03:00"
     },
     {
      "key": "87fd1dc3f722",
@@ -14431,6 +14512,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
+     "key": "69baa340950f",
+     "title": "Новогодняя вечеринка «Москва 2077»",
+     "date": "2026-12-25",
+     "time": "21:00",
+     "place": "Москва",
+     "price": null,
+     "link": "https://t.me/sram_sram18/3052",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": true,
+     "author": "Срамота 18+",
+     "author_url": "https://t.me/sram_sram18",
+     "image": null,
+     "hot": true,
+     "hot_reason": "новогодняя ночь раз в год",
+     "keys": [
+      "69baa340950f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-17T20:45:01+03:00"
     },
     {
      "key": "6eb265eb2549",
@@ -18856,8 +18964,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-17T16:45:00+03:00",
-     "events": 233,
+     "last_post": "2026-12-17T20:45:01+03:00",
+     "events": 234,
      "cats": [
       "craft",
       "watch"
@@ -18871,8 +18979,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-17T14:41:04+03:00",
-     "events": 35,
+     "last_post": "2026-12-17T17:33:00+03:00",
+     "events": 36,
      "cats": [
       "dance",
       "body"
@@ -18901,12 +19009,13 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-17T12:03:14+03:00",
-     "events": 7,
+     "last_post": "2026-12-17T18:01:57+03:00",
+     "events": 8,
      "cats": [
       "body",
       "circles",
-      "watch"
+      "watch",
+      "dance"
      ],
      "adult": true,
      "known": null,
@@ -18931,7 +19040,7 @@
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-17T14:40:12+03:00",
+     "last_post": "2026-12-17T18:04:01+03:00",
      "events": 6,
      "cats": [
       "music",
@@ -18959,6 +19068,22 @@
      "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
     },
     {
+     "title": "18+ Канал Шибаришной",
+     "username": "shibarish",
+     "kind": "folder",
+     "last_post": "2026-12-17T20:16:09+03:00",
+     "events": 4,
+     "cats": [
+      "body",
+      "watch",
+      "circles"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
+     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
+    },
+    {
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
@@ -18979,7 +19104,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-17T12:49:49+03:00",
+     "last_post": "2026-12-17T18:12:41+03:00",
      "events": 4,
      "cats": [
       "theatre",
@@ -18996,7 +19121,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-16T18:57:35+03:00",
+     "last_post": "2026-12-17T18:37:16+03:00",
      "events": 4,
      "cats": [
       "body",
@@ -19008,22 +19133,6 @@
      "known": null,
      "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
      "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
-    },
-    {
-     "title": "18+ Канал Шибаришной",
-     "username": "shibarish",
-     "kind": "folder",
-     "last_post": "2026-12-16T18:34:45+03:00",
-     "events": 3,
-     "cats": [
-      "body",
-      "watch",
-      "circles"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
-     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "Sense Cuddle Канал",
@@ -19138,7 +19247,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-17T09:15:13+03:00",
+     "last_post": "2026-12-17T17:12:31+03:00",
      "events": 1,
      "cats": [
       "body"
@@ -19228,7 +19337,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-17T12:39:19+03:00",
+     "last_post": "2026-12-17T20:15:06+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -19276,7 +19385,7 @@
      "title": "Пятая Пятница",
      "username": "fifth_friday",
      "kind": "folder",
-     "last_post": "2026-12-12T16:04:15+03:00",
+     "last_post": "2026-12-17T18:03:24+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -19288,7 +19397,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-16T16:57:02+03:00",
+     "last_post": "2026-12-17T18:33:01+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
