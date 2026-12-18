@@ -1140,12 +1140,13 @@
      "author": "Playground.SPb 18+",
      "author_url": "https://t.me/playground_spb",
      "image": "https://piofant.github.io/pupa/img/2fa4fdea312513d6.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "тематическая вечеринка, мест ограничено",
      "keys": [
       "ed6fdf22eb90",
       "cc41c42cf76d",
-      "b5b3c938443c"
+      "b5b3c938443c",
+      "d1c72aeec7b1"
      ],
      "known": null,
      "about": "Тематическая вечеринка по «Алисе в стране чудес» с эротическим квестом, электро-сэтом, коктейлями и фуршетом. Практики мастеров: порка, шибари, массаж, бандаж. Дресс-код: открытые тела с аксессуарами.",
@@ -1341,7 +1342,8 @@
      "hot_reason": "",
      "keys": [
       "b4ca1fecf28b",
-      "36b14a36ad3f"
+      "36b14a36ad3f",
+      "39b14afc14e0"
      ],
      "known": null,
      "about": null,
@@ -1510,6 +1512,32 @@
      "known": null,
      "about": "Часовая групповая медитация Випассаны для старых студентов, прошедших хотя бы один 10-дневный курс по традиции С.Н. Гоенки. В зале есть коврики и подушки.",
      "found": "2026-12-18T08:30:00+03:00"
+    },
+    {
+     "key": "943c29a7ee29",
+     "title": "Групповая медитация на Владимирской",
+     "date": "2026-12-19",
+     "time": "15:05",
+     "place": "зал у м. Владимирская",
+     "price": null,
+     "link": "https://t.me/meditatespb/743",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "Медитация в Санкт-Петербурге [ meditate.spb ]",
+     "author_url": "https://t.me/meditatespb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "943c29a7ee29"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-18T20:30:00+03:00"
     },
     {
      "key": "db2aced6ccde",
@@ -2743,6 +2771,32 @@
      "known": null,
      "about": "Зимний концерт оркестра Ensemble, Assemble! с хором Lumos. В программе «Полонез» Чайковского, «Зима» Вивальди, новогодний свинг и мелодии из кинофильмов.",
      "found": "2026-12-11T20:30:03+03:00"
+    },
+    {
+     "key": "697b4c0e0fd9",
+     "title": "Разгоны с Галиной Подкопаевой",
+     "date": "2026-12-20",
+     "time": "12:00",
+     "place": "Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5601",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "697b4c0e0fd9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-18T20:30:00+03:00"
     },
     {
      "key": "f9d15fac96f9",
@@ -5372,7 +5426,8 @@
      "hot_reason": "",
      "keys": [
       "76ae8965de07",
-      "9c97833d81cf"
+      "9c97833d81cf",
+      "36a3560b6c48"
      ],
      "known": null,
      "about": "Встреча-разговор о влечении, желаниях и отношениях: теоретическая база с терминами и разборами, обсуждение того, как договариваться в отношениях. Не только для участников тематического сообщества.",
@@ -5489,13 +5544,13 @@
      "found": "2026-12-17T08:30:00+03:00"
     },
     {
-     "key": "c5e408409dcf",
+     "key": "ac37c9396e8c",
      "title": "Хоровой концерт «Музыкальные миры Дмитрия Смирнова»",
      "date": "2026-12-26",
      "time": null,
      "place": "Дом Радио",
      "price": null,
-     "link": "https://t.me/domradio_online/2249",
+     "link": "https://t.me/domradio_online/2361",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -5509,6 +5564,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "ac37c9396e8c",
       "c5e408409dcf"
      ],
      "known": null,
@@ -6280,7 +6336,8 @@
       "15d724b17335",
       "5d9f1e43f6fe",
       "1fdb08ae2af9",
-      "a2dd875d1a4e"
+      "a2dd875d1a4e",
+      "3e72d09c3f4b"
      ],
      "known": null,
      "about": "Вечер экстатических танцев в конце года: проводы уходящего года общим танцем.",
@@ -9048,7 +9105,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-18T16:30:02+03:00",
+     "last_post": "2026-12-18T20:30:00+03:00",
      "events": 187,
      "cats": [
       "craft",
@@ -9064,7 +9121,7 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-18T16:00:54+03:00",
+     "last_post": "2026-12-18T20:15:42+03:00",
      "events": 21,
      "cats": [
       "watch",
@@ -9106,10 +9163,25 @@
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
+     "title": "Точка Импро",
+     "username": "tochkaBest",
+     "kind": "extra",
+     "last_post": "2026-12-18T20:19:34+03:00",
+     "events": 11,
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
+     "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
+    },
+    {
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-18T14:29:46+03:00",
+     "last_post": "2026-12-18T19:04:05+03:00",
      "events": 10,
      "cats": [
       "watch",
@@ -9120,21 +9192,6 @@
      "known": null,
      "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
      "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
-    },
-    {
-     "title": "Точка Импро",
-     "username": "tochkaBest",
-     "kind": "extra",
-     "last_post": "2026-12-18T14:27:54+03:00",
-     "events": 10,
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
-     "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
     },
     {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
@@ -9220,7 +9277,7 @@
      "title": "Play.Event - общение и саморазвитие",
      "username": "play_events",
      "kind": "folder",
-     "last_post": "2026-12-18T10:04:16+03:00",
+     "last_post": "2026-12-18T19:14:43+03:00",
      "events": 4,
      "cats": [
       "circles",
@@ -9267,7 +9324,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-18T09:29:01+03:00",
+     "last_post": "2026-12-18T17:04:01+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -9313,7 +9370,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-17T18:59:58+03:00",
+     "last_post": "2026-12-18T18:19:09+03:00",
      "events": 2,
      "cats": [
       "craft",
@@ -9357,7 +9414,7 @@
      "title": "Improv Life",
      "username": "ImprovLifeblog",
      "kind": "extra",
-     "last_post": "2026-12-18T10:22:16+03:00",
+     "last_post": "2026-12-18T17:01:42+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -9387,7 +9444,7 @@
      "title": "Playground.SPb 18+",
      "username": "playground_spb",
      "kind": "folder",
-     "last_post": "2026-12-17T16:30:02+03:00",
+     "last_post": "2026-12-18T18:34:17+03:00",
      "events": 1,
      "cats": [
       "body"
@@ -9485,6 +9542,20 @@
      "known": null,
      "about": "Будни Кофейни",
      "image": "https://piofant.github.io/pupa/img/22100b5313311b1e.jpg"
+    },
+    {
+     "title": "Медитация в Санкт-Петербурге [ meditate.spb ]",
+     "username": "meditatespb",
+     "kind": "extra",
+     "last_post": "2026-12-18T19:57:36+03:00",
+     "events": 1,
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "— Коллективные медитации в Санкт-Петербурге: — Простой и ёмкий способ медитации — Для новичков и опытных — Испытайте на собственных ощущениях — Бесплатные занятия",
+     "image": "https://piofant.github.io/pupa/img/9580cc7d9c568ebc.jpg"
     },
     {
      "title": "МЕТАТЕАТР",
@@ -9601,7 +9672,7 @@
      "title": "Ecstatic Events SPb",
      "username": "ecstaticeventsspb",
      "kind": "extra",
-     "last_post": "2026-12-15T13:22:47+03:00",
+     "last_post": "2026-12-18T17:50:20+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -9637,7 +9708,7 @@
      "title": "Massage Band",
      "username": "sensmassagemasters",
      "kind": "folder",
-     "last_post": "2026-12-17T17:59:51+03:00",
+     "last_post": "2026-12-18T19:03:55+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -9745,25 +9816,13 @@
      "title": "КосОкэмпе (Бундок)",
      "username": "boondockscamp",
      "kind": "extra",
-     "last_post": "2026-12-18T12:27:50+03:00",
+     "last_post": "2026-12-18T17:40:23+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
      "known": null,
      "about": "Boondocks Improv Camp — лагерь-интенсив по сценической импровизации для взрослых 2027 — Парк-музей «Этномир» Бронирование: https://boondockscamp.ru/?utm_source=tg_bio Поддержка: @managerBDX Чат участников: https://t.me/+RWIJASXITeMzZmM6",
      "image": "https://piofant.github.io/pupa/img/1d641bae668c837e.jpg"
-    },
-    {
-     "title": "Медитация в Санкт-Петербурге [ meditate.spb ]",
-     "username": "meditatespb",
-     "kind": "extra",
-     "last_post": "2026-12-12T12:47:43+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "— Коллективные медитации в Санкт-Петербурге: — Простой и ёмкий способ медитации — Для новичков и опытных — Испытайте на собственных ощущениях — Бесплатные занятия",
-     "image": "https://piofant.github.io/pupa/img/9580cc7d9c568ebc.jpg"
     },
     {
      "title": "Не прячь музыку",
