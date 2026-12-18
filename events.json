@@ -10070,7 +10070,8 @@
      "keys": [
       "5752a4aaf233",
       "9b1fa0cf8bf7",
-      "164dae122b72"
+      "164dae122b72",
+      "fd84a97cd2b1"
      ],
      "known": null,
      "about": "Рок-квартирник со свободным микрофоном для музыкантов и желающих. Можно попросить сыграть рок-классику, спеть, выйти на сцену со своим инструментом и пообщаться с профессионалами.",
@@ -10633,7 +10634,8 @@
       "f8914a2dfc0c",
       "5072570f4a45",
       "a70056092fa2",
-      "800da3fe373e"
+      "800da3fe373e",
+      "529190dadd41"
      ],
      "known": "Sense Cuddle",
      "about": "Каддл с фоновым просмотром фильма: объятия и поглаживания под кино. Формат подходит и новичкам, для которых это первый каддл.",
@@ -10865,7 +10867,8 @@
       "ec8c30421dcc",
       "ed957212b4bd",
       "5178d92882a7",
-      "8d6354f9fcba"
+      "8d6354f9fcba",
+      "93cb29d696c6"
      ],
      "known": null,
      "about": "Спектакль «Цианистый калий: с молоком или без?» в FoShoo.",
@@ -10892,7 +10895,8 @@
      "hot_reason": "",
      "keys": [
       "386054fcf3f5",
-      "3ba7356eb8fe"
+      "3ba7356eb8fe",
+      "d17012451720"
      ],
      "known": "КИ в Йогаплатформе",
      "about": "Класс по КИ с Еленой Завальской «Ткань целого. От внутренней связанности к совместному движению», затем джем. Для всех.",
@@ -11903,7 +11907,8 @@
       "bb4f8e317858",
       "0fddd1811ea5",
       "fa3829192c9c",
-      "c84848b30991"
+      "c84848b30991",
+      "8274538dcfc7"
      ],
      "known": null,
      "about": "Новогодний вечер практик: шибари, вакс-плей, сенсориум, электроплей, болевые практики, массаж, чайная церемония, маркет, бар, фотозоны и фотограф. Ведущая Наталка, подходит новичкам.",
@@ -13302,6 +13307,33 @@
      "found": "2026-11-29T16:45:06+03:00"
     },
     {
+     "key": "9548cfe6010f",
+     "title": "Новогодняя вечеринка Шибаришной: иллюзионист Nikmagic",
+     "date": "2026-12-22",
+     "time": "21:30",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/shibarish/4995",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9548cfe6010f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-18T20:45:08+03:00"
+    },
+    {
      "key": "87fd1dc3f722",
      "title": "Арт-раут «Тайны Рождества»",
      "date": "2026-12-22",
@@ -14131,7 +14163,8 @@
       "bdae352c61b7",
       "20a9121b1e18",
       "fafc5b81b2ee",
-      "35ff9524e3c4"
+      "35ff9524e3c4",
+      "31032aee70d4"
      ],
      "known": null,
      "about": null,
@@ -15584,26 +15617,27 @@
      "found": "2026-12-05T20:45:23+03:00"
     },
     {
-     "key": "35b4d73e2edf",
-     "title": "Кинокаддл",
+     "key": "4c57b26e4bce",
+     "title": "Кинокаддл «Не смотри вниз»",
      "date": "2026-12-27",
-     "time": null,
-     "place": "Резиденция на Чистых (Москва)",
-     "price": null,
-     "link": "https://t.me/residencia_chistych/180",
+     "time": "17:00",
+     "place": "Резиденция на Чистых",
+     "price": "2500 ₽",
+     "link": "https://t.me/residencia_chistych/196",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "body",
       "circles"
      ],
-     "adult": false,
+     "adult": true,
      "author": "Резиденция на Чистых",
      "author_url": "https://t.me/residencia_chistych",
      "image": "https://piofant.github.io/pupa/img/228f40b799e8e7a4.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "4c57b26e4bce",
       "35b4d73e2edf"
      ],
      "known": null,
@@ -18725,7 +18759,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-18T16:45:00+03:00",
+     "last_post": "2026-12-18T20:45:08+03:00",
      "events": 232,
      "cats": [
       "craft",
@@ -18740,7 +18774,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-18T01:49:48+03:00",
+     "last_post": "2026-12-18T17:05:45+03:00",
      "events": 32,
      "cats": [
       "dance",
@@ -18755,7 +18789,7 @@
      "title": "Резиденция на Чистых",
      "username": "residencia_chistych",
      "kind": "extra",
-     "last_post": "2026-12-18T10:04:03+03:00",
+     "last_post": "2026-12-18T20:02:16+03:00",
      "events": 10,
      "cats": [
       "circles",
@@ -18770,7 +18804,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-18T15:03:51+03:00",
+     "last_post": "2026-12-18T18:00:56+03:00",
      "events": 9,
      "cats": [
       "body",
@@ -18811,10 +18845,27 @@
      "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
+     "title": "18+ Канал Шибаришной",
+     "username": "shibarish",
+     "kind": "folder",
+     "last_post": "2026-12-18T19:42:20+03:00",
+     "events": 4,
+     "cats": [
+      "body",
+      "watch",
+      "circles",
+      "dance"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
+     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
+    },
+    {
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-18T14:40:58+03:00",
+     "last_post": "2026-12-18T18:09:23+03:00",
      "events": 4,
      "cats": [
       "theatre",
@@ -18831,7 +18882,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-17T18:37:16+03:00",
+     "last_post": "2026-12-18T17:41:53+03:00",
      "events": 4,
      "cats": [
       "body",
@@ -18845,27 +18896,10 @@
      "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
     },
     {
-     "title": "18+ Канал Шибаришной",
-     "username": "shibarish",
-     "kind": "folder",
-     "last_post": "2026-12-17T20:16:09+03:00",
-     "events": 3,
-     "cats": [
-      "body",
-      "watch",
-      "circles",
-      "dance"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
-     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
-    },
-    {
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-18T11:24:39+03:00",
+     "last_post": "2026-12-18T20:04:10+03:00",
      "events": 3,
      "cats": [
       "watch",
@@ -18897,7 +18931,7 @@
      "title": "Sense Cuddle Канал",
      "username": "sensecuddle",
      "kind": "folder",
-     "last_post": "2026-12-13T16:39:02+03:00",
+     "last_post": "2026-12-18T19:06:53+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -19098,7 +19132,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-17T20:15:06+03:00",
+     "last_post": "2026-12-18T18:34:12+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
