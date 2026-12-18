@@ -1089,7 +1089,8 @@
      "hot_reason": "раз в год, всего 16 мест",
      "keys": [
       "3dc0c4c1b4f1",
-      "79bea0be962a"
+      "79bea0be962a",
+      "8d3d664ad063"
      ],
      "known": null,
      "about": "Практика 108 кругов Сурья Намаскар на зимнее солнцестояние, медитация в движении. Ведут Юля Смирнова и Валера Бражников. Длится 2 часа, завершается шавасаной под живые инструменты. 16 мест.",
@@ -1257,6 +1258,7 @@
       "c4d58ba6884e",
       "2c71f3b803f9",
       "9ae5b83c8e22",
+      "3f2c681e0b75",
       "c2a67fb60e92"
      ],
      "known": null,
@@ -1504,38 +1506,12 @@
      "keys": [
       "db2aced6ccde",
       "bcf7aa8caada",
+      "b6ac39149afe",
       "c050c0ab60ca"
      ],
      "known": null,
      "about": "Открытый Диалог Бома для всех желающих. Сам диалог длится 3 часа, в перерыве праздничное чаепитие. Последний диалог в этом году.",
      "found": "2026-12-12T20:30:02+03:00"
-    },
-    {
-     "key": "b6ac39149afe",
-     "title": "Диалог Бома «Говори»: последний в году",
-     "date": "2026-12-19",
-     "time": null,
-     "place": "Лиговский проспект, 83Г",
-     "price": "1000 ₽",
-     "link": "https://t.me/rabbitholelab/722",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "circles",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Путь театра | Андрей Черепанов",
-     "author_url": "https://t.me/rabbitholelab",
-     "image": "https://piofant.github.io/pupa/img/e7ff20c582a56cfe.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "b6ac39149afe"
-     ],
-     "known": null,
-     "about": "Последний в году диалог Бома в проекте «Говори»: праздничное чаепитие, разговор о формате и итогах, намерения на 2027 год, затем диалог без темы и оценки.",
-     "found": "2026-12-18T09:00:01+03:00"
     },
     {
      "key": "d8b0f13d9404",
@@ -1645,32 +1621,6 @@
      "known": null,
      "about": "Поэтический вечер памяти Валерия Брюсова в кофейне: актёры и поэты читают стихи Брюсова и собственные произведения. Возраст 12+.",
      "found": "2026-12-15T20:30:13+03:00"
-    },
-    {
-     "key": "3f2c681e0b75",
-     "title": "Ecstatic Tribe: танец к солнцестоянию",
-     "date": "2026-12-19",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/ecstaticdancespb/2449",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Ecstatic Dance Spb",
-     "author_url": "https://t.me/ecstaticdancespb",
-     "image": "https://piofant.github.io/pupa/img/7006c0e0f7f69d03.jpg",
-     "hot": true,
-     "hot_reason": "разовый танец к солнцестоянию",
-     "keys": [
-      "3f2c681e0b75"
-     ],
-     "known": null,
-     "about": "Экстатический танец к зимнему солнцестоянию: участники танцуют как коллективную молитву телом и сердцем о мире, покое и ясности.",
-     "found": "2026-12-18T09:00:01+03:00"
     },
     {
      "key": "ad108d27f64d",
@@ -2684,32 +2634,6 @@
      "found": "2026-12-11T16:30:00+03:00"
     },
     {
-     "key": "2e9061d94b2b",
-     "title": "Нежный кисс каддл в Obni(me)",
-     "date": "2026-12-20",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cuddlepiter/5624",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/5c33d03b10179f79.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "2e9061d94b2b"
-     ],
-     "known": null,
-     "about": "Романтический кисс каддл: можно общаться, обниматься, танцевать, нежно целоваться строго по взаимному желанию. Участвовать можно и в формате обычной обни-встречи, без романтического контакта.",
-     "found": "2026-12-18T09:00:01+03:00"
-    },
-    {
      "key": "d2d2267d556b",
      "title": "Нежный романтический кисс каддл",
      "date": "2026-12-20",
@@ -2729,7 +2653,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "d2d2267d556b"
+      "d2d2267d556b",
+      "2e9061d94b2b"
      ],
      "known": null,
      "about": "Кисс-каддл — формат с чуть большей свободой, чем обычная обни-встреча: общение, объятия, танцы, нежные поцелуи по взаимному желанию. Участвовать в романтическом контакте необязательно.",
@@ -4124,6 +4049,32 @@
      "found": "2026-12-16T12:30:03+03:00"
     },
     {
+     "key": "cdb9f87d2022",
+     "title": "Арт-практика «Елки-26»",
+     "date": "2026-12-22",
+     "time": "18:00",
+     "place": "Библиотека и арт-резиденция «Шкаф», ул. Маршала Тухачевского, 31 Б",
+     "price": "бесплатно",
+     "link": "https://shkaf--art-rezidentsiya-b.timepad.ru/event/4366707/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://shkaf--art-rezidentsiya-b.timepad.ru/event/4366707/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека и арт-резиденция ШКАФ",
+     "author_url": "https://shkaf--art-rezidentsiya-b.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/cf311ac16bd07f5f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cdb9f87d2022"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-18T12:30:01+03:00"
+    },
+    {
      "key": "848d47d8f027",
      "title": "Живопись «Живой холст»",
      "date": "2026-12-22",
@@ -4420,37 +4371,12 @@
       "0c4288baca9f",
       "0ebc281fe77c",
       "56ba2ddbd31a",
-      "ddc78d41c709"
+      "ddc78d41c709",
+      "17881d7f2794"
      ],
      "known": null,
      "about": "Показ первого фильма диптиха Бориса Юхананова «Интегральное исчисление» в Доме Радио. В диптихе смешаны тексты Шекспира, Данте, Замятина, Троцкого и Арто.",
      "found": "2026-11-27T08:30:15+03:00"
-    },
-    {
-     "key": "17881d7f2794",
-     "title": "Юхананов «Интегральное исчисление» в Доме Радио",
-     "date": "2026-12-23",
-     "time": null,
-     "place": "Дом Радио",
-     "price": null,
-     "link": "https://t.me/domradio_online/2355",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Дом Радио",
-     "author_url": "https://t.me/domradio_online",
-     "image": "https://piofant.github.io/pupa/img/cfc28212220abec9.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "17881d7f2794"
-     ],
-     "known": null,
-     "about": "Показ фильма Бориса Юхананова «Интегральное исчисление» на большом экране в Доме Радио. Кинопрограмму курирует Сергей Дёшин.",
-     "found": "2026-12-18T09:00:01+03:00"
     },
     {
      "key": "71033be59d28",
@@ -7024,6 +6950,32 @@
      "found": "2026-12-09T16:30:00+03:00"
     },
     {
+     "key": "bdc535038f7f",
+     "title": "Лекция «Рождество в европейской культуре»",
+     "date": "2026-12-29",
+     "time": "18:00",
+     "place": "Открытая гостиная",
+     "price": null,
+     "link": "https://t.me/open_living/3284",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Гостиная: открыто",
+     "author_url": "https://t.me/open_living",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bdc535038f7f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-18T12:30:01+03:00"
+    },
+    {
      "key": "b447b4b419a2",
      "title": "Макраме: новогодняя игрушка",
      "date": "2026-12-29",
@@ -7623,6 +7575,33 @@
      "found": "2026-11-30T16:30:01+03:00"
     },
     {
+     "key": "c8cf701ae657",
+     "title": "Импро-вечеринка Оливье 2027",
+     "date": "2027-01-07",
+     "time": "16:00",
+     "place": "Антресоль и перец, Марата 1/71",
+     "price": "1200–2500 ₽",
+     "link": "https://t.me/ImprovLifeblog/4969",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Improv Life",
+     "author_url": "https://t.me/ImprovLifeblog",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовое новогоднее импро-шоу",
+     "keys": [
+      "c8cf701ae657"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-18T12:30:01+03:00"
+    },
+    {
      "key": "1920d3df1eac",
      "title": "Угадай, кто? Вечер чужих секретов",
      "date": "2027-01-08",
@@ -7917,6 +7896,32 @@
      "known": null,
      "about": "Игровая встреча для знакомств в подготовленном пространстве: участники пробуют разные способы начинать и поддерживать разговор, ищут общие интересы и обмениваются контактами.",
      "found": "2026-12-13T12:30:02+03:00"
+    },
+    {
+     "key": "5c099e3c1b17",
+     "title": "Театр малых форм «Очаг»",
+     "date": "2027-01-12",
+     "time": "18:00",
+     "place": "Шушары, ул. Окуловская, 18, стр. 1",
+     "price": "бесплатно",
+     "link": "https://spb-gbu-ttsbs-pushk-event.timepad.ru/event/4366440/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://spb-gbu-ttsbs-pushk-event.timepad.ru/event/4366440/",
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "СПб ГБУ \"ТЦБС Пушкинского района\" филиал № 12 \"Притяжение\"",
+     "author_url": "https://spb-gbu-ttsbs-pushk-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e5c966dea22851ff.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5c099e3c1b17"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-18T12:30:01+03:00"
     },
     {
      "key": "a3ef2ea11cbc",
@@ -8823,8 +8828,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-18T08:30:00+03:00",
-     "events": 179,
+     "last_post": "2026-12-18T12:30:01+03:00",
+     "events": 181,
      "cats": [
       "craft",
       "watch",
@@ -8885,7 +8890,7 @@
      "username": "domradio_online",
      "kind": "folder",
      "last_post": "2026-12-17T20:35:41+03:00",
-     "events": 11,
+     "events": 10,
      "cats": [
       "watch",
       "circles",
@@ -8897,26 +8902,10 @@
      "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
     },
     {
-     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "username": "cuddlepiter",
-     "kind": "folder",
-     "last_post": "2026-12-17T17:23:58+03:00",
-     "events": 10,
-     "cats": [
-      "body",
-      "dance",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
-     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
-    },
-    {
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-17T20:25:49+03:00",
+     "last_post": "2026-12-18T10:36:11+03:00",
      "events": 10,
      "cats": [
       "theatre",
@@ -8928,11 +8917,42 @@
      "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
     },
     {
+     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "username": "cuddlepiter",
+     "kind": "folder",
+     "last_post": "2026-12-17T17:23:58+03:00",
+     "events": 9,
+     "cats": [
+      "body",
+      "dance",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
+     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
+    },
+    {
+     "title": "Гостиная: открыто",
+     "username": "open_living",
+     "kind": "folder",
+     "last_post": "2026-12-18T11:39:01+03:00",
+     "events": 9,
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
+     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
+    },
+    {
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-17T23:03:28+03:00",
-     "events": 8,
+     "last_post": "2026-12-18T12:26:55+03:00",
+     "events": 7,
      "cats": [
       "dance",
       "calm",
@@ -8942,22 +8962,6 @@
      "known": null,
      "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
      "image": "https://piofant.github.io/pupa/img/5248f7c5906505d7.jpg"
-    },
-    {
-     "title": "Гостиная: открыто",
-     "username": "open_living",
-     "kind": "folder",
-     "last_post": "2026-12-17T14:31:42+03:00",
-     "events": 8,
-     "cats": [
-      "watch",
-      "circles",
-      "craft"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
-     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
      "title": "Канал Just Friends коммьюнити",
@@ -8996,7 +9000,7 @@
      "title": "Play.Event - общение и саморазвитие",
      "username": "play_events",
      "kind": "folder",
-     "last_post": "2026-12-17T17:58:01+03:00",
+     "last_post": "2026-12-18T10:04:16+03:00",
      "events": 4,
      "cats": [
       "circles",
@@ -9043,7 +9047,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-17T09:44:35+03:00",
+     "last_post": "2026-12-18T09:29:01+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -9143,6 +9147,21 @@
      "known": "КИ по средам",
      "about": "12-13 декабря Интенсив! Годовая программа интенсивов, классов и джемов ci-spb.ru",
      "image": "https://piofant.github.io/pupa/img/112c5b8ccb1f0978.jpg"
+    },
+    {
+     "title": "Improv Life",
+     "username": "ImprovLifeblog",
+     "kind": "extra",
+     "last_post": "2026-12-18T10:22:16+03:00",
+     "events": 1,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Improv Life - канал про импровизацию от экспертов с авторским материалом (анонсы, афиши, интервью, аналитика, трансляции, чат единомышленников, рендом кофе).",
+     "image": "https://piofant.github.io/pupa/img/b7f9a523c37d9bf0.jpg"
     },
     {
      "title": "Kris | Тантра | Психотерапия",
@@ -9261,21 +9280,6 @@
      "known": null,
      "about": "Театрально-психологическая лаборатория МЕТА ТЕАТР Театр как путь к себе. Здесь где игра рождает глубину 🎭 https://metatheater.ru Тренинги, курсы, прогулки, ретриты и постановки в СПб @Metatheater_bot запись, инфо Основатель, куратор @olia_whynot",
      "image": "https://piofant.github.io/pupa/img/7ba19896093f2699.jpg"
-    },
-    {
-     "title": "Путь театра | Андрей Черепанов",
-     "username": "rabbitholelab",
-     "kind": "folder",
-     "last_post": "2026-12-17T12:39:51+03:00",
-     "events": 1,
-     "cats": [
-      "circles",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Театральные и духовные практики. Тренинги, курсы, спектакли. Для актёров и не актёров. Канал ведёт режиссёр Андрей Черепанов (ТИ им. Б.Щукина, курс Ю.Н. Погребничко, театр «ОКОЛО»). Для связи - @cherepashka",
-     "image": "https://piofant.github.io/pupa/img/2815155642bf7577.jpg"
     },
     {
      "title": "Стендап и импро школа Меерсона",
@@ -9410,18 +9414,6 @@
      "image": "https://piofant.github.io/pupa/img/510af3075cf53a89.jpg"
     },
     {
-     "title": "Improv Life",
-     "username": "ImprovLifeblog",
-     "kind": "extra",
-     "last_post": "2026-12-12T10:29:45+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Improv Life - канал про импровизацию от экспертов с авторским материалом (анонсы, афиши, интервью, аналитика, трансляции, чат единомышленников, рендом кофе).",
-     "image": "https://piofant.github.io/pupa/img/b7f9a523c37d9bf0.jpg"
-    },
-    {
      "title": "Massage Band",
      "username": "sensmassagemasters",
      "kind": "folder",
@@ -9533,7 +9525,7 @@
      "title": "КосОкэмпе (Бундок)",
      "username": "boondockscamp",
      "kind": "extra",
-     "last_post": "2026-12-16T15:21:17+03:00",
+     "last_post": "2026-12-18T12:27:50+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -9612,6 +9604,18 @@
      "known": null,
      "about": "You can view and join @playback_812 right away.",
      "image": "https://piofant.github.io/pupa/img/4385c830fdcbc6f1.jpg"
+    },
+    {
+     "title": "Путь театра | Андрей Черепанов",
+     "username": "rabbitholelab",
+     "kind": "folder",
+     "last_post": "2026-12-17T12:39:51+03:00",
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null,
+     "about": "Театральные и духовные практики. Тренинги, курсы, спектакли. Для актёров и не актёров. Канал ведёт режиссёр Андрей Черепанов (ТИ им. Б.Щукина, курс Ю.Н. Погребничко, театр «ОКОЛО»). Для связи - @cherepashka",
+     "image": "https://piofant.github.io/pupa/img/2815155642bf7577.jpg"
     },
     {
      "title": "СРАЗУ | ШКОЛА ИМПРОВИЗАЦИИ И СТЕНДАПА | СПБ",
