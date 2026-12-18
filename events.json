@@ -9742,6 +9742,33 @@
      "found": "2026-12-05T08:45:00+03:00"
     },
     {
+     "key": "a3c6b21056dc",
+     "title": "Чулки — тематическая вечеринка в Bizarre",
+     "date": "2026-12-18",
+     "time": null,
+     "place": "Клуб Bizarre, Москва, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/bizarreclubmsk/8756",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": true,
+     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "author_url": "https://t.me/bizarreclubmsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a3c6b21056dc"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-18T12:45:03+03:00"
+    },
+    {
      "key": "5752a4aaf233",
      "title": "Рок-квартирник в Добролюбов Арт",
      "date": "2026-12-18",
@@ -10542,7 +10569,7 @@
      "date": "2026-12-19",
      "time": "19:00",
      "place": "Йогаплатформа",
-     "price": null,
+     "price": "класс + джем 1600 ₽, только джем 700 ₽",
      "link": "https://t.me/cimsk/7562",
      "source": "Пост в канале",
      "signup_url": null,
@@ -10556,37 +10583,12 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "386054fcf3f5"
+      "386054fcf3f5",
+      "3ba7356eb8fe"
      ],
      "known": "КИ в Йогаплатформе",
      "about": "Класс по КИ с Еленой Завальской «Ткань целого. От внутренней связанности к совместному движению», затем джем. Для всех.",
      "found": "2026-12-14T12:45:01+03:00"
-    },
-    {
-     "key": "3ba7356eb8fe",
-     "title": "Класс и джем по контактной импровизации",
-     "date": "2026-12-19",
-     "time": "19:00",
-     "place": null,
-     "price": "класс + джем 1600 ₽, только джем 700 ₽",
-     "link": "https://t.me/cimsk/7583",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/ca34a6f4c916369a.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "3ba7356eb8fe"
-     ],
-     "known": "КИ в Йогаплатформе",
-     "about": null,
-     "found": "2026-12-17T20:45:01+03:00"
     },
     {
      "key": "edc0f339e881",
@@ -12340,6 +12342,32 @@
      "found": "2026-11-24T12:45:02+03:00"
     },
     {
+     "key": "d0c86548bac6",
+     "title": "Встреча с иллюзионистами братьями Сафроновыми",
+     "date": "2026-12-20",
+     "time": "17:30",
+     "place": "ТРЦ «Щёлковский», Щёлковское шоссе, 75",
+     "price": "бесплатно",
+     "link": "https://trts-shche.timepad.ru/event/4366424/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://trts-shche.timepad.ru/event/4366424/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "ТРЦ \"Щёлковский\"",
+     "author_url": "https://trts-shche.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/01eaad687a5280df.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d0c86548bac6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-18T12:45:03+03:00"
+    },
+    {
      "key": "c605dce62453",
      "title": "«Зазеркалье: карта желаний» — игра",
      "date": "2026-12-20",
@@ -13939,6 +13967,34 @@
      "found": "2026-12-05T16:45:00+03:00"
     },
     {
+     "key": "a5843d9b485f",
+     "title": "Йольский девичник «Красная луна»",
+     "date": "2026-12-26",
+     "time": "18:00",
+     "place": "Резиденция на Чистых, м. Чистые пруды",
+     "price": "4 500 ₽",
+     "link": "https://t.me/residencia_chistych/195",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm",
+      "circles"
+     ],
+     "adult": true,
+     "author": "Резиденция на Чистых",
+     "author_url": "https://t.me/residencia_chistych",
+     "image": null,
+     "hot": true,
+     "hot_reason": "Йольский вечер раз в год",
+     "keys": [
+      "a5843d9b485f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-18T12:45:03+03:00"
+    },
+    {
      "key": "8af157122b25",
      "title": "Обнимательная встреча",
      "date": "2026-12-26",
@@ -14987,7 +15043,8 @@
      "signup_url": null,
      "cats": [
       "body",
-      "music"
+      "music",
+      "craft"
      ],
      "adult": false,
      "author": "Каддл пати Марии Зобниной и команды",
@@ -14999,7 +15056,8 @@
       "f7fb726e90e3",
       "650b5d5e7e20",
       "113d51ae5572",
-      "84a8067795b1"
+      "84a8067795b1",
+      "ef14846a2a45"
      ],
      "known": null,
      "about": null,
@@ -18095,8 +18153,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-18T08:45:00+03:00",
-     "events": 221,
+     "last_post": "2026-12-18T12:45:03+03:00",
+     "events": 222,
      "cats": [
       "craft",
       "watch"
@@ -18111,7 +18169,7 @@
      "username": "cimsk",
      "kind": "folder",
      "last_post": "2026-12-18T01:49:48+03:00",
-     "events": 33,
+     "events": 32,
      "cats": [
       "dance",
       "body"
@@ -18125,8 +18183,8 @@
      "title": "Резиденция на Чистых",
      "username": "residencia_chistych",
      "kind": "extra",
-     "last_post": "2026-12-17T15:39:06+03:00",
-     "events": 9,
+     "last_post": "2026-12-18T10:04:03+03:00",
+     "events": 10,
      "cats": [
       "circles",
       "body"
@@ -18140,7 +18198,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-17T18:01:57+03:00",
+     "last_post": "2026-12-18T12:02:27+03:00",
      "events": 8,
      "cats": [
       "body",
@@ -18186,7 +18244,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-17T18:12:41+03:00",
+     "last_post": "2026-12-18T11:09:04+03:00",
      "events": 4,
      "cats": [
       "theatre",
@@ -18236,7 +18294,7 @@
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-17T09:55:26+03:00",
+     "last_post": "2026-12-18T11:24:39+03:00",
      "events": 3,
      "cats": [
       "watch",
@@ -18317,11 +18375,12 @@
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2026-12-18T08:36:01+03:00",
+     "last_post": "2026-12-18T12:37:01+03:00",
      "events": 2,
      "cats": [
       "body",
-      "music"
+      "music",
+      "craft"
      ],
      "adult": false,
      "known": null,
@@ -18374,6 +18433,21 @@
      "image": "https://piofant.github.io/pupa/img/b2f486e7a8df52d6.jpg"
     },
     {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-12-18T09:28:49+03:00",
+     "events": 1,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
+    },
+    {
      "title": "Тактильный Дом (пространство чувственного опыта)",
      "username": "feel_family_studio",
      "kind": "folder",
@@ -18405,7 +18479,7 @@
      "title": "Poly-datings | Поли-знакомства",
      "username": "PolyDatings",
      "kind": "folder",
-     "last_post": "2026-12-17T22:46:57+03:00",
+     "last_post": "2026-12-18T11:49:36+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -18417,7 +18491,7 @@
      "title": "Postдрама — театр-школа",
      "username": "postdrama",
      "kind": "extra",
-     "last_post": "2026-12-16T18:30:53+03:00",
+     "last_post": "2026-12-18T12:45:13+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -18489,7 +18563,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-17T15:32:52+03:00",
+     "last_post": "2026-12-18T11:00:31+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -18520,18 +18594,6 @@
      "known": null,
      "about": "Подполье культурных событий в центре столицы! •Как нас найти: t.me/random_culture/1538 Код от ворот: 5984 Поддержать нашу деятельность: +7 (995) 301-79-67 (Т-Банк) Алексей К. •РанДом — это event-коммуна. Больше о нас: t.me/random_culture/605",
      "image": "https://piofant.github.io/pupa/img/fab6f988e1d7cf69.jpg"
-    },
-    {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-12-17T17:12:31+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
-     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "ТЕНЬ",
