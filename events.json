@@ -9512,7 +9512,8 @@
       "87f753bf69c0",
       "9693093f0b86",
       "aa1e80aa38a7",
-      "53e40867c625"
+      "53e40867c625",
+      "7ed6d5a10f4d"
      ],
      "known": null,
      "about": "Дневной фестиваль чувственного просвещения: лекции, мастер-классы, тематический маркет и практики.",
@@ -9627,7 +9628,8 @@
      "keys": [
       "dd45db096bd1",
       "057061a60764",
-      "2cc6f9912edb"
+      "2cc6f9912edb",
+      "419aa56fa84b"
      ],
      "known": null,
      "about": "Вечеринка с тематическими зонами: палатка, стиральная машина, комната тинейджера и марионетки (0:00–1:30).",
@@ -9826,6 +9828,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-18T08:45:00+03:00"
+    },
+    {
+     "key": "6527e2834b07",
+     "title": "Стендап в Доме винтажной музыки",
+     "date": "2026-12-19",
+     "time": null,
+     "place": "Дом винтажной музыки, Верхняя сцена",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7316",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6527e2834b07"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:45:13+03:00"
     },
     {
      "key": "80a6fc47f893",
@@ -13716,6 +13744,32 @@
      "found": "2026-12-01T12:45:20+03:00"
     },
     {
+     "key": "ee3c3eb6a3b9",
+     "title": "Школа КИ: предновогодний модуль, день 1",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Москва",
+     "price": null,
+     "link": "https://t.me/cimsk/7591",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": true,
+     "hot_reason": "модуль школы, нечастый формат",
+     "keys": [
+      "ee3c3eb6a3b9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:45:13+03:00"
+    },
+    {
      "key": "467c990b4ef0",
      "title": "Тренинг Дмитрия Бозина «Хранители Тишины»",
      "date": "2026-12-26",
@@ -14684,6 +14738,32 @@
      "found": "2026-12-02T20:45:23+03:00"
     },
     {
+     "key": "3c10d9c2abd6",
+     "title": "Школа КИ: предновогодний модуль, день 2",
+     "date": "2026-12-27",
+     "time": null,
+     "place": "Москва",
+     "price": null,
+     "link": "https://t.me/cimsk/7591",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": true,
+     "hot_reason": "модуль школы, нечастый формат",
+     "keys": [
+      "3c10d9c2abd6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:45:13+03:00"
+    },
+    {
      "key": "1425dfddeffc",
      "title": "Телесная практика «Пробуди свое тело»",
      "date": "2026-12-27",
@@ -14817,6 +14897,33 @@
      "known": null,
      "about": "Мюзикл-фарс театрального клуба «Любимые» по мотивам «12 стульев» и «Золотого телёнка»: Остап Бендер в современной Москве ищет бриллианты. Звучит музыка Гладкова и Зацепина.",
      "found": "2026-11-24T16:45:00+03:00"
+    },
+    {
+     "key": "6ef27d755590",
+     "title": "Спектакль «Ма-ма мы-ла ра-му»",
+     "date": "2026-12-27",
+     "time": "20:00",
+     "place": "Центр творчества, Таганский парк, ул. Таганская 40-42, большой зал",
+     "price": "бесплатно",
+     "link": "https://dramaticheskiy-teatr-bols.timepad.ru/event/4368834/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://dramaticheskiy-teatr-bols.timepad.ru/event/4368834/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Драматический театр \"Большая Медведица\"",
+     "author_url": "https://dramaticheskiy-teatr-bols.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/63b226889de8d3ac.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6ef27d755590"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:45:13+03:00"
     },
     {
      "key": "6014e465cae0",
@@ -16090,6 +16197,32 @@
      "known": null,
      "about": "Мастер-класс по нейрографике: карта желаний на листах А3 по восьми сферам жизни по колесу баланса, плюс авторский точечный коллаж с наклейками-якорями.",
      "found": "2026-12-15T12:45:00+03:00"
+    },
+    {
+     "key": "d3a4fbf52605",
+     "title": "Новогодняя вечеринка свободных практик",
+     "date": "2027-01-04",
+     "time": "18:00",
+     "place": "район Кузьминки, Москва",
+     "price": null,
+     "link": "https://t.me/sram_sram18/3056",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Срамота 18+",
+     "author_url": "https://t.me/sram_sram18",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d3a4fbf52605"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:45:13+03:00"
     },
     {
      "key": "a0c07088af8a",
@@ -17865,6 +17998,34 @@
      "found": "2026-12-16T08:45:13+03:00"
     },
     {
+     "key": "f01129bd6bc5",
+     "title": "Читка «Саввы» Андреева со спором в зале",
+     "date": "2027-01-31",
+     "time": "16:00",
+     "place": "Библиотека им. Лермонтова, ул. Барболина 6",
+     "price": "1100 ₽",
+     "link": "https://p2p-teatr.timepad.ru/event/4368836/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://p2p-teatr.timepad.ru/event/4368836/",
+     "cats": [
+      "theatre",
+      "circles",
+      "watch"
+     ],
+     "adult": false,
+     "author": "P2P Театр",
+     "author_url": "https://p2p-teatr.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/99a056697e9ac40c.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f01129bd6bc5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:45:13+03:00"
+    },
+    {
      "key": "a11c19d501d6",
      "title": "Лекция «Психология денег»",
      "date": "2027-02-01",
@@ -17896,8 +18057,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-19T12:45:00+03:00",
-     "events": 225,
+     "last_post": "2026-12-19T16:45:13+03:00",
+     "events": 227,
      "cats": [
       "craft",
       "watch"
@@ -17911,8 +18072,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-19T10:07:51+03:00",
-     "events": 32,
+     "last_post": "2026-12-19T13:04:05+03:00",
+     "events": 34,
      "cats": [
       "dance",
       "body"
@@ -17926,8 +18087,8 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-18T18:00:56+03:00",
-     "events": 9,
+     "last_post": "2026-12-19T12:49:01+03:00",
+     "events": 10,
      "cats": [
       "body",
       "dance"
@@ -17970,7 +18131,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-19T12:00:39+03:00",
+     "last_post": "2026-12-19T15:45:01+03:00",
      "events": 5,
      "cats": [
       "craft",
@@ -17997,6 +18158,23 @@
      "known": null,
      "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
      "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
+    },
+    {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-19T15:27:06+03:00",
+     "events": 4,
+     "cats": [
+      "watch",
+      "theatre",
+      "craft",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "FoShoo — любительский театр",
@@ -18047,23 +18225,6 @@
      "image": "https://piofant.github.io/pupa/img/b7c4312bcfe17e63.jpg"
     },
     {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-18T18:09:23+03:00",
-     "events": 3,
-     "cats": [
-      "theatre",
-      "watch",
-      "craft",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
-    },
-    {
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
@@ -18098,7 +18259,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-17T21:05:35+03:00",
+     "last_post": "2026-12-19T16:08:29+03:00",
      "events": 3,
      "cats": [
       "watch",
@@ -18131,7 +18292,7 @@
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2026-12-19T08:40:07+03:00",
+     "last_post": "2026-12-19T16:09:01+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -18312,7 +18473,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-18T16:08:55+03:00",
+     "last_post": "2026-12-19T14:15:24+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -18324,7 +18485,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-18T14:00:29+03:00",
+     "last_post": "2026-12-19T12:58:44+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
