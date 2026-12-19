@@ -1993,6 +1993,33 @@
      "found": "2026-12-19T12:30:14+03:00"
     },
     {
+     "key": "b57136fccda6",
+     "title": "Открытый Диктофон: опен-мик и джем",
+     "date": "2026-12-20",
+     "time": "19:00",
+     "place": "Рестобар Глагол, Большой проспект П. С., 81",
+     "price": "вход свободный",
+     "link": "https://t.me/opendiktofon/601",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Открытый Диктофон | Open mic & Jam",
+     "author_url": "https://t.me/opendiktofon",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b57136fccda6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T20:30:01+03:00"
+    },
+    {
      "key": "697b4c0e0fd9",
      "title": "Разгоны с Галиной Подкопаевой",
      "date": "2026-12-20",
@@ -2450,7 +2477,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "e19df6555f40"
+      "e19df6555f40",
+      "59eeb99a2222"
      ],
      "known": null,
      "about": null,
@@ -3927,6 +3955,33 @@
      "found": "2026-12-14T12:30:00+03:00"
     },
     {
+     "key": "e1544b1eddf2",
+     "title": "G59 XMAS",
+     "date": "2026-12-24",
+     "time": "19:00",
+     "place": "Triglinki, Рузовская, 21",
+     "price": null,
+     "link": "https://t.me/triglinki/10903",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e1544b1eddf2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T20:30:01+03:00"
+    },
+    {
      "key": "3de91ffa19c9",
      "title": "Экстатик-баня Ecstatic Dance",
      "date": "2026-12-24",
@@ -4273,6 +4328,60 @@
      "known": null,
      "about": "Мастер-класс по сборке новогодней композиции со свечами. Группа 10–12 человек: лекция, работа под присмотром преподавателя, разбор работ, пряный чай и мандарины.",
      "found": "2026-11-24T16:30:26+03:00"
+    },
+    {
+     "key": "c89e910aeebc",
+     "title": "Вечер творческого обнажения",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "place": "SensCafe",
+     "price": "по тарифу тайм-кафе + донат от 300 ₽ для зрителей",
+     "link": "https://t.me/sensualcafe/8958",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch",
+      "music"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": true,
+     "hot_reason": "новый разовый формат",
+     "keys": [
+      "c89e910aeebc"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T20:30:01+03:00"
+    },
+    {
+     "key": "a2d2a6137c19",
+     "title": "Парные тантрические практики",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/AradhanaPrema/924",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Kris | Тантра | Психотерапия",
+     "author_url": "https://t.me/AradhanaPrema",
+     "image": null,
+     "hot": true,
+     "hot_reason": "осталось по одному месту",
+     "keys": [
+      "a2d2a6137c19"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T20:30:01+03:00"
     },
     {
      "key": "cb99243cdf00",
@@ -8595,7 +8704,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-19T16:30:23+03:00",
+     "last_post": "2026-12-19T20:30:01+03:00",
      "events": 175,
      "cats": [
       "craft",
@@ -8611,8 +8720,8 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-19T16:05:41+03:00",
-     "events": 21,
+     "last_post": "2026-12-19T19:31:02+03:00",
+     "events": 22,
      "cats": [
       "watch"
      ],
@@ -8640,8 +8749,8 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-18T16:13:30+03:00",
-     "events": 10,
+     "last_post": "2026-12-19T16:56:24+03:00",
+     "events": 11,
      "cats": [
       "body",
       "circles"
@@ -8813,7 +8922,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-18T21:13:05+03:00",
+     "last_post": "2026-12-19T19:16:16+03:00",
      "events": 3,
      "cats": [
       "dance",
@@ -8854,6 +8963,21 @@
      "known": null,
      "about": "мой канал. он о мероприятиях с моим участием и о некоторых фотовпечатлениях из неповседневной жизни. лс @aleksun_day",
      "image": "https://piofant.github.io/pupa/img/2aff0566c5648771.jpg"
+    },
+    {
+     "title": "Kris | Тантра | Психотерапия",
+     "username": "AradhanaPrema",
+     "kind": "extra",
+     "last_post": "2026-12-19T18:40:45+03:00",
+     "events": 2,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Психолог, Сертифицированный Мастер телесных, психоэнергетических, тантрических практик. 🕉️Групповые трипы 🕉️Индивидуальный коучинг/ психотерапия 🕉️Тантра для пар (искусство близости) 🕉️Тантрический массаж(искусство прикосновений) @KristinaAgahanova",
+     "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
     },
     {
      "title": "Playground.SPb 18+",
@@ -8930,21 +9054,6 @@
      "image": "https://piofant.github.io/pupa/img/b7f9a523c37d9bf0.jpg"
     },
     {
-     "title": "Kris | Тантра | Психотерапия",
-     "username": "AradhanaPrema",
-     "kind": "extra",
-     "last_post": "2026-12-09T11:16:01+03:00",
-     "events": 1,
-     "cats": [
-      "body",
-      "circles"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Психолог, Сертифицированный Мастер телесных, психоэнергетических, тантрических практик. 🕉️Групповые трипы 🕉️Индивидуальный коучинг/ психотерапия 🕉️Тантра для пар (искусство близости) 🕉️Тантрический массаж(искусство прикосновений) @KristinaAgahanova",
-     "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
-    },
-    {
      "title": "SHADOW ECSTATIC DANCE SPB",
      "username": "shadow_ecstatic",
      "kind": "extra",
@@ -8993,7 +9102,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-18T18:19:09+03:00",
+     "last_post": "2026-12-19T18:59:58+03:00",
      "events": 1,
      "cats": [
       "circles"
@@ -9046,6 +9155,21 @@
      "known": null,
      "about": "Театрально-психологическая лаборатория МЕТА ТЕАТР Театр как путь к себе. Здесь где игра рождает глубину 🎭 https://metatheater.ru Тренинги, курсы, прогулки, ретриты и постановки в СПб @Metatheater_bot запись, инфо Основатель, куратор @olia_whynot",
      "image": "https://piofant.github.io/pupa/img/7ba19896093f2699.jpg"
+    },
+    {
+     "title": "Открытый Диктофон | Open mic & Jam",
+     "username": "opendiktofon",
+     "kind": "extra",
+     "last_post": "2026-12-19T19:52:19+03:00",
+     "events": 1,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Музыкальный открытый микрофон и джем каждое воскресенье в рестобаре Глагол",
+     "image": "https://piofant.github.io/pupa/img/4ebccf283ed60e05.jpg"
     },
     {
      "title": "Путь театра | Андрей Черепанов",
@@ -9224,7 +9348,7 @@
      "title": "Play.Primal - праймал в России",
      "username": "primal_events",
      "kind": "folder",
-     "last_post": "2026-11-24T17:13:38+03:00",
+     "last_post": "2026-12-19T18:50:13+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -9363,18 +9487,6 @@
      "known": null,
      "about": "You can view and join @playback_notabene right away.",
      "image": "https://piofant.github.io/pupa/img/feb239ee75f361ba.jpg"
-    },
-    {
-     "title": "Открытый Диктофон | Open mic & Jam",
-     "username": "opendiktofon",
-     "kind": "extra",
-     "last_post": "2026-12-13T20:06:41+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Музыкальный открытый микрофон и джем каждое воскресенье в рестобаре Глагол",
-     "image": "https://piofant.github.io/pupa/img/4ebccf283ed60e05.jpg"
     },
     {
      "title": "Плейбек-театр \"ЭХО\"",
