@@ -723,44 +723,18 @@
      "author": "Путь театра | Андрей Черепанов",
      "author_url": "https://t.me/rabbitholelab",
      "image": "https://piofant.github.io/pupa/img/e7ff20c582a56cfe.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "последний диалог в этом году",
      "keys": [
       "f9ec26f07302",
+      "db2aced6ccde",
+      "bcf7aa8caada",
+      "b6ac39149afe",
+      "ad108d27f64d",
       "c050c0ab60ca"
      ],
      "known": null,
      "about": "Последний в этом году диалог по рекомендациям Дэвида Бома. Сначала чаепитие и разговор о формате диалога, затем мечты и намерения на 2027 год, после — диалог без темы и без оценки.",
-     "found": "2026-12-19T10:00:09+03:00"
-    },
-    {
-     "key": "db2aced6ccde",
-     "title": "Диалог Бома «Говори»: последний в году",
-     "date": "2026-12-19",
-     "time": null,
-     "place": "Лиговский проспект, 83Г",
-     "price": "1000 ₽",
-     "link": "https://t.me/dialogboma/119",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "circles",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Путь театра | Андрей Черепанов",
-     "author_url": "https://t.me/dialogboma",
-     "image": "https://piofant.github.io/pupa/img/d798c33e998212c1.jpg",
-     "hot": true,
-     "hot_reason": "последний диалог в этом году",
-     "keys": [
-      "db2aced6ccde",
-      "bcf7aa8caada",
-      "b6ac39149afe",
-      "ad108d27f64d"
-     ],
-     "known": null,
-     "about": "Открытый Диалог Бома для всех желающих. Сам диалог длится 3 часа, в перерыве праздничное чаепитие. Последний диалог в этом году.",
      "found": "2026-12-11T08:30:00+03:00"
     },
     {
@@ -899,32 +873,6 @@
      "found": "2026-12-19T08:30:13+03:00"
     },
     {
-     "key": "7ce868cdf6c3",
-     "title": "ЧЧЧ — разговорный вечер с настолками",
-     "date": "2026-12-19",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cuddlepiter/5624",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "circles"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/5c33d03b10179f79.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "7ce868cdf6c3"
-     ],
-     "known": null,
-     "about": "Разговорный вечер с настольными играми для тех, кто хочет пообщаться вживую не только о рабочих задачах или увлечённо поиграть в настолки.",
-     "found": "2026-12-19T10:00:09+03:00"
-    },
-    {
      "key": "a4a26c08aab1",
      "title": "ЧЧЧ: разговоры и настолки в Obni(me)",
      "date": "2026-12-19",
@@ -944,7 +892,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "a4a26c08aab1"
+      "a4a26c08aab1",
+      "7ce868cdf6c3"
      ],
      "known": null,
      "about": "Вечер разговоров и настольных игр: общение с живыми людьми на темы не только о работе.",
@@ -1846,11 +1795,13 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "5505e85c4dbc"
+      "5505e85c4dbc",
+      "d2d2267d556b",
+      "2e9061d94b2b"
      ],
      "known": null,
      "about": "Формат для тех, кому нужна большая свобода, чем в обычной обни-встрече: общение, объятия, деликатные поцелуи по взаимному желанию, танцы. Романтический контакт необязателен, можно участвовать как в обычной обни-встрече.",
-     "found": "2026-12-19T09:00:00+03:00"
+     "found": "2026-12-17T19:00:00+03:00"
     },
     {
      "key": "d1c2d62fc608",
@@ -1906,33 +1857,6 @@
      "known": null,
      "about": "Трёхчасовой практический тренинг о сексуальном притяжении: шесть ролевых моделей, смена ролей, парные упражнения, смена партнёров, разные способы флирта и соблазнения.",
      "found": "2026-12-11T16:30:00+03:00"
-    },
-    {
-     "key": "d2d2267d556b",
-     "title": "Нежный романтический кисс-каддл",
-     "date": "2026-12-20",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cuddlepiter/5624",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/5c33d03b10179f79.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "d2d2267d556b",
-      "2e9061d94b2b"
-     ],
-     "known": null,
-     "about": "Кисс-каддл — формат с чуть большей свободой, чем обычная обни-встреча: общение, объятия, танцы, нежные поцелуи по взаимному желанию. Участвовать в романтическом контакте необязательно.",
-     "found": "2026-12-17T19:00:00+03:00"
     },
     {
      "key": "5f7b38282997",
@@ -2013,6 +1937,33 @@
      "known": null,
      "about": "Зимний концерт оркестра Ensemble, Assemble! с хором Lumos. В программе «Полонез» Чайковского, «Зима» Вивальди, новогодний свинг и мелодии из кинофильмов.",
      "found": "2026-12-11T20:30:03+03:00"
+    },
+    {
+     "key": "2724ed1d3eb7",
+     "title": "ОМ × Калимба × Sacred Jam",
+     "date": "2026-12-20",
+     "time": "18:18",
+     "place": "Блохина, 21, м. Спортивная",
+     "price": null,
+     "link": "https://t.me/sacredjam/3991",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "dance"
+     ],
+     "adult": false,
+     "author": "Sacred Jam — междисциплинарный джем",
+     "author_url": "https://t.me/sacredjam",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2724ed1d3eb7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:30:14+03:00"
     },
     {
      "key": "697b4c0e0fd9",
@@ -3676,32 +3627,6 @@
      "found": "2026-11-16T20:30:04+03:00"
     },
     {
-     "key": "176964295bfc",
-     "title": "«Интегральное исчисление» Юхананова",
-     "date": "2026-12-23",
-     "time": null,
-     "place": "Дом Радио",
-     "price": null,
-     "link": "https://t.me/domradio_online/2355",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Дом Радио",
-     "author_url": "https://t.me/domradio_online",
-     "image": "https://piofant.github.io/pupa/img/cfc28212220abec9.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "176964295bfc"
-     ],
-     "known": null,
-     "about": "Показ фильма Бориса Юхананова «Интегральное исчисление» на большом экране в Доме Радио. Кинопрограмму курирует Сергей Дёшин. Фильм описан как двухактное зеркало театрального мегапроекта «МИР РИМ».",
-     "found": "2026-12-19T09:00:00+03:00"
-    },
-    {
      "key": "0c4288baca9f",
      "title": "Интегральное исчисление, фильм 1: «Узоры интеграла»",
      "date": "2026-12-23",
@@ -3726,7 +3651,8 @@
       "0ebc281fe77c",
       "56ba2ddbd31a",
       "ddc78d41c709",
-      "17881d7f2794"
+      "17881d7f2794",
+      "176964295bfc"
      ],
      "known": null,
      "about": "Показ первого фильма диптиха Бориса Юхананова «Интегральное исчисление» в Доме Радио. В диптихе смешаны тексты Шекспира, Данте, Замятина, Троцкого и Арто.",
@@ -4617,6 +4543,33 @@
      "known": null,
      "about": "Занятие скетчинг-клуба: зарисовки предметов, людей, архитектуры по заданиям, на каждой встрече новая тема. Подходит при минимальной подготовке, нужны скетчбук и карандаш или ручка.",
      "found": "2026-11-29T20:30:03+03:00"
+    },
+    {
+     "key": "9bef95142e6c",
+     "title": "Ридинг «Танцевать и наблюдать»: Йерун Питерс",
+     "date": "2026-12-25",
+     "time": "19:30",
+     "place": "Кафе «Завтра», ул. Декабристов, 55",
+     "price": "600 ₽",
+     "link": "https://brovka-2026.timepad.ru/event/4367854/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://brovka-2026.timepad.ru/event/4367854/",
+     "cats": [
+      "circles",
+      "dance"
+     ],
+     "adult": false,
+     "author": "бровка",
+     "author_url": "https://brovka-2026.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/507bd2542d1b3c2d.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9bef95142e6c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:30:14+03:00"
     },
     {
      "key": "60276e8bc814",
@@ -5726,6 +5679,33 @@
      "found": "2026-12-12T16:30:03+03:00"
     },
     {
+     "key": "2e87cf1c7fd2",
+     "title": "Предновогодний Чайный Челлендж с гитарой",
+     "date": "2026-12-27",
+     "time": "17:00",
+     "place": "Зеленогорская, 4",
+     "price": "донейшн",
+     "link": "https://t.me/aleksun_days/500",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "calm",
+      "music"
+     ],
+     "adult": false,
+     "author": "aleksun_days (Тропа)",
+     "author_url": "https://t.me/aleksun_days",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2e87cf1c7fd2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:30:14+03:00"
+    },
+    {
      "key": "f46dcd6f96ce",
      "title": "Джем с Ладушкой в Доме44",
      "date": "2026-12-27",
@@ -6230,6 +6210,32 @@
      "found": "2026-12-03T12:30:13+03:00"
     },
     {
+     "key": "31662b364c26",
+     "title": "Психодраматический коллаж",
+     "date": "2026-12-27",
+     "time": "16:00",
+     "place": "культурное пространство «Ателье», ул. Достоевского, 23",
+     "price": "1200 ₽",
+     "link": "https://shkola-bespoleznoy-kultur.timepad.ru/event/4368652/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://shkola-bespoleznoy-kultur.timepad.ru/event/4368652/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Школа бесполезной культуры",
+     "author_url": "https://shkola-bespoleznoy-kultur.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/1eebca363c7fea5a.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "31662b364c26"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:30:14+03:00"
+    },
+    {
      "key": "166a80a94681",
      "title": "Соломенный «паук» Himmeli",
      "date": "2026-12-27",
@@ -6254,6 +6260,32 @@
      "known": null,
      "about": "Мастер-класс по изготовлению рождественского соломенного «паука» Himmeli, объёмного геометрического украшения из соломенных трубочек. Материалы и инструменты включены.",
      "found": "2026-12-15T20:30:13+03:00"
+    },
+    {
+     "key": "989934504c09",
+     "title": "Лекция об экспедиции Франклина",
+     "date": "2026-12-28",
+     "time": "18:30",
+     "place": "Открытая гостиная",
+     "price": null,
+     "link": "https://t.me/open_living/3285",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Гостиная: открыто",
+     "author_url": "https://t.me/open_living",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "989934504c09"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:30:14+03:00"
     },
     {
      "key": "7c5bbd31615a",
@@ -8376,8 +8408,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-19T08:30:13+03:00",
-     "events": 170,
+     "last_post": "2026-12-19T12:30:14+03:00",
+     "events": 172,
      "cats": [
       "craft",
       "watch",
@@ -8392,7 +8424,7 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-18T20:15:42+03:00",
+     "last_post": "2026-12-19T10:15:22+03:00",
      "events": 19,
      "cats": [
       "watch",
@@ -8419,21 +8451,6 @@
      "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
-     "title": "Дом Радио",
-     "username": "domradio_online",
-     "kind": "folder",
-     "last_post": "2026-12-18T19:04:05+03:00",
-     "events": 11,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
-     "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
-    },
-    {
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
@@ -8449,10 +8466,40 @@
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
+     "title": "Гостиная: открыто",
+     "username": "open_living",
+     "kind": "folder",
+     "last_post": "2026-12-19T11:45:52+03:00",
+     "events": 10,
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
+     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
+    },
+    {
+     "title": "Дом Радио",
+     "username": "domradio_online",
+     "kind": "folder",
+     "last_post": "2026-12-18T19:04:05+03:00",
+     "events": 10,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
+     "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
+    },
+    {
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-18T20:19:34+03:00",
+     "last_post": "2026-12-19T10:40:24+03:00",
      "events": 10,
      "cats": [
       "theatre",
@@ -8462,37 +8509,6 @@
      "known": null,
      "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
      "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
-    },
-    {
-     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "username": "cuddlepiter",
-     "kind": "folder",
-     "last_post": "2026-12-17T17:23:58+03:00",
-     "events": 9,
-     "cats": [
-      "body",
-      "circles",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
-     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
-    },
-    {
-     "title": "Гостиная: открыто",
-     "username": "open_living",
-     "kind": "folder",
-     "last_post": "2026-12-18T11:39:01+03:00",
-     "events": 9,
-     "cats": [
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
-     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
      "title": "Ecstatic Dance Spb",
@@ -8509,6 +8525,22 @@
      "known": null,
      "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
      "image": "https://piofant.github.io/pupa/img/5248f7c5906505d7.jpg"
+    },
+    {
+     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "username": "cuddlepiter",
+     "kind": "folder",
+     "last_post": "2026-12-17T17:23:58+03:00",
+     "events": 7,
+     "cats": [
+      "body",
+      "music",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
+     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
      "title": "Канал Just Friends коммьюнити",
@@ -8623,6 +8655,37 @@
      "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
     },
     {
+     "title": "aleksun_days (Тропа)",
+     "username": "aleksun_days",
+     "kind": "folder",
+     "last_post": "2026-12-19T09:55:47+03:00",
+     "events": 2,
+     "cats": [
+      "calm",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "мой канал. он о мероприятиях с моим участием и о некоторых фотовпечатлениях из неповседневной жизни. лс @aleksun_day",
+     "image": "https://piofant.github.io/pupa/img/2aff0566c5648771.jpg"
+    },
+    {
+     "title": "Sacred Jam — междисциплинарный джем",
+     "username": "sacredjam",
+     "kind": "extra",
+     "last_post": "2026-12-19T12:18:04+03:00",
+     "events": 2,
+     "cats": [
+      "music",
+      "dance",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Мой путь: https://t.me/sacredjam/3528 Междисциплинарный джем Синтез всех видов искусств через настоящий момент Ремонтники реальности забыли что они ремонтники и у них украли инструменты. Им нужно вспомнить кто они, найти свои инструменты и заняться делом",
+     "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
+    },
+    {
      "title": "Випассана СПб",
      "username": "spb_vipassana",
      "kind": "folder",
@@ -8649,20 +8712,6 @@
      "known": "КИ по средам",
      "about": "12-13 декабря Интенсив! Годовая программа интенсивов, классов и джемов ci-spb.ru",
      "image": "https://piofant.github.io/pupa/img/112c5b8ccb1f0978.jpg"
-    },
-    {
-     "title": "aleksun_days (Тропа)",
-     "username": "aleksun_days",
-     "kind": "folder",
-     "last_post": "2026-12-12T09:47:43+03:00",
-     "events": 1,
-     "cats": [
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "мой канал. он о мероприятиях с моим участием и о некоторых фотовпечатлениях из неповседневной жизни. лс @aleksun_day",
-     "image": "https://piofant.github.io/pupa/img/2aff0566c5648771.jpg"
     },
     {
      "title": "Improv Life",
@@ -8709,22 +8758,6 @@
      "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
     },
     {
-     "title": "Sacred Jam — междисциплинарный джем",
-     "username": "sacredjam",
-     "kind": "extra",
-     "last_post": "2026-12-17T00:05:01+03:00",
-     "events": 1,
-     "cats": [
-      "dance",
-      "music",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Мой путь: https://t.me/sacredjam/3528 Междисциплинарный джем Синтез всех видов искусств через настоящий момент Ремонтники реальности забыли что они ремонтники и у них украли инструменты. Им нужно вспомнить кто они, найти свои инструменты и заняться делом",
-     "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
-    },
-    {
      "title": "SHADOW ECSTATIC DANCE SPB",
      "username": "shadow_ecstatic",
      "kind": "extra",
@@ -8752,21 +8785,6 @@
      "known": null,
      "about": "Это канал моего творчества и большого проекта, к которому я шёл всю жизнь. Это место наполнено жизнью, искусством и чувствами. По вопросам и предложениям: @autograph_art ул. Некрасова 3-5в, АТС 4 этаж Вт, Чт, Пт, Сб, Вс 14:00-21:",
      "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
-    },
-    {
-     "title": "ГОВОРИ",
-     "username": "dialogboma",
-     "kind": "extra",
-     "last_post": "2026-12-17T12:38:51+03:00",
-     "events": 1,
-     "cats": [
-      "circles",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Исследование процесса мышления путём диалога. На основе методов, разработанных квантовым физиком Дэвидом Бомом. Живые встречи. Следите за расписанием. Куратор проекта — Андрей Черепанов @cherepashka",
-     "image": "https://piofant.github.io/pupa/img/389b2826700d0759.jpg"
     },
     {
      "title": "Импров+",
@@ -9074,6 +9092,18 @@
      "known": null,
      "about": "Канал душевных атмосферных гитарных встреч в СПб✨ Чатик 👉 https://t.me/gitarniki_spb_chat",
      "image": "https://piofant.github.io/pupa/img/2cac24f31b70f4f1.jpg"
+    },
+    {
+     "title": "ГОВОРИ",
+     "username": "dialogboma",
+     "kind": "extra",
+     "last_post": "2026-12-17T12:38:51+03:00",
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null,
+     "about": "Исследование процесса мышления путём диалога. На основе методов, разработанных квантовым физиком Дэвидом Бомом. Живые встречи. Следите за расписанием. Куратор проекта — Андрей Черепанов @cherepashka",
+     "image": "https://piofant.github.io/pupa/img/389b2826700d0759.jpg"
     },
     {
      "title": "Дом Сердца",
