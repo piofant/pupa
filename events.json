@@ -1776,6 +1776,33 @@
      "found": "2026-12-14T08:30:00+03:00"
     },
     {
+     "key": "d0fcbe98b77a",
+     "title": "Новогодняя CFNM-вечеринка",
+     "date": "2026-12-20",
+     "time": "19:00",
+     "place": "лофт в историческом центре СПб",
+     "price": "дамы 2500 ₽, джентльмены 4500 ₽, наблюдатель 12000 ₽",
+     "link": "https://t.me/playground_spb/4416",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "author": "Playground.SPb 18+",
+     "author_url": "https://t.me/playground_spb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовая вечеринка, до 40 человек",
+     "keys": [
+      "d0fcbe98b77a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:30:23+03:00"
+    },
+    {
      "key": "5505e85c4dbc",
      "title": "Obni(me): нежный кисс-каддл",
      "date": "2026-12-20",
@@ -2369,6 +2396,7 @@
       "c006d93a3fa8",
       "0f1ba74c2439",
       "34269e787415",
+      "dfa273a19398",
       "8ea604de5d75"
      ],
      "known": null,
@@ -2616,6 +2644,33 @@
      "known": null,
      "about": "Спектакль по пьесе Томаша Мана о семье после трагических событий. Герои произносят реплики в пустоту, обращаясь к невидимому судье. Режиссёр Екатерина Ковалева, 1 ч 20 мин без антракта.",
      "found": "2026-12-17T16:30:13+03:00"
+    },
+    {
+     "key": "160742baa388",
+     "title": "Спектакль по мотивам Островского",
+     "date": "2026-12-20",
+     "time": "18:00",
+     "place": "«АртРазБег», ул. Савушкина, 139",
+     "price": "бесплатно",
+     "link": "https://pkcentr.timepad.ru/event/4368043/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pkcentr.timepad.ru/event/4368043/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "СПб ГБУ «Приморский культурный центр»",
+     "author_url": "https://pkcentr.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/9985b9b009f04b5f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "160742baa388"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:30:23+03:00"
     },
     {
      "key": "cdfc0a9fe699",
@@ -3115,6 +3170,33 @@
      "known": null,
      "about": "Мастер-класс по росписи ёлочных игрушек: белым гипсовым заготовкам в виде козлят подбирают цвета и добавляют детали.",
      "found": "2026-12-16T12:30:03+03:00"
+    },
+    {
+     "key": "16274f01315b",
+     "title": "Мастер-класс по написанию сказки",
+     "date": "2026-12-21",
+     "time": "19:00",
+     "place": "Московский Рынок, Решетникова 12",
+     "price": "бесплатно",
+     "link": "https://moskovskiy-rynok.timepad.ru/event/4355240/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://moskovskiy-rynok.timepad.ru/event/4355240/",
+     "cats": [
+      "craft",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Московский Рынок",
+     "author_url": "https://moskovskiy-rynok.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b9572e3c41c586c2.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "16274f01315b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:30:23+03:00"
     },
     {
      "key": "3ea8f129af51",
@@ -3876,6 +3958,58 @@
      "found": "2026-12-08T12:30:00+03:00"
     },
     {
+     "key": "98e897e934d3",
+     "title": "Мастер-класс по керамике: тарелка «кружево»",
+     "date": "2026-12-24",
+     "time": "17:00",
+     "place": "пространство «Лепота», Суворовский пр., 33",
+     "price": "1800 ₽",
+     "link": "https://t.me/triglinki/10902",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "98e897e934d3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:30:23+03:00"
+    },
+    {
+     "key": "acf53e0d6760",
+     "title": "Мастер-класс по керамике: тарелка «кружево» (второй сеанс)",
+     "date": "2026-12-24",
+     "time": "19:00",
+     "place": "пространство «Лепота», Суворовский пр., 33",
+     "price": "1800 ₽",
+     "link": "https://t.me/triglinki/10902",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "acf53e0d6760"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:30:23+03:00"
+    },
+    {
      "key": "f84718b7a2f9",
      "title": "Интегральное исчисление, фильм 2: «Гелиогабал»",
      "date": "2026-12-24",
@@ -4543,6 +4677,32 @@
      "known": null,
      "about": "Занятие скетчинг-клуба: зарисовки предметов, людей, архитектуры по заданиям, на каждой встрече новая тема. Подходит при минимальной подготовке, нужны скетчбук и карандаш или ручка.",
      "found": "2026-11-29T20:30:03+03:00"
+    },
+    {
+     "key": "f07a9251afb3",
+     "title": "Мастер-класс по цианотипии",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "place": "Московский Рынок, Решетникова 12",
+     "price": "бесплатно",
+     "link": "https://moskovskiy-rynok.timepad.ru/event/4363022/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://moskovskiy-rynok.timepad.ru/event/4363022/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Московский Рынок",
+     "author_url": "https://moskovskiy-rynok.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/ce534df21c77a572.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f07a9251afb3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:30:23+03:00"
     },
     {
      "key": "9bef95142e6c",
@@ -6888,6 +7048,33 @@
      "found": "2026-12-17T12:30:00+03:00"
     },
     {
+     "key": "491fdaffc2da",
+     "title": "Йога и баня в Лисьем Носу",
+     "date": "2027-01-04",
+     "time": "16:00",
+     "place": "Йога Курорт, Лисий Нос",
+     "price": "9000 ₽ (8500 ₽ для учеников центра)",
+     "link": "https://t.me/totyoga/3094",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "calm",
+      "body"
+     ],
+     "adult": false,
+     "author": "ТОТ ЙОГА ЦЕНТР",
+     "author_url": "https://t.me/totyoga",
+     "image": null,
+     "hot": true,
+     "hot_reason": "всего 10 мест, разовый формат",
+     "keys": [
+      "491fdaffc2da"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T16:30:23+03:00"
+    },
+    {
      "key": "682f93ec4f66",
      "title": "Тантрический ретрит «В кругу своих»",
      "date": "2027-01-04",
@@ -8408,8 +8595,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-19T12:30:14+03:00",
-     "events": 172,
+     "last_post": "2026-12-19T16:30:23+03:00",
+     "events": 175,
      "cats": [
       "craft",
       "watch",
@@ -8424,11 +8611,10 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-19T10:15:22+03:00",
-     "events": 19,
+     "last_post": "2026-12-19T16:05:41+03:00",
+     "events": 21,
      "cats": [
-      "watch",
-      "circles"
+      "watch"
      ],
      "adult": false,
      "known": null,
@@ -8499,7 +8685,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-19T10:40:24+03:00",
+     "last_post": "2026-12-19T16:08:18+03:00",
      "events": 10,
      "cats": [
       "theatre",
@@ -8563,7 +8749,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-18T13:23:25+03:00",
+     "last_post": "2026-12-19T16:28:49+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -8590,6 +8776,22 @@
      "known": null,
      "about": "Экосистема игровых развивающих мероприятий в разных городах России. Чаты сообщества Play.Event: @playevent_chat Менеджер: @playevent_manager",
      "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
+    },
+    {
+     "title": "ТОТ ЙОГА ЦЕНТР",
+     "username": "totyoga",
+     "kind": "extra",
+     "last_post": "2026-12-19T14:18:14+03:00",
+     "events": 4,
+     "cats": [
+      "body",
+      "calm",
+      "dance"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
+     "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
     },
     {
      "title": "Дом 44 | События",
@@ -8639,22 +8841,6 @@
      "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
     },
     {
-     "title": "ТОТ ЙОГА ЦЕНТР",
-     "username": "totyoga",
-     "kind": "extra",
-     "last_post": "2026-12-18T17:04:01+03:00",
-     "events": 3,
-     "cats": [
-      "body",
-      "dance",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
-     "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
-    },
-    {
      "title": "aleksun_days (Тропа)",
      "username": "aleksun_days",
      "kind": "folder",
@@ -8668,6 +8854,21 @@
      "known": null,
      "about": "мой канал. он о мероприятиях с моим участием и о некоторых фотовпечатлениях из неповседневной жизни. лс @aleksun_day",
      "image": "https://piofant.github.io/pupa/img/2aff0566c5648771.jpg"
+    },
+    {
+     "title": "Playground.SPb 18+",
+     "username": "playground_spb",
+     "kind": "folder",
+     "last_post": "2026-12-19T15:10:03+03:00",
+     "events": 2,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Внимание! 18+ Подписываясь на канал, Вы подтверждаете, что Вам есть 18. Канал клуба Playground (СПб). Новости и анонсы мероприятий🤗 Бот @playgroundclub_bot Запись: @pg_manager Инфо: www.vk.com/playground_public @playground_info #сообщения #анонсы",
+     "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
     },
     {
      "title": "Sacred Jam — междисциплинарный джем",
@@ -8744,24 +8945,10 @@
      "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
     },
     {
-     "title": "Playground.SPb 18+",
-     "username": "playground_spb",
-     "kind": "folder",
-     "last_post": "2026-12-18T18:34:17+03:00",
-     "events": 1,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Внимание! 18+ Подписываясь на канал, Вы подтверждаете, что Вам есть 18. Канал клуба Playground (СПб). Новости и анонсы мероприятий🤗 Бот @playgroundclub_bot Запись: @pg_manager Инфо: www.vk.com/playground_public @playground_info #сообщения #анонсы",
-     "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
-    },
-    {
      "title": "SHADOW ECSTATIC DANCE SPB",
      "username": "shadow_ecstatic",
      "kind": "extra",
-     "last_post": "2026-12-17T20:42:32+03:00",
+     "last_post": "2026-12-19T12:43:20+03:00",
      "events": 1,
      "cats": [
       "dance",
@@ -8923,7 +9110,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-17T21:05:35+03:00",
+     "last_post": "2026-12-19T16:08:29+03:00",
      "events": 1,
      "cats": [
       "watch",
