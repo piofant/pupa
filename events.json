@@ -10711,6 +10711,32 @@
      "found": "2026-12-14T12:45:01+03:00"
     },
     {
+     "key": "f5f1a9ea41e8",
+     "title": "Класс и джем по контактной импровизации",
+     "date": "2026-12-20",
+     "time": "19:00",
+     "place": "Москва, Доброслободская 3, 5-й подъезд, 3-й этаж",
+     "price": "1600 ₽ класс+джем, 700 ₽ только джем",
+     "link": "https://t.me/cimsk/7589",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f5f1a9ea41e8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:45:00+03:00"
+    },
+    {
      "key": "df2242ce45b0",
      "title": "КИ-джем в Басманове",
      "date": "2026-12-20",
@@ -11392,6 +11418,59 @@
      "found": "2026-12-16T16:45:08+03:00"
     },
     {
+     "key": "9a00d7521f7d",
+     "title": "Итоги года в танцевальном зале",
+     "date": "2026-12-20",
+     "time": "15:15",
+     "place": "Москва, Спасский тупик, 8, стр. 1",
+     "price": "990 ₽",
+     "link": "https://milana-revazova.timepad.ru/event/4367932/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://milana-revazova.timepad.ru/event/4367932/",
+     "cats": [
+      "dance",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Ретриты и телесные практики l Милана Ревазова",
+     "author_url": "https://milana-revazova.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/da423095f6e4c76f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9a00d7521f7d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:45:00+03:00"
+    },
+    {
+     "key": "cae5d9047167",
+     "title": "Мастер-класс: ключница из натуральной кожи",
+     "date": "2026-12-20",
+     "time": "16:00",
+     "place": "Москва, ул. Ремизова, 10, Галерея «Нагорная»",
+     "price": "бесплатно",
+     "link": "https://galereya-nagornaya-event.timepad.ru/event/4367325/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://galereya-nagornaya-event.timepad.ru/event/4367325/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Галерея Нагорная",
+     "author_url": "https://galereya-nagornaya-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b4bc55b7fec8b83d.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cae5d9047167"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:45:00+03:00"
+    },
+    {
      "key": "d62ce94366fa",
      "title": "Тренинг «Приручи конфликт»: кто кому чего не должен",
      "date": "2026-12-20",
@@ -11630,34 +11709,6 @@
      "found": "2026-12-06T20:45:00+03:00"
     },
     {
-     "key": "8af6c6d9d78d",
-     "title": "Крафт рейв: время волшебства",
-     "date": "2026-12-21",
-     "time": "16:00",
-     "place": "Резиденция на Чистых",
-     "price": null,
-     "link": "https://t.me/residencia_chistych/191",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "craft",
-      "dance",
-      "music"
-     ],
-     "adult": false,
-     "author": "Резиденция на Чистых",
-     "author_url": "https://t.me/residencia_chistych",
-     "image": "https://piofant.github.io/pupa/img/a9cabccf38fa5681.jpg",
-     "hot": true,
-     "hot_reason": "раз в год, в солнцестояние",
-     "keys": [
-      "8af6c6d9d78d"
-     ],
-     "known": null,
-     "about": "Творческий вечер к зимнему солнцестоянию. В мастерских делают ёлочные игрушки, свечи из вощины, открытки, материалы выдают. Есть чайная зона, DJ- и VJ-сеты Marc the Moment и живые выступления.",
-     "found": "2026-12-17T08:45:03+03:00"
-    },
-    {
      "key": "19ce89a9a204",
      "title": "Ботанический новогодний декор: венки и гирлянды",
      "date": "2026-12-21",
@@ -11818,6 +11869,35 @@
      "known": null,
      "about": "Спектакль театральной студии «Сцена без правил» о жизни и творчестве художника Уильяма Тёрнера, его детстве и расцвете таланта. Автор и режиссёр — Виктор Алфёров, в составе девять актёров.",
      "found": "2026-12-09T16:45:09+03:00"
+    },
+    {
+     "key": "a92ce0906e1a",
+     "title": "Крафт-рейв в день солнцестояния",
+     "date": "2026-12-21",
+     "time": "16:00",
+     "place": "Москва, Мясницкая 24/7 с1",
+     "price": "1200–3690 ₽",
+     "link": "https://artel-moment.timepad.ru/event/4362999/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://artel-moment.timepad.ru/event/4362999/",
+     "cats": [
+      "craft",
+      "dance",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Артель Момент",
+     "author_url": "https://artel-moment.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a9cabccf38fa5681.jpg",
+     "hot": true,
+     "hot_reason": "разовый крафт-рейв в солнцестояние",
+     "keys": [
+      "a92ce0906e1a",
+      "8af6c6d9d78d"
+     ],
+     "known": null,
+     "about": "Творческий вечер к зимнему солнцестоянию. В мастерских делают ёлочные игрушки, свечи из вощины, открытки, материалы выдают. Есть чайная зона, DJ- и VJ-сеты Marc the Moment и живые выступления.",
+     "found": "2026-12-17T08:45:03+03:00"
     },
     {
      "key": "13e159aa038e",
@@ -12797,6 +12877,32 @@
      "known": null,
      "about": "Мастер-класс по сборке рождественской композиции в коробке из хвои, шишек, декора и лент. Мастер показывает приёмы, опыт во флористике не нужен.",
      "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
+     "key": "9f34ec661559",
+     "title": "Стендап в Панчо",
+     "date": "2026-12-24",
+     "time": "19:30",
+     "place": "Москва, Большая Якиманка, 52 (ресторан Панчо Вилла)",
+     "price": "бесплатно",
+     "link": "https://stendap-tsekh.timepad.ru/event/4367917/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://stendap-tsekh.timepad.ru/event/4367917/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Стендап Цех",
+     "author_url": "https://stendap-tsekh.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/45e25901e4bec6c9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9f34ec661559"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:45:00+03:00"
     },
     {
      "key": "bdae352c61b7",
@@ -14224,7 +14330,7 @@
      "date": "2026-12-27",
      "time": "17:00",
      "place": "Пространство Нора",
-     "price": null,
+     "price": "6500 ₽",
      "link": "https://t.me/da_budet_cuddle/1899",
      "source": "Пост в канале",
      "signup_url": null,
@@ -14244,7 +14350,8 @@
       "650b5d5e7e20",
       "113d51ae5572",
       "84a8067795b1",
-      "ef14846a2a45"
+      "ef14846a2a45",
+      "0009c104fc71"
      ],
      "known": null,
      "about": null,
@@ -16169,6 +16276,58 @@
      "found": "2026-11-22T08:45:00+03:00"
     },
     {
+     "key": "1a51800faf5a",
+     "title": "МАК-девичник «Рождественская сказка» (Москва)",
+     "date": "2027-01-06",
+     "time": "16:00",
+     "place": "Москва, м. Павелецкая, ул. Кожевническая 1, с1",
+     "price": "2500 ₽",
+     "link": "https://tsentr-psikhologii-vremya.timepad.ru/event/4368524/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tsentr-psikhologii-vremya.timepad.ru/event/4368524/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Центр психологии ВРЕМЯ",
+     "author_url": "https://tsentr-psikhologii-vremya.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/07f2ee5b5b130a84.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1a51800faf5a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:45:00+03:00"
+    },
+    {
+     "key": "8f184295b4ca",
+     "title": "МАК-девичник «Рождественская сказка» (Домодедово)",
+     "date": "2027-01-08",
+     "time": "16:00",
+     "place": "Домодедово, ул. Дружбы, 2, корп. 1",
+     "price": "2500 ₽",
+     "link": "https://tsentr-psikhologii-vremya.timepad.ru/event/4368524/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tsentr-psikhologii-vremya.timepad.ru/event/4368524/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Центр психологии ВРЕМЯ",
+     "author_url": "https://tsentr-psikhologii-vremya.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/07f2ee5b5b130a84.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8f184295b4ca"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:45:00+03:00"
+    },
+    {
      "key": "f0bc1b85405f",
      "title": "Открытая сцена Школы Бурлеска",
      "date": "2027-01-09",
@@ -16646,6 +16805,33 @@
      "found": "2026-12-15T20:45:00+03:00"
     },
     {
+     "key": "d2be48cbe9be",
+     "title": "Арт-терапия: знакомство с внутренним Я",
+     "date": "2027-01-17",
+     "time": "15:00",
+     "place": "Москва, Ленинский проспект, 127, библиотека 169",
+     "price": "бесплатно",
+     "link": "https://biblioteka-169.timepad.ru/event/4367312/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-169.timepad.ru/event/4367312/",
+     "cats": [
+      "craft",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Библиотека 169 \"Проспект\"",
+     "author_url": "https://biblioteka-169.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/692a683f51eb8002.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d2be48cbe9be"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:45:00+03:00"
+    },
+    {
      "key": "b9ff65656d0b",
      "title": "Трансформационная игра «Билет в новую жизнь»",
      "date": "2027-01-17",
@@ -16670,6 +16856,32 @@
      "known": null,
      "about": "Трансформационная игра: участники исследуют 10 сфер жизни, выявляют убеждения и сценарии, мешающие переменам, и оформляют свой «Билет в новую жизнь» с первыми шагами и действием на ближайшие 48 часов.",
      "found": "2026-12-17T16:45:00+03:00"
+    },
+    {
+     "key": "72dd7f39f74c",
+     "title": "Спектакль «Александр III»",
+     "date": "2027-01-17",
+     "time": "17:00",
+     "place": "Москва, ВДНХ, проспект Мира 119 стр. 6, павильон «Абхазия»",
+     "price": "1500 ₽",
+     "link": "https://alexandr3.timepad.ru/event/4367374/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://alexandr3.timepad.ru/event/4367374/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "ИП Лебедев Никита Константинович",
+     "author_url": "https://alexandr3.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a1bbaa38999c91b5.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "72dd7f39f74c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:45:00+03:00"
     },
     {
      "key": "ba11cd2a688b",
@@ -17149,6 +17361,32 @@
      "found": "2026-12-15T20:45:00+03:00"
     },
     {
+     "key": "8c4d9a483dd5",
+     "title": "Концерт «Мой голос»",
+     "date": "2027-01-23",
+     "time": "18:00",
+     "place": "Москва, ул. Ильинка, 4",
+     "price": "1500 ₽",
+     "link": "https://yunyy-artist-event.timepad.ru/event/4368051/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://yunyy-artist-event.timepad.ru/event/4368051/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "ООО ЮНЫЙ АРТИСТ",
+     "author_url": "https://yunyy-artist-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/f6c51ffe28084ac9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8c4d9a483dd5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-19T12:45:00+03:00"
+    },
+    {
      "key": "fc373543a6c4",
      "title": "Фестиваль трансформационных игр ЗвезДА",
      "date": "2027-01-24",
@@ -17471,8 +17709,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-19T08:45:00+03:00",
-     "events": 216,
+     "last_post": "2026-12-19T12:45:00+03:00",
+     "events": 225,
      "cats": [
       "craft",
       "watch"
@@ -17486,8 +17724,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-18T17:05:45+03:00",
-     "events": 31,
+     "last_post": "2026-12-19T10:07:51+03:00",
+     "events": 32,
      "cats": [
       "dance",
       "body"
@@ -17513,21 +17751,6 @@
      "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
     },
     {
-     "title": "Резиденция на Чистых",
-     "username": "residencia_chistych",
-     "kind": "extra",
-     "last_post": "2026-12-18T20:02:16+03:00",
-     "events": 7,
-     "cats": [
-      "circles",
-      "body"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Место, где встречают своих Для записи и по вопросам @residence_me IG: @residence_me_",
-     "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
-    },
-    {
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
@@ -17542,10 +17765,25 @@
      "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
     },
     {
+     "title": "Резиденция на Чистых",
+     "username": "residencia_chistych",
+     "kind": "extra",
+     "last_post": "2026-12-18T20:02:16+03:00",
+     "events": 6,
+     "cats": [
+      "circles",
+      "body"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Место, где встречают своих Для записи и по вопросам @residence_me IG: @residence_me_",
+     "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
+    },
+    {
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-18T22:34:14+03:00",
+     "last_post": "2026-12-19T12:00:39+03:00",
      "events": 5,
      "cats": [
       "craft",
