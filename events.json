@@ -8179,7 +8179,8 @@
       "480463f6c471",
       "01e4c7c41592",
       "e006b7508657",
-      "934e2b78d3d6"
+      "934e2b78d3d6",
+      "69d204bf529a"
      ],
      "known": null,
      "about": "Трагикомедия о людях, которые не умеют обращаться со своими чувствами. Главный герой Илья Громов провоцирует конфликты, чтобы заглушить боль. В спектакле будет сцена драки за праздничным столом.",
@@ -8212,32 +8213,6 @@
      "found": "2026-12-16T16:45:08+03:00"
     },
     {
-     "key": "a02a68f5d647",
-     "title": "КИ-класс «Скользящие истории»",
-     "date": "2026-12-20",
-     "time": "19:00",
-     "place": "центр Басманов",
-     "price": null,
-     "link": "https://t.me/cimsk/7562",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/32c5fba9130cf9ef.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "a02a68f5d647"
-     ],
-     "known": null,
-     "about": "Класс по контактной импровизации с Ксенией Исаевой, после него джем. Для всех уровней подготовки.",
-     "found": "2026-12-14T12:45:01+03:00"
-    },
-    {
      "key": "f5f1a9ea41e8",
      "title": "Класс и джем по контактной импровизации",
      "date": "2026-12-20",
@@ -8257,11 +8232,12 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "f5f1a9ea41e8"
+      "f5f1a9ea41e8",
+      "a02a68f5d647"
      ],
      "known": null,
      "about": "Класс по контактной импровизации и джем. Тема класса — скольжение: как оно помогает в контакте и движении в пространстве, качество скольжения-трения в танце. Класс в 19:00, джем с 20:30 до 22:30.",
-     "found": "2026-12-19T12:45:00+03:00"
+     "found": "2026-12-14T12:45:01+03:00"
     },
     {
      "key": "df2242ce45b0",
@@ -8288,6 +8264,32 @@
      "known": null,
      "about": "Джем по контактной импровизации после класса Ксении Исаевой «Скользящие истории». Для всех уровней подготовки.",
      "found": "2026-12-14T12:45:01+03:00"
+    },
+    {
+     "key": "637a4893f4e9",
+     "title": "Стендап на Нижней сцене",
+     "date": "2026-12-20",
+     "time": null,
+     "place": "Дом винтажной музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7323",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "637a4893f4e9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-20T16:45:00+03:00"
     },
     {
      "key": "6c2e287f2f3c",
@@ -10223,18 +10225,19 @@
      "found": "2026-12-06T14:34:23+03:00"
     },
     {
-     "key": "44e44c6b4759",
-     "title": "Стихуй",
+     "key": "e902301303c4",
+     "title": "Стихуй: импровизационное стихошоу",
      "date": "2026-12-24",
-     "time": null,
-     "place": null,
+     "time": "21:15",
+     "place": "the H.O.L.E., ул. Маросейка, 2/15с1",
      "price": "платный вход",
-     "link": "https://t.me/shamina_sharit/3841",
+     "link": "https://t.me/shamina_sharit/3881",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "circles",
-      "watch"
+      "theatre",
+      "watch",
+      "circles"
      ],
      "adult": false,
      "author": "Шамина шарит — дайджест импрова",
@@ -10243,6 +10246,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "e902301303c4",
       "44e44c6b4759"
      ],
      "known": null,
@@ -10626,6 +10630,32 @@
      "known": null,
      "about": "Камерная китайская чайная церемония: коллекционные сорта чая, заваривание методом Гун Фу Ча, традиционная посуда. Форматы разные: от дегустации до тематических церемоний с личным запросом.",
      "found": "2026-12-07T12:45:01+03:00"
+    },
+    {
+     "key": "97483d5ee188",
+     "title": "Мастер-класс по упаковке подарков",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "place": "магазин «Флаувау», ул. Мясницкая, 14/2 с.1",
+     "price": "1500 ₽",
+     "link": "https://flauvau.timepad.ru/event/4369190/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://flauvau.timepad.ru/event/4369190/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Флаувау",
+     "author_url": "https://flauvau.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/319bd4ed0536cd20.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "97483d5ee188"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-20T16:45:00+03:00"
     },
     {
      "key": "dc1e423e5617",
@@ -11698,6 +11728,32 @@
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
+     "key": "c24c52eaca7d",
+     "title": "Мастер-класс по упаковке подарков",
+     "date": "2026-12-26",
+     "time": "19:00",
+     "place": "магазин «Флаувау», ул. Мясницкая, 14/2 с.1",
+     "price": "1500 ₽",
+     "link": "https://flauvau.timepad.ru/event/4369190/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://flauvau.timepad.ru/event/4369190/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Флаувау",
+     "author_url": "https://flauvau.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/319bd4ed0536cd20.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c24c52eaca7d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-20T16:45:00+03:00"
+    },
+    {
      "key": "c95b71c05e10",
      "title": "Мастер-класс: бархатный шар с новогодним декором",
      "date": "2026-12-26",
@@ -12638,6 +12694,32 @@
      "known": null,
      "about": "Составление Карты желаний на 2027 год по системе фен-шуй: сетка Ба-Гуа, 12 желаний по месяцам в настоящем времени, распределение по секторам, фото в центре, символ Огненной Козы в секторе мудрости.",
      "found": "2026-12-04T20:45:00+03:00"
+    },
+    {
+     "key": "fdc77a9755b8",
+     "title": "Мастер-класс по упаковке подарков",
+     "date": "2026-12-27",
+     "time": "19:00",
+     "place": "магазин «Флаувау», ул. Мясницкая, 14/2 с.1",
+     "price": "1500 ₽",
+     "link": "https://flauvau.timepad.ru/event/4369190/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://flauvau.timepad.ru/event/4369190/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Флаувау",
+     "author_url": "https://flauvau.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/319bd4ed0536cd20.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fdc77a9755b8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-20T16:45:00+03:00"
     },
     {
      "key": "b8e83011d4e8",
@@ -14556,6 +14638,33 @@
      "found": "2026-12-06T20:45:00+03:00"
     },
     {
+     "key": "eb9f24bb5273",
+     "title": "Иммерсивный спектакль «Любовь Громова»",
+     "date": "2027-01-18",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/fo_shoo/1458",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "FoShoo — любительский театр",
+     "author_url": "https://t.me/fo_shoo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "eb9f24bb5273"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-20T16:45:00+03:00"
+    },
+    {
      "key": "d357a81e720f",
      "title": "Витраж в технике Тиффани",
      "date": "2027-01-18",
@@ -15349,6 +15458,33 @@
      "found": "2026-12-16T08:45:13+03:00"
     },
     {
+     "key": "939cbd60c6e7",
+     "title": "Иммерсивный спектакль «Любовь Громова»",
+     "date": "2027-01-31",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/fo_shoo/1458",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "FoShoo — любительский театр",
+     "author_url": "https://t.me/fo_shoo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "939cbd60c6e7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-20T16:45:00+03:00"
+    },
+    {
      "key": "f01129bd6bc5",
      "title": "Читка «Саввы» Андреева со спором в зале",
      "date": "2027-01-31",
@@ -15408,8 +15544,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-20T12:45:00+03:00",
-     "events": 200,
+     "last_post": "2026-12-20T16:45:00+03:00",
+     "events": 203,
      "cats": [
       "craft",
       "watch"
@@ -15424,7 +15560,7 @@
      "username": "cimsk",
      "kind": "folder",
      "last_post": "2026-12-20T10:17:46+03:00",
-     "events": 29,
+     "events": 28,
      "cats": [
       "dance",
       "body"
@@ -15496,6 +15632,21 @@
      "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
     },
     {
+     "title": "FoShoo — любительский театр",
+     "username": "fo_shoo",
+     "kind": "extra",
+     "last_post": "2026-12-20T14:22:36+03:00",
+     "events": 4,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Театр, студия и творческое комьюнити в Москве 🫂 Под руководством актеров и педагогов Ивана Фоминова и Александра Шульгина 🎭 http://foshoo-theatre.ru 📲 foshoo.theatre — в той самой соцсети 📩 по вопросам обучения — @foshoo 📍Ленинградский пр 26к1",
+     "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
+    },
+    {
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
@@ -15511,6 +15662,23 @@
      "known": null,
      "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
      "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
+    },
+    {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-20T13:19:07+03:00",
+     "events": 3,
+     "cats": [
+      "watch",
+      "craft",
+      "music",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Уютное пространство",
@@ -15544,21 +15712,6 @@
      "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
-     "title": "FoShoo — любительский театр",
-     "username": "fo_shoo",
-     "kind": "extra",
-     "last_post": "2026-12-18T20:04:10+03:00",
-     "events": 2,
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Театр, студия и творческое комьюнити в Москве 🫂 Под руководством актеров и педагогов Ивана Фоминова и Александра Шульгина 🎭 http://foshoo-theatre.ru 📲 foshoo.theatre — в той самой соцсети 📩 по вопросам обучения — @foshoo 📍Ленинградский пр 26к1",
-     "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
-    },
-    {
      "title": "Sense Cuddle Канал",
      "username": "sensecuddle",
      "kind": "folder",
@@ -15588,23 +15741,6 @@
      "known": null,
      "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
      "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
-    },
-    {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-19T20:57:13+03:00",
-     "events": 2,
-     "cats": [
-      "watch",
-      "craft",
-      "music",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Каддл пати Марии Зобниной и команды",
@@ -15656,10 +15792,11 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-19T16:08:29+03:00",
+     "last_post": "2026-12-20T13:43:29+03:00",
      "events": 2,
      "cats": [
       "circles",
+      "theatre",
       "watch",
       "dance"
      ],
@@ -15837,7 +15974,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-19T18:14:20+03:00",
+     "last_post": "2026-12-20T16:04:07+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
