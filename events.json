@@ -3164,6 +3164,32 @@
      "found": "2026-12-19T16:30:23+03:00"
     },
     {
+     "key": "704d1b50b6a3",
+     "title": "Чеканка по фольге: ленинградский хрусталь",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "place": "«Краеведческий штаб», пр. Обуховской Обороны, 13 (вход со двора)",
+     "price": "900 ₽",
+     "link": "https://glass-gorodok.timepad.ru/event/4369353/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://glass-gorodok.timepad.ru/event/4369353/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "«Стеклянный городок»",
+     "author_url": "https://glass-gorodok.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/ad82d3082fba7db7.jpg",
+     "hot": true,
+     "hot_reason": "разовый новогодний мастер-класс",
+     "keys": [
+      "704d1b50b6a3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-20T20:30:15+03:00"
+    },
+    {
      "key": "9bef95142e6c",
      "title": "Ридинг «Танцевать и наблюдать»: Йерун Питерс",
      "date": "2026-12-25",
@@ -7084,8 +7110,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-20T16:30:01+03:00",
-     "events": 144,
+     "last_post": "2026-12-20T20:30:15+03:00",
+     "events": 145,
      "cats": [
       "craft",
       "watch",
@@ -7467,7 +7493,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-19T19:16:16+03:00",
+     "last_post": "2026-12-20T19:29:56+03:00",
      "events": 1,
      "cats": [
       "dance"
@@ -7525,7 +7551,7 @@
      "title": "Стендап и импро школа Меерсона",
      "username": "meerschool",
      "kind": "extra",
-     "last_post": "2026-12-18T22:24:07+03:00",
+     "last_post": "2026-12-20T19:55:05+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -7629,7 +7655,7 @@
      "title": "Massage Band",
      "username": "sensmassagemasters",
      "kind": "folder",
-     "last_post": "2026-12-18T19:03:55+03:00",
+     "last_post": "2026-12-20T19:01:52+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
