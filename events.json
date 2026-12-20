@@ -9257,7 +9257,8 @@
      "hot_reason": "",
      "keys": [
       "cc045a0bc724",
-      "94b35937c6c9"
+      "94b35937c6c9",
+      "668450f57f06"
      ],
      "known": "Йогаплатформа",
      "about": "Класс по контактной импровизации «Полёты» с Юрой Львовым: как взлетать в танце и поддерживать полёт партнёра. Динамичный формат, варианты зависят от опыта. Уровень любой.",
@@ -9598,7 +9599,8 @@
       "f3a54bc537bb",
       "92717582efaf",
       "4923f65bdcc4",
-      "b38076e7eb80"
+      "b38076e7eb80",
+      "be7e6445b9c6"
      ],
      "known": null,
      "about": "Новогодняя вечеринка Шибаришной в формате отеля: этикетная зона, квест, украшение ёлки, камин, латексный куб, конкурс костюмов, аквариум с подарками, шоу-экшены. Возрастное ограничение 18+.",
@@ -12035,6 +12037,33 @@
      "known": null,
      "about": "Большое новогоднее мероприятие совместно с «Паярой»: новогодний маркет, поэзия, кинопоказ и караоке.",
      "found": "2026-12-09T16:45:09+03:00"
+    },
+    {
+     "key": "7ec0b71bef2d",
+     "title": "Новогоднее шоу кабаре «Сказки на ночь»",
+     "date": "2026-12-27",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7324",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7ec0b71bef2d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-20T20:45:01+03:00"
     },
     {
      "key": "d27aac01717c",
@@ -15570,7 +15599,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-20T16:45:00+03:00",
+     "last_post": "2026-12-20T20:45:01+03:00",
      "events": 203,
      "cats": [
       "craft",
@@ -15585,7 +15614,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-20T10:17:46+03:00",
+     "last_post": "2026-12-20T16:56:39+03:00",
      "events": 28,
      "cats": [
       "dance",
@@ -15673,6 +15702,23 @@
      "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
     },
     {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-20T19:27:39+03:00",
+     "events": 4,
+     "cats": [
+      "watch",
+      "theatre",
+      "craft",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
+    },
+    {
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
@@ -15688,23 +15734,6 @@
      "known": null,
      "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
      "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
-    },
-    {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-20T13:19:07+03:00",
-     "events": 3,
-     "cats": [
-      "watch",
-      "craft",
-      "music",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Уютное пространство",
@@ -15726,7 +15755,7 @@
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-20T12:05:08+03:00",
+     "last_post": "2026-12-20T18:05:44+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -16000,7 +16029,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-20T16:04:07+03:00",
+     "last_post": "2026-12-20T18:40:09+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
