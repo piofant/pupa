@@ -2047,7 +2047,8 @@
      "hot_reason": "",
      "keys": [
       "5bf4ba9dea84",
-      "f9decf2117f2"
+      "f9decf2117f2",
+      "8a6450dbbde7"
      ],
      "known": null,
      "about": "Встреча о том, как творчество помогает справляться со стрессом. В практической части участники рисуют мини-комикс о своём страхе. Ведёт поведенческий психолог Анастасия Лукьянова. 6+.",
@@ -2245,13 +2246,13 @@
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
-     "key": "7b701869fb4f",
-     "title": "Рождественский концерт-лекция с кельтской арфой",
+     "key": "41934d8df6b7",
+     "title": "Рождественский концерт-лекция",
      "date": "2026-12-24",
      "time": "18:00",
      "place": "Открытая гостиная",
      "price": null,
-     "link": "https://t.me/open_living/3267",
+     "link": "https://t.me/open_living/3286",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -2265,6 +2266,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "41934d8df6b7",
       "7b701869fb4f"
      ],
      "known": null,
@@ -2349,32 +2351,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "98e897e934d3"
-     ],
-     "known": null,
-     "about": "Мастер-класс по керамике: глину раскатывают, отпечатывают кружевной рельеф и лепят тарелку, после можно добавить цвет. Кружева, ленты и салфетки участники приносят свои.",
-     "found": "2026-12-19T16:30:23+03:00"
-    },
-    {
-     "key": "acf53e0d6760",
-     "title": "Керамика: тарелка «кружево»",
-     "date": "2026-12-24",
-     "time": "19:00",
-     "place": "пространство «Лепота», Суворовский пр., 33",
-     "price": "1800 ₽",
-     "link": "https://t.me/triglinki/10902",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Triglinki • art-residence",
-     "author_url": "https://t.me/triglinki",
-     "image": "https://piofant.github.io/pupa/img/a6b18541218c36e3.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
+      "98e897e934d3",
       "acf53e0d6760"
      ],
      "known": null,
@@ -2842,13 +2819,13 @@
      "found": "2026-12-02T20:30:00+03:00"
     },
     {
-     "key": "f54cbaff57c9",
+     "key": "f28a7e37aeb5",
      "title": "Лекция «Сказка на экране: новогодние образы в кино»",
      "date": "2026-12-25",
      "time": "18:30",
      "place": "Открытая гостиная",
      "price": null,
-     "link": "https://t.me/open_living/3268",
+     "link": "https://t.me/open_living/3286",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -2861,6 +2838,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "f28a7e37aeb5",
       "f54cbaff57c9"
      ],
      "known": null,
@@ -3408,13 +3386,13 @@
      "found": "2026-11-25T20:30:01+03:00"
     },
     {
-     "key": "88e58c48de70",
+     "key": "b10cf504f3d6",
      "title": "Лекция «Рождество в польской традиции»",
      "date": "2026-12-26",
      "time": "13:00",
      "place": "Открытая гостиная",
      "price": null,
-     "link": "https://t.me/open_living/3279",
+     "link": "https://t.me/open_living/3286",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -3427,6 +3405,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "b10cf504f3d6",
       "88e58c48de70"
      ],
      "known": null,
@@ -3434,13 +3413,13 @@
      "found": "2026-12-16T16:30:06+03:00"
     },
     {
-     "key": "07aa5e2b49c1",
-     "title": "Женский рисовальный клуб: предновогодняя встреча",
+     "key": "73fb7b8a2409",
+     "title": "Женский рисовальный клуб",
      "date": "2026-12-26",
      "time": "15:00",
-     "place": "Гостиная",
+     "place": "Открытая гостиная",
      "price": null,
-     "link": "https://t.me/open_living/3283",
+     "link": "https://t.me/open_living/3286",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -3453,6 +3432,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "73fb7b8a2409",
       "07aa5e2b49c1"
      ],
      "known": null,
@@ -7048,7 +7028,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-20T08:30:00+03:00",
+     "last_post": "2026-12-20T12:30:00+03:00",
      "events": 144,
      "cats": [
       "craft",
@@ -7065,9 +7045,11 @@
      "username": "triglinki",
      "kind": "extra",
      "last_post": "2026-12-19T19:31:02+03:00",
-     "events": 21,
+     "events": 20,
      "cats": [
-      "watch"
+      "watch",
+      "circles",
+      "music"
      ],
      "adult": false,
      "known": null,
@@ -7123,7 +7105,7 @@
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
-     "last_post": "2026-12-19T11:45:52+03:00",
+     "last_post": "2026-12-20T12:29:01+03:00",
      "events": 8,
      "cats": [
       "watch",
@@ -7501,7 +7483,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-16T18:05:19+03:00",
+     "last_post": "2026-12-20T11:35:30+03:00",
      "events": 1,
      "cats": [
       "watch",
