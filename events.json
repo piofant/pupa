@@ -2031,7 +2031,7 @@
      "date": "2026-12-23",
      "time": "18:30",
      "place": "Открытая гостиная",
-     "price": "бесплатно",
+     "price": null,
      "link": "https://t.me/open_living/3264",
      "source": "Пост в канале",
      "signup_url": "https://otkrytaya-gostinaya.timepad.ru/event/4309301/",
@@ -2246,6 +2246,33 @@
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
+     "key": "4b61aa94e0c8",
+     "title": "Новогодний акустический концерт с караоке",
+     "date": "2026-12-24",
+     "time": "17:00",
+     "place": "Кронверкский пр., 49, коворкинг Т-Образования",
+     "price": null,
+     "link": "https://t.me/muzclubitmo/492",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Музклуб ИТМО",
+     "author_url": "https://t.me/muzclubitmo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4b61aa94e0c8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-20T16:30:01+03:00"
+    },
+    {
      "key": "41934d8df6b7",
      "title": "Рождественский концерт-лекция",
      "date": "2026-12-24",
@@ -2325,6 +2352,7 @@
       "3de91ffa19c9",
       "18e3eeede04c",
       "85754d6e27d1",
+      "d0457bd4891a",
       "3f201d8f664f"
      ],
      "known": null,
@@ -2820,7 +2848,7 @@
     },
     {
      "key": "f28a7e37aeb5",
-     "title": "Лекция «Сказка на экране: новогодние образы в кино»",
+     "title": "Лекция «Сказка на экране» о новогоднем кино",
      "date": "2026-12-25",
      "time": "18:30",
      "place": "Открытая гостиная",
@@ -3246,6 +3274,33 @@
      "known": null,
      "about": "Встреча-разговор о влечении, желаниях и отношениях: теоретическая база с терминами и разборами, обсуждение того, как договариваться в отношениях. Не только для участников тематического сообщества.",
      "found": "2026-11-28T12:30:01+03:00"
+    },
+    {
+     "key": "5353ff3240cf",
+     "title": "Грешный Театр в SensCafe",
+     "date": "2026-12-26",
+     "time": "19:00",
+     "place": null,
+     "price": "2000 ₽",
+     "link": "https://t.me/sensualcafe/8963",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": true,
+     "hot_reason": "театр открывается впервые",
+     "keys": [
+      "5353ff3240cf"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-20T16:30:01+03:00"
     },
     {
      "key": "fd3ee24937fb",
@@ -4154,6 +4209,7 @@
       "1fdb08ae2af9",
       "a2dd875d1a4e",
       "3e72d09c3f4b",
+      "a4a3ae89dc71",
       "ec0bdc941498"
      ],
      "known": null,
@@ -7028,7 +7084,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-20T12:30:00+03:00",
+     "last_post": "2026-12-20T16:30:01+03:00",
      "events": 144,
      "cats": [
       "craft",
@@ -7060,11 +7116,12 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-19T21:18:06+03:00",
-     "events": 10,
+     "last_post": "2026-12-20T14:02:55+03:00",
+     "events": 11,
      "cats": [
       "body",
-      "circles"
+      "circles",
+      "watch"
      ],
      "adult": true,
      "known": null,
@@ -7152,7 +7209,7 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-18T14:01:45+03:00",
+     "last_post": "2026-12-20T15:00:32+03:00",
      "events": 5,
      "cats": [
       "dance",
@@ -7182,7 +7239,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-19T16:28:49+03:00",
+     "last_post": "2026-12-20T12:38:34+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -7211,6 +7268,22 @@
      "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
     },
     {
+     "title": "Музклуб ИТМО",
+     "username": "muzclubitmo",
+     "kind": "extra",
+     "last_post": "2026-12-20T14:15:25+03:00",
+     "events": 4,
+     "cats": [
+      "watch",
+      "music",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "You can view and join @muzclubitmo right away.",
+     "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
+    },
+    {
      "title": "Дом 44 | События",
      "username": "o_dom44news",
      "kind": "extra",
@@ -7225,22 +7298,6 @@
      "known": null,
      "about": "• адрес - Московский проспект 57 Г, Санкт-Петербург музыка > концерты > квартирники > творческие мк › занятия вокалом, перкуссией, традиционным ансамблевым пением по всем вопросам: @bu_ba_ju",
      "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
-    },
-    {
-     "title": "Музклуб ИТМО",
-     "username": "muzclubitmo",
-     "kind": "extra",
-     "last_post": "2026-12-14T20:27:22+03:00",
-     "events": 3,
-     "cats": [
-      "watch",
-      "music",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "You can view and join @muzclubitmo right away.",
-     "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
     },
     {
      "title": "aleksun_days (Тропа)",
@@ -7584,7 +7641,7 @@
      "title": "OWG Youth",
      "username": "owgyouth",
      "kind": "folder",
-     "last_post": "2026-12-17T15:02:29+03:00",
+     "last_post": "2026-12-20T13:38:08+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -7824,7 +7881,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-19T16:08:29+03:00",
+     "last_post": "2026-12-20T13:43:29+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
