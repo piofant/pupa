@@ -355,6 +355,33 @@
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
+     "key": "b4c32331005b",
+     "title": "Импро-шоу «КиС»",
+     "date": "2026-12-22",
+     "time": "19:30",
+     "place": "Мира, 3",
+     "price": null,
+     "link": "https://t.me/tochkabest/5616",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b4c32331005b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
+    },
+    {
      "key": "470915b27f7a",
      "title": "Бункер-5 новогодний в SensCafe",
      "date": "2026-12-22",
@@ -780,6 +807,33 @@
      "known": null,
      "about": "Обнимательная встреча для группы 20+ человек. Остались 4 места для мужчин.",
      "found": "2026-11-25T16:30:12+03:00"
+    },
+    {
+     "key": "1656c0be6b2a",
+     "title": "Открытый микрофон с Галиной Подкопаевой",
+     "date": "2026-12-23",
+     "time": "19:30",
+     "place": "Бар «В душе», Куйбышева 33/8",
+     "price": null,
+     "link": "https://t.me/tochkabest/5616",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1656c0be6b2a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
     },
     {
      "key": "332304d916d7",
@@ -1326,7 +1380,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "0754ab7b9e85"
+      "0754ab7b9e85",
+      "f6590c7c9c38"
      ],
      "known": null,
      "about": "Двухчасовой мастер-класс по актёрской импровизации в игровой форме: работа со страхом ошибок, развитие soft skills, знакомства. Игры можно использовать на вечеринках.",
@@ -1681,6 +1736,33 @@
      "known": null,
      "about": "Концерт группы «ОРКиКО» Дмитрия Озерского, сложившейся на съёмках фильма «Хармс». В составе саксофон, туба, бас, перкуссия и мультиинструменты.",
      "found": "2026-11-24T20:30:11+03:00"
+    },
+    {
+     "key": "716e37a47269",
+     "title": "Импро-шоу «Кстати, сыр»",
+     "date": "2026-12-25",
+     "time": "19:30",
+     "place": "Мира, 3",
+     "price": null,
+     "link": "https://t.me/tochkabest/5616",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "716e37a47269"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
     },
     {
      "key": "d33f194d8503",
@@ -2197,14 +2279,15 @@
      "title": "Грешный Театр в SensCafe",
      "date": "2026-12-26",
      "time": "19:00",
-     "place": null,
+     "place": "SensCafe",
      "price": "2000 ₽",
      "link": "https://t.me/sensualcafe/8963",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "body",
-      "watch"
+      "watch",
+      "theatre"
      ],
      "adult": true,
      "author": "SensCafe 18+",
@@ -2213,7 +2296,8 @@
      "hot": true,
      "hot_reason": "театр открывается впервые",
      "keys": [
-      "5353ff3240cf"
+      "5353ff3240cf",
+      "4b2bd91d429a"
      ],
      "known": null,
      "about": "Первый вечер Грешного Театра: несколько мастеров по очереди показывают представления о красоте боли, подчинении и эстетике пут. В оставшееся время свободная программа.",
@@ -2243,34 +2327,6 @@
      ],
      "known": null,
      "about": "Вечер «Dopamine: «Невесомость»» в SensCafe.",
-     "found": "2026-12-21T08:30:00+03:00"
-    },
-    {
-     "key": "4b2bd91d429a",
-     "title": "БДСМ-театр",
-     "date": "2026-12-26",
-     "time": null,
-     "place": "SensCafe",
-     "price": "2 000 ₽",
-     "link": "https://t.me/sensualcafe/8964",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "watch",
-      "theatre"
-     ],
-     "adult": true,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensualcafe",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "4b2bd91d429a"
-     ],
-     "known": null,
-     "about": "Вечер БДСМ-театра в SensCafe.",
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
@@ -2410,6 +2466,60 @@
      "known": null,
      "about": "Хоровой концерт: актёр Илья Дель читает стихи поэтов Серебряного века, Хоровая коллегия Санкт-Петербурга исполняет сочинения Дмитрия Смирнова «Приявший мир», «Кипарисовый ларец» и фрагменты цикла «Я рожден в девяносто четвертом…».",
      "found": "2026-11-25T20:30:01+03:00"
+    },
+    {
+     "key": "6fbcb18737b6",
+     "title": "Импро-шоу «Смена»",
+     "date": "2026-12-26",
+     "time": "15:30",
+     "place": "Мира, 3",
+     "price": null,
+     "link": "https://t.me/tochkabest/5616",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6fbcb18737b6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
+    },
+    {
+     "key": "9b47e941937c",
+     "title": "Импро-шоу «Борщ»",
+     "date": "2026-12-26",
+     "time": "19:00",
+     "place": "Мира, 3",
+     "price": null,
+     "link": "https://t.me/tochkabest/5616",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9b47e941937c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
     },
     {
      "key": "b10cf504f3d6",
@@ -2590,7 +2700,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "92284109b90b"
+      "92284109b90b",
+      "e582aa39ca70"
      ],
      "known": null,
      "about": "Двухчасовой мастер-класс по актёрской импровизации в игровой форме. Участники учатся не бояться ошибок, развивают soft skills и адаптируются к неожиданным условиям. Можно прийти с друзьями.",
@@ -3151,13 +3262,13 @@
      "found": "2026-11-19T16:30:00+03:00"
     },
     {
-     "key": "5813b78f2c8f",
-     "title": "Ecstatic Santa Beat — новогодний экстатик",
+     "key": "64d67b75c3f2",
+     "title": "Ecstatic Santa Beat",
      "date": "2026-12-27",
      "time": "17:00",
-     "place": null,
+     "place": "клуб «Гала», 16-я линия В.О., 7",
      "price": "от 1800 ₽",
-     "link": "https://t.me/lifeisecstatic/5821",
+     "link": "https://t.me/lifeisecstatic/5850",
      "source": "Пост в канале",
      "signup_url": "https://cbiletom.ru/event.php?event=15959&utm_source=tg",
      "cats": [
@@ -3165,12 +3276,14 @@
       "dance"
      ],
      "adult": true,
-     "author": "Ecstatic Events SPb",
+     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "author_url": "https://t.me/lifeisecstatic",
-     "image": "https://piofant.github.io/pupa/img/7395d1dabc770646.jpg",
+     "image": "https://piofant.github.io/pupa/img/7bdd60bb9bfedb91.jpg",
      "hot": true,
-     "hot_reason": "финальный экстатик года, билеты дорожают",
+     "hot_reason": "ежегодный новогодний формат, ограничены места",
      "keys": [
+      "64d67b75c3f2",
+      "be40c5903d3f",
       "5813b78f2c8f",
       "dfe008487a4b",
       "6a738996e97b",
@@ -3184,7 +3297,7 @@
       "ec0bdc941498"
      ],
      "known": null,
-     "about": "Вечер экстатических танцев в конце года: проводы уходящего года общим танцем.",
+     "about": "Финальный танец года Ecstatic Santa Beat: свободный танец, мощная музыка, праздничная программа. Разыгрывается годовой абонемент на регулярные Ecstatic Dance в следующем году.",
      "found": "2026-12-10T20:30:04+03:00"
     },
     {
@@ -3379,6 +3492,86 @@
      "found": "2026-12-18T16:30:02+03:00"
     },
     {
+     "key": "65e73f6c54c4",
+     "title": "Стендап-разгоны с Галиной Подкопаевой",
+     "date": "2026-12-27",
+     "time": "12:00",
+     "place": "Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5616",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "65e73f6c54c4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
+    },
+    {
+     "key": "0945ccc2a1a5",
+     "title": "Импро-шоу «Сезон Лисичек»",
+     "date": "2026-12-27",
+     "time": "13:00",
+     "place": "Мира, 3",
+     "price": null,
+     "link": "https://t.me/tochkabest/5616",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0945ccc2a1a5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
+    },
+    {
+     "key": "78d4e2907243",
+     "title": "Импро-шоу «Диванные Критики»",
+     "date": "2026-12-27",
+     "time": "16:00",
+     "place": "Мира, 3",
+     "price": null,
+     "link": "https://t.me/tochkabest/5616",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "78d4e2907243"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
+    },
+    {
      "key": "be0ca6339fba",
      "title": "Новогоднее шоу Импроклуба",
      "date": "2026-12-27",
@@ -3482,32 +3675,6 @@
      "known": null,
      "about": null,
      "found": "2026-12-21T08:30:00+03:00"
-    },
-    {
-     "key": "be40c5903d3f",
-     "title": "Ecstatic Santa Beat — финальный танец года",
-     "date": "2026-12-27",
-     "time": null,
-     "place": null,
-     "price": "от 1800 ₽",
-     "link": "https://t.me/lifeisecstatic/5849",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
-     "author_url": "https://t.me/lifeisecstatic",
-     "image": "https://piofant.github.io/pupa/img/7bdd60bb9bfedb91.jpg",
-     "hot": true,
-     "hot_reason": "финал года, осталось 16 мест",
-     "keys": [
-      "be40c5903d3f"
-     ],
-     "known": null,
-     "about": "Финальный танец года Ecstatic Santa Beat: свободный танец, мощная музыка, праздничная программа. Разыгрывается годовой абонемент на регулярные Ecstatic Dance в следующем году.",
-     "found": "2026-12-21T09:00:02+03:00"
     },
     {
      "key": "a28c872a52e1",
@@ -3932,6 +4099,32 @@
      "known": null,
      "about": "Психодраматический коллаж: сначала участники подводят итоги уходящего года, затем создают коллаж на 2027 год, строят планы и загадывают желания. Коллажную часть ведёт Настасья Мартынова, психодраматическую — Татьяна Кузовчикова. Группа до 8 человек.",
      "found": "2026-12-19T12:30:14+03:00"
+    },
+    {
+     "key": "435517093036",
+     "title": "Клуб общения",
+     "date": "2026-12-27",
+     "time": "19:00",
+     "place": "Санкт-Петербург",
+     "price": "1000 ₽",
+     "link": "https://psikholog-trener.timepad.ru/event/4369550/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://psikholog-trener.timepad.ru/event/4369550/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "психолог-тренер",
+     "author_url": "https://psikholog-trener.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a7a8d26d46e80a2f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "435517093036"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
     },
     {
      "key": "166a80a94681",
@@ -5336,6 +5529,32 @@
      "found": "2026-12-17T16:30:13+03:00"
     },
     {
+     "key": "2fa2c4b82007",
+     "title": "Старт курса импровизации, 1 этап",
+     "date": "2027-01-16",
+     "time": "12:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tochkabest/5616",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2fa2c4b82007"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
+    },
+    {
      "key": "b266b3a67287",
      "title": "Новый год в советском стиле в Точке Импро",
      "date": "2027-01-16",
@@ -5518,6 +5737,58 @@
      "known": null,
      "about": "Трансформационная игра «Лила» из 72 клеток: каждый ход помогает увидеть повторяющиеся сценарии и причины застоя и найти ответ на важный вопрос. Ведущая — Елена Юрисон, практик и наставник.",
      "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
+     "key": "b706df555b51",
+     "title": "Старт курса импровизации, 1 этап",
+     "date": "2027-01-18",
+     "time": "19:30",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tochkabest/5616",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b706df555b51"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
+    },
+    {
+     "key": "0c160e6aad5c",
+     "title": "Встреча «Жизнь: выборы и перемены»",
+     "date": "2027-01-20",
+     "time": "19:00",
+     "place": "Арт-кафе «Книги и Кофе», Гагаринская, 20",
+     "price": "бесплатно",
+     "link": "https://uralskiy-institut-geshtal.timepad.ru/event/4369616/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://uralskiy-institut-geshtal.timepad.ru/event/4369616/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Уральский институт Гештальта и современной психологии",
+     "author_url": "https://uralskiy-institut-geshtal.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/ccd3418c1d4d7843.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0c160e6aad5c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
     },
     {
      "key": "28a9e0d35683",
@@ -5969,6 +6240,32 @@
      "found": "2026-12-13T08:30:03+03:00"
     },
     {
+     "key": "0e9c4d422084",
+     "title": "Встреча «О страхе перемен»",
+     "date": "2027-01-28",
+     "time": "19:00",
+     "place": "Арт-кафе «Книги и Кофе», Гагаринская, 20",
+     "price": "бесплатно",
+     "link": "https://uralskiy-institut-geshtal.timepad.ru/event/4369617/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://uralskiy-institut-geshtal.timepad.ru/event/4369617/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Уральский институт Гештальта и современной психологии",
+     "author_url": "https://uralskiy-institut-geshtal.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/31f67e6f2257f3c6.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0e9c4d422084"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T12:30:00+03:00"
+    },
+    {
      "key": "e90b8053a48d",
      "title": "«Живописец родной природы»: занятие про Шишкина",
      "date": "2027-01-29",
@@ -6134,8 +6431,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-21T08:30:00+03:00",
-     "events": 128,
+     "last_post": "2026-12-21T12:30:00+03:00",
+     "events": 131,
      "cats": [
       "craft",
       "watch",
@@ -6167,7 +6464,7 @@
      "username": "sensualcafe",
      "kind": "folder",
      "last_post": "2026-12-20T20:55:03+03:00",
-     "events": 13,
+     "events": 12,
      "cats": [
       "body",
       "circles",
@@ -6177,6 +6474,21 @@
      "known": null,
      "about": "robots: noindex Питер, Театральная площадь. Место встреч секс-позитивных людей. Закрытый клуб. Как к нам попасть: @SensCafe Мастер-классы, секс-просвет, кинопросмотры, музыкальные вечера и многое другое. 18+ Правила https://t.me/sensualcafe/763",
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
+    },
+    {
+     "title": "Точка Импро",
+     "username": "tochkaBest",
+     "kind": "extra",
+     "last_post": "2026-12-21T11:55:17+03:00",
+     "events": 11,
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
+     "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
     },
     {
      "title": "Дом Радио",
@@ -6225,26 +6537,10 @@
      "image": "https://piofant.github.io/pupa/img/5248f7c5906505d7.jpg"
     },
     {
-     "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
-     "username": "lifeisecstatic",
-     "kind": "extra",
-     "last_post": "2026-12-20T12:38:34+03:00",
-     "events": 5,
-     "cats": [
-      "dance",
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "В закрепах: О НАС и актуальное расписание событий. Канал всех экстатичных мероприятий от @vankavanka в Санкт-Петербурге и не только. ⚡️ Ecstatic dance и многое другое 😋 Никакого трепа: только анонсы 🤐 ну и музыка для вас 🥰",
-     "image": "https://piofant.github.io/pupa/img/ffc00098a05952fa.jpg"
-    },
-    {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-20T22:29:38+03:00",
+     "last_post": "2026-12-21T11:18:08+03:00",
      "events": 5,
      "cats": [
       "body",
@@ -6259,7 +6555,7 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-18T13:55:11+03:00",
+     "last_post": "2026-12-21T11:52:37+03:00",
      "events": 5,
      "cats": [
       "body",
@@ -6283,6 +6579,23 @@
      "known": null,
      "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
      "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
+    },
+    {
+     "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
+     "username": "lifeisecstatic",
+     "kind": "extra",
+     "last_post": "2026-12-21T11:25:10+03:00",
+     "events": 4,
+     "cats": [
+      "dance",
+      "body",
+      "calm",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "В закрепах: О НАС и актуальное расписание событий. Канал всех экстатичных мероприятий от @vankavanka в Санкт-Петербурге и не только. ⚡️ Ecstatic dance и многое другое 😋 Никакого трепа: только анонсы 🤐 ну и музыка для вас 🥰",
+     "image": "https://piofant.github.io/pupa/img/ffc00098a05952fa.jpg"
     },
     {
      "title": "Play.Event - общение и саморазвитие",
@@ -6482,20 +6795,6 @@
      "known": null,
      "about": "Стендап школа Игоря Меерсона 🎤 Онлайн и офлайн обучение ▫️Стендап ◾️Импровизация ▫️Корпоративные тренинги ◾️Публичные выступления ▫️Актёрское мастерство Актуальные программы: https://igormeerson.ru/",
      "image": "https://piofant.github.io/pupa/img/808848f9a4eba0ac.jpg"
-    },
-    {
-     "title": "Точка Импро",
-     "username": "tochkaBest",
-     "kind": "extra",
-     "last_post": "2026-12-19T16:08:18+03:00",
-     "events": 1,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
-     "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
     },
     {
      "title": "Церковь Большого Города («Слово Жизни») СПб",
@@ -6912,7 +7211,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-20T13:43:29+03:00",
+     "last_post": "2026-12-21T10:35:03+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
