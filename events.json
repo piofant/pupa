@@ -445,7 +445,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "craft"
+      "craft",
+      "circles"
      ],
      "adult": false,
      "author": "Каледонский Лес",
@@ -454,11 +455,38 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "6573093b38d5"
+      "6573093b38d5",
+      "42ef9f367b36"
      ],
      "known": null,
      "about": "Еженедельный вязальный кружок: можно вязать в общем кругу, спросить совета или обменяться пряжей. Это не мастер-класс, а скорее комьюнити-встреча.",
      "found": "2026-12-21T08:30:00+03:00"
+    },
+    {
+     "key": "09be8d8d4bba",
+     "title": "Линогравюра: новогодние открытки",
+     "date": "2026-12-22",
+     "time": "19:00",
+     "place": "Triglinki, Рузовская, 21",
+     "price": "1300 ₽",
+     "link": "https://t.me/triglinki/10905",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "09be8d8d4bba"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
     },
     {
      "key": "ea3d8726c25b",
@@ -1930,6 +1958,32 @@
      "found": "2026-12-21T16:30:06+03:00"
     },
     {
+     "key": "9a0a0d36a1b2",
+     "title": "Дни открытых дверей в галерее «Автограф Сквер»",
+     "date": "2026-12-25",
+     "time": null,
+     "place": "Некрасова, 3/5В, кластер АТС, 4 этаж",
+     "price": "вход свободный",
+     "link": "https://t.me/autographlife/540",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Галерея «Автограф Сквер»",
+     "author_url": "https://t.me/autographlife",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9a0a0d36a1b2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
+    },
+    {
      "key": "f28a7e37aeb5",
      "title": "Лекция «Сказка на экране» о новогоднем кино",
      "date": "2026-12-25",
@@ -2547,6 +2601,34 @@
      "found": "2026-12-11T12:30:00+03:00"
     },
     {
+     "key": "b729b8ddc936",
+     "title": "Новогодний концерт «Живого звука»",
+     "date": "2026-12-26",
+     "time": "18:00",
+     "place": "Актовый зал, 1226, Ломоносова, 9",
+     "price": null,
+     "link": "https://t.me/muzclubitmo/494",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Музклуб ИТМО",
+     "author_url": "https://t.me/muzclubitmo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b729b8ddc936",
+      "6025b2f79068"
+     ],
+     "known": null,
+     "about": "Новогодний концерт клуба «Живой Звук» с обменом подарками в рамках «Тайного Санты» для музыкантов. Участники регистрируются по форме и приносят подписанный подарок на концерт.",
+     "found": "2026-12-14T20:30:03+03:00"
+    },
+    {
      "key": "8f4504305dbb",
      "title": "Неофолк концерт-перформанс MEY",
      "date": "2026-12-26",
@@ -2572,33 +2654,6 @@
      "known": null,
      "about": "Неофолк концерт-перформанс проекта MEY на стыке неофолка, джаза, авторской песни и музыкального театра. Исполняют Олег Гусев и Мария Сметанина; звучат пианино, бас-гитара, перкуссия и этнические инструменты.",
      "found": "2026-12-13T16:30:00+03:00"
-    },
-    {
-     "key": "6025b2f79068",
-     "title": "Новогодний концерт «Живого Звука» ИТМО",
-     "date": "2026-12-26",
-     "time": "19:00",
-     "place": "Актовый зал, Ломоносова 9",
-     "price": null,
-     "link": "https://t.me/muzclubitmo/491",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "music"
-     ],
-     "adult": false,
-     "author": "Музклуб ИТМО",
-     "author_url": "https://t.me/muzclubitmo",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "6025b2f79068"
-     ],
-     "known": null,
-     "about": "Новогодний концерт клуба «Живой Звук» с обменом подарками в рамках «Тайного Санты» для музыкантов. Участники регистрируются по форме и приносят подписанный подарок на концерт.",
-     "found": "2026-12-14T20:30:03+03:00"
     },
     {
      "key": "bce5cf80b13e",
@@ -2765,6 +2820,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-21T16:30:06+03:00"
+    },
+    {
+     "key": "8b71bcfc4031",
+     "title": "Дни открытых дверей в галерее «Автограф Сквер»",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Некрасова, 3/5В, кластер АТС, 4 этаж",
+     "price": "вход свободный",
+     "link": "https://t.me/autographlife/540",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Галерея «Автограф Сквер»",
+     "author_url": "https://t.me/autographlife",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8b71bcfc4031"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
     },
     {
      "key": "b10cf504f3d6",
@@ -3714,17 +3795,18 @@
      "found": "2026-12-11T12:30:00+03:00"
     },
     {
-     "key": "d396caf4ec8b",
-     "title": "Литературный салон «Miraculum»: поэтический спектакль",
+     "key": "c62266dbad5e",
+     "title": "Литературный салон «Miraculum»",
      "date": "2026-12-27",
      "time": "19:00",
-     "place": "Триглинки, Рузовская 21",
-     "price": "1500 ₽ до 25.12, 1900 ₽ после",
-     "link": "https://t.me/triglinki/10864",
+     "place": "Triglinki, Рузовская, 21",
+     "price": "1500 ₽ (1200 ₽ с репостом), после 25 декабря 1900 ₽",
+     "link": "https://t.me/triglinki/10906",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "watch",
+      "circles",
       "music"
      ],
      "adult": false,
@@ -3732,8 +3814,9 @@
      "author_url": "https://t.me/triglinki",
      "image": "https://piofant.github.io/pupa/img/de752d724cd0184d.jpg",
      "hot": true,
-     "hot_reason": "разовый иммерсивный спектакль",
+     "hot_reason": "разовый спектакль, билеты ограничены",
      "keys": [
+      "c62266dbad5e",
       "d396caf4ec8b"
      ],
      "known": null,
@@ -3898,6 +3981,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-17T12:30:00+03:00"
+    },
+    {
+     "key": "e49cfabc12c2",
+     "title": "Дни открытых дверей в галерее «Автограф Сквер»",
+     "date": "2026-12-27",
+     "time": null,
+     "place": "Некрасова, 3/5В, кластер АТС, 4 этаж",
+     "price": "вход свободный",
+     "link": "https://t.me/autographlife/540",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Галерея «Автограф Сквер»",
+     "author_url": "https://t.me/autographlife",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e49cfabc12c2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
     },
     {
      "key": "5e6a546c23e9",
@@ -4376,6 +4485,32 @@
      "found": "2026-12-15T20:30:13+03:00"
     },
     {
+     "key": "ce50cc0540ee",
+     "title": "Дни открытых дверей в галерее «Автограф Сквер»",
+     "date": "2026-12-28",
+     "time": null,
+     "place": "Некрасова, 3/5В, кластер АТС, 4 этаж",
+     "price": "вход свободный",
+     "link": "https://t.me/autographlife/540",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Галерея «Автограф Сквер»",
+     "author_url": "https://t.me/autographlife",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ce50cc0540ee"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
+    },
+    {
      "key": "989934504c09",
      "title": "Лекция об экспедиции Франклина",
      "date": "2026-12-28",
@@ -4507,6 +4642,32 @@
      "known": null,
      "about": "Занятие по иммерсивному стретчингу в особняке XIX века: мягкая растяжка без спешки, фоном сериал и затем его обсуждение.",
      "found": "2026-12-09T16:30:00+03:00"
+    },
+    {
+     "key": "b4fb01f73d97",
+     "title": "Дни открытых дверей в галерее «Автограф Сквер»",
+     "date": "2026-12-29",
+     "time": null,
+     "place": "Некрасова, 3/5В, кластер АТС, 4 этаж",
+     "price": "вход свободный",
+     "link": "https://t.me/autographlife/540",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Галерея «Автограф Сквер»",
+     "author_url": "https://t.me/autographlife",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b4fb01f73d97"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
     },
     {
      "key": "bdc535038f7f",
@@ -4920,6 +5081,60 @@
      "found": "2026-12-06T20:30:00+03:00"
     },
     {
+     "key": "4df17f909b36",
+     "title": "Эротическая игра «Новогодние фанты» 18+",
+     "date": "2027-01-02",
+     "time": "19:00",
+     "place": null,
+     "price": "2500 ₽ соло ж, 3500 ₽ соло м, 5000 ₽ пара",
+     "link": "https://t.me/sensualcafe/8967",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4df17f909b36"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
+    },
+    {
+     "key": "59e55b826130",
+     "title": "Киноночь в обнимку: короткометражки 18+",
+     "date": "2027-01-02",
+     "time": "23:00",
+     "place": null,
+     "price": "2500 ₽ соло ж, 3500 ₽ соло м, 5000 ₽ пара",
+     "link": "https://t.me/sensualcafe/8967",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch",
+      "circles"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "59e55b826130"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
+    },
+    {
      "key": "09c34d8aa2c1",
      "title": "Обни-встреча: последняя с Андреем",
      "date": "2027-01-02",
@@ -4971,6 +5186,86 @@
      "known": null,
      "about": "Иммерсивное шоу о рождественских традициях: колядки, гадания, легенды, мистика. Зрители участвуют в обрядах и народном гулянье. Напитки, угощения, театрализованные игры.",
      "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
+     "key": "17428a9860e0",
+     "title": "Новогодние настолки 18+",
+     "date": "2027-01-03",
+     "time": "14:00",
+     "place": null,
+     "price": "2000 ₽ соло ж, 3000 ₽ соло м, 4000 ₽ пара",
+     "link": "https://t.me/sensualcafe/8967",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "17428a9860e0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
+    },
+    {
+     "key": "66ac42bde59d",
+     "title": "Стендап: вечер историй из секс-позитива",
+     "date": "2027-01-03",
+     "time": "19:00",
+     "place": null,
+     "price": "2000 ₽ соло ж, 3000 ₽ соло м, 4000 ₽ пара",
+     "link": "https://t.me/sensualcafe/8967",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "66ac42bde59d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
+    },
+    {
+     "key": "93446a27267c",
+     "title": "Тактильная вечеринка «Горячая ночь»",
+     "date": "2027-01-03",
+     "time": "23:00",
+     "place": null,
+     "price": "3000 ₽ соло ж, 6000 ₽ соло м, 7000 ₽ пара",
+     "link": "https://t.me/sensualcafe/8967",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": true,
+     "hot_reason": "новогодняя ночь, баланс 50/50, мало мест",
+     "keys": [
+      "93446a27267c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
     },
     {
      "key": "a02bf404b9bf",
@@ -6203,6 +6498,32 @@
      "found": "2026-12-17T16:30:13+03:00"
     },
     {
+     "key": "20ca905474d3",
+     "title": "Уикенд Роберта Уилсона: «Альцеста» Глюка",
+     "date": "2027-01-23",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2371",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "20ca905474d3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
+    },
+    {
      "key": "d5e74176d87a",
      "title": "Практикум с йогой «Свидание с собой»",
      "date": "2027-01-23",
@@ -6359,6 +6680,32 @@
      "known": null,
      "about": "Мастер-класс по акварели с профессиональным художником Станиславом Пищанским-Муромцевым. Участникам нужны свои материалы: акварель, кисти, палитра, бумага А4, скотч, карандаш, ластик.",
      "found": "2026-12-09T16:30:00+03:00"
+    },
+    {
+     "key": "07a2f4c945b0",
+     "title": "Уикенд Роберта Уилсона: «Пеллеас и Мелизанда»",
+     "date": "2027-01-24",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2371",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "07a2f4c945b0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:30:00+03:00"
     },
     {
      "key": "c5a822d9eefa",
@@ -6709,7 +7056,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-21T16:30:06+03:00",
+     "last_post": "2026-12-21T20:30:00+03:00",
      "events": 133,
      "cats": [
       "craft",
@@ -6722,27 +7069,11 @@
      "image": null
     },
     {
-     "title": "Triglinki • art-residence",
-     "username": "triglinki",
-     "kind": "extra",
-     "last_post": "2026-12-21T14:10:30+03:00",
-     "events": 16,
-     "cats": [
-      "watch",
-      "music",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
-     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
-    },
-    {
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-21T14:05:46+03:00",
-     "events": 12,
+     "last_post": "2026-12-21T17:30:14+03:00",
+     "events": 17,
      "cats": [
       "body",
       "circles",
@@ -6754,16 +7085,29 @@
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
+     "title": "Triglinki • art-residence",
+     "username": "triglinki",
+     "kind": "extra",
+     "last_post": "2026-12-21T19:40:37+03:00",
+     "events": 17,
+     "cats": [
+      "watch",
+      "circles",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
+     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
+    },
+    {
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-21T16:06:15+03:00",
-     "events": 12,
+     "last_post": "2026-12-21T19:00:30+03:00",
+     "events": 14,
      "cats": [
-      "watch",
-      "art",
-      "music",
-      "theatre"
+      "watch"
      ],
      "adult": false,
      "known": null,
@@ -6849,10 +7193,24 @@
      "image": "https://piofant.github.io/pupa/img/5248f7c5906505d7.jpg"
     },
     {
+     "title": "Галерея «Автограф Сквер»",
+     "username": "autographlife",
+     "kind": "extra",
+     "last_post": "2026-12-21T20:07:39+03:00",
+     "events": 5,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Это канал моего творчества и большого проекта, к которому я шёл всю жизнь. Это место наполнено жизнью, искусством и чувствами. По вопросам и предложениям: @autograph_art ул. Некрасова 3-5в, АТС 4 этаж Вт, Чт, Пт, Сб, Вс 14:00-21:",
+     "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
+    },
+    {
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-21T13:59:58+03:00",
+     "last_post": "2026-12-21T18:59:58+03:00",
      "events": 5,
      "cats": [
       "craft"
@@ -6898,7 +7256,7 @@
      "title": "Канал Just Friends коммьюнити",
      "username": "jf_festival",
      "kind": "folder",
-     "last_post": "2026-12-18T14:12:04+03:00",
+     "last_post": "2026-12-21T18:50:23+03:00",
      "events": 4,
      "cats": [
       "calm",
@@ -6915,7 +7273,7 @@
      "title": "Музклуб ИТМО",
      "username": "muzclubitmo",
      "kind": "extra",
-     "last_post": "2026-12-21T15:01:13+03:00",
+     "last_post": "2026-12-21T17:03:29+03:00",
      "events": 3,
      "cats": [
       "music",
@@ -7251,18 +7609,6 @@
      "image": "https://piofant.github.io/pupa/img/2672203dbc202e97.jpg"
     },
     {
-     "title": "Галерея «Автограф Сквер»",
-     "username": "autographlife",
-     "kind": "extra",
-     "last_post": "2026-12-17T21:30:59+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Это канал моего творчества и большого проекта, к которому я шёл всю жизнь. Это место наполнено жизнью, искусством и чувствами. По вопросам и предложениям: @autograph_art ул. Некрасова 3-5в, АТС 4 этаж Вт, Чт, Пт, Сб, Вс 14:00-21:",
-     "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
-    },
-    {
      "title": "Гильдия Мастеров Автостопа",
      "username": "gmautostop",
      "kind": "folder",
@@ -7290,7 +7636,7 @@
      "title": "ГОВОРИ",
      "username": "dialogboma",
      "kind": "extra",
-     "last_post": "2026-12-17T12:38:51+03:00",
+     "last_post": "2026-12-21T19:59:52+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -7494,7 +7840,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-21T10:35:03+03:00",
+     "last_post": "2026-12-21T17:50:12+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
