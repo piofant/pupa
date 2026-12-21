@@ -7890,33 +7890,6 @@
    "name": "Москва",
    "events": [
     {
-     "key": "430068b197f4",
-     "title": "КИ: «Текучесть или как сделать пол мягким» с Юрием Львовым",
-     "date": "2026-12-21",
-     "time": "19:00",
-     "place": "Йогаплатформа",
-     "price": null,
-     "link": "https://t.me/cimsk/7597",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "body"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/663120707ce7f437.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "430068b197f4"
-     ],
-     "known": "Йогаплатформа",
-     "about": "Большой класс по КИ из серии «Текучесть или как сделать пол мягким». Ведёт Юрий Львов. Формат для начинающих.",
-     "found": "2026-12-21T12:45:00+03:00"
-    },
-    {
      "key": "cc045a0bc724",
      "title": "Контактная импровизация, большой класс",
      "date": "2026-12-21",
@@ -7939,7 +7912,8 @@
      "keys": [
       "cc045a0bc724",
       "94b35937c6c9",
-      "668450f57f06"
+      "668450f57f06",
+      "430068b197f4"
      ],
      "known": "Йогаплатформа",
      "about": "Класс по контактной импровизации «Полёты» с Юрой Львовым: как взлетать в танце и поддерживать полёт партнёра. Динамичный формат, варианты зависят от опыта. Уровень любой.",
@@ -8240,39 +8214,12 @@
      "hot_reason": "",
      "keys": [
       "773ff84e6d41",
-      "6deb435bdc82"
+      "6deb435bdc82",
+      "c8db7d433a00"
      ],
      "known": null,
      "about": "Класс контактной импровизации и психологии на тему границ: здоровая агрессия, право говорить «нет» и выдерживать чужое «нет». Три часа, серия из 8 классов, подходит начинающим и продолжающим.",
      "found": "2026-11-15T23:28:44+03:00"
-    },
-    {
-     "key": "c8db7d433a00",
-     "title": "КИ + психология: «Мужское и женское либидо» с Дмитрием Усовым",
-     "date": "2026-12-22",
-     "time": "19:00",
-     "place": "Центр Альфа Зет, 3-й Самотечный пер. 11/1, м. Достоевская",
-     "price": "1800 ₽ при оплате до понедельника, 2100 ₽ во вторник",
-     "link": "https://t.me/cimsk/7597",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "body",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/ed36e6b188c76ac9.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "c8db7d433a00"
-     ],
-     "known": null,
-     "about": "Класс КИ с психологией на тему «Мужское и женское либидо» из серии «Сила Либидо. Уязвимость». Ведёт Дмитрий Усов. Для начинающих и продолжающих.",
-     "found": "2026-12-21T12:45:00+03:00"
     },
     {
      "key": "6ea6e0784a44",
@@ -8322,7 +8269,7 @@
      "date": "2026-12-22",
      "time": "21:30",
      "place": null,
-     "price": null,
+     "price": "3000₽ с персоны, 5000₽ с пары; в день мероприятия 5000₽ и 7…",
      "link": "https://t.me/shibarish/4995",
      "source": "Пост в канале",
      "signup_url": null,
@@ -8334,10 +8281,11 @@
      "author": "18+ Канал Шибаришной",
      "author_url": "https://t.me/shibarish",
      "image": "https://piofant.github.io/pupa/img/bc3f398312c9758b.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "разовая новогодняя вечеринка, VIP-места",
      "keys": [
-      "9548cfe6010f"
+      "9548cfe6010f",
+      "f76f691ad29c"
      ],
      "known": null,
      "about": "Выступление иллюзиониста Nikmagic: фокусник, менталист и гипнотизёр, чемпион Москвы по микромагии. В программе оковы, необычные трюки с верёвками и ментализм.",
@@ -8632,7 +8580,8 @@
       "6d713561531a",
       "ce33cbb0f41d",
       "023ed066b2de",
-      "506e98decc0f"
+      "506e98decc0f",
+      "50a91e77dac6"
      ],
      "known": null,
      "about": "Класс по КИ «Скольжение» с Артёмом Марковым, затем джем. Для всех уровней.",
@@ -8664,32 +8613,6 @@
      "known": null,
      "about": "Просмотр рождественской комедии «A 1000 km de la Navidad» на испанском, уровень A2+. Ведущие — Ирина и носитель языка Пабло. После встречи можно вступить в чат участников.",
      "found": "2026-12-16T08:45:13+03:00"
-    },
-    {
-     "key": "50a91e77dac6",
-     "title": "Контактные среды: класс и джем «Скольжение»",
-     "date": "2026-12-23",
-     "time": "19:30",
-     "place": "Москва, контактная импровизация",
-     "price": null,
-     "link": "https://t.me/cimsk/7603",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/847a1bf283b4d027.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "50a91e77dac6"
-     ],
-     "known": null,
-     "about": "Класс и джем по контактной импровизации на тему скольжения. Упражнения помогают танцу случиться между партнёрами. Сначала класс, затем джем.",
-     "found": "2026-12-21T16:45:11+03:00"
     },
     {
      "key": "50dd0347f90e",
@@ -9894,6 +9817,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-20T08:45:00+03:00"
+    },
+    {
+     "key": "f720f68290b9",
+     "title": "Лоренцо Джованьоли: анатомия и история итальянской песни",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Дом винтажной музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7328",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый концерт-лекция гостя из Италии",
+     "keys": [
+      "f720f68290b9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T20:45:00+03:00"
     },
     {
      "key": "ccda29e2f554",
@@ -14695,7 +14645,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-21T16:45:11+03:00",
+     "last_post": "2026-12-21T20:45:00+03:00",
      "events": 173,
      "cats": [
       "craft",
@@ -14712,7 +14662,7 @@
      "username": "cimsk",
      "kind": "folder",
      "last_post": "2026-12-21T16:05:02+03:00",
-     "events": 33,
+     "events": 30,
      "cats": [
       "dance",
       "body"
@@ -14783,6 +14733,23 @@
      "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
     },
     {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-21T18:05:21+03:00",
+     "events": 4,
+     "cats": [
+      "watch",
+      "music",
+      "theatre",
+      "craft"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
+    },
+    {
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
@@ -14831,27 +14798,10 @@
      "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
     },
     {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-21T14:49:57+03:00",
-     "events": 3,
-     "cats": [
-      "watch",
-      "theatre",
-      "craft",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
-    },
-    {
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-21T12:01:21+03:00",
+     "last_post": "2026-12-21T16:49:24+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -14898,7 +14848,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-21T10:35:03+03:00",
+     "last_post": "2026-12-21T17:50:12+03:00",
      "events": 2,
      "cats": [
       "circles",
@@ -15048,7 +14998,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-20T11:36:05+03:00",
+     "last_post": "2026-12-21T18:06:02+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -15120,7 +15070,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-20T18:40:09+03:00",
+     "last_post": "2026-12-21T20:27:02+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
