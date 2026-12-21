@@ -344,14 +344,14 @@
      "adult": false,
      "author": "Sacred Jam — междисциплинарный джем",
      "author_url": "https://t.me/sacredjam",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/ed86f89ece8c65fc.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "cc9dd663358f"
      ],
      "known": null,
-     "about": null,
+     "about": "Десятое занятие школы импровизации. Глеб Пинский ведёт разговор о музыке изнутри: что чувствует и думает музыкант во время игры, как строится внутренняя картина в нотах и в импровизации. Для музыкантов и слушателей.",
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
@@ -396,14 +396,14 @@
      "adult": false,
      "author": "Каледонский Лес",
      "author_url": "https://t.me/kl_les",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/8e3fef316219f206.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "6573093b38d5"
      ],
      "known": null,
-     "about": null,
+     "about": "Еженедельный вязальный кружок: можно вязать в общем кругу, спросить совета или обменяться пряжей. Это не мастер-класс, а скорее комьюнити-встреча.",
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
@@ -880,7 +880,7 @@
      "adult": false,
      "author": "Каледонский Лес",
      "author_url": "https://t.me/kl_les",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/8e3fef316219f206.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
@@ -1211,7 +1211,7 @@
      "adult": false,
      "author": "Каледонский Лес",
      "author_url": "https://t.me/kl_les",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/8e3fef316219f206.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
@@ -1219,7 +1219,7 @@
       "66494f42cbf5"
      ],
      "known": null,
-     "about": null,
+     "about": "Чайная церемония в малом зале.",
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
@@ -1781,14 +1781,14 @@
      "adult": false,
      "author": "Каледонский Лес",
      "author_url": "https://t.me/kl_les",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/8e3fef316219f206.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "39b251c2b42b"
      ],
      "known": null,
-     "about": null,
+     "about": "Мастер-класс по изготовлению ловцов снов из лозы, ниток, перьев и бусин. Рассказ об их происхождении у североамериканских индейцев. Все материалы предоставляются, ловец забирают с собой.",
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
@@ -2242,7 +2242,7 @@
       "8913d2670c18"
      ],
      "known": null,
-     "about": null,
+     "about": "Вечер «Dopamine: «Невесомость»» в SensCafe.",
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
@@ -2270,7 +2270,7 @@
       "4b2bd91d429a"
      ],
      "known": null,
-     "about": null,
+     "about": "Вечер БДСМ-театра в SensCafe.",
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
@@ -3473,7 +3473,7 @@
      "adult": false,
      "author": "Каледонский Лес",
      "author_url": "https://t.me/kl_les",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/8e3fef316219f206.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
@@ -3499,14 +3499,14 @@
      "adult": false,
      "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "author_url": "https://t.me/lifeisecstatic",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/7bdd60bb9bfedb91.jpg",
      "hot": true,
      "hot_reason": "финал года, осталось 16 мест",
      "keys": [
       "be40c5903d3f"
      ],
      "known": null,
-     "about": null,
+     "about": "Финальный танец года Ecstatic Santa Beat: свободный танец, мощная музыка, праздничная программа. Разыгрывается годовой абонемент на регулярные Ecstatic Dance в следующем году.",
      "found": "2026-12-21T09:00:02+03:00"
     },
     {
@@ -3559,7 +3559,7 @@
       "f63a5df49a48"
      ],
      "known": null,
-     "about": null,
+     "about": "Воскресный вечер в SensCafe: Санта, сладости и кино.",
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
@@ -13344,7 +13344,7 @@
       "adae47358970"
      ],
      "known": null,
-     "about": null,
+     "about": "Театр терапевтических техник, очно и онлайн: живая сессия психодрамы с экспертом-психологом для одного из участников. Наблюдатели разбирают техники и особенности работы со случаем, могут задать вопросы.",
      "found": "2026-12-21T08:45:00+03:00"
     }
    ],
