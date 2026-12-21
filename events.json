@@ -328,6 +328,33 @@
      "found": "2026-12-09T16:30:00+03:00"
     },
     {
+     "key": "419a7c4abe70",
+     "title": "Тантра Исцеления: какао-церемония",
+     "date": "2026-12-22",
+     "time": "18:00",
+     "place": "пространство «Обними», Конюшенная площадь, 2В",
+     "price": "2 000 ₽",
+     "link": "https://t.me/tantratime_spb/1918",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "419a7c4abe70"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:30:06+03:00"
+    },
+    {
      "key": "cc9dd663358f",
      "title": "Школа импровизации: по ту сторону джема",
      "date": "2026-12-22",
@@ -461,13 +488,13 @@
      "found": "2026-12-16T20:30:03+03:00"
     },
     {
-     "key": "e0edef835c09",
-     "title": "Лекция о реставрации Дома Радио",
+     "key": "86e017a286b3",
+     "title": "Лекция «Реставрация Дома Радио»",
      "date": "2026-12-22",
      "time": null,
-     "place": "Дом Радио, Итальянская, 27",
+     "place": "Дом Радио",
      "price": null,
-     "link": "https://t.me/domradio_online/2307",
+     "link": "https://t.me/domradio_online/2362",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -480,6 +507,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "86e017a286b3",
       "e0edef835c09"
      ],
      "known": null,
@@ -809,6 +837,32 @@
      "found": "2026-11-25T16:30:12+03:00"
     },
     {
+     "key": "4546e95360a3",
+     "title": "Актёрский тренинг «Открываем в себе актёра»",
+     "date": "2026-12-23",
+     "time": "17:00",
+     "place": "Театр «Завтра» / ИТМО",
+     "price": null,
+     "link": "https://t.me/muzclubitmo/493",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Музклуб ИТМО",
+     "author_url": "https://t.me/muzclubitmo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4546e95360a3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:30:06+03:00"
+    },
+    {
      "key": "1656c0be6b2a",
      "title": "Открытый микрофон с Галиной Подкопаевой",
      "date": "2026-12-23",
@@ -970,7 +1024,8 @@
       "56ba2ddbd31a",
       "ddc78d41c709",
       "17881d7f2794",
-      "176964295bfc"
+      "176964295bfc",
+      "518c60fbbd98"
      ],
      "known": null,
      "about": "Показ первого фильма диптиха Бориса Юхананова «Интегральное исчисление» в Доме Радио. В диптихе смешаны тексты Шекспира, Данте, Замятина, Троцкого и Арто.",
@@ -1081,6 +1136,32 @@
      "known": null,
      "about": "Новогодний обмен книгами вслепую в библиотеке «Космос». Участники приносят книгу в крафтовой упаковке с тремя словами о ней и получают чужую. Также кофе и настольные игры.",
      "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
+     "key": "c91d0809868c",
+     "title": "Мастер-класс «И ёлочка в кармане!»",
+     "date": "2026-12-23",
+     "time": "18:30",
+     "place": "Библиотека «СФЕРА», ул. Лагоды, 7",
+     "price": "бесплатно",
+     "link": "https://biblioteka-sfera.timepad.ru/event/4369465/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-sfera.timepad.ru/event/4369465/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека \"СФЕРА\"",
+     "author_url": "https://biblioteka-sfera.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/2b6aaf93a2c7d405.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c91d0809868c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:30:06+03:00"
     },
     {
      "key": "c668a1f48c2a",
@@ -1243,6 +1324,7 @@
       "18e3eeede04c",
       "85754d6e27d1",
       "d0457bd4891a",
+      "b85bb14832d1",
       "3f201d8f664f"
      ],
      "known": null,
@@ -1275,6 +1357,32 @@
      "known": null,
      "about": "Чайная церемония в малом зале.",
      "found": "2026-12-21T08:30:00+03:00"
+    },
+    {
+     "key": "3d5431035012",
+     "title": "Выставка «Электричество»",
+     "date": "2026-12-24",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2362",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3d5431035012"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:30:06+03:00"
     },
     {
      "key": "98e897e934d3",
@@ -1327,7 +1435,8 @@
       "f84718b7a2f9",
       "d8a3b8cf598e",
       "bf1ca7d8a929",
-      "089bba3b8a14"
+      "089bba3b8a14",
+      "ee5291887c58"
      ],
      "known": null,
      "about": "Показ второго фильма диптиха Бориса Юхананова «Интегральное исчисление» в Доме Радио. В диптихе смешаны тексты Шекспира, Данте, Замятина, Троцкого и Арто.",
@@ -1731,7 +1840,8 @@
      "keys": [
       "e7a1af1af2b1",
       "1d674762c946",
-      "3e9279d8e0ec"
+      "3e9279d8e0ec",
+      "41196a183535"
      ],
      "known": null,
      "about": "Концерт группы «ОРКиКО» Дмитрия Озерского, сложившейся на съёмках фильма «Хармс». В составе саксофон, туба, бас, перкуссия и мультиинструменты.",
@@ -1792,6 +1902,32 @@
      "known": null,
      "about": "Итоговый показ участников интенсивов Мета Театра «Я. Ты. Мы»: номера и перформансы участников, многие выходят на сцену впервые. Педагоги: Ольга Махновецкая и Анастасия Ругаева.",
      "found": "2026-12-02T20:30:00+03:00"
+    },
+    {
+     "key": "4ff2bfc4e948",
+     "title": "Выставка «Электричество»",
+     "date": "2026-12-25",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2362",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4ff2bfc4e948"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:30:06+03:00"
     },
     {
      "key": "f28a7e37aeb5",
@@ -1953,6 +2089,32 @@
      "known": null,
      "about": "Иммерсивное шоу по произведениям Гоголя. Зрители могут влиять на ход спектакля, наблюдать со стороны или стать главным героем.",
      "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
+     "key": "0557571f5342",
+     "title": "Открытое занятие по актёрскому мастерству с мастером с Бали",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "place": "Кирочная улица, 1, студия «Театр для жизни»",
+     "price": "бесплатно",
+     "link": "https://teatralnaya-studiya-f6.timepad.ru/event/4369379/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatralnaya-studiya-f6.timepad.ru/event/4369379/",
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театральная студия \"Театр для жизни\"",
+     "author_url": "https://teatralnaya-studiya-f6.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/02134cfe7aa3f4ba.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0557571f5342"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:30:06+03:00"
     },
     {
      "key": "9f288613d865",
@@ -2330,6 +2492,32 @@
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
+     "key": "f7bb84d23240",
+     "title": "Обни-корпоратив",
+     "date": "2026-12-26",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cuddlepiter/5632",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f7bb84d23240"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:30:06+03:00"
+    },
+    {
      "key": "fd3ee24937fb",
      "title": "Предновогодний ретрит «Точка перехода»",
      "date": "2026-12-26",
@@ -2351,7 +2539,8 @@
      "hot_reason": "предновогодний ретрит на два дня",
      "keys": [
       "fd3ee24937fb",
-      "fb92250710f0"
+      "fb92250710f0",
+      "44eef3434e28"
      ],
      "known": null,
      "about": "Ретрит: дыхательные практики, практика бережных прикосновений, медитация-сон под стук колёс, новогодний фильм и общий стол. Ведущий Дмитрий Арно. Для участников с базовым опытом.",
@@ -2412,6 +2601,35 @@
      "found": "2026-12-14T20:30:03+03:00"
     },
     {
+     "key": "bce5cf80b13e",
+     "title": "Лекция «Нераздельно и неслиянно: искусство контрапункта»",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2328",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": "https://piofant.github.io/pupa/img/49734e4aa34151ad.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bce5cf80b13e",
+      "a5ea341cbaba",
+      "1ac8a87efdd7"
+     ],
+     "known": null,
+     "about": "Лекция куратора просветительской программы Дома Радио Ляли Кандауровой о контрапункте: как самостоятельные линии образуют единую гармонию. Примеры из музыки, кино и живописи.",
+     "found": "2026-12-08T20:30:06+03:00"
+    },
+    {
      "key": "dc7cd7c618ab",
      "title": "Ля-подкаст: новогоднее импров-шоу",
      "date": "2026-12-26",
@@ -2461,7 +2679,8 @@
      "hot_reason": "",
      "keys": [
       "ac37c9396e8c",
-      "c5e408409dcf"
+      "c5e408409dcf",
+      "691ad9c63111"
      ],
      "known": null,
      "about": "Хоровой концерт: актёр Илья Дель читает стихи поэтов Серебряного века, Хоровая коллегия Санкт-Петербурга исполняет сочинения Дмитрия Смирнова «Приявший мир», «Кипарисовый ларец» и фрагменты цикла «Я рожден в девяносто четвертом…».",
@@ -2522,6 +2741,32 @@
      "found": "2026-12-21T12:30:00+03:00"
     },
     {
+     "key": "6df1ec2f3b92",
+     "title": "Выставка «Электричество»",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2362",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6df1ec2f3b92"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:30:06+03:00"
+    },
+    {
      "key": "b10cf504f3d6",
      "title": "Лекция «Рождество в польской традиции»",
      "date": "2026-12-26",
@@ -2576,13 +2821,13 @@
      "found": "2026-12-17T16:30:13+03:00"
     },
     {
-     "key": "67c593fcb952",
-     "title": "Белый новогодний экстатик",
+     "key": "497c88295052",
+     "title": "Белый новогодний экстатик за городом",
      "date": "2026-12-26",
      "time": null,
-     "place": "Загородный комплекс «Русская Красавица»",
+     "place": "комплекс «Русская красавица»",
      "price": null,
-     "link": "https://t.me/ecstaticdancespb/2438",
+     "link": "https://t.me/ecstaticdancespb/2456",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -2593,40 +2838,14 @@
      "author_url": "https://t.me/ecstaticdancespb",
      "image": null,
      "hot": true,
-     "hot_reason": "выездной двухдневный экстатик",
+     "hot_reason": "двухдневный выезд раз в сезон",
      "keys": [
+      "497c88295052",
       "67c593fcb952"
      ],
      "known": null,
      "about": null,
      "found": "2026-12-13T16:30:00+03:00"
-    },
-    {
-     "key": "bce5cf80b13e",
-     "title": "Лекция «Нераздельно и неслиянно: искусство контрапункта»",
-     "date": "2026-12-26",
-     "time": null,
-     "place": "Дом Радио",
-     "price": null,
-     "link": "https://t.me/domradio_online/2328",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Дом Радио",
-     "author_url": "https://t.me/domradio_online",
-     "image": "https://piofant.github.io/pupa/img/49734e4aa34151ad.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "bce5cf80b13e",
-      "a5ea341cbaba"
-     ],
-     "known": null,
-     "about": "Лекция куратора просветительской программы Дома Радио Ляли Кандауровой о контрапункте: как самостоятельные линии образуют единую гармонию. Примеры из музыки, кино и живописи.",
-     "found": "2026-12-08T20:30:06+03:00"
     },
     {
      "key": "f6731fc87645",
@@ -3294,11 +3513,40 @@
       "a2dd875d1a4e",
       "3e72d09c3f4b",
       "a4a3ae89dc71",
+      "9112cfe8efee",
       "ec0bdc941498"
      ],
      "known": null,
      "about": null,
      "found": "2026-12-10T20:30:04+03:00"
+    },
+    {
+     "key": "86410ee93787",
+     "title": "SensCafe: Санта, сладости, кино",
+     "date": "2026-12-27",
+     "time": "19:00",
+     "place": "SensCafe",
+     "price": "тариф тайм-кафе + донат от 500 ₽",
+     "link": "https://t.me/sensualcafe/8966",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "86410ee93787",
+      "f63a5df49a48"
+     ],
+     "known": null,
+     "about": "Воскресный вечер в SensCafe: Санта, сладости и кино.",
+     "found": "2026-12-21T08:30:00+03:00"
     },
     {
      "key": "24f6d1743008",
@@ -3378,7 +3626,8 @@
      "keys": [
       "2fb9966c356b",
       "cfa9cfc7dcce",
-      "f8c0934dd94a"
+      "f8c0934dd94a",
+      "d3f7348c6081"
      ],
      "known": null,
      "about": "Женская встреча с какао-церемонией, практиками, распевками и экстатическим танцем в зале с видом на залив. Дресс-код: оттенки красного. Участников фотографируют.",
@@ -3702,32 +3951,6 @@
      "known": null,
      "about": null,
      "found": "2026-12-13T16:30:00+03:00"
-    },
-    {
-     "key": "f63a5df49a48",
-     "title": "Санта, сладости, кино",
-     "date": "2026-12-27",
-     "time": null,
-     "place": "SensCafe",
-     "price": "по тарифу тайм-кафе + донат",
-     "link": "https://t.me/sensualcafe/8964",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensualcafe",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "f63a5df49a48"
-     ],
-     "known": null,
-     "about": "Воскресный вечер в SensCafe: Санта, сладости и кино.",
-     "found": "2026-12-21T08:30:00+03:00"
     },
     {
      "key": "cda698987ef4",
@@ -4663,7 +4886,8 @@
       "40505aa9198d",
       "dfcd771d368f",
       "363c7d73e198",
-      "98933b0e37b8"
+      "98933b0e37b8",
+      "5e4e449b9573"
      ],
      "known": null,
      "about": "Новогодняя ночь без алкоголя и стимуляторов: практики, ecstatic dance, какао-церемония, осознанные знакомства, sound healing с живыми инструментами, тайный санта.",
@@ -4696,6 +4920,32 @@
      "found": "2026-12-06T20:30:00+03:00"
     },
     {
+     "key": "09c34d8aa2c1",
+     "title": "Обни-встреча: последняя с Андреем",
+     "date": "2027-01-02",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cuddlepiter/5632",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": true,
+     "hot_reason": "последняя встреча с этим ведущим",
+     "keys": [
+      "09c34d8aa2c1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:30:06+03:00"
+    },
+    {
      "key": "98baece12f16",
      "title": "Иммерсивное шоу «Рождество. Ожившие традиции»",
      "date": "2027-01-02",
@@ -4721,6 +4971,34 @@
      "known": null,
      "about": "Иммерсивное шоу о рождественских традициях: колядки, гадания, легенды, мистика. Зрители участвуют в обрядах и народном гулянье. Напитки, угощения, театрализованные игры.",
      "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
+     "key": "a02bf404b9bf",
+     "title": "Обни-выезд на январские праздники",
+     "date": "2027-01-03",
+     "time": null,
+     "place": null,
+     "price": "43 000 ₽",
+     "link": "https://t.me/cuddlepiter/5631",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "dance",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": true,
+     "hot_reason": "выезд раз в сезон, места разобраны",
+     "keys": [
+      "a02bf404b9bf"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:30:06+03:00"
     },
     {
      "key": "8b1a5c70c34c",
@@ -6431,8 +6709,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-21T12:30:00+03:00",
-     "events": 131,
+     "last_post": "2026-12-21T16:30:06+03:00",
+     "events": 133,
      "cats": [
       "craft",
       "watch",
@@ -6447,7 +6725,7 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-19T19:31:02+03:00",
+     "last_post": "2026-12-21T14:10:30+03:00",
      "events": 16,
      "cats": [
       "watch",
@@ -6463,7 +6741,7 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-20T20:55:03+03:00",
+     "last_post": "2026-12-21T14:05:46+03:00",
      "events": 12,
      "cats": [
       "body",
@@ -6474,6 +6752,23 @@
      "known": null,
      "about": "robots: noindex Питер, Театральная площадь. Место встреч секс-позитивных людей. Закрытый клуб. Как к нам попасть: @SensCafe Мастер-классы, секс-просвет, кинопросмотры, музыкальные вечера и многое другое. 18+ Правила https://t.me/sensualcafe/763",
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
+    },
+    {
+     "title": "Дом Радио",
+     "username": "domradio_online",
+     "kind": "folder",
+     "last_post": "2026-12-21T16:06:15+03:00",
+     "events": 12,
+     "cats": [
+      "watch",
+      "art",
+      "music",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
+     "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
     },
     {
      "title": "Точка Импро",
@@ -6491,19 +6786,21 @@
      "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
     },
     {
-     "title": "Дом Радио",
-     "username": "domradio_online",
+     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-18T19:04:05+03:00",
-     "events": 9,
+     "last_post": "2026-12-21T16:05:03+03:00",
+     "events": 8,
      "cats": [
-      "watch",
-      "theatre"
+      "body",
+      "music",
+      "calm",
+      "dance"
      ],
      "adult": false,
      "known": null,
-     "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
-     "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
+     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
+     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
      "title": "Гостиная: открыто",
@@ -6521,10 +6818,25 @@
      "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
+     "kind": "extra",
+     "last_post": "2026-12-21T15:59:58+03:00",
+     "events": 6,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
+    },
+    {
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-20T15:00:32+03:00",
+     "last_post": "2026-12-21T12:58:57+03:00",
      "events": 5,
      "cats": [
       "dance",
@@ -6537,40 +6849,10 @@
      "image": "https://piofant.github.io/pupa/img/5248f7c5906505d7.jpg"
     },
     {
-     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "username": "cuddlepiter",
-     "kind": "folder",
-     "last_post": "2026-12-21T11:18:08+03:00",
-     "events": 5,
-     "cats": [
-      "body",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
-     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
-    },
-    {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
-     "kind": "extra",
-     "last_post": "2026-12-21T11:52:37+03:00",
-     "events": 5,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
-     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
-    },
-    {
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-20T22:31:59+03:00",
+     "last_post": "2026-12-21T13:59:58+03:00",
      "events": 5,
      "cats": [
       "craft"
@@ -6584,7 +6866,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-21T11:25:10+03:00",
+     "last_post": "2026-12-21T16:23:47+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -6628,6 +6910,22 @@
      "known": null,
      "about": "Канал комьюнити тревэл-энтузиастов, цифровых кочевников и просто ценителей природы, саморазвития и глубоких связей — с сердцем в Петербурге ❤️ Just Friends Fest (СПб,мир); Коливинг на Саперном (СПб) https://jf-fest.ru/winter_2027 пиши: @jf_fest_admin",
      "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
+    },
+    {
+     "title": "Музклуб ИТМО",
+     "username": "muzclubitmo",
+     "kind": "extra",
+     "last_post": "2026-12-21T15:01:13+03:00",
+     "events": 3,
+     "cats": [
+      "music",
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "You can view and join @muzclubitmo right away.",
+     "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
     },
     {
      "title": "Kris | Тантра | Психотерапия",
@@ -6677,25 +6975,10 @@
      "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
     },
     {
-     "title": "Музклуб ИТМО",
-     "username": "muzclubitmo",
-     "kind": "extra",
-     "last_post": "2026-12-20T14:15:25+03:00",
-     "events": 2,
-     "cats": [
-      "music",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "You can view and join @muzclubitmo right away.",
-     "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
-    },
-    {
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-19T14:18:14+03:00",
+     "last_post": "2026-12-21T16:00:23+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -6800,7 +7083,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-20T11:35:30+03:00",
+     "last_post": "2026-12-21T13:04:36+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -6839,7 +7122,7 @@
      "title": "Ecstatic Events SPb",
      "username": "ecstaticeventsspb",
      "kind": "extra",
-     "last_post": "2026-12-18T17:50:20+03:00",
+     "last_post": "2026-12-21T13:33:11+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6887,7 +7170,7 @@
      "title": "OWG Youth",
      "username": "owgyouth",
      "kind": "folder",
-     "last_post": "2026-12-20T13:38:08+03:00",
+     "last_post": "2026-12-21T15:26:11+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
