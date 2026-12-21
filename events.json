@@ -8320,6 +8320,32 @@
      "found": "2026-12-16T08:45:13+03:00"
     },
     {
+     "key": "50a91e77dac6",
+     "title": "Контактные среды: класс и джем «Скольжение»",
+     "date": "2026-12-23",
+     "time": "19:30",
+     "place": "Москва, контактная импровизация",
+     "price": null,
+     "link": "https://t.me/cimsk/7603",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "50a91e77dac6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:45:11+03:00"
+    },
+    {
      "key": "50dd0347f90e",
      "title": "Дискуссионный клуб",
      "date": "2026-12-23",
@@ -8701,6 +8727,33 @@
      "found": "2026-12-14T16:45:23+03:00"
     },
     {
+     "key": "9d74b0747b0a",
+     "title": "Кубок большого слэма",
+     "date": "2026-12-24",
+     "time": "20:00",
+     "place": "Лампопо, кинорюмочная",
+     "price": null,
+     "link": "https://t.me/lampopo_bar/686",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9d74b0747b0a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:45:11+03:00"
+    },
+    {
      "key": "539aa8dcbdef",
      "title": "«Говорите, говорите»: техника речи и сторителлинг",
      "date": "2026-12-24",
@@ -8912,20 +8965,21 @@
       "fafc5b81b2ee",
       "35ff9524e3c4",
       "31032aee70d4",
-      "6eb265eb2549"
+      "6eb265eb2549",
+      "f83c57863c47"
      ],
      "known": null,
      "about": null,
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
-     "key": "31f1d2a13b3e",
-     "title": "Анатомические поезда в движении с Верой Максимовой",
+     "key": "2fe4742c887b",
+     "title": "Анатомические поезда в движении: миофасциальная гимнастика",
      "date": "2026-12-25",
      "time": "19:00",
-     "place": "Басманов",
-     "price": null,
-     "link": "https://t.me/cimsk/7597",
+     "place": "Москва, ул. Доброслободская, 3, 7 этаж, зал Французский (Бауманская)",
+     "price": "3200 ₽ (2600 ₽ при оплате 21.12)",
+     "link": "https://t.me/cimsk/7601",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -8936,9 +8990,10 @@
      "author": "Контактная Импровизация в Москве",
      "author_url": "https://t.me/cimsk",
      "image": "https://piofant.github.io/pupa/img/28a68ce85e6d4d2f.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "последнее занятие в этом году",
      "keys": [
+      "2fe4742c887b",
       "31f1d2a13b3e"
      ],
      "known": null,
@@ -9001,25 +9056,26 @@
      "found": "2026-12-06T16:45:33+03:00"
     },
     {
-     "key": "52a525b6783a",
-     "title": "Гитарник: открытый микрофон",
+     "key": "e77d6e8a2942",
+     "title": "Гитарник в Лампопо",
      "date": "2026-12-25",
      "time": "20:00",
-     "place": "бар «Лампопо»",
+     "place": "Лампопо, кинорюмочная",
      "price": "вход свободный",
-     "link": "https://t.me/gitarnik_msk/836",
+     "link": "https://t.me/lampopo_bar/686",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "music"
      ],
      "adult": false,
-     "author": "gitarnik_msk",
-     "author_url": "https://t.me/gitarnik_msk",
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
      "image": "https://piofant.github.io/pupa/img/2d27ec2457c34b16.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "e77d6e8a2942",
       "52a525b6783a"
      ],
      "known": null,
@@ -9521,6 +9577,33 @@
      "known": null,
      "about": "Иммерсивная игра в стиле 2007 года: действие в редакции «Гламур Фэбрик», участники выбирают роли. Банкет и дискотека под хиты нулевых.",
      "found": "2026-12-06T14:34:23+03:00"
+    },
+    {
+     "key": "794b6fe1a38a",
+     "title": "Новогодние знакомства: ёлочные игрушки и гадания",
+     "date": "2026-12-26",
+     "time": "13:00",
+     "place": "м. Алексеевская",
+     "price": "2000 ₽",
+     "link": "https://t.me/sram_sram18/3059",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Срамота 18+",
+     "author_url": "https://t.me/sram_sram18",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "794b6fe1a38a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:45:11+03:00"
     },
     {
      "key": "b3585b046030",
@@ -11364,6 +11447,33 @@
      "found": "2026-12-06T20:45:00+03:00"
     },
     {
+     "key": "79ee1bf7694f",
+     "title": "Концерт «Хрустальные голоса»",
+     "date": "2026-12-28",
+     "time": "19:00",
+     "place": "Музыкальный салон «Классика рядом с домом», Чистый пер., 6 стр. 1",
+     "price": "0–100 ₽",
+     "link": "https://muzykalnyy-salon-klassika.timepad.ru/event/4370573/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://muzykalnyy-salon-klassika.timepad.ru/event/4370573/",
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Музыкальный салон #КЛАССИКА рядом с домом",
+     "author_url": "https://muzykalnyy-salon-klassika.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/0636361f25204c18.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "79ee1bf7694f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:45:11+03:00"
+    },
+    {
      "key": "978bf7edc26c",
      "title": "Новогодний джем ансамбля «Голоса Возрождения»",
      "date": "2026-12-28",
@@ -13145,6 +13255,33 @@
      "found": "2026-12-15T20:45:00+03:00"
     },
     {
+     "key": "5ff856d9fa27",
+     "title": "Святочный вечер: русские гадания",
+     "date": "2027-01-16",
+     "time": "19:00",
+     "place": "Пространство «Теплое место», Новокузнецкая ул., 1 стр. 1",
+     "price": "3700 ₽",
+     "link": "https://vedora.timepad.ru/event/4370607/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://vedora.timepad.ru/event/4370607/",
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "VEDORA",
+     "author_url": "https://vedora.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/402cb8c880eaa598.jpg",
+     "hot": true,
+     "hot_reason": "святочный вечер раз в год",
+     "keys": [
+      "5ff856d9fa27"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:45:11+03:00"
+    },
+    {
      "key": "d2be48cbe9be",
      "title": "Арт-терапия: знакомство с внутренним Я",
      "date": "2027-01-17",
@@ -13729,6 +13866,33 @@
      "found": "2026-12-20T12:45:00+03:00"
     },
     {
+     "key": "87948aadb807",
+     "title": "Поэтический хеппенинг «Жабо между Эгоистами»",
+     "date": "2027-01-23",
+     "time": "18:00",
+     "place": "Москва, ул. Барболина, 6",
+     "price": "1500 ₽",
+     "link": "https://p2p-teatr.timepad.ru/event/4370366/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://p2p-teatr.timepad.ru/event/4370366/",
+     "cats": [
+      "theatre",
+      "circles"
+     ],
+     "adult": false,
+     "author": "P2P Театр",
+     "author_url": "https://p2p-teatr.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/2b7808df11242d7b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "87948aadb807"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-21T16:45:11+03:00"
+    },
+    {
      "key": "afd8a25a1ae7",
      "title": "Женский клуб «День & Ночь»",
      "date": "2027-01-23",
@@ -14185,8 +14349,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-21T12:45:00+03:00",
-     "events": 170,
+     "last_post": "2026-12-21T16:45:11+03:00",
+     "events": 173,
      "cats": [
       "craft",
       "watch",
@@ -14201,8 +14365,8 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-21T12:01:02+03:00",
-     "events": 32,
+     "last_post": "2026-12-21T16:05:02+03:00",
+     "events": 33,
      "cats": [
       "dance",
       "body"
@@ -14216,8 +14380,8 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-21T10:19:16+03:00",
-     "events": 6,
+     "last_post": "2026-12-21T15:04:43+03:00",
+     "events": 7,
      "cats": [
       "body",
       "dance",
@@ -14273,6 +14437,22 @@
      "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
     },
     {
+     "title": "Лампопо | кинорюмочная",
+     "username": "lampopo_bar",
+     "kind": "extra",
+     "last_post": "2026-12-21T16:07:29+03:00",
+     "events": 4,
+     "cats": [
+      "watch",
+      "circles",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
+     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
+    },
+    {
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
@@ -14308,7 +14488,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-20T19:27:39+03:00",
+     "last_post": "2026-12-21T14:49:57+03:00",
      "events": 3,
      "cats": [
       "watch",
@@ -14353,26 +14533,10 @@
      "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
     },
     {
-     "title": "Лампопо | кинорюмочная",
-     "username": "lampopo_bar",
-     "kind": "extra",
-     "last_post": "2026-12-19T17:46:52+03:00",
-     "events": 2,
-     "cats": [
-      "watch",
-      "circles",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
-     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
-    },
-    {
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-19T22:26:48+03:00",
+     "last_post": "2026-12-21T13:57:14+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -14415,20 +14579,6 @@
      "known": "Sense Cuddle",
      "about": "Каддлы — телесная практика прикосновений и контакта БЕЗ сексуализации. Бережно. Внимательно. Красиво. Здесь собрана вся основная информация о нашем проекте: • Навигация — t.me/sensecuddle/249 Отзывы о нас: • Отзывы — https://t.me/sensecuddlefeedback",
      "image": "https://piofant.github.io/pupa/img/b7c4312bcfe17e63.jpg"
-    },
-    {
-     "title": "Гитарник",
-     "username": "gitarnik_msk",
-     "kind": "extra",
-     "last_post": "2026-12-16T15:12:33+03:00",
-     "events": 1,
-     "cats": [
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Гитарник собирает людей вокруг музыки: кто-то выходит играть, кто-то приходит послушать, а вместе получается самый уютный вечер 🫂 По всем вопросам: @julsrxo Мы есть во Вконтакте: https://vk.ru/gitarnik_moscow Наш английский клуб: https://t.me/engspbud",
-     "image": "https://piofant.github.io/pupa/img/92be1ca4e9fa6ac5.jpg"
     },
     {
      "title": "Каддл пати Марии Зобниной и команды",
@@ -14537,6 +14687,18 @@
      "image": "https://piofant.github.io/pupa/img/75f991d1be1752ec.jpg"
     },
     {
+     "title": "Гитарник",
+     "username": "gitarnik_msk",
+     "kind": "extra",
+     "last_post": "2026-12-16T15:12:33+03:00",
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null,
+     "about": "Гитарник собирает людей вокруг музыки: кто-то выходит играть, кто-то приходит послушать, а вместе получается самый уютный вечер 🫂 По всем вопросам: @julsrxo Мы есть во Вконтакте: https://vk.ru/gitarnik_moscow Наш английский клуб: https://t.me/engspbud",
+     "image": "https://piofant.github.io/pupa/img/92be1ca4e9fa6ac5.jpg"
+    },
+    {
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
@@ -14576,7 +14738,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-20T21:42:43+03:00",
+     "last_post": "2026-12-21T14:12:24+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
