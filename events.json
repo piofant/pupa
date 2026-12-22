@@ -708,6 +708,32 @@
      "found": "2026-12-21T12:30:00+03:00"
     },
     {
+     "key": "6e66d3833959",
+     "title": "Групповая медитация Випассаны для старых студентов",
+     "date": "2026-12-23",
+     "time": "18:55",
+     "place": "ул. Радищева, 30, второй этаж",
+     "price": "бесплатно, пожертвование",
+     "link": "https://t.me/spb_vipassana/1368",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "Випассана СПб",
+     "author_url": "https://t.me/spb_vipassana",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6e66d3833959"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T12:30:02+03:00"
+    },
+    {
      "key": "332304d916d7",
      "title": "Интуитивный коллаж на Сапёрном",
      "date": "2026-12-23",
@@ -1169,6 +1195,7 @@
       "85754d6e27d1",
       "d0457bd4891a",
       "b85bb14832d1",
+      "230ade6be798",
       "3f201d8f664f"
      ],
      "known": null,
@@ -1227,33 +1254,6 @@
      "known": null,
      "about": "Чайная церемония в малом зале.",
      "found": "2026-12-21T08:30:00+03:00"
-    },
-    {
-     "key": "230ade6be798",
-     "title": "Племенная банька Ecstatic Dance",
-     "date": "2026-12-24",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/ecstaticdancespb/2456",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm",
-      "dance"
-     ],
-     "adult": false,
-     "author": "Ecstatic Dance Spb",
-     "author_url": "https://t.me/ecstaticdancespb",
-     "image": "https://piofant.github.io/pupa/img/b211d55ffe22cda6.jpg",
-     "hot": true,
-     "hot_reason": "редкая банька, детали у организатора",
-     "keys": [
-      "230ade6be798"
-     ],
-     "known": null,
-     "about": "Племенная банька для танцующего сообщества Ecstatic Dance: баня в кругу своих, чтобы замедлиться и согреться.",
-     "found": "2026-12-22T09:00:00+03:00"
     },
     {
      "key": "3d5431035012",
@@ -2849,6 +2849,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-17T16:30:13+03:00"
+    },
+    {
+     "key": "e4679f467ce9",
+     "title": "Рождественская кино-ночь в особняке",
+     "date": "2026-12-26",
+     "time": "21:00",
+     "place": "Triglinki, Рузовская, 21",
+     "price": "от 600 ₽",
+     "link": "https://t.me/triglinki/10908",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e4679f467ce9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T12:30:02+03:00"
     },
     {
      "key": "5e457437c5a0",
@@ -5300,34 +5326,6 @@
      "found": "2026-12-21T20:30:00+03:00"
     },
     {
-     "key": "a02bf404b9bf",
-     "title": "Обни-выезд на январские праздники",
-     "date": "2027-01-03",
-     "time": null,
-     "place": null,
-     "price": "43 000 ₽",
-     "link": "https://t.me/cuddlepiter/5631",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "dance",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/26d21b3289a75b66.jpg",
-     "hot": true,
-     "hot_reason": "выезд раз в сезон, места разобраны",
-     "keys": [
-      "a02bf404b9bf"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-21T16:30:06+03:00"
-    },
-    {
      "key": "8290812efca2",
      "title": "Обнимательный выезд Obnime в лес",
      "date": "2027-01-03",
@@ -5349,11 +5347,12 @@
      "hot": true,
      "hot_reason": "выезд, всего 1 место",
      "keys": [
-      "8290812efca2"
+      "8290812efca2",
+      "a02bf404b9bf"
      ],
      "known": null,
      "about": null,
-     "found": "2026-12-22T09:00:00+03:00"
+     "found": "2026-12-21T16:30:06+03:00"
     },
     {
      "key": "8b1a5c70c34c",
@@ -6054,6 +6053,33 @@
      "known": null,
      "about": "Первая встреча цикла мастер-классов по коллажу. Рассказ о Дне печати и роли печатных изданий для художников, о тексте и шрифте в композиции, затем каждый создаёт открытку в технике коллажа. Можно принести старые газеты и журналы.",
      "found": "2026-12-10T16:30:13+03:00"
+    },
+    {
+     "key": "144c0f07ef9c",
+     "title": "Мюзикл «Дин-дон, я ваша мама» в библиотеке",
+     "date": "2027-01-14",
+     "time": "18:30",
+     "place": "Библиотека «Екатерингофская», ул. Циолковского, 7",
+     "price": "бесплатно",
+     "link": "https://biblioteka-ekateringofska.timepad.ru/event/4372724/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-ekateringofska.timepad.ru/event/4372724/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Библиотека \"Екатерингофская\"",
+     "author_url": "https://biblioteka-ekateringofska.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/5e6917129ee7112b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "144c0f07ef9c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T12:30:02+03:00"
     },
     {
      "key": "cbf84c382d89",
@@ -7116,8 +7142,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-22T08:30:00+03:00",
-     "events": 127,
+     "last_post": "2026-12-22T12:30:02+03:00",
+     "events": 128,
      "cats": [
       "craft",
       "watch",
@@ -7127,6 +7153,21 @@
      "known": null,
      "about": null,
      "image": null
+    },
+    {
+     "title": "Triglinki • art-residence",
+     "username": "triglinki",
+     "kind": "extra",
+     "last_post": "2026-12-22T10:31:21+03:00",
+     "events": 17,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
+     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
     },
     {
      "title": "SensCafe 18+",
@@ -7143,22 +7184,6 @@
      "known": null,
      "about": "robots: noindex Питер, Театральная площадь. Место встреч секс-позитивных людей. Закрытый клуб. Как к нам попасть: @SensCafe Мастер-классы, секс-просвет, кинопросмотры, музыкальные вечера и многое другое. 18+ Правила https://t.me/sensualcafe/763",
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
-    },
-    {
-     "title": "Triglinki • art-residence",
-     "username": "triglinki",
-     "kind": "extra",
-     "last_post": "2026-12-21T21:26:29+03:00",
-     "events": 16,
-     "cats": [
-      "watch",
-      "music",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
-     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
     },
     {
      "title": "Дом Радио",
@@ -7178,7 +7203,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-21T20:54:26+03:00",
+     "last_post": "2026-12-22T12:29:44+03:00",
      "events": 12,
      "cats": [
       "theatre",
@@ -7194,11 +7219,11 @@
      "username": "cuddlepiter",
      "kind": "folder",
      "last_post": "2026-12-21T16:05:03+03:00",
-     "events": 9,
+     "events": 8,
      "cats": [
       "body",
-      "calm",
       "music",
+      "calm",
       "dance"
      ],
      "adult": false,
@@ -7222,22 +7247,6 @@
      "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
-     "title": "Ecstatic Dance Spb",
-     "username": "ecstaticdancespb",
-     "kind": "extra",
-     "last_post": "2026-12-21T22:14:33+03:00",
-     "events": 6,
-     "cats": [
-      "dance",
-      "calm",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
-     "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
-    },
-    {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
@@ -7251,6 +7260,22 @@
      "known": null,
      "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
      "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
+    },
+    {
+     "title": "Ecstatic Dance Spb",
+     "username": "ecstaticdancespb",
+     "kind": "extra",
+     "last_post": "2026-12-21T22:14:33+03:00",
+     "events": 5,
+     "cats": [
+      "dance",
+      "calm",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
+     "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
     },
     {
      "title": "Галерея «Автограф Сквер»",
@@ -7284,7 +7309,7 @@
      "title": "Канал Just Friends коммьюнити",
      "username": "jf_festival",
      "kind": "folder",
-     "last_post": "2026-12-21T18:50:23+03:00",
+     "last_post": "2026-12-22T11:43:16+03:00",
      "events": 5,
      "cats": [
       "calm",
@@ -7314,7 +7339,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-21T16:23:47+03:00",
+     "last_post": "2026-12-22T09:14:46+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -7465,6 +7490,20 @@
      "image": "https://piofant.github.io/pupa/img/b7f9a523c37d9bf0.jpg"
     },
     {
+     "title": "Випассана СПб",
+     "username": "spb_vipassana",
+     "kind": "folder",
+     "last_post": "2026-12-22T11:05:39+03:00",
+     "events": 1,
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Vipassana as taught by S.N.Goenka St.-Petersburg area newsfeed Випассана, как преподает С.Н.Гоенка Новостной канал Санкт-Петербурга",
+     "image": "https://piofant.github.io/pupa/img/2672203dbc202e97.jpg"
+    },
+    {
      "title": "Импров+",
      "username": "improvplus",
      "kind": "folder",
@@ -7528,7 +7567,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-21T13:04:36+03:00",
+     "last_post": "2026-12-22T12:03:26+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -7682,18 +7721,6 @@
      "known": null,
      "about": "Летом - каюты уюта, не летом - антиквартирник Санкт-Петербург Сначала слушаем других, потом поём хором ⚓️ по всем вопросам писать @s4815162342s (это я, Сергей, главный по балагану) или @aniushka19",
      "image": "https://piofant.github.io/pupa/img/179374644a3cbc7d.jpg"
-    },
-    {
-     "title": "Випассана СПб",
-     "username": "spb_vipassana",
-     "kind": "folder",
-     "last_post": "2026-12-17T21:19:46+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Vipassana as taught by S.N.Goenka St.-Petersburg area newsfeed Випассана, как преподает С.Н.Гоенка Новостной канал Санкт-Петербурга",
-     "image": "https://piofant.github.io/pupa/img/2672203dbc202e97.jpg"
     },
     {
      "title": "Гильдия Мастеров Автостопа",
