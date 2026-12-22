@@ -279,13 +279,13 @@
      "found": "2026-12-21T20:30:00+03:00"
     },
     {
-     "key": "ea3d8726c25b",
-     "title": "Аниме-вечер: «5 сантиметров в секунду»",
+     "key": "207da5992b73",
+     "title": "Кинопоказ «5 сантиметров в секунду»",
      "date": "2026-12-22",
      "time": "19:30",
-     "place": "Triglinki, Рузовская, 21",
+     "place": "Triglinki • art-residence",
      "price": "349 ₽, парный 599 ₽",
-     "link": "https://t.me/triglinki/10840",
+     "link": "https://t.me/triglinki/10910",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -299,6 +299,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "207da5992b73",
       "ea3d8726c25b"
      ],
      "known": null,
@@ -566,6 +567,32 @@
      "known": null,
      "about": "Мастер-класс по изготовлению новогодних игрушек в технике чеканки для взрослых и детей 6+. Каждый может сделать до трёх игрушек. Ведёт Виктория Лавренова. Группа до 10 человек, 60–80 минут.",
      "found": "2026-12-18T16:30:02+03:00"
+    },
+    {
+     "key": "a804dd543ab0",
+     "title": "Массажный вечер: доверие и контроль",
+     "date": "2026-12-23",
+     "time": "19:00",
+     "place": null,
+     "price": "по тарифу + донат",
+     "link": "https://t.me/sensmassagemasters/1950",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Massage Band",
+     "author_url": "https://t.me/sensmassagemasters",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a804dd543ab0"
+     ],
+     "known": "Massage Band",
+     "about": null,
+     "found": "2026-12-22T16:30:00+03:00"
     },
     {
      "key": "6043b4f6d3c0",
@@ -981,6 +1008,32 @@
      "found": "2026-12-11T16:30:00+03:00"
     },
     {
+     "key": "06cccb84dc49",
+     "title": "Мастер-класс: портреты в технике коллаж",
+     "date": "2026-12-23",
+     "time": "15:00",
+     "place": "Лиговский проспект, 99, «Открытые мастерские»",
+     "price": "бесплатно",
+     "link": "https://otkrytye--masterskie.timepad.ru/event/4372762/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://otkrytye--masterskie.timepad.ru/event/4372762/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "ОТКРЫТЫЕ МАСТЕРСКИЕ",
+     "author_url": "https://otkrytye--masterskie.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/27674bb84ad15b9e.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "06cccb84dc49"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:30:00+03:00"
+    },
+    {
      "key": "4323517cb228",
      "title": "Книжный Новый год: обмен книгами вслепую",
      "date": "2026-12-23",
@@ -1308,13 +1361,13 @@
      "found": "2026-12-22T08:30:00+03:00"
     },
     {
-     "key": "98e897e934d3",
-     "title": "Лепка тарелки «кружево»",
+     "key": "ff4abb4766a8",
+     "title": "Тарелки с кружевной фактурой из глины",
      "date": "2026-12-24",
      "time": "17:00",
      "place": "Суворовский проспект, 33, пространство «Лепота»",
-     "price": "1800 ₽",
-     "link": "https://t.me/triglinki/10902",
+     "price": "1800₽",
+     "link": "https://t.me/triglinki/10909",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -1327,6 +1380,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "ff4abb4766a8",
       "98e897e934d3",
       "acf53e0d6760"
      ],
@@ -3196,6 +3250,32 @@
      "found": "2026-11-30T12:30:13+03:00"
     },
     {
+     "key": "ff14233b65d7",
+     "title": "Коллажная мастерская «Сохраняя тепло»",
+     "date": "2026-12-26",
+     "time": "13:00",
+     "place": "Библиотека «Малоохтинская», Новочеркасский пр., 49/20",
+     "price": "бесплатно",
+     "link": "https://biblioteka-malookhtinskay.timepad.ru/event/4319163/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-malookhtinskay.timepad.ru/event/4319163/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека «Малоохтинская»",
+     "author_url": "https://biblioteka-malookhtinskay.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/13e3aedd2d4b32eb.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ff14233b65d7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:30:00+03:00"
+    },
+    {
      "key": "6c5253abe999",
      "title": "Наброски в БИРО: скетчинг-интенсив",
      "date": "2026-12-26",
@@ -4491,6 +4571,32 @@
      "found": "2026-12-21T12:30:00+03:00"
     },
     {
+     "key": "558bf0c52ab4",
+     "title": "Новогодний венок из живых материалов",
+     "date": "2026-12-27",
+     "time": "19:00",
+     "place": "Новая Голландия, «Сообщество» в «Доме 12»",
+     "price": "2000 ₽",
+     "link": "https://newholland.timepad.ru/event/4353805/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://newholland.timepad.ru/event/4353805/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Новая Голландия",
+     "author_url": "https://newholland.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/5f40b66e5f718d2d.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "558bf0c52ab4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:30:00+03:00"
+    },
+    {
      "key": "166a80a94681",
      "title": "Соломенный «паук» Himmeli",
      "date": "2026-12-27",
@@ -4515,6 +4621,34 @@
      "known": null,
      "about": "Мастер-класс по изготовлению рождественского соломенного «паука» Himmeli, объёмного геометрического украшения из соломенных трубочек. Материалы и инструменты включены.",
      "found": "2026-12-15T20:30:13+03:00"
+    },
+    {
+     "key": "430e0f5e80d4",
+     "title": "Предновогодний вечер заботы о мужчинах",
+     "date": "2026-12-28",
+     "time": "19:00",
+     "place": "SensCafe",
+     "price": "по тарифу кафе + донат от 500 ₽",
+     "link": "https://t.me/sensualcafe/8970",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "body"
+     ],
+     "adult": false,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": "https://piofant.github.io/pupa/img/b0caac6f345c5715.jpg",
+     "hot": true,
+     "hot_reason": "последняя мужская встреча года",
+     "keys": [
+      "430e0f5e80d4",
+      "7c5bbd31615a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-11-19T20:30:00+03:00"
     },
     {
      "key": "1fbff7789d2d",
@@ -4593,32 +4727,6 @@
      "known": null,
      "about": "Лекция из цикла «Маршрут преступления. От хроники до мифа» об экспедиции Франклина 1845 года как о двухвековом расследовании. Ведёт Софья Ткачук, филолог, исследовательница тру-крайма.",
      "found": "2026-12-19T12:30:14+03:00"
-    },
-    {
-     "key": "7c5bbd31615a",
-     "title": "Вечер заботы о мужчинах",
-     "date": "2026-12-28",
-     "time": "19:00",
-     "place": "SensCafe",
-     "price": "по тарифу тайм-кафе + донат",
-     "link": "https://t.me/sensualcafe/8793",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "circles"
-     ],
-     "adult": false,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensualcafe",
-     "image": "https://piofant.github.io/pupa/img/b0caac6f345c5715.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "7c5bbd31615a"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-11-19T20:30:00+03:00"
     },
     {
      "key": "5824fe09c486",
@@ -5439,6 +5547,33 @@
      "found": "2026-12-19T16:30:23+03:00"
     },
     {
+     "key": "489e69cd523e",
+     "title": "Интегративное холотрансовое дыхание",
+     "date": "2027-01-04",
+     "time": null,
+     "place": "ТОТ ЙОГА ЦЕНТР",
+     "price": null,
+     "link": "https://t.me/totyoga/3099",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "calm",
+      "body"
+     ],
+     "adult": false,
+     "author": "ТОТ ЙОГА ЦЕНТР",
+     "author_url": "https://t.me/totyoga",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый тренинг на каникулах",
+     "keys": [
+      "489e69cd523e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:30:00+03:00"
+    },
+    {
      "key": "682f93ec4f66",
      "title": "Тантрический ретрит «В кругу своих»",
      "date": "2027-01-04",
@@ -5757,6 +5892,32 @@
      "known": null,
      "about": "Психологическая драма о границе между принципами, совестью и соблазном. Спектакль коллектива «Мастерская народного артиста В.В. Лобанова».",
      "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
+     "key": "154a0c2c46c4",
+     "title": "Нейрокалендарь 2027: нейрографика",
+     "date": "2027-01-08",
+     "time": "15:00",
+     "place": "Молодёжное пространство «Квартира.ру»",
+     "price": "бесплатно",
+     "link": "https://meditatsiya-yoga.timepad.ru/event/4373297/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://meditatsiya-yoga.timepad.ru/event/4373297/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Молодежный психологический центр \"Квартира.ru\"",
+     "author_url": "https://meditatsiya-yoga.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/07473e4f6c3dbe6b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "154a0c2c46c4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:30:00+03:00"
     },
     {
      "key": "4c0c4355b3f8",
@@ -7142,8 +7303,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-22T12:30:02+03:00",
-     "events": 128,
+     "last_post": "2026-12-22T16:30:00+03:00",
+     "events": 132,
      "cats": [
       "craft",
       "watch",
@@ -7158,7 +7319,7 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-22T10:31:21+03:00",
+     "last_post": "2026-12-22T15:35:31+03:00",
      "events": 17,
      "cats": [
       "watch",
@@ -7173,7 +7334,7 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-21T17:30:14+03:00",
+     "last_post": "2026-12-22T14:01:19+03:00",
      "events": 16,
      "cats": [
       "body",
@@ -7265,7 +7426,7 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-21T22:14:33+03:00",
+     "last_post": "2026-12-22T13:23:01+03:00",
      "events": 5,
      "cats": [
       "dance",
@@ -7339,7 +7500,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-22T09:14:46+03:00",
+     "last_post": "2026-12-22T14:40:38+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -7371,7 +7532,7 @@
      "title": "Музклуб ИТМО",
      "username": "muzclubitmo",
      "kind": "extra",
-     "last_post": "2026-12-21T17:03:29+03:00",
+     "last_post": "2026-12-22T15:59:48+03:00",
      "events": 3,
      "cats": [
       "music",
@@ -7382,6 +7543,21 @@
      "known": null,
      "about": "You can view and join @muzclubitmo right away.",
      "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
+    },
+    {
+     "title": "ТОТ ЙОГА ЦЕНТР",
+     "username": "totyoga",
+     "kind": "extra",
+     "last_post": "2026-12-22T16:08:37+03:00",
+     "events": 3,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
+     "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
     },
     {
      "title": "Kris | Тантра | Психотерапия",
@@ -7431,21 +7607,6 @@
      "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
     },
     {
-     "title": "ТОТ ЙОГА ЦЕНТР",
-     "username": "totyoga",
-     "kind": "extra",
-     "last_post": "2026-12-21T16:00:23+03:00",
-     "events": 2,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
-     "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
-    },
-    {
      "title": "Школа КИ и Перфоманса СПБ",
      "username": "cischoolspb",
      "kind": "extra",
@@ -7488,6 +7649,20 @@
      "known": null,
      "about": "Improv Life - канал про импровизацию от экспертов с авторским материалом (анонсы, афиши, интервью, аналитика, трансляции, чат единомышленников, рендом кофе).",
      "image": "https://piofant.github.io/pupa/img/b7f9a523c37d9bf0.jpg"
+    },
+    {
+     "title": "Massage Band",
+     "username": "sensmassagemasters",
+     "kind": "folder",
+     "last_post": "2026-12-22T15:01:04+03:00",
+     "events": 1,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "known": "Massage Band",
+     "about": "Канал мастеров массажа команды Sensual https://t.me/sensmassagemasters/179 - навигация по каналу Пока базируемся в СПб",
+     "image": "https://piofant.github.io/pupa/img/12c127f57c1a4bb6.jpg"
     },
     {
      "title": "Випассана СПб",
@@ -7637,18 +7812,6 @@
      "known": null,
      "about": "Спортивный клуб с многочисленными мероприятиями в Петербурге Вся основная информация здесь 🥇 Чат-болталка участников: https://t.me/+UX38RcVxgEsyM2Uy По всем вопросам - основатель https://t.me/merry_maker1",
      "image": "https://piofant.github.io/pupa/img/510af3075cf53a89.jpg"
-    },
-    {
-     "title": "Massage Band",
-     "username": "sensmassagemasters",
-     "kind": "folder",
-     "last_post": "2026-12-21T20:31:43+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": "Massage Band",
-     "about": "Канал мастеров массажа команды Sensual https://t.me/sensmassagemasters/179 - навигация по каналу Пока базируемся в СПб",
-     "image": "https://piofant.github.io/pupa/img/12c127f57c1a4bb6.jpg"
     },
     {
      "title": "OWG Youth",
@@ -7930,7 +8093,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-21T17:50:12+03:00",
+     "last_post": "2026-12-22T13:49:16+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
