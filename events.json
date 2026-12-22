@@ -8354,6 +8354,33 @@
      "found": "2026-12-04T12:45:03+03:00"
     },
     {
+     "key": "8580e43c0c24",
+     "title": "Спектакль «Госпожа министерша»",
+     "date": "2026-12-22",
+     "time": "19:00",
+     "place": "Москва, Академика Пилюгина 2, новая сцена, учебный театр ГИТИС",
+     "price": "бесплатно",
+     "link": "https://morozovtsy-event.timepad.ru/event/4372092/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://morozovtsy-event.timepad.ru/event/4372092/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Морозовцы",
+     "author_url": "https://morozovtsy-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/56a88dbcfb5585aa.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8580e43c0c24"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
+    },
+    {
      "key": "2669892ad4d1",
      "title": "Клуб вязания: квадраты для пледов",
      "date": "2026-12-22",
@@ -8967,7 +8994,8 @@
      "keys": [
       "c99396ccb7fa",
       "c7dacced7315",
-      "fb77449c05b6"
+      "fb77449c05b6",
+      "403805578976"
      ],
      "known": null,
      "about": "Тихий предновогодний квартирник: организаторы, слушатели и друзья Банки джема провожают уходящий год, общаются и слушают музыку.",
@@ -9242,7 +9270,8 @@
       "35ff9524e3c4",
       "31032aee70d4",
       "6eb265eb2549",
-      "f83c57863c47"
+      "f83c57863c47",
+      "650718ddd0e0"
      ],
      "known": null,
      "about": null,
@@ -9437,6 +9466,32 @@
      "known": null,
      "about": "Камерная китайская чайная церемония: коллекционные сорта чая, заваривание методом Гун Фу Ча, традиционная посуда. Форматы разные: от дегустации до тематических церемоний с личным запросом.",
      "found": "2026-12-07T12:45:01+03:00"
+    },
+    {
+     "key": "98049b77b4d7",
+     "title": "Мастер-класс «Новогодняя интерьерная живопись»",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "place": "Москва, адрес уточняется у организатора",
+     "price": "3900 ₽",
+     "link": "https://volio.timepad.ru/event/4372023/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4372023/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e959ad612073b249.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "98049b77b4d7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
     },
     {
      "key": "97483d5ee188",
@@ -9707,7 +9762,8 @@
       "341d6e87418f",
       "f6f8224dd42f",
       "083c5ed34a39",
-      "f4a115b59d48"
+      "f4a115b59d48",
+      "b4c8b3d943f6"
      ],
      "known": null,
      "about": "Вечер в формате бродячего цирка от Le Jeu: артисты приглашают гостей в шатры, предлагают игры и необычные ощущения. В течение вечера разыгрываются билеты на закрытое представление в Шатре звезды. 18+.",
@@ -9909,32 +9965,6 @@
      "found": "2026-12-21T16:45:11+03:00"
     },
     {
-     "key": "b3585b046030",
-     "title": "Завершающий тренинг школы КИ сезона",
-     "date": "2026-12-26",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cimsk/7398",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/e27c902ee56e0628.jpg",
-     "hot": true,
-     "hot_reason": "финал сезона школы КИ",
-     "keys": [
-      "b3585b046030"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-11-17T16:45:01+03:00"
-    },
-    {
      "key": "5c0ed44d4b87",
      "title": "Спектакль «Фрекен Жюли» в FoShoo",
      "date": "2026-12-26",
@@ -9959,6 +9989,33 @@
      "known": null,
      "about": "Спектакль «Фрекен Жюли» в FoShoo.",
      "found": "2026-12-01T12:45:20+03:00"
+    },
+    {
+     "key": "7d7c3d52c8f1",
+     "title": "Тренинг школы КИ, завершение 9-го сезона (день 1)",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Москва",
+     "price": "17900 ₽ (по абонементу 11000 ₽), предоплата 3000 ₽",
+     "link": "https://t.me/cimsk/7606",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://piofant.github.io/pupa/img/e27c902ee56e0628.jpg",
+     "hot": true,
+     "hot_reason": "финал сезона школы КИ, два дня",
+     "keys": [
+      "7d7c3d52c8f1",
+      "b3585b046030"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-11-17T16:45:01+03:00"
     },
     {
      "key": "467c990b4ef0",
@@ -10014,6 +10071,33 @@
      "known": null,
      "about": "Предновогодний интенсив по актёрскому мастерству и пластике: тренинги на внимание и воображение, этюды, импровизация, телесная осознанность. Варианты на четыре или девять часов.",
      "found": "2026-12-13T20:45:03+03:00"
+    },
+    {
+     "key": "6ade62e0c398",
+     "title": "«Самодобаюкивание» и медитация с поющими чашами",
+     "date": "2026-12-26",
+     "time": "16:00",
+     "place": "Москва, м. Электрозаводская",
+     "price": "5000 ₽",
+     "link": "https://elena-kulikova-org.timepad.ru/event/4372131/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://elena-kulikova-org.timepad.ru/event/4372131/",
+     "cats": [
+      "calm",
+      "body"
+     ],
+     "adult": false,
+     "author": "Елена Куликова",
+     "author_url": "https://elena-kulikova-org.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/63d2681dde1ea4fd.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6ade62e0c398"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
     },
     {
      "key": "3d11883e98cf",
@@ -10176,6 +10260,32 @@
      "known": null,
      "about": "Лекция о русской традиции чаепития и новогодних обычаях с дегустацией четырёх фирменных купажей. Три часа с перерывом, 12 мест. Ведёт Ольга Смирнова, чайный тренер.",
      "found": "2026-11-26T16:45:00+03:00"
+    },
+    {
+     "key": "9566536f9547",
+     "title": "Библейский завтрак «Семь слов о главном: Риск»",
+     "date": "2026-12-26",
+     "time": "11:00",
+     "place": "Москва, Токмаков пер. 11",
+     "price": "0–200 ₽",
+     "link": "https://klub-v-poiskah-smysla.timepad.ru/event/4372935/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://klub-v-poiskah-smysla.timepad.ru/event/4372935/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Клуб «В поисках смысла»",
+     "author_url": "https://klub-v-poiskah-smysla.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/2a5f084a2885ba10.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9566536f9547"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
     },
     {
      "key": "cfb006699bb6",
@@ -10488,6 +10598,33 @@
      "known": null,
      "about": "Мастер-класс с Дарьей Титовой: рисуют мечты на новый год с помощью бумажных трафаретов и пишут послание-мечту внутри открытки. Ведущая — искусствовед и музейный педагог.",
      "found": "2026-12-08T12:45:12+03:00"
+    },
+    {
+     "key": "ed36589663c5",
+     "title": "Мастер-класс «Роспись новогодних фигурок»",
+     "date": "2026-12-26",
+     "time": "15:00",
+     "place": "Москва, студия «Волио»",
+     "price": "4299 ₽",
+     "link": "https://volio.timepad.ru/event/4363954/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4363954/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/61063192f077971d.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ed36589663c5",
+      "c0bad42f8fe3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
     },
     {
      "key": "11393523562b",
@@ -10985,13 +11122,13 @@
      "found": "2026-12-20T20:45:01+03:00"
     },
     {
-     "key": "d27aac01717c",
-     "title": "Завершающий тренинг школы КИ сезона, день 2",
+     "key": "e3b1c2adf250",
+     "title": "Тренинг школы КИ, завершение 9-го сезона (день 2)",
      "date": "2026-12-27",
      "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cimsk/7398",
+     "place": "Москва",
+     "price": "17900 ₽ (по абонементу 11000 ₽), предоплата 3000 ₽",
+     "link": "https://t.me/cimsk/7606",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -11002,8 +11139,9 @@
      "author_url": "https://t.me/cimsk",
      "image": "https://piofant.github.io/pupa/img/e27c902ee56e0628.jpg",
      "hot": true,
-     "hot_reason": "финал сезона школы КИ",
+     "hot_reason": "финал сезона школы КИ, два дня",
      "keys": [
+      "e3b1c2adf250",
       "d27aac01717c"
      ],
      "known": null,
@@ -11036,6 +11174,33 @@
      "known": null,
      "about": "Предновогодний модуль Школы КИ (контактная импровизация), день 2. Открыт для продвинутых и начинающих, но не для тех, кто пришёл впервые: им советуют дождаться следующего сезона.",
      "found": "2026-12-02T20:45:23+03:00"
+    },
+    {
+     "key": "eba1dd7f78cd",
+     "title": "Практика «Первые шаги» с папой",
+     "date": "2026-12-27",
+     "time": "12:00",
+     "place": "Москва, м. Аэропорт",
+     "price": "13000 ₽",
+     "link": "https://elena-kulikova-org.timepad.ru/event/4372137/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://elena-kulikova-org.timepad.ru/event/4372137/",
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Елена Куликова",
+     "author_url": "https://elena-kulikova-org.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/eb6c0c9806ab43db.jpg",
+     "hot": true,
+     "hot_reason": "разовый шестичасовой тренинг",
+     "keys": [
+      "eba1dd7f78cd"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
     },
     {
      "key": "1425dfddeffc",
@@ -11911,6 +12076,32 @@
      "found": "2026-12-11T16:45:02+03:00"
     },
     {
+     "key": "793b7e3ebf66",
+     "title": "Мастер-класс «Новогодняя объёмная живопись»",
+     "date": "2026-12-28",
+     "time": "19:00",
+     "place": "Москва, адрес уточняется у организатора",
+     "price": "4200 ₽",
+     "link": "https://volio.timepad.ru/event/4372030/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4372030/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/232c9aee0d47b655.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "793b7e3ebf66"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
+    },
+    {
      "key": "747473ebeedd",
      "title": "Мастер-класс: рождественские композиции в коробках",
      "date": "2026-12-28",
@@ -12045,6 +12236,32 @@
      "found": "2026-12-05T20:45:23+03:00"
     },
     {
+     "key": "586d1b3283e2",
+     "title": "Выставка иллюстраций «Философия — женщина ростом до потолка»",
+     "date": "2026-12-29",
+     "time": "19:00",
+     "place": "Москва, Токмаков пер. 11",
+     "price": "0–250 ₽",
+     "link": "https://klub-v-poiskah-smysla.timepad.ru/event/4372349/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://klub-v-poiskah-smysla.timepad.ru/event/4372349/",
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Клуб «В поисках смысла»",
+     "author_url": "https://klub-v-poiskah-smysla.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/5525c926f24df400.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "586d1b3283e2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
+    },
+    {
      "key": "248c5c9ca1d3",
      "title": "Фильм «Голос» (1982) на 35 мм",
      "date": "2026-12-29",
@@ -12095,6 +12312,32 @@
      "known": null,
      "about": null,
      "found": "2026-11-23T12:45:07+03:00"
+    },
+    {
+     "key": "452af827447f",
+     "title": "Мастер-класс «Новогодний венок»",
+     "date": "2026-12-29",
+     "time": "19:00",
+     "place": "Москва, адрес уточняется у организатора",
+     "price": "5500 ₽",
+     "link": "https://volio.timepad.ru/event/4372031/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4372031/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/4b8d50ba30bef230.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "452af827447f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
     },
     {
      "key": "853d6c2b6345",
@@ -12790,6 +13033,32 @@
      "found": "2026-12-10T16:45:00+03:00"
     },
     {
+     "key": "b5aed9ab07ae",
+     "title": "Мастер-класс «Интерьерная живопись»",
+     "date": "2027-01-04",
+     "time": "18:00",
+     "place": "Москва, адрес уточняется у организатора",
+     "price": "3900 ₽",
+     "link": "https://volio.timepad.ru/event/4372032/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4372032/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e959ad612073b249.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b5aed9ab07ae"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
+    },
+    {
      "key": "7b429b97dbc0",
      "title": "Лемур Коттедж: зимний выезд",
      "date": "2027-01-05",
@@ -12950,6 +13219,33 @@
      "found": "2026-11-27T08:45:00+03:00"
     },
     {
+     "key": "ea401dd418b4",
+     "title": "Ирландский новый год со Spiritual Seasons",
+     "date": "2027-01-06",
+     "time": null,
+     "place": "Дом винтажной музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7330",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ea401dd418b4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
+    },
+    {
      "key": "01dc1e6a2141",
      "title": "Контактная импровизация: класс и джем",
      "date": "2027-01-06",
@@ -12974,6 +13270,33 @@
      "known": null,
      "about": null,
      "found": "2026-11-29T12:45:00+03:00"
+    },
+    {
+     "key": "f6b72df6365b",
+     "title": "Практика «Добаюкивание»",
+     "date": "2027-01-06",
+     "time": "12:00",
+     "place": "Москва, место уточняется",
+     "price": "0–13000 ₽",
+     "link": "https://elena-kulikova-org.timepad.ru/event/4372129/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://elena-kulikova-org.timepad.ru/event/4372129/",
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Елена Куликова",
+     "author_url": "https://elena-kulikova-org.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a0025c67f3cae989.jpg",
+     "hot": true,
+     "hot_reason": "разовая шестичасовая практика",
+     "keys": [
+      "f6b72df6365b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
     },
     {
      "key": "be634a1a41dc",
@@ -13027,6 +13350,32 @@
      "known": null,
      "about": "Рождественский девичник с психологом Натальей Лукьяновой. Метафорические ассоциативные карты как повод для разговора о своих желаниях, радости и первых шагах. Опыт работы с картами не нужен.",
      "found": "2026-12-19T12:45:00+03:00"
+    },
+    {
+     "key": "f51d0fd5aeb7",
+     "title": "Мастер-класс «Украшения из натуральных камней»",
+     "date": "2027-01-07",
+     "time": "15:00",
+     "place": "Москва, адрес уточняется у организатора",
+     "price": "4200 ₽",
+     "link": "https://volio.timepad.ru/event/4372034/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4372034/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/d6e92b8f1cf4eccb.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f51d0fd5aeb7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
     },
     {
      "key": "8f184295b4ca",
@@ -13160,6 +13509,32 @@
      "found": "2026-12-18T16:45:00+03:00"
     },
     {
+     "key": "5a5bdad7ef95",
+     "title": "Мастер-класс «Обвесы на сумку»",
+     "date": "2027-01-09",
+     "time": "18:00",
+     "place": "Москва, адрес уточняется у организатора",
+     "price": "4200 ₽",
+     "link": "https://volio.timepad.ru/event/4372035/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4372035/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a9c0462cdad63b26.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5a5bdad7ef95"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
+    },
+    {
      "key": "d8caff6978e3",
      "title": "Мастер-класс «Шаг за шагом к харизме»",
      "date": "2027-01-10",
@@ -13210,6 +13585,32 @@
      "known": null,
      "about": "Игра «Лила» на большом поле с психологом Анной Белокаменской: уточнение вопроса, движение по полю с обсуждением, в конце выбор следующего шага. Группа до 5 человек, 5–6 часов.",
      "found": "2026-12-17T16:45:00+03:00"
+    },
+    {
+     "key": "265b48678e99",
+     "title": "Мастер-класс «Кофейный арт»",
+     "date": "2027-01-10",
+     "time": "15:00",
+     "place": "Москва, адрес уточняется у организатора",
+     "price": "3900 ₽",
+     "link": "https://volio.timepad.ru/event/4372036/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://volio.timepad.ru/event/4372036/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волио | Творческие мастер-классы в Москве",
+     "author_url": "https://volio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/ea389847f9eaf402.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "265b48678e99"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T16:45:03+03:00"
     },
     {
      "key": "31b680b4d037",
@@ -14652,12 +15053,11 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-22T12:45:00+03:00",
-     "events": 164,
+     "last_post": "2026-12-22T16:45:03+03:00",
+     "events": 178,
      "cats": [
       "craft",
-      "watch",
-      "theatre"
+      "watch"
      ],
      "adult": false,
      "known": null,
@@ -14668,7 +15068,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-22T12:01:01+03:00",
+     "last_post": "2026-12-22T16:14:01+03:00",
      "events": 29,
      "cats": [
       "dance",
@@ -14683,7 +15083,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-21T15:04:43+03:00",
+     "last_post": "2026-12-22T13:19:55+03:00",
      "events": 7,
      "cats": [
       "body",
@@ -14694,6 +15094,23 @@
      "known": null,
      "about": "Мероприятия 18+ 💕 По вопросам размещения объявлений в канале — @adm_sram",
      "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
+    },
+    {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-22T15:45:16+03:00",
+     "events": 6,
+     "cats": [
+      "watch",
+      "music",
+      "craft",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Obni(me) Москва",
@@ -14708,23 +15125,6 @@
      "known": null,
      "about": "Обнимательные встречи в Москве 🤍 ЗАПИСЬ: @obnime_msk_bot Мы в Питере: https://t.me/cuddlepiter Мы в ВК: https://vk.com/cuddle_moscow 🤍",
      "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
-    },
-    {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-22T12:43:44+03:00",
-     "events": 5,
-     "cats": [
-      "watch",
-      "music",
-      "craft",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Резиденция на Чистых",
@@ -14745,7 +15145,7 @@
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-22T12:22:23+03:00",
+     "last_post": "2026-12-22T13:43:05+03:00",
      "events": 4,
      "cats": [
       "watch",
@@ -14825,7 +15225,7 @@
      "title": "Банка джема",
      "username": "banka_jam",
      "kind": "extra",
-     "last_post": "2026-12-17T12:52:27+03:00",
+     "last_post": "2026-12-22T16:40:40+03:00",
      "events": 2,
      "cats": [
       "music",
@@ -14858,7 +15258,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-21T13:57:14+03:00",
+     "last_post": "2026-12-22T15:51:11+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -14874,7 +15274,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-21T17:50:12+03:00",
+     "last_post": "2026-12-22T13:49:16+03:00",
      "events": 2,
      "cats": [
       "circles",
@@ -14948,7 +15348,7 @@
      "title": "Poly-datings | Поли-знакомства",
      "username": "PolyDatings",
      "kind": "folder",
-     "last_post": "2026-12-21T07:56:54+03:00",
+     "last_post": "2026-12-22T16:29:40+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -15008,7 +15408,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-21T18:06:02+03:00",
+     "last_post": "2026-12-22T16:38:28+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -15044,7 +15444,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-21T14:12:24+03:00",
+     "last_post": "2026-12-22T15:58:12+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -15128,7 +15528,7 @@
      "title": "Халяwood",
      "username": "halyawood",
      "kind": "folder",
-     "last_post": "2026-11-17T15:33:32+03:00",
+     "last_post": "2026-12-22T13:00:57+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
