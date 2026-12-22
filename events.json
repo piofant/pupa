@@ -8045,7 +8045,8 @@
       "4923f65bdcc4",
       "b38076e7eb80",
       "be7e6445b9c6",
-      "897e9eac5bec"
+      "897e9eac5bec",
+      "df3b7ebd6680"
      ],
      "known": null,
      "about": "Новогодняя вечеринка Шибаришной в формате отеля: этикетная зона, квест, украшение ёлки, камин, латексный куб, конкурс костюмов, аквариум с подарками, шоу-экшены. Возрастное ограничение 18+.",
@@ -8078,6 +8079,34 @@
      "known": null,
      "about": "Выступление иллюзиониста Nikmagic: фокусник, менталист и гипнотизёр, чемпион Москвы по микромагии. В программе оковы, необычные трюки с верёвками и ментализм.",
      "found": "2026-12-18T20:45:08+03:00"
+    },
+    {
+     "key": "325c6a03664c",
+     "title": "Арт-раут «Тайны Рождества»",
+     "date": "2026-12-22",
+     "time": "18:00",
+     "place": "Дом винтажной музыки, Нижняя сцена",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7329",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "craft",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "325c6a03664c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T12:45:00+03:00"
     },
     {
      "key": "87fd1dc3f722",
@@ -8374,6 +8403,33 @@
      "known": null,
      "about": "Класс по КИ «Скольжение» с Артёмом Марковым, затем джем. Для всех уровней.",
      "found": "2026-11-23T20:45:06+03:00"
+    },
+    {
+     "key": "7da38c196ca6",
+     "title": "Каддл «Проводы старого года»",
+     "date": "2026-12-23",
+     "time": "19:30",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/da_budet_cuddle/1905",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Каддл пати Марии Зобниной и команды",
+     "author_url": "https://t.me/da_budet_cuddle",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7da38c196ca6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T12:45:00+03:00"
     },
     {
      "key": "c8608321c9ea",
@@ -14433,7 +14489,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-22T08:45:00+03:00",
+     "last_post": "2026-12-22T12:45:00+03:00",
      "events": 164,
      "cats": [
       "craft",
@@ -14449,7 +14505,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-21T16:05:02+03:00",
+     "last_post": "2026-12-22T12:01:01+03:00",
      "events": 29,
      "cats": [
       "dance",
@@ -14491,6 +14547,23 @@
      "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
     },
     {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-22T12:43:44+03:00",
+     "events": 5,
+     "cats": [
+      "watch",
+      "music",
+      "craft",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
+    },
+    {
      "title": "Резиденция на Чистых",
      "username": "residencia_chistych",
      "kind": "extra",
@@ -14506,27 +14579,10 @@
      "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
     },
     {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-21T18:05:21+03:00",
-     "events": 4,
-     "cats": [
-      "watch",
-      "music",
-      "theatre",
-      "craft"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
-    },
-    {
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-21T16:07:29+03:00",
+     "last_post": "2026-12-22T12:22:23+03:00",
      "events": 4,
      "cats": [
       "watch",
@@ -14619,6 +14675,23 @@
      "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
     },
     {
+     "title": "Каддл пати Марии Зобниной и команды",
+     "username": "da_budet_cuddle",
+     "kind": "extra",
+     "last_post": "2026-12-22T12:00:46+03:00",
+     "events": 2,
+     "cats": [
+      "body",
+      "circles",
+      "music",
+      "craft"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
+     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
+    },
+    {
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
@@ -14667,26 +14740,10 @@
      "image": "https://piofant.github.io/pupa/img/b7c4312bcfe17e63.jpg"
     },
     {
-     "title": "Каддл пати Марии Зобниной и команды",
-     "username": "da_budet_cuddle",
-     "kind": "extra",
-     "last_post": "2026-12-21T08:38:01+03:00",
-     "events": 1,
-     "cats": [
-      "body",
-      "music",
-      "craft"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
-     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
-    },
-    {
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-21T09:32:56+03:00",
+     "last_post": "2026-12-22T09:26:01+03:00",
      "events": 1,
      "cats": [
       "body"
