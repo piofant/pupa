@@ -889,11 +889,38 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "45727dd91795"
+      "45727dd91795",
+      "78eed7d405ef"
      ],
      "known": null,
      "about": null,
      "found": "2026-12-21T08:30:00+03:00"
+    },
+    {
+     "key": "98dea3fe93ad",
+     "title": "Среда Гильдии Мастеров Автостопа",
+     "date": "2026-12-23",
+     "time": "19:30",
+     "place": "6-я линия В.О., д. 39, кв. 17",
+     "price": null,
+     "link": "https://t.me/gmautostop/1258",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Гильдия Мастеров Автостопа",
+     "author_url": "https://t.me/gmautostop",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "98dea3fe93ad"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T20:30:00+03:00"
     },
     {
      "key": "0c4288baca9f",
@@ -3907,6 +3934,32 @@
      "known": null,
      "about": "Поэтический иммерсивный спектакль о семи чудесах света с участием семи поэтов. В программе мастер-класс по египетским остраконам, игры, бар, secret room, перформанс, фотозона.",
      "found": "2026-12-18T16:30:02+03:00"
+    },
+    {
+     "key": "5482c8f11bae",
+     "title": "«Кровь на Часовой Башне» — ролевая игра в Точке",
+     "date": "2026-12-27",
+     "time": "12:00",
+     "place": "Точка Импро, Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5634",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый игровой день, два уровня",
+     "keys": [
+      "5482c8f11bae"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-22T20:30:00+03:00"
     },
     {
      "key": "d731357c7067",
@@ -7303,7 +7356,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-22T16:30:00+03:00",
+     "last_post": "2026-12-22T20:30:00+03:00",
      "events": 132,
      "cats": [
       "craft",
@@ -7364,8 +7417,8 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-22T12:29:44+03:00",
-     "events": 12,
+     "last_post": "2026-12-22T17:06:19+03:00",
+     "events": 13,
      "cats": [
       "theatre",
       "watch"
@@ -7456,7 +7509,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-21T18:59:58+03:00",
+     "last_post": "2026-12-22T19:04:12+03:00",
      "events": 5,
      "cats": [
       "craft"
@@ -7500,7 +7553,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-22T14:40:38+03:00",
+     "last_post": "2026-12-22T17:09:42+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -7517,7 +7570,7 @@
      "title": "Play.Event - общение и саморазвитие",
      "username": "play_events",
      "kind": "folder",
-     "last_post": "2026-12-18T19:14:43+03:00",
+     "last_post": "2026-12-22T16:37:19+03:00",
      "events": 4,
      "cats": [
       "circles",
@@ -7532,7 +7585,7 @@
      "title": "Музклуб ИТМО",
      "username": "muzclubitmo",
      "kind": "extra",
-     "last_post": "2026-12-22T15:59:48+03:00",
+     "last_post": "2026-12-22T20:10:30+03:00",
      "events": 3,
      "cats": [
       "music",
@@ -7679,6 +7732,20 @@
      "image": "https://piofant.github.io/pupa/img/2672203dbc202e97.jpg"
     },
     {
+     "title": "Гильдия Мастеров Автостопа",
+     "username": "gmautostop",
+     "kind": "folder",
+     "last_post": "2026-12-22T16:45:19+03:00",
+     "events": 1,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Гильдия Мастеров Автостопа (ГМА) Наш клуб - один из старейших автостопных клубов Петербурга и России. Встречи клуба проходят каждую неделю по средам. Ждем всех, кто интересуется автостопом и самостоятельными путешествиями! Добро пожаловать!",
+     "image": "https://piofant.github.io/pupa/img/6a15eb6867ca5c74.jpg"
+    },
+    {
      "title": "Импров+",
      "username": "improvplus",
      "kind": "folder",
@@ -7727,7 +7794,7 @@
      "title": "Стендап и импро школа Меерсона",
      "username": "meerschool",
      "kind": "extra",
-     "last_post": "2026-12-21T21:09:18+03:00",
+     "last_post": "2026-12-22T17:15:16+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -7742,7 +7809,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-22T12:03:26+03:00",
+     "last_post": "2026-12-22T18:04:34+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -7886,18 +7953,6 @@
      "image": "https://piofant.github.io/pupa/img/179374644a3cbc7d.jpg"
     },
     {
-     "title": "Гильдия Мастеров Автостопа",
-     "username": "gmautostop",
-     "kind": "folder",
-     "last_post": "2026-12-16T10:10:36+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Гильдия Мастеров Автостопа (ГМА) Наш клуб - один из старейших автостопных клубов Петербурга и России. Встречи клуба проходят каждую неделю по средам. Ждем всех, кто интересуется автостопом и самостоятельными путешествиями! Добро пожаловать!",
-     "image": "https://piofant.github.io/pupa/img/6a15eb6867ca5c74.jpg"
-    },
-    {
      "title": "Гитарники СПб",
      "username": "gitarniki_spb",
      "kind": "extra",
@@ -7961,7 +8016,7 @@
      "title": "Мари и кофе",
      "username": "mariicoffee",
      "kind": "extra",
-     "last_post": "2026-12-17T15:49:51+03:00",
+     "last_post": "2026-12-22T20:09:35+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8045,7 +8100,7 @@
      "title": "Путь театра | Андрей Черепанов",
      "username": "rabbitholelab",
      "kind": "folder",
-     "last_post": "2026-12-21T21:53:26+03:00",
+     "last_post": "2026-12-22T18:10:36+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
