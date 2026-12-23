@@ -8150,7 +8150,7 @@
      "date": "2026-12-23",
      "time": "19:30",
      "place": "Рипа",
-     "price": null,
+     "price": "класс 1600 ₽, джем 700 ₽",
      "link": "https://t.me/cimsk/7597",
      "source": "Пост в канале",
      "signup_url": null,
@@ -8169,7 +8169,8 @@
       "ce33cbb0f41d",
       "023ed066b2de",
       "506e98decc0f",
-      "50a91e77dac6"
+      "50a91e77dac6",
+      "f992b979534f"
      ],
      "known": null,
      "about": "Класс по КИ «Скольжение» с Артёмом Марковым, затем джем. Для всех уровней.",
@@ -9095,7 +9096,8 @@
      "hot_reason": "",
      "keys": [
       "e77d6e8a2942",
-      "52a525b6783a"
+      "52a525b6783a",
+      "c28d3a395583"
      ],
      "known": null,
      "about": "Последний в этом году пятничный гитарник в Лампопо: участники приносят гитары и поют любимые песни.",
@@ -9728,13 +9730,13 @@
      "found": "2026-12-11T12:00:00+03:00"
     },
     {
-     "key": "f5efe404e343",
+     "key": "5a490bdb603e",
      "title": "Новогоднее караоке",
      "date": "2026-12-26",
      "time": "20:30",
      "place": "Добролюбов Арт, м. Бутырская",
      "price": "1000 ₽",
-     "link": "https://t.me/uyutnoeprostranstvoo/822",
+     "link": "https://t.me/uyutnoeprostranstvoo/826",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -9747,6 +9749,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "5a490bdb603e",
       "f5efe404e343"
      ],
      "known": null,
@@ -13409,6 +13412,33 @@
      "found": "2026-11-22T08:45:00+03:00"
     },
     {
+     "key": "2ee3d53ba3d2",
+     "title": "Театральный ужин: Тэффи и её Демоническая женщина",
+     "date": "2027-01-06",
+     "time": "19:00",
+     "place": "Москва, ул. Валовая, 11/19, кафе «Баловень»",
+     "price": "1750–5950 ₽",
+     "link": "https://gotonight.timepad.ru/event/4362904/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://gotonight.timepad.ru/event/4362904/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театральный ужин \"Каменный гость\"",
+     "author_url": "https://gotonight.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/19f3df9ad67672d4.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2ee3d53ba3d2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:45:00+03:00"
+    },
+    {
      "key": "d3b9d05405da",
      "title": "Трансформационная игра Лила",
      "date": "2027-01-06",
@@ -14200,6 +14230,32 @@
      "found": "2026-12-21T16:45:11+03:00"
     },
     {
+     "key": "1cc3d57853e4",
+     "title": "Спектакль «Крот»",
+     "date": "2027-01-16",
+     "time": "19:00",
+     "place": "Москва, Вспольный пер., 21, театр «На досках»",
+     "price": "бесплатно",
+     "link": "https://teatr-na-doskakh.timepad.ru/event/3175301/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-na-doskakh.timepad.ru/event/3175301/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Театр \"На досках\"",
+     "author_url": "https://teatr-na-doskakh.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/0876c46a04a2c8ef.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1cc3d57853e4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:45:00+03:00"
+    },
+    {
      "key": "d2be48cbe9be",
      "title": "Арт-терапия: знакомство с внутренним Я",
      "date": "2027-01-17",
@@ -14969,6 +15025,32 @@
      "found": "2026-12-19T12:45:00+03:00"
     },
     {
+     "key": "565d958a672b",
+     "title": "Спектакль «Колыбель»",
+     "date": "2027-01-23",
+     "time": "19:00",
+     "place": "Москва, Вспольный пер., 21, театр «На досках»",
+     "price": "бесплатно",
+     "link": "https://teatr-na-doskakh.timepad.ru/event/2874755/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-na-doskakh.timepad.ru/event/2874755/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Театр \"На досках\"",
+     "author_url": "https://teatr-na-doskakh.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/65b5c59df6f8eb86.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "565d958a672b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:45:00+03:00"
+    },
+    {
      "key": "69a1ebd13737",
      "title": "Спектакль «Рождество в лесу»",
      "date": "2027-01-24",
@@ -15261,13 +15343,13 @@
      "found": "2026-12-14T08:45:00+03:00"
     },
     {
-     "key": "093c38a87896",
-     "title": "Тренинг Анжелики Доний «Прыжок в пустоту»",
+     "key": "72acc2cb55ee",
+     "title": "Тренинг по КИ с Анжеликой Доний: прыжок в пустоту",
      "date": "2027-01-29",
      "time": null,
      "place": null,
      "price": null,
-     "link": "https://t.me/cimsk/7568",
+     "link": "https://t.me/cimsk/7611",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -15279,8 +15361,9 @@
      "author_url": "https://t.me/cimsk",
      "image": "https://piofant.github.io/pupa/img/d4324386356445c6.jpg",
      "hot": true,
-     "hot_reason": "трёхдневный тренинг, раз в сезон",
+     "hot_reason": "интенсив с приезжим мастером раз в сезон",
      "keys": [
+      "72acc2cb55ee",
       "093c38a87896"
      ],
      "known": null,
@@ -15533,8 +15616,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-23T12:45:08+03:00",
-     "events": 194,
+     "last_post": "2026-12-23T16:45:00+03:00",
+     "events": 197,
      "cats": [
       "craft",
       "watch"
@@ -15548,7 +15631,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-23T11:59:58+03:00",
+     "last_post": "2026-12-23T16:30:27+03:00",
      "events": 32,
      "cats": [
       "dance",
@@ -15592,7 +15675,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-23T12:15:43+03:00",
+     "last_post": "2026-12-23T14:26:16+03:00",
      "events": 5,
      "cats": [
       "watch",
@@ -15656,7 +15739,7 @@
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-20T14:22:36+03:00",
+     "last_post": "2026-12-23T13:28:10+03:00",
      "events": 3,
      "cats": [
       "watch",
@@ -15671,7 +15754,7 @@
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
-     "last_post": "2026-12-19T21:08:33+03:00",
+     "last_post": "2026-12-23T13:08:03+03:00",
      "events": 3,
      "cats": [
       "circles",
@@ -15688,7 +15771,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-23T10:03:31+03:00",
+     "last_post": "2026-12-23T15:38:30+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -15877,7 +15960,7 @@
      "title": "Гитарник",
      "username": "gitarnik_msk",
      "kind": "extra",
-     "last_post": "2026-12-16T15:12:33+03:00",
+     "last_post": "2026-12-23T15:43:28+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -15889,7 +15972,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-22T16:38:28+03:00",
+     "last_post": "2026-12-23T15:13:57+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
