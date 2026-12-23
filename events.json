@@ -2769,6 +2769,32 @@
      "found": "2026-12-12T16:30:03+03:00"
     },
     {
+     "key": "4ed6a427343f",
+     "title": "Мастер-класс «Печатная графика»: новогодняя открытка",
+     "date": "2026-12-26",
+     "time": "12:00",
+     "place": "Петропавловская крепость, Атриум Комендантского дома",
+     "price": "бесплатно",
+     "link": "https://gosudarstvennyy-muz-a1.timepad.ru/event/4374656/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://gosudarstvennyy-muz-a1.timepad.ru/event/4374656/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Государственный музей истории Санкт-Петербурга",
+     "author_url": "https://gosudarstvennyy-muz-a1.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/d4a5548b50aff629.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4ed6a427343f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:30:00+03:00"
+    },
+    {
      "key": "bae0849f6302",
      "title": "Вязальный клуб на английском",
      "date": "2026-12-26",
@@ -3248,6 +3274,7 @@
       "3e72d09c3f4b",
       "a4a3ae89dc71",
       "9112cfe8efee",
+      "0c43198eb6a8",
       "ec0bdc941498",
       "2c48b924e8b5"
      ],
@@ -3469,7 +3496,7 @@
      "adult": false,
      "author": "TANTRA🤍TIME | Санкт-Петербург",
      "author_url": "https://t.me/tantratime_spb",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/15108e5c5ea16d0e.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
@@ -3746,6 +3773,32 @@
      "known": null,
      "about": "Дни открытых дверей в галерее: автор лично показывает свои работы разных лет, рассказывает истории их создания, угощает кофе и беседует с гостями.",
      "found": "2026-12-21T20:30:00+03:00"
+    },
+    {
+     "key": "622764f50a0b",
+     "title": "Мастер-класс по живописи маслом",
+     "date": "2026-12-27",
+     "time": "13:00",
+     "place": "Галерея «Автограф Сквер», Некрасова 3/5В, Кластер АТС, 4 этаж",
+     "price": "4000–6000 ₽",
+     "link": "https://t.me/autographlife/542",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Галерея «Автограф Сквер»",
+     "author_url": "https://t.me/autographlife",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "622764f50a0b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:30:00+03:00"
     },
     {
      "key": "14e871d003e6",
@@ -4464,6 +4517,33 @@
      "found": "2026-12-09T16:30:00+03:00"
     },
     {
+     "key": "c331226defcf",
+     "title": "SensCafe: вечер итогов 2026 года",
+     "date": "2026-12-29",
+     "time": "19:00",
+     "place": "SensCafe",
+     "price": "по тарифу тайм-кафе + донат",
+     "link": "https://t.me/sensualcafe/8972",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "body"
+     ],
+     "adult": false,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый вечер, лимит 16 человек",
+     "keys": [
+      "c331226defcf"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:30:00+03:00"
+    },
+    {
      "key": "b4fb01f73d97",
      "title": "Дни открытых дверей в галерее «Автограф Сквер»",
      "date": "2026-12-29",
@@ -4514,6 +4594,32 @@
      "known": null,
      "about": "Лекция религиоведа Евгении Медведь о европейских рождественских традициях и персонажах: от Древнего Рима до происхождения ёлки и превращения праздника в детский.",
      "found": "2026-12-18T12:30:01+03:00"
+    },
+    {
+     "key": "10c85b97a85c",
+     "title": "Рождественский бал в Triglinki",
+     "date": "2026-12-29",
+     "time": "18:40",
+     "place": "Triglinki, Рузовская 21",
+     "price": null,
+     "link": "https://t.me/triglinki/10936",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый бал раз в год",
+     "keys": [
+      "10c85b97a85c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:30:00+03:00"
     },
     {
      "key": "b447b4b419a2",
@@ -5311,6 +5417,32 @@
      "found": "2026-12-07T20:30:00+03:00"
     },
     {
+     "key": "3441d5d9b0b8",
+     "title": "Коллаж «Построй свой город»",
+     "date": "2027-01-05",
+     "time": "16:00",
+     "place": "Центр Британской Книги, 7-я Красноармейская 30",
+     "price": "бесплатно",
+     "link": "https://british-book-centre.timepad.ru/event/4365783/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://british-book-centre.timepad.ru/event/4365783/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Центр Британской Книги / British Book Centre",
+     "author_url": "https://british-book-centre.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/f875b73e5eb355f5.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3441d5d9b0b8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:30:00+03:00"
+    },
+    {
      "key": "f523d0abfb0f",
      "title": "Play.Kiss: поцелуйная игра",
      "date": "2027-01-06",
@@ -5872,6 +6004,32 @@
      "found": "2026-12-18T12:30:01+03:00"
     },
     {
+     "key": "659ddd04cdcd",
+     "title": "Мастер-класс «Чудеса зимы»: коллажные закладки",
+     "date": "2027-01-12",
+     "time": "18:30",
+     "place": "Библиотека им. Герцена, Новгородская 27",
+     "price": "бесплатно",
+     "link": "https://biblioteka-im-ai-gertsena.timepad.ru/event/4374882/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-im-ai-gertsena.timepad.ru/event/4374882/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека им. А.И. Герцена",
+     "author_url": "https://biblioteka-im-ai-gertsena.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/85fb0272a91a75bb.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "659ddd04cdcd"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:30:00+03:00"
+    },
+    {
      "key": "a3ef2ea11cbc",
      "title": "Презентация книги О. Столярова «Судный день»",
      "date": "2027-01-13",
@@ -6295,6 +6453,60 @@
      "found": "2026-12-21T12:30:00+03:00"
     },
     {
+     "key": "1ac286380a92",
+     "title": "Концерт «Зимние голоса»",
+     "date": "2027-01-18",
+     "time": "18:30",
+     "place": "Библиотека им. Герцена, Новгородская 27",
+     "price": "бесплатно",
+     "link": "https://biblioteka-im-ai-gertsena.timepad.ru/event/4374925/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-im-ai-gertsena.timepad.ru/event/4374925/",
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Библиотека им. А.И. Герцена",
+     "author_url": "https://biblioteka-im-ai-gertsena.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b54effa8b9a5d7b9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1ac286380a92"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:30:00+03:00"
+    },
+    {
+     "key": "8ed16eedeffb",
+     "title": "Лекция «Телесные ощущения — наша забытая опора»",
+     "date": "2027-01-20",
+     "time": "18:00",
+     "place": "Библиотека им. Герцена, Новгородская 27",
+     "price": "бесплатно",
+     "link": "https://biblioteka-im-ai-gertsena.timepad.ru/event/4374933/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-im-ai-gertsena.timepad.ru/event/4374933/",
+     "cats": [
+      "watch",
+      "body"
+     ],
+     "adult": false,
+     "author": "Библиотека им. А.И. Герцена",
+     "author_url": "https://biblioteka-im-ai-gertsena.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/8e20a10f18577de1.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8ed16eedeffb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:30:00+03:00"
+    },
+    {
      "key": "0c160e6aad5c",
      "title": "Встреча «Жизнь: выборы и перемены»",
      "date": "2027-01-20",
@@ -6372,6 +6584,32 @@
      "known": null,
      "about": "Спектакль Антона Фёдорова по «Шинели» Гоголя, совместная постановка Дома Радио и Театра «Место». После показа артисты и постановочная группа обсуждают его со зрителями.",
      "found": "2026-12-17T16:30:13+03:00"
+    },
+    {
+     "key": "d463c0a70940",
+     "title": "Нейрографика в библиотеке",
+     "date": "2027-01-21",
+     "time": "13:00",
+     "place": "Библиотека №9, Богатырский пр-кт 36 к1",
+     "price": "бесплатно",
+     "link": "https://biblioteka9prim.timepad.ru/event/4374618/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka9prim.timepad.ru/event/4374618/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека №9 Приморского района",
+     "author_url": "https://biblioteka9prim.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/9c72576b8f9fed9a.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d463c0a70940"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T16:30:00+03:00"
     },
     {
      "key": "70733e6e6d7e",
@@ -7039,8 +7277,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-23T12:30:02+03:00",
-     "events": 127,
+     "last_post": "2026-12-23T16:30:00+03:00",
+     "events": 133,
      "cats": [
       "craft",
       "watch",
@@ -7055,8 +7293,8 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-23T10:27:56+03:00",
-     "events": 15,
+     "last_post": "2026-12-23T14:05:10+03:00",
+     "events": 16,
      "cats": [
       "body",
       "circles",
@@ -7071,8 +7309,8 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-23T11:48:45+03:00",
-     "events": 14,
+     "last_post": "2026-12-23T14:28:47+03:00",
+     "events": 15,
      "cats": [
       "watch",
       "music"
@@ -7086,7 +7324,7 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-21T19:00:30+03:00",
+     "last_post": "2026-12-23T13:08:49+03:00",
      "events": 13,
      "cats": [
       "watch"
@@ -7144,6 +7382,20 @@
      "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
+     "title": "Галерея «Автограф Сквер»",
+     "username": "autographlife",
+     "kind": "extra",
+     "last_post": "2026-12-23T13:28:07+03:00",
+     "events": 7,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Это канал моего творчества и большого проекта, к которому я шёл всю жизнь. Это место наполнено жизнью, искусством и чувствами. По вопросам и предложениям: @autograph_art ул. Некрасова 3-5в, АТС 4 этаж Вт, Чт, Пт, Сб, Вс 14:00-21:",
+     "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
+    },
+    {
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
@@ -7175,24 +7427,10 @@
      "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
-     "title": "Галерея «Автограф Сквер»",
-     "username": "autographlife",
-     "kind": "extra",
-     "last_post": "2026-12-22T22:05:38+03:00",
-     "events": 6,
-     "cats": [
-      "art"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Это канал моего творчества и большого проекта, к которому я шёл всю жизнь. Это место наполнено жизнью, искусством и чувствами. По вопросам и предложениям: @autograph_art ул. Некрасова 3-5в, АТС 4 этаж Вт, Чт, Пт, Сб, Вс 14:00-21:",
-     "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
-    },
-    {
      "title": "Канал Just Friends коммьюнити",
      "username": "jf_festival",
      "kind": "folder",
-     "last_post": "2026-12-22T21:09:30+03:00",
+     "last_post": "2026-12-23T14:49:08+03:00",
      "events": 5,
      "cats": [
       "calm",
@@ -7222,7 +7460,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-22T17:09:42+03:00",
+     "last_post": "2026-12-23T13:19:45+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -7270,7 +7508,7 @@
      "title": "Музклуб ИТМО",
      "username": "muzclubitmo",
      "kind": "extra",
-     "last_post": "2026-12-22T20:10:30+03:00",
+     "last_post": "2026-12-23T13:33:01+03:00",
      "events": 3,
      "cats": [
       "music",
@@ -7479,7 +7717,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-22T18:04:34+03:00",
+     "last_post": "2026-12-23T12:34:09+03:00",
      "events": 1,
      "cats": [
       "watch",
