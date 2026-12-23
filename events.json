@@ -822,6 +822,7 @@
      "hot_reason": "",
      "keys": [
       "e7775b265c30",
+      "92e0fa53fd58",
       "66494f42cbf5"
      ],
      "known": null,
@@ -4517,6 +4518,34 @@
      "found": "2026-12-09T16:30:00+03:00"
     },
     {
+     "key": "f3fe9260c5fe",
+     "title": "Новогодняя тантра с Аруном",
+     "date": "2026-12-29",
+     "time": "18:00",
+     "place": "Пространство «Обними», Конюшенная площадь, 2В",
+     "price": "2000 ₽",
+     "link": "https://t.me/tantratime_spb/1924",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "dance",
+      "circles"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "новогодний выпуск тантры",
+     "keys": [
+      "f3fe9260c5fe"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T20:30:00+03:00"
+    },
+    {
      "key": "c331226defcf",
      "title": "SensCafe: вечер итогов 2026 года",
      "date": "2026-12-29",
@@ -4726,13 +4755,13 @@
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
-     "key": "39f2305a1d00",
-     "title": "Планетарный танец",
+     "key": "b93b89c4b6c5",
+     "title": "Planetary Dance Анны Халприн",
      "date": "2026-12-30",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/lifeisecstatic/5832",
+     "time": "15:30",
+     "place": "Ошо Центр медитации, Чапаева, 17",
+     "price": "бесплатно, сбор на аренду зала",
+     "link": "https://t.me/lifeisecstatic/5872",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -4744,8 +4773,9 @@
      "author_url": "https://t.me/lifeisecstatic",
      "image": null,
      "hot": true,
-     "hot_reason": "разовый ритуал в конце года",
+     "hot_reason": "разовая практика на стыке лет",
      "keys": [
+      "b93b89c4b6c5",
       "39f2305a1d00",
       "de9d5913ebe4"
      ],
@@ -4975,7 +5005,8 @@
       "dfcd771d368f",
       "363c7d73e198",
       "98933b0e37b8",
-      "5e4e449b9573"
+      "5e4e449b9573",
+      "b5e4fafaada8"
      ],
      "known": null,
      "about": "Новогодняя ночь без алкоголя и стимуляторов: практики, ecstatic dance, какао-церемония, осознанные знакомства, sound healing с живыми инструментами, тайный санта.",
@@ -5008,13 +5039,13 @@
      "found": "2026-12-06T20:30:00+03:00"
     },
     {
-     "key": "4df17f909b36",
-     "title": "Эротическая игра «Новогодние фанты» 18+",
+     "key": "1c75dc8d9988",
+     "title": "Большая эротическая игра: новогодние фанты",
      "date": "2027-01-02",
      "time": "19:00",
-     "place": null,
-     "price": "2500 ₽ соло ж, 3500 ₽ соло м, 5000 ₽ пара",
-     "link": "https://t.me/sensualcafe/8967",
+     "place": "SensCafe",
+     "price": "парень 3500 ₽, девушка 2500 ₽, пара 5000 ₽",
+     "link": "https://t.me/sensualcafe/8973",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -5024,9 +5055,10 @@
      "author": "SensCafe 18+",
      "author_url": "https://t.me/sensualcafe",
      "image": "https://piofant.github.io/pupa/img/17895a1a432664aa.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "новогодний формат, места ограничены",
      "keys": [
+      "1c75dc8d9988",
       "4df17f909b36"
      ],
      "known": null,
@@ -5086,6 +5118,32 @@
      "known": null,
      "about": "Последняя обни-встреча Obnime с Андреем в роли регулярного ведущего. Он остаётся участником сообщества.",
      "found": "2026-12-21T16:30:06+03:00"
+    },
+    {
+     "key": "e4a9128d0571",
+     "title": "Кино-ночь «Властелин колец», режиссёрская версия",
+     "date": "2027-01-02",
+     "time": "16:00",
+     "place": "Triglinki, Рузовская, 21",
+     "price": "от 600 ₽",
+     "link": "https://t.me/triglinki/10937",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый кино-марафон на праздники",
+     "keys": [
+      "e4a9128d0571"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T20:30:00+03:00"
     },
     {
      "key": "98baece12f16",
@@ -5758,7 +5816,8 @@
       "759a8d7f11e2",
       "aaaee1ef73f4",
       "c18697e3dc39",
-      "adfa8ee46bb9"
+      "adfa8ee46bb9",
+      "9830eb427e0b"
      ],
      "known": null,
      "about": "Встреча экстатичной поэзии: участники читают стихи, рассказывают истории, поют. Организатор и конферансье — ВанкаВанка, на фортепиано играет Саша Вериш. Можно выступать или слушать.",
@@ -7060,6 +7119,33 @@
      "found": "2026-12-13T08:30:03+03:00"
     },
     {
+     "key": "1bb587bcaf14",
+     "title": "Кинопоказ «Красные скалы» Брюно Дюмона",
+     "date": "2027-01-28",
+     "time": null,
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2384",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1bb587bcaf14"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T20:30:00+03:00"
+    },
+    {
      "key": "0e9c4d422084",
      "title": "Встреча «О страхе перемен»",
      "date": "2027-01-28",
@@ -7277,7 +7363,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-23T16:30:00+03:00",
+     "last_post": "2026-12-23T20:30:00+03:00",
      "events": 133,
      "cats": [
       "craft",
@@ -7293,7 +7379,7 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-23T14:05:10+03:00",
+     "last_post": "2026-12-23T17:04:30+03:00",
      "events": 16,
      "cats": [
       "body",
@@ -7309,8 +7395,8 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-23T14:28:47+03:00",
-     "events": 15,
+     "last_post": "2026-12-23T17:34:21+03:00",
+     "events": 16,
      "cats": [
       "watch",
       "music"
@@ -7324,8 +7410,8 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-23T13:08:49+03:00",
-     "events": 13,
+     "last_post": "2026-12-23T18:40:16+03:00",
+     "events": 14,
      "cats": [
       "watch"
      ],
@@ -7338,7 +7424,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-23T12:15:19+03:00",
+     "last_post": "2026-12-23T19:36:39+03:00",
      "events": 12,
      "cats": [
       "theatre",
@@ -7382,6 +7468,21 @@
      "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
+     "kind": "extra",
+     "last_post": "2026-12-23T20:01:11+03:00",
+     "events": 7,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
+    },
+    {
      "title": "Галерея «Автограф Сквер»",
      "username": "autographlife",
      "kind": "extra",
@@ -7399,7 +7500,7 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-22T13:23:01+03:00",
+     "last_post": "2026-12-23T17:17:56+03:00",
      "events": 6,
      "cats": [
       "dance",
@@ -7410,21 +7511,6 @@
      "known": null,
      "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
      "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
-    },
-    {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
-     "kind": "extra",
-     "last_post": "2026-12-23T12:00:00+03:00",
-     "events": 6,
-     "cats": [
-      "calm",
-      "body"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
-     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "Канал Just Friends коммьюнити",
@@ -7460,7 +7546,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-23T13:19:45+03:00",
+     "last_post": "2026-12-23T18:49:05+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -7492,7 +7578,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-22T19:04:12+03:00",
+     "last_post": "2026-12-23T18:19:38+03:00",
      "events": 4,
      "cats": [
       "craft",
@@ -7508,7 +7594,7 @@
      "title": "Музклуб ИТМО",
      "username": "muzclubitmo",
      "kind": "extra",
-     "last_post": "2026-12-23T13:33:01+03:00",
+     "last_post": "2026-12-23T18:34:01+03:00",
      "events": 3,
      "cats": [
       "music",
@@ -7912,7 +7998,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-22T21:53:23+03:00",
+     "last_post": "2026-12-23T19:29:56+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -7948,7 +8034,7 @@
      "title": "Медитация в Санкт-Петербурге [ meditate.spb ]",
      "username": "meditatespb",
      "kind": "extra",
-     "last_post": "2026-12-18T19:57:36+03:00",
+     "last_post": "2026-12-23T17:46:12+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -7984,7 +8070,7 @@
      "title": "НОТАБЕНЕ — плейбэк-театр",
      "username": "playback_notabene",
      "kind": "extra",
-     "last_post": "2026-12-14T23:12:26+03:00",
+     "last_post": "2026-12-23T19:27:35+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
