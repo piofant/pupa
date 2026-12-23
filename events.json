@@ -11102,7 +11102,8 @@
      "hot_reason": "новогодний ивент, последний в году",
      "keys": [
       "3f63d1ab0deb",
-      "b5b747195ff1"
+      "b5b747195ff1",
+      "4c0c5d623a7f"
      ],
      "known": null,
      "about": "Большое новогоднее мероприятие совместно с «Паярой»: новогодний маркет, поэзия, кинопоказ и караоке.",
@@ -12776,6 +12777,34 @@
      "found": "2026-12-13T16:45:03+03:00"
     },
     {
+     "key": "710690ee71f0",
+     "title": "Контактный Новый год",
+     "date": "2026-12-31",
+     "time": null,
+     "place": "Платформа",
+     "price": null,
+     "link": "https://t.me/cimsk/7613",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://piofant.github.io/pupa/img/d1c1174c6bc48f5d.jpg",
+     "hot": true,
+     "hot_reason": "новогодняя ночь раз в год",
+     "keys": [
+      "710690ee71f0",
+      "dbb2b4d623e0"
+     ],
+     "known": null,
+     "about": "Новогодняя ночь контактной импровизации: музыка, танцы, общение и совместный переход из 2026 года в 2027 в танце.",
+     "found": "2026-11-24T20:45:06+03:00"
+    },
+    {
      "key": "8db0958b057e",
      "title": "Коза-дереза: Новый год в «Небылицах»",
      "date": "2026-12-31",
@@ -12801,32 +12830,6 @@
      "known": null,
      "about": "Народный праздник по мотивам Коляды в баре: колядки хором, сжигание прошлого года, игра в ряженых, гадания, розыгрыш призов и DJ-сет.",
      "found": "2026-12-16T16:45:08+03:00"
-    },
-    {
-     "key": "dbb2b4d623e0",
-     "title": "КИ Новый год: встреча 2027 в танце",
-     "date": "2026-12-31",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cimsk/7434",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/d1c1174c6bc48f5d.jpg",
-     "hot": true,
-     "hot_reason": "новогодняя ночь, раз в год",
-     "keys": [
-      "dbb2b4d623e0"
-     ],
-     "known": null,
-     "about": "Новогодняя ночь контактной импровизации: музыка, танцы, общение и совместный переход из 2026 года в 2027 в танце.",
-     "found": "2026-11-24T20:45:06+03:00"
     },
     {
      "key": "c5059df9e601",
@@ -13892,6 +13895,33 @@
      "found": "2026-12-06T20:45:00+03:00"
     },
     {
+     "key": "44d906bb4fe3",
+     "title": "Открытое занятие Мастерской танца и перформанса",
+     "date": "2027-01-11",
+     "time": "20:00",
+     "place": "Культурный центр ЗИЛ, ул. Восточная, 4, корп. 1",
+     "price": "бесплатно",
+     "link": "https://zilcc.timepad.ru/event/4375567/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://zilcc.timepad.ru/event/4375567/",
+     "cats": [
+      "dance",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Культурный центр ЗИЛ",
+     "author_url": "https://zilcc.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/ad2d8bcaa5b141cd.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "44d906bb4fe3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T20:45:00+03:00"
+    },
+    {
      "key": "541ec461bd61",
      "title": "Поэтический вечер в Норе",
      "date": "2027-01-12",
@@ -14078,6 +14108,33 @@
      "found": "2026-12-17T16:45:00+03:00"
     },
     {
+     "key": "2ef37ac854c5",
+     "title": "Открытое занятие Мастерской танца и перформанса",
+     "date": "2027-01-14",
+     "time": "20:00",
+     "place": "Культурный центр ЗИЛ, ул. Восточная, 4, корп. 1",
+     "price": "бесплатно",
+     "link": "https://zilcc.timepad.ru/event/4375567/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://zilcc.timepad.ru/event/4375567/",
+     "cats": [
+      "dance",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Культурный центр ЗИЛ",
+     "author_url": "https://zilcc.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/ad2d8bcaa5b141cd.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2ef37ac854c5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T20:45:00+03:00"
+    },
+    {
      "key": "baca48c87e61",
      "title": "Книжный клуб: «Гранатовый браслет» Куприна",
      "date": "2027-01-14",
@@ -14234,6 +14291,33 @@
      "known": null,
      "about": "Трёхчасовой мастер-класс по бурлеску: пластика, основы сценических движений и приёмы жанра. Ведёт артистка бурлеска Тамасинушка, хозяйка объединения «Сахарная Фабрика».",
      "found": "2026-12-06T16:45:33+03:00"
+    },
+    {
+     "key": "645fea8e02bb",
+     "title": "Открытое занятие Мастерской танца и перформанса",
+     "date": "2027-01-16",
+     "time": "14:00",
+     "place": "Культурный центр ЗИЛ, ул. Восточная, 4, корп. 1",
+     "price": "бесплатно",
+     "link": "https://zilcc.timepad.ru/event/4375567/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://zilcc.timepad.ru/event/4375567/",
+     "cats": [
+      "dance",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Культурный центр ЗИЛ",
+     "author_url": "https://zilcc.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/ad2d8bcaa5b141cd.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "645fea8e02bb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T20:45:00+03:00"
     },
     {
      "key": "973832f646e0",
@@ -15702,8 +15786,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-23T16:45:00+03:00",
-     "events": 197,
+     "last_post": "2026-12-23T20:45:00+03:00",
+     "events": 200,
      "cats": [
       "craft",
       "watch"
@@ -15717,7 +15801,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-23T16:30:27+03:00",
+     "last_post": "2026-12-23T18:35:45+03:00",
      "events": 32,
      "cats": [
       "dance",
@@ -15792,7 +15876,7 @@
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-22T13:43:05+03:00",
+     "last_post": "2026-12-23T20:31:59+03:00",
      "events": 4,
      "cats": [
       "watch",
@@ -16082,7 +16166,7 @@
      "title": "Кнут и Пряник 18+",
      "username": "knutundprianik",
      "kind": "folder",
-     "last_post": "2026-12-10T16:24:40+03:00",
+     "last_post": "2026-12-23T17:40:32+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
