@@ -2114,38 +2114,12 @@
      "keys": [
       "fd3ee24937fb",
       "fb92250710f0",
-      "44eef3434e28"
+      "44eef3434e28",
+      "d801d69d3028"
      ],
      "known": null,
      "about": "Ретрит: дыхательные практики, практика бережных прикосновений, медитация-сон под стук колёс, новогодний фильм и общий стол. Ведущий Дмитрий Арно. Для участников с базовым опытом.",
      "found": "2026-12-11T12:30:00+03:00"
-    },
-    {
-     "key": "d801d69d3028",
-     "title": "Ретрит «Точка перехода» Тантра-Сити",
-     "date": "2026-12-26",
-     "time": null,
-     "place": "Тантра-Сити",
-     "price": "5000 ₽",
-     "link": "https://t.me/tantratime_spb/1919",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": true,
-     "author": "TANTRA🤍TIME | Санкт-Петербург",
-     "author_url": "https://t.me/tantratime_spb",
-     "image": "https://piofant.github.io/pupa/img/2db8bc3888b82255.jpg",
-     "hot": true,
-     "hot_reason": "предновогодний ретрит, нужна база",
-     "keys": [
-      "d801d69d3028"
-     ],
-     "known": null,
-     "about": "Предновогодний ретрит Тантра-Сити: дыхательные практики, практика бережных прикосновений, час медитации-сна под стук колёс, новогодний фильм и общий стол. Ведущий — Дмитрий Арно. Группа для участников с базовым опытом.",
-     "found": "2026-12-23T09:00:01+03:00"
     },
     {
      "key": "97bb41a2125b",
@@ -2952,6 +2926,32 @@
      "found": "2026-12-16T12:30:03+03:00"
     },
     {
+     "key": "69f50db6b93e",
+     "title": "Мастер-класс «НешУТОЧНЫЕ гирлянды»",
+     "date": "2026-12-26",
+     "time": "15:00",
+     "place": "Библиотека «Ржевская», Индустриальный пр-кт, 35 к1",
+     "price": "бесплатно",
+     "link": "https://biblioteka-rzhevskaya.timepad.ru/event/4374061/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-rzhevskaya.timepad.ru/event/4374061/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека «Ржевская»",
+     "author_url": "https://biblioteka-rzhevskaya.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/44d777ae5319eab7.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "69f50db6b93e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T12:30:02+03:00"
+    },
+    {
      "key": "a9f10724ea0f",
      "title": "Новогодний декупаж на баночках",
      "date": "2026-12-26",
@@ -3364,7 +3364,8 @@
       "cfa9cfc7dcce",
       "f8c0934dd94a",
       "d3f7348c6081",
-      "d2475c211b4f"
+      "d2475c211b4f",
+      "cf213edb7f85"
      ],
      "known": null,
      "about": "Женская встреча с какао-церемонией, практиками, распевками и экстатическим танцем в зале с видом на залив. Дресс-код: оттенки красного. Участников фотографируют.",
@@ -3450,6 +3451,33 @@
      "known": null,
      "about": "Музыкальный джем с импровизацией. Приглашаются перкуссионисты, мелодисты, вокалисты и слушатели. Число гостей ограничено.",
      "found": "2026-12-11T12:30:00+03:00"
+    },
+    {
+     "key": "ef53871ca9d4",
+     "title": "Новогодний вечер с поющими чашами",
+     "date": "2026-12-27",
+     "time": "18:00",
+     "place": "Точка Бинду, ул. Михайлова, 11В, 3 этаж",
+     "price": "3500 руб.",
+     "link": "https://t.me/tantratime_spb/1920",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "calm",
+      "music"
+     ],
+     "adult": false,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ef53871ca9d4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T12:30:02+03:00"
     },
     {
      "key": "c62266dbad5e",
@@ -4753,7 +4781,8 @@
       "e221ca559534",
       "7072f8bc80f5",
       "66f227007706",
-      "d1cded427417"
+      "d1cded427417",
+      "c3cab837ba83"
      ],
      "known": null,
      "about": null,
@@ -5060,34 +5089,6 @@
      "found": "2026-12-21T20:30:00+03:00"
     },
     {
-     "key": "29c7fda19fb8",
-     "title": "Зимний выезд Obnime",
-     "date": "2027-01-03",
-     "time": null,
-     "place": null,
-     "price": "43 000 ₽",
-     "link": "https://t.me/cuddlepiter/5631",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "dance",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/26d21b3289a75b66.jpg",
-     "hot": true,
-     "hot_reason": "освободилось одно место на выезд",
-     "keys": [
-      "29c7fda19fb8"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-23T09:00:01+03:00"
-    },
-    {
      "key": "8290812efca2",
      "title": "Обнимательный выезд Obnime в лес",
      "date": "2027-01-03",
@@ -5110,7 +5111,8 @@
      "hot_reason": "выезд, всего 1 место",
      "keys": [
       "8290812efca2",
-      "a02bf404b9bf"
+      "a02bf404b9bf",
+      "29c7fda19fb8"
      ],
      "known": null,
      "about": null,
@@ -5789,6 +5791,33 @@
      "known": null,
      "about": "Творческий мастер-класс по созданию интерьерной объёмной картины с ангелом, главный акцент которой — белые крылья. Готовую работу участники забирают домой.",
      "found": "2026-12-17T16:30:13+03:00"
+    },
+    {
+     "key": "edc3a8bb3fba",
+     "title": "«И ничего не случилось»: праздничный спектакль в кружке",
+     "date": "2027-01-10",
+     "time": "19:30",
+     "place": "Манежный пер, 15-17",
+     "price": "500 ₽",
+     "link": "https://damy-event.timepad.ru/event/4374077/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://damy-event.timepad.ru/event/4374077/",
+     "cats": [
+      "theatre",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Дамы",
+     "author_url": "https://damy-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/50ee4d706988ff3e.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "edc3a8bb3fba"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-23T12:30:02+03:00"
     },
     {
      "key": "e80c97298a87",
@@ -7010,8 +7039,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-23T08:30:00+03:00",
-     "events": 125,
+     "last_post": "2026-12-23T12:30:02+03:00",
+     "events": 127,
      "cats": [
       "craft",
       "watch",
@@ -7026,7 +7055,7 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-22T14:01:19+03:00",
+     "last_post": "2026-12-23T10:27:56+03:00",
      "events": 15,
      "cats": [
       "body",
@@ -7042,7 +7071,7 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-22T21:03:11+03:00",
+     "last_post": "2026-12-23T11:48:45+03:00",
      "events": 14,
      "cats": [
       "watch",
@@ -7071,7 +7100,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-22T17:06:19+03:00",
+     "last_post": "2026-12-23T12:15:19+03:00",
      "events": 12,
      "cats": [
       "theatre",
@@ -7087,11 +7116,11 @@
      "username": "cuddlepiter",
      "kind": "folder",
      "last_post": "2026-12-21T16:05:03+03:00",
-     "events": 9,
+     "events": 8,
      "cats": [
       "body",
-      "calm",
       "music",
+      "calm",
       "dance"
      ],
      "adult": false,
@@ -7103,7 +7132,7 @@
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
-     "last_post": "2026-12-20T12:29:01+03:00",
+     "last_post": "2026-12-23T10:50:52+03:00",
      "events": 8,
      "cats": [
       "watch",
@@ -7134,11 +7163,11 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-21T15:59:58+03:00",
+     "last_post": "2026-12-23T12:00:00+03:00",
      "events": 6,
      "cats": [
-      "body",
-      "calm"
+      "calm",
+      "body"
      ],
      "adult": true,
      "known": null,
@@ -7801,7 +7830,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-22T13:49:16+03:00",
+     "last_post": "2026-12-23T09:14:30+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
