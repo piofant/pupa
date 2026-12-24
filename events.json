@@ -882,6 +882,32 @@
      "found": "2026-12-21T20:30:00+03:00"
     },
     {
+     "key": "4a7e033b005a",
+     "title": "Художник в галерее «Автограф Сквер»",
+     "date": "2026-12-25",
+     "time": null,
+     "place": "Некрасова, 3/5В, 4 этаж",
+     "price": "вход свободный",
+     "link": "https://t.me/autographlife/543",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Галерея «Автограф Сквер»",
+     "author_url": "https://t.me/autographlife",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4a7e033b005a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T20:30:12+03:00"
+    },
+    {
      "key": "5d98e553063b",
      "title": "Свечи из вощины с травами",
      "date": "2026-12-25",
@@ -981,7 +1007,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "39b251c2b42b"
+      "39b251c2b42b",
+      "34028fe3145c"
      ],
      "known": null,
      "about": "Мастер-класс по изготовлению ловцов снов из лозы, ниток, перьев и бусин. Рассказ об их происхождении у североамериканских индейцев. Все материалы предоставляются, ловец забирают с собой.",
@@ -1332,28 +1359,29 @@
     },
     {
      "key": "3752ad035930",
-     "title": "Мастер-класс по энерговолне с Натали Астр",
+     "title": "Мастер-класс по энерговолне",
      "date": "2026-12-26",
      "time": "14:00",
-     "place": "м. Петроградская",
-     "price": "по запросу в личке",
+     "place": "Центр СПб, м. Петроградская",
+     "price": null,
      "link": "https://t.me/tantratime_spb/1925",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "calm"
      ],
      "adult": true,
      "author": "TANTRA🤍TIME | Санкт-Петербург",
      "author_url": "https://t.me/tantratime_spb",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/8331452932b306cb.jpg",
      "hot": true,
-     "hot_reason": "камерная группа, осталось 3 места из 8",
+     "hot_reason": "всего 8 мест, осталось 3",
      "keys": [
       "3752ad035930"
      ],
      "known": null,
-     "about": null,
+     "about": "Практика энерговолны около 3 часов: техники дао и тантрической волны по запросу участника. Участвуют как модели для сессии или как практики. Минимум теории, в конце медитация под тибетские чаши.",
      "found": "2026-12-24T19:00:01+03:00"
     },
     {
@@ -1443,6 +1471,33 @@
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
+     "key": "469679f525cd",
+     "title": "Френдинг Play.Hard: разговор о сексуальности",
+     "date": "2026-12-26",
+     "time": "17:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/play_events/1652",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "author": "Play.Event - общение и саморазвитие",
+     "author_url": "https://t.me/play_events",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "469679f525cd"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T20:30:12+03:00"
+    },
+    {
      "key": "5353ff3240cf",
      "title": "Грешный Театр — БДСМ-шоу",
      "date": "2026-12-26",
@@ -1508,16 +1563,18 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "music"
      ],
      "adult": false,
      "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "author_url": "https://t.me/cuddlepiter",
      "image": "https://piofant.github.io/pupa/img/56a44724a44f7bf7.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "разовый НГ-формат, мало мужских мест",
      "keys": [
-      "f7bb84d23240"
+      "f7bb84d23240",
+      "3cc682cd16d9"
      ],
      "known": null,
      "about": "Корпоратив сообщества Obnime. Одно из последних мероприятий с Андреем в роли регулярного ведущего: он остаётся участником.",
@@ -1548,6 +1605,7 @@
       "fb92250710f0",
       "44eef3434e28",
       "d801d69d3028",
+      "9b91d125bdae",
       "a7eea9120a22"
      ],
      "known": null,
@@ -1724,6 +1782,32 @@
      "found": "2026-11-25T20:30:01+03:00"
     },
     {
+     "key": "25f7bf4cb6b6",
+     "title": "D&D для импровизаторов",
+     "date": "2026-12-26",
+     "time": "14:00",
+     "place": "Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5653",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "25f7bf4cb6b6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T20:30:12+03:00"
+    },
+    {
      "key": "6fbcb18737b6",
      "title": "Импро-шоу «Смена»",
      "date": "2026-12-26",
@@ -1854,6 +1938,32 @@
      "known": null,
      "about": "Дни открытых дверей в галерее: автор лично показывает свои работы разных лет, рассказывает истории их создания, угощает кофе и беседует с гостями.",
      "found": "2026-12-21T20:30:00+03:00"
+    },
+    {
+     "key": "6d02a57fa97f",
+     "title": "Художник в галерее «Автограф Сквер»",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Некрасова, 3/5В, 4 этаж",
+     "price": "вход свободный",
+     "link": "https://t.me/autographlife/543",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Галерея «Автограф Сквер»",
+     "author_url": "https://t.me/autographlife",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6d02a57fa97f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T20:30:12+03:00"
     },
     {
      "key": "b10cf504f3d6",
@@ -2034,36 +2144,11 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "7ef1a59282b4"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-24T19:00:01+03:00"
-    },
-    {
-     "key": "574e057afc95",
-     "title": "Пой со мной: караоке под рояль",
-     "date": "2026-12-26",
-     "time": "15:00",
-     "place": "Пиано Прокофьева Класс, Кожевенная линия, 36",
-     "price": "1000 ₽",
-     "link": "https://pianoprokofievaclass.timepad.ru/event/4351389/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://pianoprokofievaclass.timepad.ru/event/4351389/",
-     "cats": [
-      "music"
-     ],
-     "adult": false,
-     "author": "Пиано Прокофьева Класс",
-     "author_url": "https://pianoprokofievaclass.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/3719b3d77952362e.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
+      "7ef1a59282b4",
       "574e057afc95"
      ],
      "known": null,
-     "about": "Караоке под живой рояль в музыкальном классе: петь можно вместе, соло у микрофона или дуэтом с ведущей Екатериной. Репертуар в основном англоязычные хиты. Подготовка не нужна, группа до шести человек.",
+     "about": "Караоке под живой рояль: можно петь вместе, соло у микрофона или дуэтом с ведущей Екатериной. Основа репертуара — англоязычные хиты, русские песни можно предложить. Подготовка не нужна, до шести гостей.",
      "found": "2026-12-09T16:30:00+03:00"
     },
     {
@@ -2923,7 +3008,8 @@
      "hot": true,
      "hot_reason": "предновогодний ретрит на два дня",
      "keys": [
-      "338c8ead1b20"
+      "338c8ead1b20",
+      "1169d8f69008"
      ],
      "known": null,
      "about": null,
@@ -3101,29 +3187,30 @@
     },
     {
      "key": "4869f825c26c",
-     "title": "Sound Healing: звуковое путешествие и йога-нидра",
+     "title": "Sound Healing и йога нидра",
      "date": "2026-12-27",
      "time": "19:30",
-     "place": "ТОТ Йога центр",
-     "price": "1 800–2 200 ₽",
+     "place": "ТОТ Йога Центр",
+     "price": "1800–2200 ₽",
      "link": "https://t.me/totyoga/3101",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "calm",
-      "music"
+      "music",
+      "watch"
      ],
      "adult": false,
      "author": "ТОТ ЙОГА ЦЕНТР",
      "author_url": "https://t.me/totyoga",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/468511ea39de2384.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "4869f825c26c"
      ],
      "known": null,
-     "about": null,
+     "about": "Звуковое путешествие и йога-нидра на 2 часа: полчаса настройка и полтора часа практики. Играют Олег Задорожный, Иван Грушевский и Михаил Кузнецов: чаши, гонг, диджериду, синтезаторы и другие инструменты.",
      "found": "2026-12-24T19:00:01+03:00"
     },
     {
@@ -3364,6 +3451,32 @@
      "known": null,
      "about": "Дни открытых дверей в галерее: автор лично показывает свои работы разных лет, рассказывает истории их создания, угощает кофе и беседует с гостями.",
      "found": "2026-12-21T20:30:00+03:00"
+    },
+    {
+     "key": "83167c6c4bc9",
+     "title": "Художник в галерее «Автограф Сквер»",
+     "date": "2026-12-27",
+     "time": null,
+     "place": "Некрасова, 3/5В, 4 этаж",
+     "price": "вход свободный",
+     "link": "https://t.me/autographlife/543",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Галерея «Автограф Сквер»",
+     "author_url": "https://t.me/autographlife",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "83167c6c4bc9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T20:30:12+03:00"
     },
     {
      "key": "622764f50a0b",
@@ -4027,6 +4140,32 @@
      "found": "2026-12-21T20:30:00+03:00"
     },
     {
+     "key": "1f5335675fc4",
+     "title": "Художник в галерее «Автограф Сквер»",
+     "date": "2026-12-28",
+     "time": null,
+     "place": "Некрасова, 3/5В, 4 этаж",
+     "price": "вход свободный",
+     "link": "https://t.me/autographlife/543",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Галерея «Автограф Сквер»",
+     "author_url": "https://t.me/autographlife",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1f5335675fc4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T20:30:12+03:00"
+    },
+    {
      "key": "989934504c09",
      "title": "Лекция об экспедиции Франклина",
      "date": "2026-12-28",
@@ -4240,6 +4379,32 @@
      "known": null,
      "about": "Дни открытых дверей в галерее: автор лично показывает свои работы разных лет, рассказывает истории их создания, угощает кофе и беседует с гостями.",
      "found": "2026-12-21T20:30:00+03:00"
+    },
+    {
+     "key": "d83e887ecf76",
+     "title": "Художник в галерее «Автограф Сквер»",
+     "date": "2026-12-29",
+     "time": null,
+     "place": "Некрасова, 3/5В, 4 этаж",
+     "price": "вход свободный",
+     "link": "https://t.me/autographlife/543",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Галерея «Автограф Сквер»",
+     "author_url": "https://t.me/autographlife",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d83e887ecf76"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T20:30:12+03:00"
     },
     {
      "key": "bdc535038f7f",
@@ -7407,8 +7572,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-24T16:30:01+03:00",
-     "events": 141,
+     "last_post": "2026-12-24T20:30:12+03:00",
+     "events": 140,
      "cats": [
       "craft",
       "watch",
@@ -7454,7 +7619,7 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-23T18:40:16+03:00",
+     "last_post": "2026-12-24T20:05:48+03:00",
      "events": 13,
      "cats": [
       "watch"
@@ -7465,11 +7630,25 @@
      "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
     },
     {
+     "title": "Галерея «Автограф Сквер»",
+     "username": "autographlife",
+     "kind": "extra",
+     "last_post": "2026-12-24T18:22:59+03:00",
+     "events": 12,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Это канал моего творчества и большого проекта, к которому я шёл всю жизнь. Это место наполнено жизнью, искусством и чувствами. По вопросам и предложениям: @autograph_art ул. Некрасова 3-5в, АТС 4 этаж Вт, Чт, Пт, Сб, Вс 14:00-21:",
+     "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
+    },
+    {
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-24T12:37:57+03:00",
-     "events": 11,
+     "last_post": "2026-12-24T18:58:42+03:00",
+     "events": 12,
      "cats": [
       "theatre",
       "watch"
@@ -7498,7 +7677,7 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-24T00:05:14+03:00",
+     "last_post": "2026-12-24T20:27:40+03:00",
      "events": 7,
      "cats": [
       "body",
@@ -7514,7 +7693,7 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-23T20:01:11+03:00",
+     "last_post": "2026-12-24T20:00:00+03:00",
      "events": 7,
      "cats": [
       "body",
@@ -7524,20 +7703,6 @@
      "known": null,
      "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
      "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
-    },
-    {
-     "title": "Галерея «Автограф Сквер»",
-     "username": "autographlife",
-     "kind": "extra",
-     "last_post": "2026-12-23T13:28:07+03:00",
-     "events": 7,
-     "cats": [
-      "art"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Это канал моего творчества и большого проекта, к которому я шёл всю жизнь. Это место наполнено жизнью, искусством и чувствами. По вопросам и предложениям: @autograph_art ул. Некрасова 3-5в, АТС 4 этаж Вт, Чт, Пт, Сб, Вс 14:00-21:",
-     "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
     },
     {
      "title": "Ecstatic Dance Spb",
@@ -7575,8 +7740,8 @@
      "title": "Play.Event - общение и саморазвитие",
      "username": "play_events",
      "kind": "folder",
-     "last_post": "2026-12-22T16:37:19+03:00",
-     "events": 4,
+     "last_post": "2026-12-24T17:00:47+03:00",
+     "events": 5,
      "cats": [
       "circles",
       "body"
@@ -7607,12 +7772,13 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-24T11:49:21+03:00",
+     "last_post": "2026-12-24T17:38:18+03:00",
      "events": 4,
      "cats": [
       "calm",
       "body",
-      "music"
+      "music",
+      "watch"
      ],
      "adult": false,
      "known": null,
@@ -7637,7 +7803,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-23T18:19:38+03:00",
+     "last_post": "2026-12-24T19:00:30+03:00",
      "events": 3,
      "cats": [
       "craft",
@@ -7698,7 +7864,7 @@
      "title": "Музклуб ИТМО",
      "username": "muzclubitmo",
      "kind": "extra",
-     "last_post": "2026-12-24T13:36:01+03:00",
+     "last_post": "2026-12-24T18:37:01+03:00",
      "events": 2,
      "cats": [
       "music",
@@ -7846,7 +8012,7 @@
      "title": "bastión",
      "username": "bastion_f22",
      "kind": "folder",
-     "last_post": "2026-12-16T00:34:20+03:00",
+     "last_post": "2026-12-24T18:58:10+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8062,7 +8228,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-23T19:29:56+03:00",
+     "last_post": "2026-12-24T19:32:58+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8074,7 +8240,7 @@
      "title": "КосОкэмпе (Бундок)",
      "username": "boondockscamp",
      "kind": "extra",
-     "last_post": "2026-12-24T11:01:01+03:00",
+     "last_post": "2026-12-24T19:34:53+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8182,7 +8348,7 @@
      "title": "Театр «Свой вариант»",
      "username": "tssvoyvariant",
      "kind": "folder",
-     "last_post": "2026-12-17T17:02:18+03:00",
+     "last_post": "2026-12-24T17:03:27+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8206,7 +8372,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-24T14:09:35+03:00",
+     "last_post": "2026-12-24T19:41:12+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
