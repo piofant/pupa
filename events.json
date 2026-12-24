@@ -662,12 +662,13 @@
      "date": "2026-12-25",
      "time": "23:00",
      "place": "SensCafe",
-     "price": "2500 ₽ соло, 4000 ₽ пара",
+     "price": "2 500 ₽ соло / 4 000 ₽ парный",
      "link": "https://t.me/sensualcafe/8960",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "body",
+      "calm",
       "watch"
      ],
      "adult": false,
@@ -800,28 +801,29 @@
     },
     {
      "key": "d33f194d8503",
-     "title": "Итоговый показ «Я. Ты. Мы» Мета Театра",
+     "title": "Итоговый показ интенсивов Мета Театра «Я. ты. МЫ.»",
      "date": "2026-12-25",
      "time": "20:00",
-     "place": "камерный театр",
+     "place": "1-й Экспериментальный театр, Константиновский пр-т, 19",
      "price": "500 ₽",
      "link": "https://t.me/metatheatre/249",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "watch",
-      "theatre"
+      "theatre",
+      "watch"
      ],
      "adult": false,
      "author": "МЕТАТЕАТР",
      "author_url": "https://t.me/metatheatre",
      "image": "https://piofant.github.io/pupa/img/719d97546d7fa8fc.jpg",
      "hot": true,
-     "hot_reason": "разовый показ, 50 мест",
+     "hot_reason": "разовый показ, всего 45 мест",
      "keys": [
       "d33f194d8503",
       "76dc5bffdd5e",
-      "da452d4fb734"
+      "da452d4fb734",
+      "328371b047ec"
      ],
      "known": null,
      "about": "Итоговый показ участников интенсивов Мета Театра «Я. Ты. Мы»: номера и перформансы участников, многие выходят на сцену впервые. Педагоги: Ольга Махновецкая и Анастасия Ругаева.",
@@ -961,11 +963,11 @@
     },
     {
      "key": "39b251c2b42b",
-     "title": "Мастер-класс: ловцы снов",
+     "title": "Мастер-класс по ловцам снов в Каледонском лесу",
      "date": "2026-12-25",
      "time": "20:00",
-     "place": "Каледонский Лес, звёздный зал",
-     "price": "donation от 400 ₽",
+     "place": "Каледонский Лес",
+     "price": "донейшн от 400 ₽",
      "link": "https://t.me/kl_les/5606",
      "source": "Пост в канале",
      "signup_url": null,
@@ -1068,10 +1070,10 @@
     },
     {
      "key": "0557571f5342",
-     "title": "Открытое занятие «Театр для жизни»",
+     "title": "Открытое занятие по актёрскому мастерству «Театр для жизни»",
      "date": "2026-12-25",
      "time": "19:00",
-     "place": "Кирочная улица 1",
+     "place": "Кирочная ул., 1",
      "price": "бесплатно",
      "link": "https://teatralnaya-studiya-f6.timepad.ru/event/4369379/",
      "source": "Страница на Таймпаде",
@@ -1086,7 +1088,8 @@
      "hot": true,
      "hot_reason": "разовое открытое занятие с мастером",
      "keys": [
-      "0557571f5342"
+      "0557571f5342",
+      "09541378d2b0"
      ],
      "known": null,
      "about": "Открытое занятие студии «Театр для жизни» с Фёдором Ковалёвым, актёром, режиссёром и педагогом. Игра, импровизация, работа с телом и воображением, проживание эмоций на сцене. Для 18+, опыт не нужен.",
@@ -1328,6 +1331,32 @@
      "found": "2026-12-19T12:30:14+03:00"
     },
     {
+     "key": "3752ad035930",
+     "title": "Мастер-класс по энерговолне с Натали Астр",
+     "date": "2026-12-26",
+     "time": "14:00",
+     "place": "м. Петроградская",
+     "price": "по запросу в личке",
+     "link": "https://t.me/tantratime_spb/1925",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "камерная группа, осталось 3 места из 8",
+     "keys": [
+      "3752ad035930"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T19:00:01+03:00"
+    },
+    {
      "key": "60276e8bc814",
      "title": "Новогодний обни-квартирник",
      "date": "2026-12-26",
@@ -1359,8 +1388,8 @@
      "title": "Новогодняя вечеринка Just Friends",
      "date": "2026-12-26",
      "time": "16:00",
-     "place": "коливинг на Сапёрном пер.",
-     "price": "1200 ₽",
+     "place": "коливинг на Сапёрном пер., м. Чернышевская",
+     "price": "1 200 ₽",
      "link": "https://t.me/jf_festival/1327",
      "source": "Пост в канале",
      "signup_url": null,
@@ -1415,11 +1444,11 @@
     },
     {
      "key": "5353ff3240cf",
-     "title": "Грешный Театр в SensCafe",
+     "title": "Грешный Театр — БДСМ-шоу",
      "date": "2026-12-26",
      "time": "19:00",
      "place": "SensCafe",
-     "price": "2000 ₽",
+     "price": "2 000 ₽",
      "link": "https://t.me/sensualcafe/8963",
      "source": "Пост в канале",
      "signup_url": null,
@@ -1499,8 +1528,8 @@
      "title": "Предновогодний ретрит «Точка перехода»",
      "date": "2026-12-26",
      "time": null,
-     "place": "Тантра-Сити",
-     "price": "5000 ₽",
+     "place": "Ленинградская область",
+     "price": "18 000 ₽ до 28.12, далее 20 000 ₽",
      "link": "https://t.me/tantratime_spb/1902",
      "source": "Пост в канале",
      "signup_url": null,
@@ -1513,12 +1542,13 @@
      "author_url": "https://t.me/tantratime_spb",
      "image": "https://piofant.github.io/pupa/img/2db8bc3888b82255.jpg",
      "hot": true,
-     "hot_reason": "ретрит раз в сезон, нужна база",
+     "hot_reason": "выездной ретрит, камерная группа до 8 человек",
      "keys": [
       "fd3ee24937fb",
       "fb92250710f0",
       "44eef3434e28",
-      "d801d69d3028"
+      "d801d69d3028",
+      "a7eea9120a22"
      ],
      "known": null,
      "about": "Ретрит: дыхательные практики, практика бережных прикосновений, медитация-сон под стук колёс, новогодний фильм и общий стол. Ведущий Дмитрий Арно. Для участников с базовым опытом.",
@@ -1749,11 +1779,11 @@
     },
     {
      "key": "85d6366e7604",
-     "title": "Групповая медитация, м. Владимирская",
+     "title": "Групповая медитация",
      "date": "2026-12-26",
      "time": "15:00",
      "place": "м. Владимирская",
-     "price": null,
+     "price": "донейшн",
      "link": "https://t.me/meditatespb/744",
      "source": "Пост в канале",
      "signup_url": null,
@@ -1985,6 +2015,32 @@
      "found": "2026-11-27T16:30:03+03:00"
     },
     {
+     "key": "7ef1a59282b4",
+     "title": "«Пой со мной» — караоке под живой рояль",
+     "date": "2026-12-26",
+     "time": "14:00",
+     "place": "Кожевенная линия, 36 (Севкабель)",
+     "price": "1 000 ₽",
+     "link": "https://pianoprokofievaclass.timepad.ru/event/4351389/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://pianoprokofievaclass.timepad.ru/event/4351389/",
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Пиано Прокофьева Класс",
+     "author_url": "https://pianoprokofievaclass.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/3719b3d77952362e.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7ef1a59282b4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T19:00:01+03:00"
+    },
+    {
      "key": "574e057afc95",
      "title": "Пой со мной: караоке под рояль",
      "date": "2026-12-26",
@@ -2012,10 +2068,10 @@
     },
     {
      "key": "92284109b90b",
-     "title": "Мастер-класс по актёрской импровизации",
+     "title": "Мастер-класс по актёрской импровизации в «Точке Импро»",
      "date": "2026-12-26",
      "time": "12:00",
-     "place": "м. Горьковская, ул. Большая Посадская 24/2",
+     "place": "ул. Большая Посадская, 24/2",
      "price": "500 ₽",
      "link": "https://impro-event.timepad.ru/event/2685098/",
      "source": "Страница на Таймпаде",
@@ -2031,7 +2087,8 @@
      "hot_reason": "",
      "keys": [
       "92284109b90b",
-      "e582aa39ca70"
+      "e582aa39ca70",
+      "a9ed607ea13f"
      ],
      "known": null,
      "about": "Двухчасовой мастер-класс по актёрской импровизации в игровой форме. Участники учатся не бояться ошибок, развивают soft skills и адаптируются к неожиданным условиям. Можно прийти с друзьями.",
@@ -2062,6 +2119,33 @@
      "known": null,
      "about": "Импровизационный театрализованный вечер: участники по очереди предлагают сценарий, сразу разыгрывают его перед зрителями и решают, что будет дальше. Ведёт Борис Драгилёв, актёр и мастер импровизации.",
      "found": "2026-12-08T16:30:10+03:00"
+    },
+    {
+     "key": "0d9e36abafbd",
+     "title": "Зачёт-шоу «Синхробуффонада» театра «РеСпект»",
+     "date": "2026-12-26",
+     "time": "19:00",
+     "place": "Московский пр., 216А",
+     "price": "бесплатно",
+     "link": "https://molodezhnyy-teatr-respect.timepad.ru/event/4362787/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://molodezhnyy-teatr-respect.timepad.ru/event/4362787/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Молодежный театр-студия РеСпект",
+     "author_url": "https://molodezhnyy-teatr-respect.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/8785b165f76ace57.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0d9e36abafbd"
+     ],
+     "known": null,
+     "about": "Синхробуффонада актёров театра «РеСпект»: зачёт по актёрскому мастерству в виде пародий, перевоплощений и комических сценок.",
+     "found": "2026-12-15T20:30:13+03:00"
     },
     {
      "key": "bf6c49616b74",
@@ -2116,33 +2200,6 @@
      "known": null,
      "about": "Иммерсивное шоу о рождественских традициях: колядки, гадания, легенды, мистика. Зрители участвуют в обрядах и народном гулянье. Напитки, угощения, театрализованные игры.",
      "found": "2026-12-06T16:30:03+03:00"
-    },
-    {
-     "key": "0d9e36abafbd",
-     "title": "Синхробуффонада: зачёт по актёрскому мастерству",
-     "date": "2026-12-26",
-     "time": "19:00",
-     "place": "Московский проспект, 216А",
-     "price": "бесплатно",
-     "link": "https://molodezhnyy-teatr-respect.timepad.ru/event/4362787/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://molodezhnyy-teatr-respect.timepad.ru/event/4362787/",
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Молодежный театр-студия РеСпект",
-     "author_url": "https://molodezhnyy-teatr-respect.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/8785b165f76ace57.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "0d9e36abafbd"
-     ],
-     "known": null,
-     "about": "Синхробуффонада актёров театра «РеСпект»: зачёт по актёрскому мастерству в виде пародий, перевоплощений и комических сценок.",
-     "found": "2026-12-15T20:30:13+03:00"
     },
     {
      "key": "0634c2cb361e",
@@ -2752,8 +2809,8 @@
      "title": "Ecstatic Santa Beat",
      "date": "2026-12-27",
      "time": "17:00",
-     "place": "клуб «Гала», 16-я линия В.О., 7",
-     "price": "от 1800 ₽",
+     "place": "клуб «Гала», 16-я линия В.О., д.7",
+     "price": "от 1 800 ₽",
      "link": "https://t.me/lifeisecstatic/5850",
      "source": "Пост в канале",
      "signup_url": "https://cbiletom.ru/event.php?event=15959&utm_source=tg",
@@ -2762,7 +2819,7 @@
       "dance"
      ],
      "adult": true,
-     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author": "Ecstatic Events SPb",
      "author_url": "https://t.me/lifeisecstatic",
      "image": "https://piofant.github.io/pupa/img/7bdd60bb9bfedb91.jpg",
      "hot": true,
@@ -2792,18 +2849,17 @@
     },
     {
      "key": "86410ee93787",
-     "title": "Санта, сладости, кино",
+     "title": "«Санта, сладости, кино» в SensCafe",
      "date": "2026-12-27",
      "time": "19:00",
      "place": "SensCafe",
-     "price": "по тарифу тайм-кафе + донат от 500 ₽",
+     "price": "донат от 500 ₽",
      "link": "https://t.me/sensualcafe/8966",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "body",
-      "circles",
-      "watch"
+      "calm"
      ],
      "adult": true,
      "author": "SensCafe 18+",
@@ -2935,10 +2991,10 @@
     },
     {
      "key": "e11328ba40cf",
-     "title": "Чайный челлендж с гитарой",
+     "title": "Чайный Челлендж с гитарой",
      "date": "2026-12-27",
      "time": "17:00",
-     "place": "Студия Точка, Зеленогорская 4",
+     "place": "Зеленогорская, 4, пространство «Студия Точка»",
      "price": "донейшн",
      "link": "https://t.me/aleksun_days/501",
      "source": "Пост в канале",
@@ -2989,11 +3045,11 @@
     },
     {
      "key": "ef53871ca9d4",
-     "title": "Новогодний вечер с поющими чашами",
+     "title": "Новогодний вечер с поющими чашами «Благословение собственной жизни»",
      "date": "2026-12-27",
      "time": "18:00",
-     "place": "Точка Бинду, ул. Михайлова, 11В, 3 этаж",
-     "price": "3500 руб.",
+     "place": "пространство Точка Бинду, ул. Михайлова, 11В",
+     "price": "3 500 ₽",
      "link": "https://t.me/tantratime_spb/1920",
      "source": "Пост в канале",
      "signup_url": null,
@@ -3042,6 +3098,33 @@
      "known": null,
      "about": "Поэтический иммерсивный спектакль о семи чудесах света с участием семи поэтов. В программе мастер-класс по египетским остраконам, игры, бар, secret room, перформанс, фотозона.",
      "found": "2026-12-18T16:30:02+03:00"
+    },
+    {
+     "key": "4869f825c26c",
+     "title": "Sound Healing: звуковое путешествие и йога-нидра",
+     "date": "2026-12-27",
+     "time": "19:30",
+     "place": "ТОТ Йога центр",
+     "price": "1 800–2 200 ₽",
+     "link": "https://t.me/totyoga/3101",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "calm",
+      "music"
+     ],
+     "adult": false,
+     "author": "ТОТ ЙОГА ЦЕНТР",
+     "author_url": "https://t.me/totyoga",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4869f825c26c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T19:00:01+03:00"
     },
     {
      "key": "5482c8f11bae",
@@ -3209,7 +3292,7 @@
      "date": "2026-12-27",
      "time": "17:00",
      "place": "Открытая гостиная",
-     "price": null,
+     "price": "бесплатно (по регистрации)",
      "link": "https://t.me/open_living/3282",
      "source": "Пост в канале",
      "signup_url": null,
@@ -3336,11 +3419,11 @@
     },
     {
      "key": "5e6a546c23e9",
-     "title": "Вечер набросков",
+     "title": "Вечер набросков в Каледонском лесу",
      "date": "2026-12-27",
      "time": "19:00",
      "place": "Каледонский Лес, средний зал",
-     "price": "вход и donation свободные",
+     "price": "донейшн свободный",
      "link": "https://t.me/kl_les/5606",
      "source": "Пост в канале",
      "signup_url": null,
@@ -3659,7 +3742,7 @@
      "title": "Клуб рисования «Картинки»",
      "date": "2026-12-27",
      "time": "15:00",
-     "place": "Vokzal 1853, Обводного канала 118С, 2 этаж",
+     "place": "наб. Обводного канала, 118С, Vokzal 1853",
      "price": "бесплатно",
      "link": "https://chitay-klub-lermont-event.timepad.ru/event/4320142/",
      "source": "Страница на Таймпаде",
@@ -3757,6 +3840,32 @@
      "known": null,
      "about": "Психодраматический коллаж: сначала участники подводят итоги уходящего года, затем создают коллаж на 2027 год, строят планы и загадывают желания. Коллажную часть ведёт Настасья Мартынова, психодраматическую — Татьяна Кузовчикова. Группа до 8 человек.",
      "found": "2026-12-19T12:30:14+03:00"
+    },
+    {
+     "key": "c37f119bcae9",
+     "title": "Разговорная встреча «НеЗнакомые люди»",
+     "date": "2026-12-27",
+     "time": "18:30",
+     "place": "7-я Советская ул., 9/20, антикафе «Хорошее место»",
+     "price": "бесплатно",
+     "link": "https://neznakom.timepad.ru/event/3202110/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://neznakom.timepad.ru/event/3202110/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "НеЗнакомые Люди",
+     "author_url": "https://neznakom.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/22bdb0c6bb16eb81.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c37f119bcae9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T19:00:01+03:00"
     },
     {
      "key": "435517093036",
@@ -7299,7 +7408,7 @@
      "username": null,
      "kind": "timepad",
      "last_post": "2026-12-24T16:30:01+03:00",
-     "events": 139,
+     "events": 141,
      "cats": [
       "craft",
       "watch",
@@ -7402,6 +7511,21 @@
      "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
+     "kind": "extra",
+     "last_post": "2026-12-23T20:01:11+03:00",
+     "events": 7,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
+    },
+    {
      "title": "Галерея «Автограф Сквер»",
      "username": "autographlife",
      "kind": "extra",
@@ -7430,21 +7554,6 @@
      "known": null,
      "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
      "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
-    },
-    {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
-     "kind": "extra",
-     "last_post": "2026-12-23T20:01:11+03:00",
-     "events": 6,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
-     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -7495,6 +7604,22 @@
      "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
     },
     {
+     "title": "ТОТ ЙОГА ЦЕНТР",
+     "username": "totyoga",
+     "kind": "extra",
+     "last_post": "2026-12-24T11:49:21+03:00",
+     "events": 4,
+     "cats": [
+      "calm",
+      "body",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
+     "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
+    },
+    {
      "title": "Чаща Попроще",
      "username": "chapopro",
      "kind": "folder",
@@ -7522,21 +7647,6 @@
      "known": null,
      "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
      "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
-    },
-    {
-     "title": "ТОТ ЙОГА ЦЕНТР",
-     "username": "totyoga",
-     "kind": "extra",
-     "last_post": "2026-12-24T11:49:21+03:00",
-     "events": 3,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
-     "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
     },
     {
      "title": "Kris | Тантра | Психотерапия",
@@ -7680,8 +7790,8 @@
      "last_post": "2026-12-11T13:52:46+03:00",
      "events": 1,
      "cats": [
-      "watch",
-      "theatre"
+      "theatre",
+      "watch"
      ],
      "adult": false,
      "known": null,
