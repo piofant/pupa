@@ -8018,11 +8018,38 @@
      "keys": [
       "dc81bc9915ec",
       "69e015302de8",
-      "de06d3060fa5"
+      "de06d3060fa5",
+      "d8c5a254b91d"
      ],
      "known": null,
      "about": "Большой класс по КИ для начинающих на тему «Основы КИ». Ведёт Дмитрий Усов.",
      "found": "2026-12-10T12:45:00+03:00"
+    },
+    {
+     "key": "ded950c6abcd",
+     "title": "SW & GB вечер в клубе Bizarre",
+     "date": "2026-12-24",
+     "time": null,
+     "place": "Клуб Bizarre, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/bizarreclubmsk/8767",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "author_url": "https://t.me/bizarreclubmsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ded950c6abcd"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T12:45:02+03:00"
     },
     {
      "key": "c99396ccb7fa",
@@ -8049,7 +8076,8 @@
       "c99396ccb7fa",
       "c7dacced7315",
       "fb77449c05b6",
-      "403805578976"
+      "403805578976",
+      "339463871a79"
      ],
      "known": null,
      "about": "Тихий предновогодний квартирник: организаторы, слушатели и друзья Банки джема провожают уходящий год, общаются и слушают музыку.",
@@ -9448,6 +9476,33 @@
      "found": "2026-12-08T12:45:12+03:00"
     },
     {
+     "key": "0f0fb7dd45a8",
+     "title": "Желаниям быть! Сцены из возможного будущего",
+     "date": "2026-12-26",
+     "time": "17:00",
+     "place": "Москва, ул. Нижняя Радищевская, д. 14/2, стр. 1",
+     "price": "3500 ₽",
+     "link": "https://danila-shuvalov-psikholog.timepad.ru/event/4375547/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://danila-shuvalov-psikholog.timepad.ru/event/4375547/",
+     "cats": [
+      "theatre",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Данила Шувалов психолог",
+     "author_url": "https://danila-shuvalov-psikholog.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/5e118cdb0151da79.jpg",
+     "hot": true,
+     "hot_reason": "разовая встреча перед Новым годом",
+     "keys": [
+      "0f0fb7dd45a8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T12:45:02+03:00"
+    },
+    {
      "key": "2a4a94cdb54b",
      "title": "Ричард Третий. Монодрама",
      "date": "2026-12-26",
@@ -10244,8 +10299,8 @@
      "title": "Каддл-утренник",
      "date": "2026-12-27",
      "time": "17:00",
-     "place": "Пространство Нора",
-     "price": "6500 ₽",
+     "place": null,
+     "price": null,
      "link": "https://t.me/da_budet_cuddle/1899",
      "source": "Пост в канале",
      "signup_url": null,
@@ -15093,8 +15148,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-24T08:45:00+03:00",
-     "events": 191,
+     "last_post": "2026-12-24T12:45:02+03:00",
+     "events": 192,
      "cats": [
       "craft",
       "watch"
@@ -15108,7 +15163,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-23T18:35:45+03:00",
+     "last_post": "2026-12-24T11:59:58+03:00",
      "events": 31,
      "cats": [
       "dance",
@@ -15123,7 +15178,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-23T11:45:11+03:00",
+     "last_post": "2026-12-24T11:50:15+03:00",
      "events": 7,
      "cats": [
       "body",
@@ -15282,7 +15337,7 @@
      "title": "Банка джема",
      "username": "banka_jam",
      "kind": "extra",
-     "last_post": "2026-12-22T16:40:40+03:00",
+     "last_post": "2026-12-24T10:38:01+03:00",
      "events": 2,
      "cats": [
       "music",
@@ -15356,6 +15411,20 @@
      "known": null,
      "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
      "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
+    },
+    {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-12-24T09:02:31+03:00",
+     "events": 1,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "Тактильный Дом (пространство чувственного опыта)",
@@ -15437,7 +15506,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-23T15:13:57+03:00",
+     "last_post": "2026-12-24T12:04:39+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -15516,18 +15585,6 @@
      "known": null,
      "about": "Подполье культурных событий в центре столицы! •Как нас найти: t.me/random_culture/1538 Код от ворот: 5984 Поддержать нашу деятельность: +7 (995) 301-79-67 (Т-Банк) Алексей К. •РанДом — это event-коммуна. Больше о нас: t.me/random_culture/605",
      "image": "https://piofant.github.io/pupa/img/fab6f988e1d7cf69.jpg"
-    },
-    {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-12-23T20:57:34+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
-     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "ТЕНЬ",
