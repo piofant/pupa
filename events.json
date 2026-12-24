@@ -8883,13 +8883,13 @@
      "found": "2026-12-02T16:45:13+03:00"
     },
     {
-     "key": "2fe4742c887b",
-     "title": "Анатомические поезда в движении: миофасциальная гимнастика",
+     "key": "4f8184256d2b",
+     "title": "Анатомические поезда в движении (Том Майерс)",
      "date": "2026-12-25",
      "time": "19:00",
-     "place": "Москва, ул. Доброслободская, 3, 7 этаж, зал Французский (Бауманская)",
-     "price": "3200 ₽ (2600 ₽ при оплате 21.12)",
-     "link": "https://t.me/cimsk/7601",
+     "place": "Бауманская, ул. Доброслободская 3, 7 этаж, зал Французский",
+     "price": "3200 ₽ (2600 ₽ при оплате по скидке)",
+     "link": "https://t.me/cimsk/7616",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -8901,8 +8901,9 @@
      "author_url": "https://t.me/cimsk",
      "image": "https://piofant.github.io/pupa/img/28a68ce85e6d4d2f.jpg",
      "hot": true,
-     "hot_reason": "последнее занятие в этом году",
+     "hot_reason": "последнее занятие цикла в этом году",
      "keys": [
+      "4f8184256d2b",
       "2fe4742c887b",
       "31f1d2a13b3e"
      ],
@@ -13015,6 +13016,32 @@
      "found": "2026-12-13T12:45:00+03:00"
     },
     {
+     "key": "42f9805f001f",
+     "title": "Стендап и каверы от StandUp.msk",
+     "date": "2027-01-04",
+     "time": "19:00",
+     "place": "Дом винтажной музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7341",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "42f9805f001f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T20:45:06+03:00"
+    },
+    {
      "key": "aecf2e8cd050",
      "title": "Иммерсивный аудиоспектакль «Секретный ингредиент»",
      "date": "2027-01-04",
@@ -13201,6 +13228,58 @@
      "known": null,
      "about": null,
      "found": "2026-12-02T08:45:00+03:00"
+    },
+    {
+     "key": "2010e658fe02",
+     "title": "Стендап и каверы от StandUp.msk",
+     "date": "2027-01-05",
+     "time": "17:30",
+     "place": "Дом винтажной музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7341",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2010e658fe02"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T20:45:06+03:00"
+    },
+    {
+     "key": "e03cde3f0ec3",
+     "title": "Битва поколений: бумеры против зумеров",
+     "date": "2027-01-05",
+     "time": "21:00",
+     "place": "Дом винтажной музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7341",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e03cde3f0ec3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T20:45:06+03:00"
     },
     {
      "key": "8633cdbd8f62",
@@ -15833,7 +15912,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-24T16:45:00+03:00",
+     "last_post": "2026-12-24T20:45:06+03:00",
      "events": 200,
      "cats": [
       "craft",
@@ -15848,7 +15927,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-24T11:59:58+03:00",
+     "last_post": "2026-12-24T19:46:42+03:00",
      "events": 31,
      "cats": [
       "dance",
@@ -15858,6 +15937,22 @@
      "known": "КИ в Йогаплатформе",
      "about": "ВСЕ НОВОСТИ Контактной Импровизации в МОСКВЕ Чат/Вопросы? t.me/cimsk/10 Комменты t.me/cimskgroup @YuraLvov для публикации МСК КИ события Расписание ContactImprovisation.ru Контакты t.me/cimsk/5978 Ограничение ответственности t.me/cimsk/5109",
      "image": "https://piofant.github.io/pupa/img/f8170858fdb993a0.jpg"
+    },
+    {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-24T17:19:56+03:00",
+     "events": 7,
+     "cats": [
+      "watch",
+      "music",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Срамота 18+",
@@ -15888,23 +15983,6 @@
      "known": null,
      "about": "Обнимательные встречи в Москве 🤍 ЗАПИСЬ: @obnime_msk_bot Мы в Питере: https://t.me/cuddlepiter Мы в ВК: https://vk.com/cuddle_moscow 🤍",
      "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
-    },
-    {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-24T13:52:22+03:00",
-     "events": 4,
-     "cats": [
-      "watch",
-      "music",
-      "theatre",
-      "dance"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Лампопо | кинорюмочная",
@@ -16022,7 +16100,7 @@
      "title": "Банка джема",
      "username": "banka_jam",
      "kind": "extra",
-     "last_post": "2026-12-24T10:38:01+03:00",
+     "last_post": "2026-12-24T20:22:08+03:00",
      "events": 2,
      "cats": [
       "music",
@@ -16038,7 +16116,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-24T14:09:35+03:00",
+     "last_post": "2026-12-24T19:41:12+03:00",
      "events": 2,
      "cats": [
       "circles",
