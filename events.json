@@ -734,7 +734,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "a3bd4e32b4af"
+      "a3bd4e32b4af",
+      "5005b90d6c5d"
      ],
      "known": null,
      "about": "Камерный квартирник «Качели»: живая музыка, выступления артистов без сцены и пафоса. В пространстве нужно снять обувь.",
@@ -2781,6 +2782,7 @@
       "a4a3ae89dc71",
       "9112cfe8efee",
       "0c43198eb6a8",
+      "e148dd1a7a15",
       "ec0bdc941498",
       "2c48b924e8b5"
      ],
@@ -4078,6 +4080,33 @@
      "found": "2026-12-23T16:30:00+03:00"
     },
     {
+     "key": "057b5b3cf65a",
+     "title": "Enprov: встреча про нового Гарри",
+     "date": "2026-12-29",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/improvplus/947",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Импров+",
+     "author_url": "https://t.me/improvplus",
+     "image": null,
+     "hot": true,
+     "hot_reason": "специальная встреча, не регулярная",
+     "keys": [
+      "057b5b3cf65a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T16:30:01+03:00"
+    },
+    {
      "key": "b4fb01f73d97",
      "title": "Дни открытых дверей в галерее «Автограф Сквер»",
      "date": "2026-12-29",
@@ -4282,7 +4311,8 @@
      "keys": [
       "b93b89c4b6c5",
       "39f2305a1d00",
-      "de9d5913ebe4"
+      "de9d5913ebe4",
+      "4c0bf58f72bc"
      ],
      "known": null,
      "about": "Практика Планетарного Танца Анны Халприн: движение под барабаны и музыку, выражение личных намерений и пожеланий миру на стыке лет.",
@@ -4812,7 +4842,8 @@
       "8b1a5c70c34c",
       "9e2a560a67ba",
       "5a4575416d24",
-      "05073296ab13"
+      "05073296ab13",
+      "f489b5efbbfe"
      ],
      "known": null,
      "about": "Пять дней и четыре ночи в ретритном центре в Тверской области: танцы, музыка, телесные практики, медитации, мастер-классы, лекции, игры. Творческие лаборатории и финальный выпускной концерт.",
@@ -5478,7 +5509,8 @@
       "aaaee1ef73f4",
       "c18697e3dc39",
       "adfa8ee46bb9",
-      "9830eb427e0b"
+      "9830eb427e0b",
+      "d207999309d4"
      ],
      "known": null,
      "about": "Встреча экстатичной поэзии: участники читают стихи, рассказывают истории, поют. Организатор и конферансье — ВанкаВанка, на фортепиано играет Саша Вериш. Можно выступать или слушать.",
@@ -5645,6 +5677,32 @@
      "found": "2026-12-17T16:30:13+03:00"
     },
     {
+     "key": "1c4eb5784dfb",
+     "title": "Ecstatic Dance во дворце",
+     "date": "2027-01-10",
+     "time": null,
+     "place": "дворец (подробности на канале)",
+     "price": null,
+     "link": "https://t.me/lifeisecstatic/5873",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
+     "author_url": "https://t.me/lifeisecstatic",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый формат во дворце",
+     "keys": [
+      "1c4eb5784dfb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T16:30:01+03:00"
+    },
+    {
      "key": "edc3a8bb3fba",
      "title": "«И ничего не случилось» — импро-спектакль по желаниям зрителей",
      "date": "2027-01-10",
@@ -5671,6 +5729,33 @@
      "known": null,
      "about": "Праздничный спектакль в формате небольшого круга: участники рассказывают, чего ждут, а ведущие превращают их мысли и желания в спектакль. Сюжет о трёх героях, ждущих чуда.",
      "found": "2026-12-23T12:30:02+03:00"
+    },
+    {
+     "key": "6c1e7c1d4ef5",
+     "title": "Рождественский концерт-лекция (перенос)",
+     "date": "2027-01-11",
+     "time": null,
+     "place": "Гостиная: открыто",
+     "price": null,
+     "link": "https://t.me/open_living/3289",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Гостиная: открыто",
+     "author_url": "https://t.me/open_living",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6c1e7c1d4ef5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T16:30:01+03:00"
     },
     {
      "key": "e80c97298a87",
@@ -5884,6 +5969,33 @@
      "known": null,
      "about": "Литературный семейный спектакль в стиле уличной скоморошины по сказкам Б. Шергина и С. Писахова. Режиссёр Ольга Цветкова. Для детей от 8 лет, длится 1 час.",
      "found": "2026-12-24T12:30:00+03:00"
+    },
+    {
+     "key": "5244016d0774",
+     "title": "Последний концерт императорской семьи",
+     "date": "2027-01-14",
+     "time": "19:30",
+     "place": "Дом Романовых, Полтавская улица",
+     "price": "800 ₽",
+     "link": "https://teatr-pridvornaya-opera.timepad.ru/event/4376105/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-pridvornaya-opera.timepad.ru/event/4376105/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр \"Придворная опера\"",
+     "author_url": "https://teatr-pridvornaya-opera.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/64a81c3e8bee01f5.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5244016d0774"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T16:30:01+03:00"
     },
     {
      "key": "b275344efc70",
@@ -6387,6 +6499,32 @@
      "found": "2026-12-23T16:30:00+03:00"
     },
     {
+     "key": "313b59faa557",
+     "title": "Лекция «Как не потерять себя»",
+     "date": "2027-01-21",
+     "time": "19:00",
+     "place": "Заневский проспект, 28",
+     "price": "бесплатно",
+     "link": "https://sovremennik-events.timepad.ru/event/4375565/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://sovremennik-events.timepad.ru/event/4375565/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Библиотечный Центр Общения \"Современник\"",
+     "author_url": "https://sovremennik-events.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/05ceed5706a215df.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "313b59faa557"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T16:30:01+03:00"
+    },
+    {
      "key": "70733e6e6d7e",
      "title": "True Blood: большая тактильная вечеринка",
      "date": "2027-01-22",
@@ -6407,7 +6545,8 @@
      "hot": true,
      "hot_reason": "большая тематическая вечеринка раз в сезон",
      "keys": [
-      "70733e6e6d7e"
+      "70733e6e6d7e",
+      "2f616022477e"
      ],
      "known": null,
      "about": "Тактильная вечеринка в вампирском сеттинге: большая локация с зонами и готическими декорациями, тематические активности, мастера телесных практик, бар и чилл-комната с показом «Сумерек».",
@@ -6519,6 +6658,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-09T08:30:00+03:00"
+    },
+    {
+     "key": "ffa1d9c1d292",
+     "title": "Ян Френкель: музыкальная встреча",
+     "date": "2027-01-23",
+     "time": "12:00",
+     "place": "Библиотечный центр «ЛИСТ», Шушары",
+     "price": "бесплатно",
+     "link": "https://bibliolist.timepad.ru/event/4375445/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://bibliolist.timepad.ru/event/4375445/",
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Библиотечный центр \"ЛИСТ\"",
+     "author_url": "https://bibliolist.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/efffedcaa3716aa9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ffa1d9c1d292"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T16:30:01+03:00"
     },
     {
      "key": "eed4124d68d0",
@@ -6781,6 +6947,33 @@
      "known": null,
      "about": "Мастер-класс по созданию обвесов для сумки из шнура, бусин и фурнитуры: брелок-подвеска, кисточка или плетёный ремешок. Материалы и инструменты выдают на месте, подготовка не нужна.",
      "found": "2026-12-17T16:30:13+03:00"
+    },
+    {
+     "key": "0e950393eebe",
+     "title": "Лекция-дискуссия «Культ успеха в кризисные периоды»",
+     "date": "2027-01-26",
+     "time": "18:30",
+     "place": "Заневский проспект, 28",
+     "price": "бесплатно",
+     "link": "https://sovremennik-events.timepad.ru/event/4375566/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://sovremennik-events.timepad.ru/event/4375566/",
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Библиотечный Центр Общения \"Современник\"",
+     "author_url": "https://sovremennik-events.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/14d6928c2c402ea3.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0e950393eebe"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-24T16:30:01+03:00"
     },
     {
      "key": "5076bd74cb9e",
@@ -7105,8 +7298,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-24T12:30:00+03:00",
-     "events": 135,
+     "last_post": "2026-12-24T16:30:01+03:00",
+     "events": 139,
      "cats": [
       "craft",
       "watch",
@@ -7121,7 +7314,7 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-23T17:34:21+03:00",
+     "last_post": "2026-12-24T15:49:55+03:00",
      "events": 16,
      "cats": [
       "watch",
@@ -7136,7 +7329,7 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-24T10:43:10+03:00",
+     "last_post": "2026-12-24T15:11:07+03:00",
      "events": 15,
      "cats": [
       "body",
@@ -7166,7 +7359,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-23T20:40:45+03:00",
+     "last_post": "2026-12-24T12:37:57+03:00",
      "events": 11,
      "cats": [
       "theatre",
@@ -7176,6 +7369,21 @@
      "known": null,
      "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
      "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
+    },
+    {
+     "title": "Гостиная: открыто",
+     "username": "open_living",
+     "kind": "folder",
+     "last_post": "2026-12-24T13:49:45+03:00",
+     "events": 8,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
+     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
@@ -7206,20 +7414,6 @@
      "known": null,
      "about": "Это канал моего творчества и большого проекта, к которому я шёл всю жизнь. Это место наполнено жизнью, искусством и чувствами. По вопросам и предложениям: @autograph_art ул. Некрасова 3-5в, АТС 4 этаж Вт, Чт, Пт, Сб, Вс 14:00-21:",
      "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
-    },
-    {
-     "title": "Гостиная: открыто",
-     "username": "open_living",
-     "kind": "folder",
-     "last_post": "2026-12-23T10:50:52+03:00",
-     "events": 7,
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
-     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
      "title": "Ecstatic Dance Spb",
@@ -7256,13 +7450,12 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-23T18:49:05+03:00",
-     "events": 4,
+     "last_post": "2026-12-24T15:12:55+03:00",
+     "events": 5,
      "cats": [
       "dance",
       "body",
-      "calm",
-      "circles"
+      "calm"
      ],
      "adult": false,
      "known": null,
@@ -7376,10 +7569,26 @@
      "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
     },
     {
+     "title": "Импров+",
+     "username": "improvplus",
+     "kind": "folder",
+     "last_post": "2026-12-24T14:58:53+03:00",
+     "events": 2,
+     "cats": [
+      "watch",
+      "theatre",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Канал авторской школы Алекса Микерова по импровизации «Импров+». Вся информация об импровизации — просто и профессионально. Ну и, конечно, все новости школы «Импров+».",
+     "image": "https://piofant.github.io/pupa/img/b984d59b52cfc417.jpg"
+    },
+    {
      "title": "Музклуб ИТМО",
      "username": "muzclubitmo",
      "kind": "extra",
-     "last_post": "2026-12-23T18:34:01+03:00",
+     "last_post": "2026-12-24T13:36:01+03:00",
      "events": 2,
      "cats": [
       "music",
@@ -7449,22 +7658,6 @@
      "known": null,
      "about": "Мой путь: https://t.me/sacredjam/3528 Междисциплинарный джем Синтез всех видов искусств через настоящий момент Ремонтники реальности забыли что они ремонтники и у них украли инструменты. Им нужно вспомнить кто они, найти свои инструменты и заняться делом",
      "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
-    },
-    {
-     "title": "Импров+",
-     "username": "improvplus",
-     "kind": "folder",
-     "last_post": "2026-12-17T22:40:01+03:00",
-     "events": 1,
-     "cats": [
-      "watch",
-      "theatre",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Канал авторской школы Алекса Микерова по импровизации «Импров+». Вся информация об импровизации — просто и профессионально. Ну и, конечно, все новости школы «Импров+».",
-     "image": "https://piofant.github.io/pupa/img/b984d59b52cfc417.jpg"
     },
     {
      "title": "Медитация в Санкт-Петербурге [ meditate.spb ]",
@@ -7567,7 +7760,7 @@
      "title": "Ecstatic Events SPb",
      "username": "ecstaticeventsspb",
      "kind": "extra",
-     "last_post": "2026-12-21T13:33:11+03:00",
+     "last_post": "2026-12-24T14:32:33+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -7903,7 +8096,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-24T01:51:46+03:00",
+     "last_post": "2026-12-24T14:09:35+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -7927,7 +8120,7 @@
      "title": "Ясно в Поляне",
      "username": "vse_yap",
      "kind": "folder",
-     "last_post": "2026-12-10T18:41:11+03:00",
+     "last_post": "2026-12-24T12:32:15+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
