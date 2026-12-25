@@ -1058,7 +1058,7 @@
      "adult": false,
      "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "author_url": "https://t.me/cuddlepiter",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/a9d1b9fdeeb0ad54.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
@@ -1284,14 +1284,14 @@
      "adult": false,
      "author": "Точка Импро",
      "author_url": "https://t.me/tochkabest",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/a466245f76321b58.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "ec450d56ad99"
      ],
      "known": null,
-     "about": null,
+     "about": "Пробный урок импровизации: знакомство с импровизацией, игра без сценария и заготовок.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -1310,7 +1310,7 @@
      "adult": false,
      "author": "Точка Импро",
      "author_url": "https://t.me/tochkabest",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/a466245f76321b58.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
@@ -1318,7 +1318,7 @@
       "25f7bf4cb6b6"
      ],
      "known": null,
-     "about": "Игра D&D для импровизаторов с Лилией Абубакировой: участники создают персонажей, попадают в неожиданные ситуации и вместе придумывают историю в фэнтези-приключении.",
+     "about": "Игра в D&D для импровизаторов: фэнтези, персонажи и приключения. Ведущая — Лилия Абубакирова.",
      "found": "2026-12-24T20:30:12+03:00"
     },
     {
@@ -1364,14 +1364,14 @@
      "adult": false,
      "author": "эМпров Театр",
      "author_url": "https://t.me/mprovtheatre",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/47f7179237b862d7.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "f2c2d8696ffb"
      ],
      "known": null,
-     "about": null,
+     "about": "Импров-джем, ведущий — Никита Соболев. Для участников нужна сменная обувь или носки; зрителям вход бесплатный.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -1417,14 +1417,14 @@
      "adult": false,
      "author": "Випассана СПб",
      "author_url": "https://t.me/spb_vipassana",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/809373d53905925d.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "c81ec82f10a8"
      ],
      "known": null,
-     "about": null,
+     "about": "Часовая групповая медитация Випассаны для старых студентов. Для прошедших полный 10-дневный курс по традиции С.Н. Гоенки. В зале есть коврики и подушки.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -2528,7 +2528,7 @@
       "24f6d1743008"
      ],
      "known": null,
-     "about": "Новый формат от Just Friends: массажный бодиворк с ведущим Мишей Зубовым. В программе медитация и массаж, где участники повторяют за мастером и учатся заботиться друг о друге.",
+     "about": null,
      "found": "2026-12-15T16:30:00+03:00"
     },
     {
@@ -2956,14 +2956,14 @@
      "adult": false,
      "author": "Точка Импро",
      "author_url": "https://t.me/tochkabest",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/a466245f76321b58.jpg",
      "hot": true,
      "hot_reason": "осталось всего 2 места",
      "keys": [
       "d149b22dce79"
      ],
      "known": null,
-     "about": null,
+     "about": "Новогодняя лаба с Русланом: эксперименты, импровизация и праздничное настроение.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -3035,14 +3035,14 @@
      "adult": false,
      "author": "Випассана СПб",
      "author_url": "https://t.me/spb_vipassana",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/809373d53905925d.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "20226ab7043b"
      ],
      "known": null,
-     "about": null,
+     "about": "Часовая групповая медитация Випассаны для старых студентов. Для прошедших полный 10-дневный курс по традиции С.Н. Гоенки. В зале есть коврики и подушки.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -5251,7 +5251,7 @@
       "ae8cc60082e6"
      ],
      "known": null,
-     "about": null,
+     "about": "Спектакль Реального театра с Алексеем Серовым и Натальей Якуповой. История любви Мелиссы и Эндрю, основанная на переписке длиной в жизнь. 1 ч 30 мин без антракта.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -5515,7 +5515,7 @@
       "52b2112422db"
      ],
      "known": null,
-     "about": null,
+     "about": "Мастер-класс по рисованию гелевыми ручками и белой гуашью на крафтовой бумаге. Рисуют заснеженную деревню, колядующих и Вифлеемскую звезду. Для взрослых и детей от 6 лет, материалы предоставляются.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -5541,7 +5541,7 @@
       "46d0ba99fa15"
      ],
      "known": null,
-     "about": null,
+     "about": "Спектакль по мемуарам Марии Ривы о матери, Марлен Дитрих: история жизни голливудской звезды. Идёт с антрактом.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -5561,14 +5561,14 @@
      "adult": false,
      "author": "SensCafe 18+",
      "author_url": "https://t.me/sensualcafe",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/96ed2c130fd0b52a.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "158867bd2745"
      ],
      "known": null,
-     "about": null,
+     "about": "Праймал-формат, где от битвы до ласки и от укуса до поцелуя один шаг. Ночная встреча.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -5648,14 +5648,14 @@
      "adult": false,
      "author": "Канал Just Friends коммьюнити",
      "author_url": "https://t.me/jf_festival",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/340494b243f8ba14.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "0a8d4be73dfe"
      ],
      "known": null,
-     "about": null,
+     "about": "Просмотр кино и общее обсуждение в коливинге с Аней. Фильм пока не объявлен, обещают что-то зимнее.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -5914,14 +5914,14 @@
      "adult": false,
      "author": "SensCafe 18+",
      "author_url": "https://t.me/sensualcafe",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/96ed2c130fd0b52a.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "169b086a6450"
      ],
      "known": null,
-     "about": null,
+     "about": "Разговорная встреча мужчин: обсуждение насущных проблем и возможность пообщаться.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -6549,14 +6549,14 @@
      "adult": false,
      "author": "SensCafe 18+",
      "author_url": "https://t.me/sensualcafe",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/96ed2c130fd0b52a.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "e3c77ebb0aaa"
      ],
      "known": null,
-     "about": null,
+     "about": "Танцевальные практики в праймал-варианте от Паши Хавко.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -7448,14 +7448,14 @@
      "adult": false,
      "author": "SensCafe 18+",
      "author_url": "https://t.me/sensualcafe",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/96ed2c130fd0b52a.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "6a56dfda3e4c"
      ],
      "known": null,
-     "about": null,
+     "about": "Тренинг на телесную и внутреннюю проявленность в праймал-формате.",
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
@@ -7526,7 +7526,7 @@
      "adult": false,
      "author": "SensCafe 18+",
      "author_url": "https://t.me/sensualcafe",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/96ed2c130fd0b52a.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
@@ -9300,14 +9300,14 @@
      "adult": true,
      "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "author_url": "https://t.me/bizarreclubmsk",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/121d4852739c1fc5.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "d1ebf9014739"
      ],
      "known": null,
-     "about": null,
+     "about": "Вечеринка в закрытом клубе Bizarre. Выступает DJ MARS BLUD.",
      "found": "2026-12-25T16:45:09+03:00"
     },
     {
@@ -11848,14 +11848,14 @@
      "adult": false,
      "author": "Дом винтажной музыки",
      "author_url": "https://t.me/house_of_vintagemusic",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/6f9eb7e8f7748ae6.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "e434d8f61134"
      ],
      "known": null,
-     "about": null,
+     "about": "Еженедельный открытый микрофон-квартирник: любой желающий исполняет песню своего авторства или кавер. Можно прийти зрителем.",
      "found": "2026-12-25T16:45:09+03:00"
     },
     {
@@ -13294,7 +13294,7 @@
       "0beeb432f3de"
      ],
      "known": null,
-     "about": null,
+     "about": "Закрытое занятие для пары в гончарной мастерской, 2 часа. Работа на гончарном круге или лепка вручную, роспись ангобами. Опыт не нужен, мастер помогает. Материалы, два обжига и чай включены.",
      "found": "2026-12-25T16:45:09+03:00"
     },
     {
@@ -13948,14 +13948,14 @@
      "adult": false,
      "author": "Дом винтажной музыки",
      "author_url": "https://t.me/house_of_vintagemusic",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/6f9eb7e8f7748ae6.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "5bd04c955756"
      ],
      "known": null,
-     "about": null,
+     "about": "Еженедельный открытый микрофон-квартирник: любой желающий исполняет песню своего авторства или кавер. Можно прийти зрителем.",
      "found": "2026-12-25T16:45:09+03:00"
     },
     {
@@ -14717,14 +14717,14 @@
      "adult": false,
      "author": "Дом винтажной музыки",
      "author_url": "https://t.me/house_of_vintagemusic",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/6f9eb7e8f7748ae6.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "7dde125875ac"
      ],
      "known": null,
-     "about": null,
+     "about": "Еженедельный открытый микрофон-квартирник: любой желающий исполняет песню своего авторства или кавер. Можно прийти зрителем.",
      "found": "2026-12-25T16:45:09+03:00"
     },
     {
@@ -14961,7 +14961,7 @@
       "546cad3303f7"
      ],
      "known": null,
-     "about": null,
+     "about": "Лекция врача, кандидата медицинских наук Елены Забановой из цикла «От парадигмы болезни к парадигме здоровья». Тревожность, набор веса и бессонница: опросник, разбор причин, советы и личный план на год.",
      "found": "2026-12-25T16:45:09+03:00"
     },
     {
@@ -15280,7 +15280,7 @@
       "0946eff5c600"
      ],
      "known": null,
-     "about": null,
+     "about": "Практический мастер-класс о управлении агрессией и стрессом: дыхательные практики, мягкая йога, экспресс-техники. Ведут психолог и телесный терапевт. Для людей с болезнью Рейно, их близких и всех интересующихся.",
      "found": "2026-12-25T16:45:09+03:00"
     },
     {
@@ -15615,14 +15615,14 @@
      "adult": false,
      "author": "Дом винтажной музыки",
      "author_url": "https://t.me/house_of_vintagemusic",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/6f9eb7e8f7748ae6.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
       "4dc6ac887df7"
      ],
      "known": null,
-     "about": null,
+     "about": "Еженедельный открытый микрофон-квартирник: любой желающий исполняет песню своего авторства или кавер. Можно прийти зрителем.",
      "found": "2026-12-25T16:45:09+03:00"
     },
     {
