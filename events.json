@@ -8569,7 +8569,8 @@
       "f83c57863c47",
       "650718ddd0e0",
       "2461064a18a2",
-      "284f98a6b429"
+      "284f98a6b429",
+      "63888cb43393"
      ],
      "known": null,
      "about": null,
@@ -9281,6 +9282,33 @@
      "known": null,
      "about": "Вечер в формате бродячего цирка от Le Jeu: артисты приглашают гостей в шатры, предлагают игры и необычные ощущения. В течение вечера разыгрываются билеты на закрытое представление в Шатре звезды. 18+.",
      "found": "2026-12-09T16:45:09+03:00"
+    },
+    {
+     "key": "d1ebf9014739",
+     "title": "Вечеринка «Корпоратив в клубе Bizarre»",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Клуб Bizarre, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/bizarreclubmsk/8770",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": true,
+     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "author_url": "https://t.me/bizarreclubmsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d1ebf9014739"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T16:45:09+03:00"
     },
     {
      "key": "b3ef767a4691",
@@ -10711,7 +10739,8 @@
      "keys": [
       "3f63d1ab0deb",
       "b5b747195ff1",
-      "4c0c5d623a7f"
+      "4c0c5d623a7f",
+      "e8623b0ea2d3"
      ],
      "known": null,
      "about": "Большое новогоднее мероприятие совместно с «Паярой»: новогодний маркет, поэзия, кинопоказ и караоке.",
@@ -11801,6 +11830,33 @@
      "known": null,
      "about": "Мастер-класс по сборке рождественской композиции в праздничной коробке из хвои, шишек, декора и лент. Мастер показывает приёмы, опыт во флористике не нужен.",
      "found": "2026-12-02T16:45:13+03:00"
+    },
+    {
+     "key": "e434d8f61134",
+     "title": "Открытый микрофон-квартирник Chilit",
+     "date": "2026-12-29",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7346",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e434d8f61134"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T16:45:09+03:00"
     },
     {
      "key": "cb83e711d495",
@@ -13216,6 +13272,32 @@
      "found": "2026-11-27T08:45:00+03:00"
     },
     {
+     "key": "0beeb432f3de",
+     "title": "Гончарное свидание для двоих",
+     "date": "2027-01-05",
+     "time": "18:00",
+     "place": "Студия керамики «Лампочка», Шумкина 11А, Сокольники",
+     "price": "12000 ₽",
+     "link": "https://lampochka-goncharnaya-mas.timepad.ru/event/4374294/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://lampochka-goncharnaya-mas.timepad.ru/event/4374294/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Лампочка гончарная мастерская",
+     "author_url": "https://lampochka-goncharnaya-mas.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/4506d81e7f4271e7.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0beeb432f3de"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T16:45:09+03:00"
+    },
+    {
      "key": "72c14d8b0ea6",
      "title": "Классические обни-встречи",
      "date": "2027-01-06",
@@ -13848,6 +13930,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-23T20:45:00+03:00"
+    },
+    {
+     "key": "5bd04c955756",
+     "title": "Открытый микрофон-квартирник Chilit",
+     "date": "2027-01-12",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7346",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5bd04c955756"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T16:45:09+03:00"
     },
     {
      "key": "541ec461bd61",
@@ -14592,6 +14701,33 @@
      "found": "2026-12-06T12:45:13+03:00"
     },
     {
+     "key": "7dde125875ac",
+     "title": "Открытый микрофон-квартирник Chilit",
+     "date": "2027-01-19",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7346",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7dde125875ac"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T16:45:09+03:00"
+    },
+    {
      "key": "514c48937d2a",
      "title": "Актёрский тренинг С. Николишина",
      "date": "2027-01-19",
@@ -14801,6 +14937,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-18T16:45:00+03:00"
+    },
+    {
+     "key": "546cad3303f7",
+     "title": "Лекция врача про тревожность, вес и бессонницу",
+     "date": "2027-01-20",
+     "time": "19:00",
+     "place": "Культурное пространство «Зодчие», Партизанская 23",
+     "price": "бесплатно",
+     "link": "https://cc-zodchie.timepad.ru/event/4377693/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://cc-zodchie.timepad.ru/event/4377693/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Культурное пространство «Зодчие»",
+     "author_url": "https://cc-zodchie.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/c2ac075fafbc5690.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "546cad3303f7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T16:45:09+03:00"
     },
     {
      "key": "646f98d7791c",
@@ -15093,6 +15255,33 @@
      "known": null,
      "about": "Встреча с психологом Альбертом Сафиным и презентация его книги о скрытом давлении и манипуляциях. Разговор о том, как отличить просьбу от давления и отказать. Большая часть отведена вопросам, будет подписание книг.",
      "found": "2026-12-11T16:45:02+03:00"
+    },
+    {
+     "key": "0946eff5c600",
+     "title": "«Тёплая йога»: дыхание и управление стрессом",
+     "date": "2027-01-23",
+     "time": "12:00",
+     "place": "Коровий Вал 3, стр. 5",
+     "price": "2500 ₽",
+     "link": "https://fond-teplye-ruchki.timepad.ru/event/4374497/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fond-teplye-ruchki.timepad.ru/event/4374497/",
+     "cats": [
+      "calm",
+      "body"
+     ],
+     "adult": false,
+     "author": "Фонд Тёплые ручки",
+     "author_url": "https://fond-teplye-ruchki.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e8a6eb3fb4777d99.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0946eff5c600"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T16:45:09+03:00"
     },
     {
      "key": "9a812639e4e7",
@@ -15408,6 +15597,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-19T08:45:00+03:00"
+    },
+    {
+     "key": "4dc6ac887df7",
+     "title": "Открытый микрофон-квартирник Chilit",
+     "date": "2027-01-26",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7346",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4dc6ac887df7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T16:45:09+03:00"
     },
     {
      "key": "1dd1d4e26d7b",
@@ -15922,8 +16138,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-25T12:45:00+03:00",
-     "events": 193,
+     "last_post": "2026-12-25T16:45:09+03:00",
+     "events": 196,
      "cats": [
       "craft",
       "watch"
@@ -15966,12 +16182,11 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-25T10:33:45+03:00",
-     "events": 8,
+     "last_post": "2026-12-25T16:18:44+03:00",
+     "events": 12,
      "cats": [
       "watch",
-      "music",
-      "theatre"
+      "music"
      ],
      "adult": false,
      "known": null,
@@ -16046,7 +16261,7 @@
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-23T20:31:59+03:00",
+     "last_post": "2026-12-25T16:40:13+03:00",
      "events": 3,
      "cats": [
       "music",
@@ -16062,7 +16277,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-24T15:23:28+03:00",
+     "last_post": "2026-12-25T14:02:35+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -16104,6 +16319,21 @@
      "known": null,
      "about": "Место, где встречают своих Для записи и по вопросам @residence_me IG: @residence_me_",
      "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
+    },
+    {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-12-25T14:04:05+03:00",
+     "events": 2,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "Postдрама — театр-школа",
@@ -16165,21 +16395,6 @@
      "known": null,
      "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
      "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
-    },
-    {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-12-25T09:15:09+03:00",
-     "events": 1,
-     "cats": [
-      "body",
-      "dance"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
-     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "Тактильный Дом (пространство чувственного опыта)",
