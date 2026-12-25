@@ -9197,13 +9197,13 @@
      "found": "2026-12-23T12:45:08+03:00"
     },
     {
-     "key": "2999159f01fd",
-     "title": "КИ: класс с Еленой Завальской и джем",
+     "key": "27b45435385d",
+     "title": "Спираль жизни: класс и контактный джем",
      "date": "2026-12-26",
      "time": "19:00",
-     "place": "Йогаплатформа",
-     "price": null,
-     "link": "https://t.me/cimsk/7597",
+     "place": "Yogaplatform, Спартаковский пер., 2, стр. 1, м. Бауманская",
+     "price": "1600 ₽ класс + джем, 700 ₽ только джем",
+     "link": "https://t.me/cimsk/7618",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -9217,6 +9217,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "27b45435385d",
       "2999159f01fd"
      ],
      "known": "КИ в Йогаплатформе",
@@ -9482,13 +9483,13 @@
      "found": "2026-12-02T20:45:23+03:00"
     },
     {
-     "key": "52a260af56eb",
-     "title": "Душа поёт",
+     "key": "a9acf0b00f20",
+     "title": "Караоке «Душа поёт»",
      "date": "2026-12-26",
      "time": "14:00",
-     "place": "м. Бутырская, Москва",
-     "price": "1800 ₽ / 3000 ₽ для двоих",
-     "link": "https://t.me/lemoorcloob/1005",
+     "place": "LeMoor Cloob, м. Бутырская",
+     "price": "1800 ₽ / 3000 ₽",
+     "link": "https://t.me/lemoorcloob/1012",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -9502,6 +9503,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "a9acf0b00f20",
       "52a260af56eb"
      ],
      "known": null,
@@ -10685,7 +10687,7 @@
      "title": "Каддл-утренник",
      "date": "2026-12-27",
      "time": "17:00",
-     "place": null,
+     "place": "Пространство Нора",
      "price": null,
      "link": "https://t.me/da_budet_cuddle/1899",
      "source": "Пост в канале",
@@ -10709,7 +10711,8 @@
       "ef14846a2a45",
       "0009c104fc71",
       "f51a7a333682",
-      "9bcd62b139f3"
+      "9bcd62b139f3",
+      "3c9d2ab0595e"
      ],
      "known": null,
      "about": null,
@@ -13119,6 +13122,32 @@
      "found": "2026-12-22T16:45:03+03:00"
     },
     {
+     "key": "ede09e9d5c42",
+     "title": "Киберпанк: вечеринка Шибаришной",
+     "date": "2027-01-05",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/shibarish/5013",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": null,
+     "hot": true,
+     "hot_reason": "первая тематическая вечеринка года",
+     "keys": [
+      "ede09e9d5c42"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T20:45:07+03:00"
+    },
+    {
      "key": "7b429b97dbc0",
      "title": "Лемур Коттедж: зимний выезд",
      "date": "2027-01-05",
@@ -14095,6 +14124,33 @@
      "known": null,
      "about": "Вечер поэзии: стихи, свои или чужие, читают вслух, слушают и встречают аплодисментами. Можно прийти зрителем и просто слушать.",
      "found": "2026-12-19T08:45:00+03:00"
+    },
+    {
+     "key": "9504e2895cf3",
+     "title": "Клуб сторителлинга «Мотылёк»",
+     "date": "2027-01-12",
+     "time": "18:00",
+     "place": "Библиотека Культурного центра ЗИЛ, ул. Восточная, 4, корп. 1",
+     "price": "бесплатно",
+     "link": "https://zilcc.timepad.ru/event/4378055/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://zilcc.timepad.ru/event/4378055/",
+     "cats": [
+      "circles",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Культурный центр ЗИЛ",
+     "author_url": "https://zilcc.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/8c8f74d01e911e81.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9504e2895cf3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T20:45:07+03:00"
     },
     {
      "key": "ffad6ea5b316",
@@ -16250,8 +16306,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-25T16:45:09+03:00",
-     "events": 196,
+     "last_post": "2026-12-25T20:45:07+03:00",
+     "events": 197,
      "cats": [
       "craft",
       "watch"
@@ -16265,7 +16321,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-24T19:46:42+03:00",
+     "last_post": "2026-12-25T18:21:34+03:00",
      "events": 29,
      "cats": [
       "dance",
@@ -16294,7 +16350,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-25T16:18:44+03:00",
+     "last_post": "2026-12-25T19:08:25+03:00",
      "events": 12,
      "cats": [
       "watch",
@@ -16324,7 +16380,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-24T08:01:01+03:00",
+     "last_post": "2026-12-25T19:42:44+03:00",
      "events": 4,
      "cats": [
       "body",
@@ -16336,6 +16392,21 @@
      "known": null,
      "about": "🪩 м. Бауманская/Комсомольская 🤗 Регулярные душевные мероприятия ☕ Аренда для частных мероприятий ✏️ Для психологов/тренеров/массажистов 🕯️114м², несколько зон, мягкий пол, кухня, душ ▫️комфортно для групп до 45 человек Бронирование у @Nora_admin_space",
      "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
+    },
+    {
+     "title": "18+ Канал Шибаришной",
+     "username": "shibarish",
+     "kind": "folder",
+     "last_post": "2026-12-25T16:51:30+03:00",
+     "events": 3,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
+     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "FoShoo — любительский театр",
@@ -16356,7 +16427,7 @@
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
-     "last_post": "2026-12-24T21:45:29+03:00",
+     "last_post": "2026-12-25T19:12:52+03:00",
      "events": 3,
      "cats": [
       "circles",
@@ -16400,21 +16471,6 @@
      "known": null,
      "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
      "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
-    },
-    {
-     "title": "18+ Канал Шибаришной",
-     "username": "shibarish",
-     "kind": "folder",
-     "last_post": "2026-12-23T12:03:37+03:00",
-     "events": 2,
-     "cats": [
-      "body",
-      "dance"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
-     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "Резиденция на Чистых",
