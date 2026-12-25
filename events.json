@@ -872,13 +872,13 @@
      "found": "2026-12-24T19:00:01+03:00"
     },
     {
-     "key": "60276e8bc814",
-     "title": "Новогодний обни-квартирник",
+     "key": "39ad5b0aa528",
+     "title": "Новогодний КМС-обни-квартирник",
      "date": "2026-12-26",
      "time": "16:00",
      "place": null,
      "price": "3000₽",
-     "link": "https://t.me/cuddlepiter/5561",
+     "link": "https://t.me/cuddlepiter/5644",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -888,10 +888,13 @@
      "adult": false,
      "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/f4389163366d4df0.jpg",
+     "image": "https://piofant.github.io/pupa/img/803a74f1868f69a0.jpg",
      "hot": true,
      "hot_reason": "разовый новогодний формат на 6 часов",
      "keys": [
+      "39ad5b0aa528",
+      "3cc682cd16d9",
+      "f7bb84d23240",
       "60276e8bc814"
      ],
      "known": null,
@@ -1038,35 +1041,6 @@
      "known": null,
      "about": "Вечер «Dopamine: «Невесомость»» в SensCafe.",
      "found": "2026-12-21T08:30:00+03:00"
-    },
-    {
-     "key": "3cc682cd16d9",
-     "title": "Обни-кмс-корпоратив-квартирник",
-     "date": "2026-12-26",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cuddlepiter/5643",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "music"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/803a74f1868f69a0.jpg",
-     "hot": true,
-     "hot_reason": "осталось 4 мужских билета",
-     "keys": [
-      "3cc682cd16d9",
-      "f7bb84d23240",
-      "0c838eaa3835"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-21T16:30:06+03:00"
     },
     {
      "key": "fd3ee24937fb",
@@ -1584,6 +1558,30 @@
      "known": null,
      "about": "Двухдневное загородное танцевальное приключение в комплексе «Русская красавица»: зимняя природа, музыка, танцы. Участники в белом.",
      "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
+     "key": "0c838eaa3835",
+     "title": "Обни-кмс-корпоратив-квартирник",
+     "date": "2026-12-26",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cuddlepiter/5643",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0c838eaa3835"
+     ],
+     "known": null,
+     "about": null,
+     "found": null
     },
     {
      "key": "a7eea9120a22",
@@ -2436,6 +2434,7 @@
       "9112cfe8efee",
       "0c43198eb6a8",
       "e148dd1a7a15",
+      "f07c754a21e2",
       "ec0bdc941498",
       "2c48b924e8b5",
       "351bcd8ba429"
@@ -4024,13 +4023,13 @@
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
-     "key": "1f29f8e5b325",
+     "key": "0249891cc452",
      "title": "Обнимательная встреча",
      "date": "2026-12-30",
      "time": "19:00",
      "place": null,
      "price": "2900₽",
-     "link": "https://t.me/cuddlepiter/5561",
+     "link": "https://t.me/cuddlepiter/5644",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -4043,6 +4042,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "0249891cc452",
       "1f29f8e5b325"
      ],
      "known": null,
@@ -4209,7 +4209,8 @@
      "hot_reason": "новогодняя ночь, всего 70 мест",
      "keys": [
       "ad271a7289b4",
-      "3fba91347eb7"
+      "3fba91347eb7",
+      "dabd70af5102"
      ],
      "known": null,
      "about": null,
@@ -4362,6 +4363,32 @@
      "known": null,
      "about": "Новогодняя ночь в клубе «Ласточка» в апокалиптическом стиле: танцевальная программа с музыкальным лайнапом, программа держится в секрете. Формат 18+.",
      "found": "2026-12-06T20:30:00+03:00"
+    },
+    {
+     "key": "840a9424b541",
+     "title": "Обнимательная встреча",
+     "date": "2027-01-02",
+     "time": "17:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddlepiter/5644",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "840a9424b541"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:30:04+03:00"
     },
     {
      "key": "1c75dc8d9988",
@@ -4932,6 +4959,32 @@
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
+     "key": "d89690b2c94c",
+     "title": "Обнимательная встреча",
+     "date": "2027-01-06",
+     "time": "17:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddlepiter/5644",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d89690b2c94c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:30:04+03:00"
+    },
+    {
      "key": "02c73b089c56",
      "title": "SensCafe: ночь Хогвартса",
      "date": "2027-01-06",
@@ -5468,6 +5521,32 @@
      "found": "2026-12-17T16:30:13+03:00"
     },
     {
+     "key": "86f474b77591",
+     "title": "КМС и обни-пати после выезда",
+     "date": "2027-01-10",
+     "time": "16:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddlepiter/5644",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": true,
+     "hot_reason": "редкий формат для постоянных участников",
+     "keys": [
+      "86f474b77591"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:30:04+03:00"
+    },
+    {
      "key": "1c4eb5784dfb",
      "title": "Ecstatic Dance во дворце",
      "date": "2027-01-10",
@@ -5868,6 +5947,32 @@
      "found": "2026-12-17T16:30:13+03:00"
     },
     {
+     "key": "55d36bd044a2",
+     "title": "Обнимательная встреча",
+     "date": "2027-01-16",
+     "time": "17:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddlepiter/5644",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "55d36bd044a2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:30:04+03:00"
+    },
+    {
      "key": "2fa2c4b82007",
      "title": "Старт курса импровизации, 1 этап",
      "date": "2027-01-16",
@@ -6158,6 +6263,32 @@
      "found": "2026-12-24T12:30:00+03:00"
     },
     {
+     "key": "4ca832363b6c",
+     "title": "Обнимательная встреча",
+     "date": "2027-01-20",
+     "time": "19:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddlepiter/5644",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4ca832363b6c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:30:04+03:00"
+    },
+    {
      "key": "8ed16eedeffb",
      "title": "Лекция «Телесные ощущения — наша забытая опора»",
      "date": "2027-01-20",
@@ -6396,6 +6527,59 @@
      "known": null,
      "about": "Спектакль Антона Фёдорова по «Шинели» Гоголя, совместная постановка Дома Радио и Театра «Место». После показа артисты и постановочная группа обсуждают его со зрителями.",
      "found": "2026-12-17T16:30:13+03:00"
+    },
+    {
+     "key": "f7fd14f966f9",
+     "title": "«Ночь перед Рождеством» — спектакль театра-студии МРАМОР",
+     "date": "2027-01-22",
+     "time": "19:00",
+     "place": "Набережная Адмиралтейского канала 27",
+     "price": "бесплатно",
+     "link": "https://teatralka-tsentr-stsenich.timepad.ru/event/4376585/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatralka-tsentr-stsenich.timepad.ru/event/4376585/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Центр сценического искусства ТЕАТРАЛКА",
+     "author_url": "https://teatralka-tsentr-stsenich.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/edaba19cd75cebd5.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f7fd14f966f9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:30:04+03:00"
+    },
+    {
+     "key": "1a1bf023df3d",
+     "title": "Обнимательная встреча",
+     "date": "2027-01-23",
+     "time": "17:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddlepiter/5644",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1a1bf023df3d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:30:04+03:00"
     },
     {
      "key": "20ca905474d3",
@@ -6872,6 +7056,33 @@
      "found": "2026-12-23T20:30:00+03:00"
     },
     {
+     "key": "95a4a95738ac",
+     "title": "«Хармс.Цирк» — спектакль театра-студии МРАМОР",
+     "date": "2027-01-28",
+     "time": "19:00",
+     "place": "Набережная Адмиралтейского канала 27",
+     "price": "бесплатно",
+     "link": "https://teatralka-tsentr-stsenich.timepad.ru/event/4376940/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatralka-tsentr-stsenich.timepad.ru/event/4376940/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Центр сценического искусства ТЕАТРАЛКА",
+     "author_url": "https://teatralka-tsentr-stsenich.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/bab5c4b0076fa346.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "95a4a95738ac"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:30:04+03:00"
+    },
+    {
      "key": "0e9c4d422084",
      "title": "Встреча «О страхе перемен»",
      "date": "2027-01-28",
@@ -6922,6 +7133,32 @@
      "known": null,
      "about": "Интерактивное занятие к 195-летию Ивана Шишкина: о жизни и творчестве художника, самых известных работах. Участники создадут собственную аппликацию по мотивам одной из картин.",
      "found": "2026-12-17T12:30:00+03:00"
+    },
+    {
+     "key": "48c0c9cf8ede",
+     "title": "Обнимательная встреча",
+     "date": "2027-01-30",
+     "time": "17:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddlepiter/5644",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "48c0c9cf8ede"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:30:04+03:00"
     },
     {
      "key": "f3a28d49560e",
@@ -7089,8 +7326,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-25T08:30:00+03:00",
-     "events": 131,
+     "last_post": "2026-12-25T12:30:04+03:00",
+     "events": 133,
      "cats": [
       "craft",
       "watch",
@@ -7116,6 +7353,20 @@
      "known": null,
      "about": "robots: noindex Питер, Театральная площадь. Место встреч секс-позитивных людей. Закрытый клуб. Как к нам попасть: @SensCafe Мастер-классы, секс-просвет, кинопросмотры, музыкальные вечера и многое другое. 18+ Правила https://t.me/sensualcafe/763",
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
+    },
+    {
+     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "username": "cuddlepiter",
+     "kind": "folder",
+     "last_post": "2026-12-25T11:44:10+03:00",
+     "events": 14,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
+     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
      "title": "Triglinki • art-residence",
@@ -7166,7 +7417,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-24T18:58:42+03:00",
+     "last_post": "2026-12-25T11:20:01+03:00",
      "events": 11,
      "cats": [
       "theatre",
@@ -7181,7 +7432,7 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-24T20:00:00+03:00",
+     "last_post": "2026-12-25T12:00:00+03:00",
      "events": 8,
      "cats": [
       "body",
@@ -7191,22 +7442,6 @@
      "known": null,
      "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
      "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
-    },
-    {
-     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "username": "cuddlepiter",
-     "kind": "folder",
-     "last_post": "2026-12-24T20:27:40+03:00",
-     "events": 7,
-     "cats": [
-      "body",
-      "music",
-      "dance"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
-     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
      "title": "Гостиная: открыто",
@@ -7226,7 +7461,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-24T21:01:28+03:00",
+     "last_post": "2026-12-25T11:48:27+03:00",
      "events": 5,
      "cats": [
       "dance",
