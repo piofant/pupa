@@ -1,5 +1,5 @@
 {
- "today": "2026-12-24",
+ "today": "2026-12-25",
  "city": "spb",
  "cats": [
   {
@@ -62,546 +62,6 @@
    "name": "Петербург",
    "events": [
     {
-     "key": "4b61aa94e0c8",
-     "title": "Новогодний акустический концерт с караоке",
-     "date": "2026-12-24",
-     "time": "17:00",
-     "place": "Кронверкский пр., 49, коворкинг Т-Образования",
-     "price": null,
-     "link": "https://t.me/muzclubitmo/492",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "music",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Музклуб ИТМО",
-     "author_url": "https://t.me/muzclubitmo",
-     "image": "https://piofant.github.io/pupa/img/cedf6b12b7906bbe.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "4b61aa94e0c8"
-     ],
-     "known": null,
-     "about": "Предновогодний акустический концерт от Staytuned и Живого Звука совместно с Т-Образованием: живой звук, музыкальные коллаборации участников, активности от Т-Образования, во второй части караоке.",
-     "found": "2026-12-20T16:30:01+03:00"
-    },
-    {
-     "key": "41934d8df6b7",
-     "title": "Рождественский концерт-лекция",
-     "date": "2026-12-24",
-     "time": "18:00",
-     "place": "Открытая гостиная",
-     "price": null,
-     "link": "https://t.me/open_living/3286",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "music"
-     ],
-     "adult": false,
-     "author": "Гостиная: открыто",
-     "author_url": "https://t.me/open_living",
-     "image": "https://piofant.github.io/pupa/img/a2a868c07a0da873.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "41934d8df6b7",
-      "7b701869fb4f"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-14T12:30:00+03:00"
-    },
-    {
-     "key": "e1544b1eddf2",
-     "title": "G59 XMAS",
-     "date": "2026-12-24",
-     "time": "19:00",
-     "place": "Triglinki, Рузовская, 21",
-     "price": null,
-     "link": "https://t.me/triglinki/10903",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "music",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Triglinki • art-residence",
-     "author_url": "https://t.me/triglinki",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "e1544b1eddf2"
-     ],
-     "known": null,
-     "about": "Вечеринка с dj-сетом из треков $uicideboy$, BONES, Lil Peep, Travis Scott, Kanye West и других. Тематический бар, тайный санта, тир, клипы на проекторе.",
-     "found": "2026-12-19T20:30:01+03:00"
-    },
-    {
-     "key": "3de91ffa19c9",
-     "title": "Племенная банька",
-     "date": "2026-12-24",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/ecstaticdancespb/2442",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm",
-      "dance",
-      "music"
-     ],
-     "adult": false,
-     "author": "Ecstatic Dance Spb",
-     "author_url": "https://t.me/ecstaticdancespb",
-     "image": "https://piofant.github.io/pupa/img/fb2b2c3b2898d920.jpg",
-     "hot": true,
-     "hot_reason": "банный формат нечастый",
-     "keys": [
-      "3de91ffa19c9",
-      "18e3eeede04c",
-      "85754d6e27d1",
-      "d0457bd4891a",
-      "b85bb14832d1",
-      "230ade6be798"
-     ],
-     "known": null,
-     "about": "Ecstatic Dance в бане: церемония первого пара, коллективное парение, русская и турецкая парные, ледяная купель, бассейн, совместное звучание и беседы. Доступно индивидуальное парение у пармастера за доплату.",
-     "found": "2026-12-08T12:30:00+03:00"
-    },
-    {
-     "key": "7645ac504c74",
-     "title": "Классические разгоны «О важном»",
-     "date": "2026-12-24",
-     "time": "19:30",
-     "place": "Точка Импро, Большая Посадская, 24/2",
-     "price": null,
-     "link": "https://t.me/tochkabest/5630",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Точка Импро",
-     "author_url": "https://t.me/tochkabest",
-     "image": "https://piofant.github.io/pupa/img/866651ba769f99d5.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "7645ac504c74"
-     ],
-     "known": null,
-     "about": "Классические разгоны: коллективный поиск смешного. Берут тему, придумывают шутки с нуля, развивают идеи и ищут абсурд в обычных вещах. Ведёт Тимур Альмяшев.",
-     "found": "2026-12-22T08:30:00+03:00"
-    },
-    {
-     "key": "e7775b265c30",
-     "title": "Классическая чайная церемония в Каледонском Лесу",
-     "date": "2026-12-24",
-     "time": "19:00",
-     "place": "Каледонский Лес, малый зал",
-     "price": "от 750 ₽",
-     "link": "https://t.me/kl_les/5605",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm"
-     ],
-     "adult": false,
-     "author": "Каледонский Лес",
-     "author_url": "https://t.me/kl_les",
-     "image": "https://piofant.github.io/pupa/img/8e3fef316219f206.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "e7775b265c30",
-      "92e0fa53fd58",
-      "66494f42cbf5"
-     ],
-     "known": null,
-     "about": "Чайная церемония в малом зале.",
-     "found": "2026-12-21T08:30:00+03:00"
-    },
-    {
-     "key": "3d5431035012",
-     "title": "Выставка «Электричество»",
-     "date": "2026-12-24",
-     "time": null,
-     "place": "Дом Радио",
-     "price": null,
-     "link": "https://t.me/domradio_online/2362",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "art"
-     ],
-     "adult": false,
-     "author": "Дом Радио",
-     "author_url": "https://t.me/domradio_online",
-     "image": "https://piofant.github.io/pupa/img/14bbeb2552cd84d1.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "3d5431035012"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-21T16:30:06+03:00"
-    },
-    {
-     "key": "f17a6cfe4810",
-     "title": "Ёлочная игрушка из синельной проволоки",
-     "date": "2026-12-24",
-     "time": "15:00",
-     "place": "Чаща Попроще",
-     "price": "600 ₽ за игрушку",
-     "link": "https://t.me/chapopro/1094",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Чаща Попроще",
-     "author_url": "https://t.me/chapopro",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "f17a6cfe4810"
-     ],
-     "known": null,
-     "about": "Мастер-класс по ёлочной игрушке из синельной проволоки. Игрушки получаются пушистые и лёгкие, делаются довольно быстро.",
-     "found": "2026-12-22T08:30:00+03:00"
-    },
-    {
-     "key": "ff4abb4766a8",
-     "title": "Тарелки с кружевной фактурой из глины",
-     "date": "2026-12-24",
-     "time": "17:00",
-     "place": "Суворовский проспект, 33, пространство «Лепота»",
-     "price": "1800₽",
-     "link": "https://t.me/triglinki/10909",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Triglinki • art-residence",
-     "author_url": "https://t.me/triglinki",
-     "image": "https://piofant.github.io/pupa/img/a6b18541218c36e3.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ff4abb4766a8",
-      "98e897e934d3",
-      "acf53e0d6760"
-     ],
-     "known": null,
-     "about": "Мастер-класс по лепке тарелки с кружевной фактурой: глину раскатывают до плоского состояния и делают отпечатки.",
-     "found": "2026-12-19T16:30:23+03:00"
-    },
-    {
-     "key": "3f201d8f664f",
-     "title": "Экстатик-баня Ecstatic Dance",
-     "date": "2026-12-24",
-     "time": "19:00",
-     "place": "Баня Артишок, Артиллерийская 1",
-     "price": "3500 ₽",
-     "link": "https://t.me/ecstaticdancespb/2442",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [],
-     "adult": false,
-     "author": "Ecstatic Dance Spb",
-     "author_url": "https://t.me/ecstaticdancespb",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "3f201d8f664f"
-     ],
-     "known": null,
-     "about": null,
-     "found": null
-    },
-    {
-     "key": "f84718b7a2f9",
-     "title": "Интегральное исчисление, фильм 2: «Гелиогабал»",
-     "date": "2026-12-24",
-     "time": null,
-     "place": "Дом Радио",
-     "price": null,
-     "link": "https://t.me/domradio_online/2297",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Дом Радио",
-     "author_url": "https://t.me/domradio_online",
-     "image": "https://piofant.github.io/pupa/img/1f59551794334200.jpg",
-     "hot": true,
-     "hot_reason": "разовый показ, премьера в Доме Радио",
-     "keys": [
-      "f84718b7a2f9",
-      "d8a3b8cf598e",
-      "bf1ca7d8a929",
-      "089bba3b8a14",
-      "ee5291887c58"
-     ],
-     "known": null,
-     "about": "Показ второго фильма диптиха Бориса Юхананова «Интегральное исчисление» в Доме Радио. В диптихе смешаны тексты Шекспира, Данте, Замятина, Троцкого и Арто.",
-     "found": "2026-11-27T08:30:15+03:00"
-    },
-    {
-     "key": "b308372c8645",
-     "title": "Спектакль «Ночь перед Рождеством»",
-     "date": "2026-12-24",
-     "time": "19:00",
-     "place": "ТЕАТРАЛКА, Набережная Адмиралтейского канала 27",
-     "price": "бесплатно",
-     "link": "https://teatralka-tsentr-stsenich.timepad.ru/event/4325887/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://teatralka-tsentr-stsenich.timepad.ru/event/4325887/",
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Центр сценического искусства ТЕАТРАЛКА",
-     "author_url": "https://teatralka-tsentr-stsenich.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/5c6d71af63cf1423.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "b308372c8645"
-     ],
-     "known": null,
-     "about": "Спектакль 12+ перформативного театра [МРАМОР] по повести Гоголя, режиссёр Дарья Мовельян. Современная версия классики под инди-треки.",
-     "found": "2026-11-25T16:30:12+03:00"
-    },
-    {
-     "key": "0754ab7b9e85",
-     "title": "Мастер-класс по актёрской импровизации",
-     "date": "2026-12-24",
-     "time": "19:30",
-     "place": "м. Горьковская, ул. Большая Посадская 24/2",
-     "price": "500 ₽",
-     "link": "https://impro-event.timepad.ru/event/2685098/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://impro-event.timepad.ru/event/2685098/",
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Школа актерской импровизации и юмора \"Точка Импро\"",
-     "author_url": "https://impro-event.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/494d1a2e173b267a.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "0754ab7b9e85",
-      "f6590c7c9c38"
-     ],
-     "known": null,
-     "about": "Двухчасовой мастер-класс по актёрской импровизации в игровой форме: работа со страхом ошибок, развитие soft skills, знакомства. Игры можно использовать на вечеринках.",
-     "found": "2026-12-05T16:30:02+03:00"
-    },
-    {
-     "key": "8f502597f375",
-     "title": "Макраме: новогодняя игрушка",
-     "date": "2026-12-24",
-     "time": "16:00",
-     "place": "пр. Тореза 98к1, зал «Четыре угла»",
-     "price": "500 ₽",
-     "link": "https://eto-raduga.timepad.ru/event/4332876/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://eto-raduga.timepad.ru/event/4332876/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "ЭТО Радуга",
-     "author_url": "https://eto-raduga.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/ca9ded7f5c84ac5c.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "8f502597f375"
-     ],
-     "known": null,
-     "about": "Мастер-класс по макраме: знакомство со схемами плетения и связью макраме с морскими узлами, плетение новогодней игрушки. Ведёт Мария Копылова, работа индивидуальная.",
-     "found": "2026-11-30T16:30:01+03:00"
-    },
-    {
-     "key": "ddee73c0f127",
-     "title": "Мастер-класс «Новогодняя игрушка блокадного города»",
-     "date": "2026-12-24",
-     "time": "17:00",
-     "place": "Библиотека «Музей книги блокадного города», Бассейная, 59",
-     "price": "бесплатно",
-     "link": "https://knigigoroda.timepad.ru/event/4325700/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://knigigoroda.timepad.ru/event/4325700/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Библиотека \"Музей книги блокадного города\"",
-     "author_url": "https://knigigoroda.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/714c9ec970615410.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ddee73c0f127"
-     ],
-     "known": null,
-     "about": "Мастер-класс 6+: рассказ о праздновании Нового года в блокадном Ленинграде и изготовление ретро-игрушки на ёлку из бумаги, газет и ваты. Материалы предоставляются.",
-     "found": "2026-11-26T12:30:00+03:00"
-    },
-    {
-     "key": "7a8fa6098d1f",
-     "title": "Маленькое чудо своими руками",
-     "date": "2026-12-24",
-     "time": "18:00",
-     "place": "Санкт-Петербург, ул. Шкапина, 6",
-     "price": "бесплатно",
-     "link": "https://timiryazevka.timepad.ru/event/4317884/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://timiryazevka.timepad.ru/event/4317884/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Библиотека им. К.А. Тимирязева",
-     "author_url": "https://timiryazevka.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/d45c9605daf7c6b2.jpg",
-     "hot": true,
-     "hot_reason": "разовый мастер-класс",
-     "keys": [
-      "7a8fa6098d1f"
-     ],
-     "known": null,
-     "about": "Новогодний мастер-класс: из пластиковых бутылочек делают светящиеся фонарики-украшения.",
-     "found": "2026-11-21T20:30:00+03:00"
-    },
-    {
-     "key": "6163b8fea851",
-     "title": "Мастер-класс «Венок Христовой ночи»",
-     "date": "2026-12-24",
-     "time": "18:00",
-     "place": "Библиотека «Космос», Типанова 27/39",
-     "price": "бесплатно",
-     "link": "https://biblioteka-kosmos-event.timepad.ru/event/4246743/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://biblioteka-kosmos-event.timepad.ru/event/4246743/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Библиотека «Космос»",
-     "author_url": "https://biblioteka-kosmos-event.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/c74f9cc756bd8d13.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "6163b8fea851"
-     ],
-     "known": null,
-     "about": "Мастер-класс на час: участники делают миниатюрный рождественский венок из синельной проволоки, который можно повесить на ёлку. Подходит новичкам, материалы включены, возраст 16+, количество мест ограничено.",
-     "found": "2026-12-10T16:30:13+03:00"
-    },
-    {
-     "key": "9190515ac71c",
-     "title": "Мастер-класс по созданию обвеса",
-     "date": "2026-12-24",
-     "time": "18:00",
-     "place": "Surf Coffee x CHIZHIK, ул. Пестеля, 13-15",
-     "price": "1650 ₽",
-     "link": "https://choice-art-studio.timepad.ru/event/4355750/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://choice-art-studio.timepad.ru/event/4355750/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Choice Art Studio",
-     "author_url": "https://choice-art-studio.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/eccfbb6329d3b612.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "9190515ac71c"
-     ],
-     "known": null,
-     "about": "Мастер-класс по созданию обвеса: разбор вариантов и их структуры, материалов и их сочетаний. Затем выбор бусин и фурнитуры и сборка украшения под руководством мастера.",
-     "found": "2026-12-11T16:30:00+03:00"
-    },
-    {
-     "key": "f11e3d46ac90",
-     "title": "Колесо баланса: новогодняя перезагрузка",
-     "date": "2026-12-24",
-     "time": "18:30",
-     "place": "Библиотека Ленина, ул. Воскова, 2",
-     "price": "бесплатно",
-     "link": "https://biblioteka-lenina.timepad.ru/event/4330886/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://biblioteka-lenina.timepad.ru/event/4330886/",
-     "cats": [
-      "circles"
-     ],
-     "adult": false,
-     "author": "Библиотека Ленина",
-     "author_url": "https://biblioteka-lenina.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/d7bccdb750e04de5.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "f11e3d46ac90"
-     ],
-     "known": null,
-     "about": "Психологический практикум: взгляд на управление жизнью через концепцию Адлера, командный мозговой штурм, практики «Образ моей жизни» и «Колесо жизненного баланса».",
-     "found": "2026-11-29T20:30:03+03:00"
-    },
-    {
-     "key": "a3442e3c0d89",
-     "title": "Рождественская композиция со свечами",
-     "date": "2026-12-24",
-     "time": "19:00",
-     "place": "Terra School, Газовая 10 Н",
-     "price": "6000 ₽",
-     "link": "https://terra-school.timepad.ru/event/4322867/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://terra-school.timepad.ru/event/4322867/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Terra School",
-     "author_url": "https://terra-school.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/d268b3102caa7364.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "a3442e3c0d89"
-     ],
-     "known": null,
-     "about": "Мастер-класс по сборке новогодней композиции со свечами. Группа 10–12 человек: лекция, работа под присмотром преподавателя, разбор работ, пряный чай и мандарины.",
-     "found": "2026-11-24T16:30:26+03:00"
-    },
-    {
      "key": "c89e910aeebc",
      "title": "Вечер творческого обнажения",
      "date": "2026-12-25",
@@ -629,6 +89,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-19T20:30:01+03:00"
+    },
+    {
+     "key": "d7e9c699293d",
+     "title": "Новогодняя душевная тантра",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/AradhanaPrema/925",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "author": "Kris | Тантра | Психотерапия",
+     "author_url": "https://t.me/AradhanaPrema",
+     "image": null,
+     "hot": true,
+     "hot_reason": "новогодний выпуск, проходит один раз",
+     "keys": [
+      "d7e9c699293d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T08:30:00+03:00"
     },
     {
      "key": "a2d2a6137c19",
@@ -989,7 +476,7 @@
     },
     {
      "key": "39b251c2b42b",
-     "title": "Мастер-класс по ловцам снов в Каледонском лесу",
+     "title": "Мастер-класс ловцов снов",
      "date": "2026-12-25",
      "time": "20:00",
      "place": "Каледонский Лес",
@@ -1553,13 +1040,13 @@
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
-     "key": "f7bb84d23240",
-     "title": "Обни-корпоратив",
+     "key": "3cc682cd16d9",
+     "title": "Обни-кмс-корпоратив-квартирник",
      "date": "2026-12-26",
      "time": null,
      "place": null,
      "price": null,
-     "link": "https://t.me/cuddlepiter/5632",
+     "link": "https://t.me/cuddlepiter/5643",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -1569,12 +1056,13 @@
      "adult": false,
      "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/56a44724a44f7bf7.jpg",
+     "image": "https://piofant.github.io/pupa/img/803a74f1868f69a0.jpg",
      "hot": true,
-     "hot_reason": "разовый НГ-формат, мало мужских мест",
+     "hot_reason": "осталось 4 мужских билета",
      "keys": [
+      "3cc682cd16d9",
       "f7bb84d23240",
-      "3cc682cd16d9"
+      "0c838eaa3835"
      ],
      "known": null,
      "about": "Корпоратив сообщества Obnime. Одно из последних мероприятий с Андреем в роли регулярного ведущего: он остаётся участником.",
@@ -1582,11 +1070,11 @@
     },
     {
      "key": "fd3ee24937fb",
-     "title": "Предновогодний ретрит «Точка перехода»",
+     "title": "Ретрит «Точка перехода» от Тантра-Сити",
      "date": "2026-12-26",
      "time": null,
-     "place": "Ленинградская область",
-     "price": "18 000 ₽ до 28.12, далее 20 000 ₽",
+     "place": null,
+     "price": "5000 ₽",
      "link": "https://t.me/tantratime_spb/1902",
      "source": "Пост в канале",
      "signup_url": null,
@@ -1599,14 +1087,13 @@
      "author_url": "https://t.me/tantratime_spb",
      "image": "https://piofant.github.io/pupa/img/2db8bc3888b82255.jpg",
      "hot": true,
-     "hot_reason": "выездной ретрит, камерная группа до 8 человек",
+     "hot_reason": "ретрит на два дня, нужна база",
      "keys": [
       "fd3ee24937fb",
       "fb92250710f0",
       "44eef3434e28",
       "d801d69d3028",
-      "9b91d125bdae",
-      "a7eea9120a22"
+      "9b91d125bdae"
      ],
      "known": null,
      "about": "Ретрит: дыхательные практики, практика бережных прикосновений, медитация-сон под стук колёс, новогодний фильм и общий стол. Ведущий Дмитрий Арно. Для участников с базовым опытом.",
@@ -1863,11 +1350,11 @@
     },
     {
      "key": "85d6366e7604",
-     "title": "Групповая медитация",
+     "title": "Групповая медитация на Владимирской",
      "date": "2026-12-26",
      "time": "15:00",
      "place": "м. Владимирская",
-     "price": "донейшн",
+     "price": null,
      "link": "https://t.me/meditatespb/744",
      "source": "Пост в канале",
      "signup_url": null,
@@ -2097,6 +1584,30 @@
      "known": null,
      "about": "Двухдневное загородное танцевальное приключение в комплексе «Русская красавица»: зимняя природа, музыка, танцы. Участники в белом.",
      "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
+     "key": "a7eea9120a22",
+     "title": "Предновогодний ретрит «Точка перехода»",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Ленинградская область",
+     "price": "18 000 ₽ до 28.12, далее 20 000 ₽",
+     "link": "https://t.me/tantratime_spb/1919",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [],
+     "adult": false,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a7eea9120a22"
+     ],
+     "known": null,
+     "about": null,
+     "found": null
     },
     {
      "key": "f6731fc87645",
@@ -2894,8 +2405,8 @@
      "title": "Ecstatic Santa Beat",
      "date": "2026-12-27",
      "time": "17:00",
-     "place": "клуб «Гала», 16-я линия В.О., д.7",
-     "price": "от 1 800 ₽",
+     "place": "клуб «Гала», 16-я линия В.О., 7",
+     "price": "от 1800 ₽",
      "link": "https://t.me/lifeisecstatic/5850",
      "source": "Пост в канале",
      "signup_url": "https://cbiletom.ru/event.php?event=15959&utm_source=tg",
@@ -2908,7 +2419,7 @@
      "author_url": "https://t.me/lifeisecstatic",
      "image": "https://piofant.github.io/pupa/img/7bdd60bb9bfedb91.jpg",
      "hot": true,
-     "hot_reason": "билеты второй волны почти разобрали",
+     "hot_reason": "последние 4 билета, раз в год",
      "keys": [
       "64d67b75c3f2",
       "be40c5903d3f",
@@ -2926,7 +2437,8 @@
       "0c43198eb6a8",
       "e148dd1a7a15",
       "ec0bdc941498",
-      "2c48b924e8b5"
+      "2c48b924e8b5",
+      "351bcd8ba429"
      ],
      "known": null,
      "about": null,
@@ -3191,7 +2703,7 @@
      "date": "2026-12-27",
      "time": "19:30",
      "place": "ТОТ Йога Центр",
-     "price": "1800–2200 ₽",
+     "price": "от 1800 ₽",
      "link": "https://t.me/totyoga/3101",
      "source": "Пост в канале",
      "signup_url": null,
@@ -3483,7 +2995,7 @@
      "title": "Мастер-класс по живописи маслом",
      "date": "2026-12-27",
      "time": "13:00",
-     "place": "Галерея «Автограф Сквер», Некрасова, 3/5В",
+     "place": "Галерея «Автограф Сквер», Некрасова 3/5В",
      "price": "4000–6000 ₽",
      "link": "https://t.me/autographlife/542",
      "source": "Пост в канале",
@@ -4277,14 +3789,15 @@
      "title": "Новогодняя тантра с Аруном",
      "date": "2026-12-29",
      "time": "18:00",
-     "place": "Пространство «Обними», Конюшенная пл., 2В, пом. 27",
-     "price": "2000 ₽ при покупке заранее",
+     "place": "пространство «Обними», Конюшенная пл. 2В",
+     "price": "2000 ₽",
      "link": "https://t.me/tantratime_spb/1924",
      "source": "Пост в канале",
      "signup_url": "https://deeptantra.ru/lessons",
      "cats": [
+      "body",
       "dance",
-      "body"
+      "circles"
      ],
      "adult": true,
      "author": "TANTRA🤍TIME | Санкт-Петербург",
@@ -4301,11 +3814,11 @@
     },
     {
      "key": "c331226defcf",
-     "title": "Вечер хвастовства итогами 2026 в SensCafe",
+     "title": "Итоги 2026 в SensCafe",
      "date": "2026-12-29",
      "time": "19:00",
      "place": "SensCafe",
-     "price": "по тарифу тайм-кафе + донат",
+     "price": "тайм-кафе + донат",
      "link": "https://t.me/sensualcafe/8972",
      "source": "Пост в канале",
      "signup_url": null,
@@ -4567,13 +4080,14 @@
      "title": "Планетарный танец Анны Халприн",
      "date": "2026-12-30",
      "time": "15:30",
-     "place": "Ошо Центр медитации, Чапаева, 17",
-     "price": "бесплатно, сбор на аренду зала",
+     "place": "Ошо Центр медитации, Чапаева 17",
+     "price": "бесплатно (сбор на аренду зала)",
      "link": "https://t.me/lifeisecstatic/5872",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "dance",
+      "circles",
       "calm"
      ],
      "adult": false,
@@ -4581,12 +4095,13 @@
      "author_url": "https://t.me/lifeisecstatic",
      "image": "https://piofant.github.io/pupa/img/9620a8d630692eaa.jpg",
      "hot": true,
-     "hot_reason": "единственный зимний планетарный танец",
+     "hot_reason": "разовый ритуал на стыке лет",
      "keys": [
       "b93b89c4b6c5",
       "39f2305a1d00",
       "de9d5913ebe4",
-      "4c0bf58f72bc"
+      "4c0bf58f72bc",
+      "a8dd69c76962"
      ],
      "known": null,
      "about": "Практика Планетарного Танца Анны Халприн: движение под барабаны и музыку, выражение личных намерений и пожеланий миру на стыке лет.",
@@ -4815,7 +4330,8 @@
       "363c7d73e198",
       "98933b0e37b8",
       "5e4e449b9573",
-      "b5e4fafaada8"
+      "b5e4fafaada8",
+      "f1fec149f9e6"
      ],
      "known": null,
      "about": "Новогодняя ночь без алкоголя и стимуляторов: практики, ecstatic dance, какао-церемония, осознанные знакомства, sound healing с живыми инструментами, тайный санта.",
@@ -4876,17 +4392,18 @@
     },
     {
      "key": "ca02858db67d",
-     "title": "Ночь короткометражек «Анимация об этом» 18+",
+     "title": "Ночь короткометражек «Анимация об этом»",
      "date": "2027-01-02",
      "time": "23:00",
      "place": "SensCafe",
-     "price": "2500 ₽ соло ж, 3500 ₽ соло м, 5000 ₽ пара",
+     "price": null,
      "link": "https://t.me/sensualcafe/8976",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "body",
-      "watch"
+      "watch",
+      "circles"
      ],
      "adult": true,
      "author": "SensCafe 18+",
@@ -5093,10 +4610,10 @@
     },
     {
      "key": "8b1a5c70c34c",
-     "title": "Рождественский Ecstatic Wild Weekend «Волшебная академия счастья»",
+     "title": "Рождественский Ecstatic Wild Weekend",
      "date": "2027-01-03",
      "time": null,
-     "place": "Ретритный центр «Медведица Шанти», Тверская область",
+     "place": "Тверская область",
      "price": null,
      "link": "https://t.me/lifeisecstatic/5739",
      "source": "Пост в канале",
@@ -5111,7 +4628,7 @@
      "author_url": "https://t.me/lifeisecstatic",
      "image": "https://piofant.github.io/pupa/img/9ced67749092bf03.jpg",
      "hot": true,
-     "hot_reason": "пятидневный ретрит раз в сезон",
+     "hot_reason": "выездной уикенд раз в сезон",
      "keys": [
       "8b1a5c70c34c",
       "9e2a560a67ba",
@@ -5232,11 +4749,11 @@
     },
     {
      "key": "620f989de970",
-     "title": "Тренинг по импро Spokane с Алексом Микеровым",
+     "title": "Тренинг по Spokane с Алексом Микеровым",
      "date": "2027-01-04",
      "time": "14:00",
      "place": "эМпров Театр, Малый пр. П.С., 89",
-     "price": "2490 ₽ за день, 3990 ₽ за два при оплате до 31.12",
+     "price": "2490 ₽ день, 3990 ₽ два дня до 31.12",
      "link": "https://t.me/mprovtheatre/1627",
      "source": "Пост в канале",
      "signup_url": null,
@@ -5248,7 +4765,7 @@
      "author_url": "https://t.me/mprovtheatre",
      "image": "https://piofant.github.io/pupa/img/20853dc480cecfda.jpg",
      "hot": true,
-     "hot_reason": "двухдневный тренинг, ранняя цена до 31.12",
+     "hot_reason": "приезжий тренер, ранняя цена до 31.12",
      "keys": [
       "620f989de970"
      ],
@@ -5762,7 +5279,7 @@
      "title": "Рождественская экстатичная поэзия",
      "date": "2027-01-09",
      "time": "17:30",
-     "place": "В смысле, СПб",
+     "place": null,
      "price": null,
      "link": "https://t.me/lifeisecstatic/5828",
      "source": "Пост в канале",
@@ -5777,7 +5294,7 @@
      "author_url": "https://t.me/lifeisecstatic",
      "image": "https://piofant.github.io/pupa/img/976b3768e8c0da33.jpg",
      "hot": true,
-     "hot_reason": "единственная в эту зиму",
+     "hot_reason": "для выступающих 5 мест",
      "keys": [
       "759a8d7f11e2",
       "aaaee1ef73f4",
@@ -7572,8 +7089,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-24T20:30:12+03:00",
-     "events": 140,
+     "last_post": "2026-12-25T08:30:00+03:00",
+     "events": 131,
      "cats": [
       "craft",
       "watch",
@@ -7583,21 +7100,6 @@
      "known": null,
      "about": null,
      "image": null
-    },
-    {
-     "title": "Triglinki • art-residence",
-     "username": "triglinki",
-     "kind": "extra",
-     "last_post": "2026-12-24T15:49:55+03:00",
-     "events": 16,
-     "cats": [
-      "watch",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
-     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
     },
     {
      "title": "SensCafe 18+",
@@ -7616,24 +7118,25 @@
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
-     "title": "Дом Радио",
-     "username": "domradio_online",
-     "kind": "folder",
-     "last_post": "2026-12-24T20:05:48+03:00",
-     "events": 13,
+     "title": "Triglinki • art-residence",
+     "username": "triglinki",
+     "kind": "extra",
+     "last_post": "2026-12-24T15:49:55+03:00",
+     "events": 14,
      "cats": [
-      "watch"
+      "watch",
+      "music"
      ],
      "adult": false,
      "known": null,
-     "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
-     "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
+     "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
+     "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
     },
     {
      "title": "Галерея «Автограф Сквер»",
      "username": "autographlife",
      "kind": "extra",
-     "last_post": "2026-12-24T18:22:59+03:00",
+     "last_post": "2026-12-24T20:35:11+03:00",
      "events": 12,
      "cats": [
       "art"
@@ -7644,11 +7147,27 @@
      "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
     },
     {
+     "title": "Дом Радио",
+     "username": "domradio_online",
+     "kind": "folder",
+     "last_post": "2026-12-24T20:05:48+03:00",
+     "events": 11,
+     "cats": [
+      "watch",
+      "music",
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
+     "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
+    },
+    {
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
      "last_post": "2026-12-24T18:58:42+03:00",
-     "events": 12,
+     "events": 11,
      "cats": [
       "theatre",
       "watch"
@@ -7659,19 +7178,19 @@
      "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
     },
     {
-     "title": "Гостиная: открыто",
-     "username": "open_living",
-     "kind": "folder",
-     "last_post": "2026-12-24T13:49:45+03:00",
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
+     "kind": "extra",
+     "last_post": "2026-12-24T20:00:00+03:00",
      "events": 8,
      "cats": [
-      "watch",
-      "music"
+      "body",
+      "calm"
      ],
-     "adult": false,
+     "adult": true,
      "known": null,
-     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
-     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
@@ -7690,45 +7209,29 @@
      "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
-     "kind": "extra",
-     "last_post": "2026-12-24T20:00:00+03:00",
+     "title": "Гостиная: открыто",
+     "username": "open_living",
+     "kind": "folder",
+     "last_post": "2026-12-24T13:49:45+03:00",
      "events": 7,
      "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
-     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
-    },
-    {
-     "title": "Ecstatic Dance Spb",
-     "username": "ecstaticdancespb",
-     "kind": "extra",
-     "last_post": "2026-12-23T17:17:56+03:00",
-     "events": 6,
-     "cats": [
-      "dance",
-      "calm",
-      "music"
+      "watch"
      ],
      "adult": false,
      "known": null,
-     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
-     "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
+     "about": "Петербург, Литейный, 19 (1 этаж) Бесплатные коворкинг, книги, лекции и многое другое! Аккаунт сотрудниц Открытой гостиной.",
+     "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-24T15:12:55+03:00",
+     "last_post": "2026-12-24T21:01:28+03:00",
      "events": 5,
      "cats": [
       "dance",
       "body",
+      "circles",
       "calm"
      ],
      "adult": false,
@@ -7752,6 +7255,22 @@
      "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
     },
     {
+     "title": "Ecstatic Dance Spb",
+     "username": "ecstaticdancespb",
+     "kind": "extra",
+     "last_post": "2026-12-23T17:17:56+03:00",
+     "events": 4,
+     "cats": [
+      "dance",
+      "music",
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
+     "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
+    },
+    {
      "title": "Канал Just Friends коммьюнити",
      "username": "jf_festival",
      "kind": "folder",
@@ -7772,7 +7291,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-24T17:38:18+03:00",
+     "last_post": "2026-12-24T21:40:30+03:00",
      "events": 4,
      "cats": [
       "calm",
@@ -7786,11 +7305,27 @@
      "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
     },
     {
+     "title": "Kris | Тантра | Психотерапия",
+     "username": "AradhanaPrema",
+     "kind": "extra",
+     "last_post": "2026-12-24T20:45:09+03:00",
+     "events": 3,
+     "cats": [
+      "body",
+      "calm",
+      "circles"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Психолог, Сертифицированный Мастер телесных, психоэнергетических, тантрических практик. 🕉️Групповые трипы 🕉️Индивидуальный коучинг/ психотерапия 🕉️Тантра для пар (искусство близости) 🕉️Тантрический массаж(искусство прикосновений) @KristinaAgahanova",
+     "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
+    },
+    {
      "title": "Чаща Попроще",
      "username": "chapopro",
      "kind": "folder",
      "last_post": "2026-12-22T04:16:19+03:00",
-     "events": 4,
+     "events": 3,
      "cats": [
       "craft"
      ],
@@ -7798,36 +7333,6 @@
      "known": null,
      "about": "Творческая студия, открытая мастерская, лекторий, лавка артефактов ручной работы. Адрес: Санкт-Петербург, м. Чкаловская, Петрозаводская 3б Паблик в вк: https://vk.com/chapopro #time@chapopro - актуальное расписание на текущую неделю",
      "image": "https://piofant.github.io/pupa/img/7b026a2bb1a7d476.jpg"
-    },
-    {
-     "title": "Каледонский Лес",
-     "username": "kl_les",
-     "kind": "folder",
-     "last_post": "2026-12-24T19:00:30+03:00",
-     "events": 3,
-     "cats": [
-      "craft",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
-     "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
-    },
-    {
-     "title": "Kris | Тантра | Психотерапия",
-     "username": "AradhanaPrema",
-     "kind": "extra",
-     "last_post": "2026-12-19T18:40:45+03:00",
-     "events": 2,
-     "cats": [
-      "body",
-      "circles"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Психолог, Сертифицированный Мастер телесных, психоэнергетических, тантрических практик. 🕉️Групповые трипы 🕉️Индивидуальный коучинг/ психотерапия 🕉️Тантра для пар (искусство близости) 🕉️Тантрический массаж(искусство прикосновений) @KristinaAgahanova",
-     "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
     },
     {
      "title": "Дом 44 | События",
@@ -7861,19 +7366,18 @@
      "image": "https://piofant.github.io/pupa/img/b984d59b52cfc417.jpg"
     },
     {
-     "title": "Музклуб ИТМО",
-     "username": "muzclubitmo",
-     "kind": "extra",
-     "last_post": "2026-12-24T18:37:01+03:00",
+     "title": "Каледонский Лес",
+     "username": "kl_les",
+     "kind": "folder",
+     "last_post": "2026-12-24T19:00:30+03:00",
      "events": 2,
      "cats": [
-      "music",
-      "watch"
+      "craft"
      ],
      "adult": false,
      "known": null,
-     "about": "You can view and join @muzclubitmo right away.",
-     "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
+     "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
+     "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
     },
     {
      "title": "эМпров Театр",
@@ -7965,10 +7469,25 @@
      "image": "https://piofant.github.io/pupa/img/7ba19896093f2699.jpg"
     },
     {
+     "title": "Музклуб ИТМО",
+     "username": "muzclubitmo",
+     "kind": "extra",
+     "last_post": "2026-12-24T18:37:01+03:00",
+     "events": 1,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "You can view and join @muzclubitmo right away.",
+     "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
+    },
+    {
      "title": "Стендап и импро школа Меерсона",
      "username": "meerschool",
      "kind": "extra",
-     "last_post": "2026-12-23T21:47:22+03:00",
+     "last_post": "2026-12-24T21:03:46+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -8409,443 +7928,6 @@
   "msk": {
    "name": "Москва",
    "events": [
-    {
-     "key": "42f585b27e5a",
-     "title": "КИ-класс и джем: танец с закрытыми и открытыми глазами",
-     "date": "2026-12-24",
-     "time": "11:00",
-     "place": "Йогаплатформа, Спартаковский пер. 2с1, 6-й подъезд, 3-й этаж",
-     "price": "1600 ₽ класс и джем, 700 ₽ только джем",
-     "link": "https://t.me/cimsk/7608",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "body"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/04313fe04bc34c6d.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "42f585b27e5a",
-      "56300212511b"
-     ],
-     "known": "Йогаплатформа",
-     "about": "Контактная импровизация: класс Ксении Исаевой и Мариам Нагайчук о танце с закрытыми и открытыми глазами на основе бодиворка. Начинается с разминки от Мариам, в конце часовой джем.",
-     "found": "2026-12-21T12:45:00+03:00"
-    },
-    {
-     "key": "3d7017a3ea95",
-     "title": "Тантрический массаж: мастер-класс",
-     "date": "2026-12-24",
-     "time": "18:30",
-     "place": "Резиденция на Чистых",
-     "price": "женщины 3 000 ₽, мужчины 6 000 ₽, пара 8 000 ₽",
-     "link": "https://t.me/residencia_chistych/193",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "Резиденция на Чистых",
-     "author_url": "https://t.me/residencia_chistych",
-     "image": "https://piofant.github.io/pupa/img/228f40b799e8e7a4.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "3d7017a3ea95",
-      "2f702093b266"
-     ],
-     "known": null,
-     "about": "Мастер-класс по тантрическому массажу для новичков, практикующих и пар. Ведущий Сергей Сараев объясняет голосом и показывает приёмы на модели, затем участники пробуют в паре.",
-     "found": "2026-12-06T14:42:50+03:00"
-    },
-    {
-     "key": "dc81bc9915ec",
-     "title": "КИ: «Основы КИ» для начинающих с Дмитрием Усовым",
-     "date": "2026-12-24",
-     "time": "19:00",
-     "place": "Центр Хронос",
-     "price": "1800 ₽ при оплате до среды, 2100 ₽ в четверг",
-     "link": "https://t.me/cimsk/7597",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "body"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/982d94385a0aaea5.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "dc81bc9915ec",
-      "69e015302de8",
-      "de06d3060fa5",
-      "d8c5a254b91d"
-     ],
-     "known": null,
-     "about": "Большой класс по КИ для начинающих на тему «Основы КИ». Ведёт Дмитрий Усов.",
-     "found": "2026-12-10T12:45:00+03:00"
-    },
-    {
-     "key": "ded950c6abcd",
-     "title": "SW & GB вечер в клубе Bizarre",
-     "date": "2026-12-24",
-     "time": null,
-     "place": "Клуб Bizarre, Ленинская Слобода 19к2",
-     "price": null,
-     "link": "https://t.me/bizarreclubmsk/8767",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "author_url": "https://t.me/bizarreclubmsk",
-     "image": "https://piofant.github.io/pupa/img/03ba43390fdc3e94.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ded950c6abcd"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-24T12:45:02+03:00"
-    },
-    {
-     "key": "c99396ccb7fa",
-     "title": "Тихий квартирник в Белом свитере",
-     "date": "2026-12-24",
-     "time": "19:00",
-     "place": "Белый свитер, ул. Пятницкая, 41с2",
-     "price": "700 ₽",
-     "link": "https://t.me/banka_jam/1965",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "music",
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Банка джема",
-     "author_url": "https://t.me/banka_jam",
-     "image": "https://piofant.github.io/pupa/img/e89401bd05430385.jpg",
-     "hot": true,
-     "hot_reason": "предновогодний формат раз в год",
-     "keys": [
-      "c99396ccb7fa",
-      "c7dacced7315",
-      "fb77449c05b6",
-      "403805578976",
-      "339463871a79"
-     ],
-     "known": null,
-     "about": "Тихий предновогодний квартирник: организаторы, слушатели и друзья Банки джема провожают уходящий год, общаются и слушают музыку.",
-     "found": "2026-12-06T14:34:23+03:00"
-    },
-    {
-     "key": "e902301303c4",
-     "title": "Стихуй: импровизационное стихошоу",
-     "date": "2026-12-24",
-     "time": "21:15",
-     "place": "the H.O.L.E., ул. Маросейка, 2/15с1",
-     "price": "платный вход",
-     "link": "https://t.me/shamina_sharit/3881",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre",
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Шамина шарит — дайджест импрова",
-     "author_url": "https://t.me/shamina_sharit",
-     "image": "https://piofant.github.io/pupa/img/b18b8f3b3baa7745.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "e902301303c4",
-      "44e44c6b4759"
-     ],
-     "known": null,
-     "about": "Импровизационное стихошоу «Стихуй» с участием стихуисток, среди которых Ира Шамина. Гости собираются в 21:15.",
-     "found": "2026-12-14T16:45:23+03:00"
-    },
-    {
-     "key": "9d74b0747b0a",
-     "title": "Кубок большого слэма",
-     "date": "2026-12-24",
-     "time": "20:00",
-     "place": "Лампопо, кинорюмочная",
-     "price": null,
-     "link": "https://t.me/lampopo_bar/686",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "circles",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Лампопо | кинорюмочная",
-     "author_url": "https://t.me/lampopo_bar",
-     "image": "https://piofant.github.io/pupa/img/11c80ef3f86e758a.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "9d74b0747b0a"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-21T16:45:11+03:00"
-    },
-    {
-     "key": "539aa8dcbdef",
-     "title": "«Говорите, говорите»: техника речи и сторителлинг",
-     "date": "2026-12-24",
-     "time": "19:00",
-     "place": "Центр «Атмосфера», Земляной Вал 54 стр. 1, 3 этаж",
-     "price": "2000 ₽",
-     "link": "https://govorite-govorite.timepad.ru/event/4367310/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://govorite-govorite.timepad.ru/event/4367310/",
-     "cats": [
-      "theatre",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Говорите, говорите",
-     "author_url": "https://govorite-govorite.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/0a2e3fe98fc98010.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "539aa8dcbdef"
-     ],
-     "known": null,
-     "about": "Двухчасовое практическое занятие проекта «Говорите, говорите»: техника речи, структура сторителлинга, выступление с историей на тему «Слово года» и индивидуальная обратная связь.",
-     "found": "2026-12-18T16:45:00+03:00"
-    },
-    {
-     "key": "5980dede8fb9",
-     "title": "Ревизор",
-     "date": "2026-12-24",
-     "time": "19:00",
-     "place": "Антифон театр, Ленинградский проспект, 26к1",
-     "price": "500 ₽",
-     "link": "https://antifon-teatr-event.timepad.ru/event/4340176/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://antifon-teatr-event.timepad.ru/event/4340176/",
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Антифон театр",
-     "author_url": "https://antifon-teatr-event.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/65d955bd7653271b.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "5980dede8fb9"
-     ],
-     "known": null,
-     "about": "Спектакль по пьесе Гоголя: чиновники провинциального города принимают случайного человека за ревизора. Комедия о страхе перед властью и человеческих пороках.",
-     "found": "2026-12-04T12:45:03+03:00"
-    },
-    {
-     "key": "2c778f74bb4c",
-     "title": "Плейбэк «Чемодан без ручки»",
-     "date": "2026-12-24",
-     "time": "20:00",
-     "place": "Москва, Покровка 31с2",
-     "price": "1500–2500 ₽",
-     "link": "https://9zhiz.timepad.ru/event/4363894/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://9zhiz.timepad.ru/event/4363894/",
-     "cats": [
-      "theatre",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Плейбэк театр \"Девять Жизней\"",
-     "author_url": "https://9zhiz.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/83b45bfeb963125e.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "2c778f74bb4c"
-     ],
-     "known": null,
-     "about": "Плейбэк-спектакль: импровизация на истории зрителей. Тема вечера — «чемодан без ручки»: то, что тяжело нести и жалко бросить, от отношений и работы до вещей дома.",
-     "found": "2026-12-15T20:45:00+03:00"
-    },
-    {
-     "key": "86ab746bf24b",
-     "title": "Спектакль «Набоков: в изгнании из рая»",
-     "date": "2026-12-24",
-     "time": "20:00",
-     "place": "Peter and Wolf, Красина, 9, стр.1",
-     "price": "3000 ₽",
-     "link": "https://peter-and-wolf.timepad.ru/event/4338598/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://peter-and-wolf.timepad.ru/event/4338598/",
-     "cats": [
-      "watch",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Peter and Wolf",
-     "author_url": "https://peter-and-wolf.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/94fbd931f81a154f.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "86ab746bf24b"
-     ],
-     "known": null,
-     "about": "Камерный спектакль выпускников ГИТИСа по рассказам Набокова раннего эмигрантского периода, до «Лолиты». Семь сцен, режиссёр Антонина Кузнецова.",
-     "found": "2026-12-03T12:45:14+03:00"
-    },
-    {
-     "key": "94334bc1c61a",
-     "title": "Мастер-класс по мозаике",
-     "date": "2026-12-24",
-     "time": "12:00",
-     "place": "Арт Слобода, Нагатинская ул., 16, стр. 9",
-     "price": "4500 ₽",
-     "link": "https://prostranstvo-kreativa-art.timepad.ru/event/2411412/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://prostranstvo-kreativa-art.timepad.ru/event/2411412/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Пространство креатива \"Арт Слобода\"",
-     "author_url": "https://prostranstvo-kreativa-art.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/b8ca76da06bc46c3.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "94334bc1c61a"
-     ],
-     "known": null,
-     "about": "Четырёхчасовой мастер-класс по мозаике в римской или современной технике из смальты, камня, цветного стекла и цемента. Эскиз из студии или свой. Готовая работа 15×15 см. Для взрослых и детей от 6 лет.",
-     "found": "2026-12-22T20:45:07+03:00"
-    },
-    {
-     "key": "4324d73b8c4f",
-     "title": "Курс витража Тиффани",
-     "date": "2026-12-24",
-     "time": "13:00",
-     "place": "Арт Слобода, Нагатинская ул., 16, стр. 9",
-     "price": "19000–29000 ₽",
-     "link": "https://prostranstvo-kreativa-art.timepad.ru/event/2564235/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://prostranstvo-kreativa-art.timepad.ru/event/2564235/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Пространство креатива \"Арт Слобода\"",
-     "author_url": "https://prostranstvo-kreativa-art.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/f99a93587898455a.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "4324d73b8c4f"
-     ],
-     "known": null,
-     "about": "Курс по созданию витражей в технике Тиффани: работа с инструментами и материалами, вырезание, шлифовка и соединение деталей. С преподавателем разрабатывается личный эскиз: панно, лампа или светильник.",
-     "found": "2026-12-22T20:45:07+03:00"
-    },
-    {
-     "key": "662a61273a80",
-     "title": "Мастер-класс «Роспись винила»",
-     "date": "2026-12-24",
-     "time": "18:00",
-     "place": "Москва, Пресненская набережная, 10, фудхолл «Дружба-Сити»",
-     "price": "бесплатно",
-     "link": "https://fudkholl-druzhba-city.timepad.ru/event/4340172/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://fudkholl-druzhba-city.timepad.ru/event/4340172/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Фудхолл \"Дружба-Сити\"",
-     "author_url": "https://fudkholl-druzhba-city.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/95bbac7e88676297.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "662a61273a80"
-     ],
-     "known": null,
-     "about": "Мастер-класс по росписи виниловых пластинок: участники придумывают рисунок и наносят его на пластинку.",
-     "found": "2026-12-03T20:45:13+03:00"
-    },
-    {
-     "key": "096933f79a4d",
-     "title": "Мастер-класс: рождественские композиции в коробках",
-     "date": "2026-12-24",
-     "time": "19:30",
-     "place": "Пелегрина, Народная 12с2",
-     "price": "6000 ₽",
-     "link": "https://pelegrina.timepad.ru/event/4337738/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://pelegrina.timepad.ru/event/4337738/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Пелегрина",
-     "author_url": "https://pelegrina.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/d6b46a7f5f8a3a8b.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "096933f79a4d"
-     ],
-     "known": null,
-     "about": "Мастер-класс по сборке рождественской композиции в коробке из хвои, шишек, декора и лент. Мастер показывает приёмы, опыт во флористике не нужен.",
-     "found": "2026-12-02T16:45:13+03:00"
-    },
-    {
-     "key": "9f34ec661559",
-     "title": "Стендап в Панчо",
-     "date": "2026-12-24",
-     "time": "19:30",
-     "place": "Москва, Большая Якиманка, 52 (ресторан Панчо Вилла)",
-     "price": "бесплатно",
-     "link": "https://stendap-tsekh.timepad.ru/event/4367917/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://stendap-tsekh.timepad.ru/event/4367917/",
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "author": "Стендап Цех",
-     "author_url": "https://stendap-tsekh.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/45e25901e4bec6c9.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "9f34ec661559"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-19T12:45:00+03:00"
-    },
     {
      "key": "bdae352c61b7",
      "title": "Новогодний Каддл Обнималити",
@@ -9470,7 +8552,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "8af157122b25"
+      "8af157122b25",
+      "849f0afd9e35"
      ],
      "known": null,
      "about": "Классическая обнимательная встреча: бережный тактильный контакт, тепло и забота. Подходит новичкам, есть абонементы и скидки за друзей.",
@@ -12364,7 +11447,8 @@
      "hot": true,
      "hot_reason": "нечастый формат, запись по отбору",
      "keys": [
-      "5f848386b54a"
+      "5f848386b54a",
+      "8db09df3038a"
      ],
      "known": null,
      "about": "Предновогодняя встреча КМС-обни с минимумом упражнений, 4 часа. Для тех, кто хотя бы раз был на классических обнимательных встречах.",
@@ -12604,7 +11688,8 @@
      "hot_reason": "новогодняя ночь раз в год",
      "keys": [
       "c6c52ca7d2f5",
-      "9dcc4724b2ce"
+      "9dcc4724b2ce",
+      "4d85a9dbab95"
      ],
      "known": null,
      "about": null,
@@ -13466,6 +12551,32 @@
      "found": "2026-11-27T08:45:00+03:00"
     },
     {
+     "key": "72c14d8b0ea6",
+     "title": "Классические обни-встречи",
+     "date": "2027-01-06",
+     "time": "18:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddle_moscow/5002",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) Москва",
+     "author_url": "https://t.me/cuddle_moscow",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "72c14d8b0ea6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T08:45:00+03:00"
+    },
+    {
      "key": "ea401dd418b4",
      "title": "Ирландский новый год со Spiritual Seasons",
      "date": "2027-01-06",
@@ -13913,6 +13024,32 @@
      "known": null,
      "about": "Мастер-класс по сборке обвеса на сумку из бусин, цепочек, лент и подвесок. Мастер помогает соединить элементы. Материалы включены. 2,5 часа, группа до 12 человек.",
      "found": "2026-12-22T16:45:03+03:00"
+    },
+    {
+     "key": "c1d1ffcae0ee",
+     "title": "КМС-обни: шипучка после выезда",
+     "date": "2027-01-10",
+     "time": "17:00",
+     "place": null,
+     "price": "специальная стоимость",
+     "link": "https://t.me/cuddle_moscow/5002",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) Москва",
+     "author_url": "https://t.me/cuddle_moscow",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовая встреча после выезда",
+     "keys": [
+      "c1d1ffcae0ee"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T08:45:00+03:00"
     },
     {
      "key": "d8caff6978e3",
@@ -14552,6 +13689,32 @@
      "found": "2026-12-23T16:45:00+03:00"
     },
     {
+     "key": "6026c886871b",
+     "title": "Классические обни-встречи",
+     "date": "2027-01-17",
+     "time": "18:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddle_moscow/5002",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) Москва",
+     "author_url": "https://t.me/cuddle_moscow",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6026c886871b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T08:45:00+03:00"
+    },
+    {
      "key": "d2be48cbe9be",
      "title": "Арт-терапия: знакомство с внутренним Я",
      "date": "2027-01-17",
@@ -14789,6 +13952,32 @@
      "known": null,
      "about": "Встреча с психологом Светланой Филяевой: разбор женских архетипов через сказки («Золушка», «Царевна-лягушка», «Василиса» и другие), теория Берна, практика с метафорическими картами.",
      "found": "2026-12-23T12:45:08+03:00"
+    },
+    {
+     "key": "5ea87b0315f2",
+     "title": "Классические обни-встречи",
+     "date": "2027-01-20",
+     "time": "19:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddle_moscow/5002",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) Москва",
+     "author_url": "https://t.me/cuddle_moscow",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5ea87b0315f2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T08:45:00+03:00"
     },
     {
      "key": "2213c637ec91",
@@ -15347,6 +14536,58 @@
      "found": "2026-12-23T16:45:00+03:00"
     },
     {
+     "key": "dbb3d5c71abf",
+     "title": "Телесный тренинг «Агрессия 2.0»",
+     "date": "2027-01-24",
+     "time": "14:00",
+     "place": null,
+     "price": "2500₽",
+     "link": "https://t.me/cuddle_moscow/5002",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) Москва",
+     "author_url": "https://t.me/cuddle_moscow",
+     "image": null,
+     "hot": true,
+     "hot_reason": "повторный класс с новыми упражнениями",
+     "keys": [
+      "dbb3d5c71abf"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T08:45:00+03:00"
+    },
+    {
+     "key": "2201924de68d",
+     "title": "Кис-обни",
+     "date": "2027-01-24",
+     "time": "18:30",
+     "place": null,
+     "price": "3900₽",
+     "link": "https://t.me/cuddle_moscow/5002",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Obni(me) Москва",
+     "author_url": "https://t.me/cuddle_moscow",
+     "image": null,
+     "hot": true,
+     "hot_reason": "нечастый формат со свободными правилами",
+     "keys": [
+      "2201924de68d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T08:45:00+03:00"
+    },
+    {
      "key": "69a1ebd13737",
      "title": "Спектакль «Рождество в лесу»",
      "date": "2027-01-24",
@@ -15476,6 +14717,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-19T08:45:00+03:00"
+    },
+    {
+     "key": "1dd1d4e26d7b",
+     "title": "Классические обни-встречи",
+     "date": "2027-01-27",
+     "time": "19:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddle_moscow/5002",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) Москва",
+     "author_url": "https://t.me/cuddle_moscow",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1dd1d4e26d7b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T08:45:00+03:00"
     },
     {
      "key": "f6a3c4bdb28b",
@@ -15719,6 +14986,32 @@
      "found": "2026-12-16T08:45:13+03:00"
     },
     {
+     "key": "9f86deb3230b",
+     "title": "Классические обни-встречи",
+     "date": "2027-01-31",
+     "time": "18:00",
+     "place": null,
+     "price": "2900₽",
+     "link": "https://t.me/cuddle_moscow/5002",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Obni(me) Москва",
+     "author_url": "https://t.me/cuddle_moscow",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9f86deb3230b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T08:45:00+03:00"
+    },
+    {
      "key": "939cbd60c6e7",
      "title": "Иммерсивный спектакль «Любовь Громова»",
      "date": "2027-01-31",
@@ -15905,6 +15198,32 @@
      "known": null,
      "about": "Драма в одном действии о матерях и дочерях разных поколений: две истории о наследуемых страхах, любви и выборе между «надо» и «хочу». Режиссёр — Дмитрий Капранов.",
      "found": "2026-12-22T20:45:07+03:00"
+    },
+    {
+     "key": "1c86666191b8",
+     "title": "Лекция «Психология отношений»",
+     "date": "2027-02-08",
+     "time": "19:00",
+     "place": "Москва, КДЦ «Полярный», ул. Полярная, д. 9",
+     "price": "бесплатно",
+     "link": "https://moonn.timepad.ru/event/4343942/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://moonn.timepad.ru/event/4343942/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Психолог Татьяна Мунн (МГУ) - \"Быстрая Психология\"",
+     "author_url": "https://moonn.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b2a33d1b8da685e2.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1c86666191b8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T08:45:00+03:00"
     }
    ],
    "sources": [
@@ -15912,8 +15231,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-24T20:45:06+03:00",
-     "events": 200,
+     "last_post": "2026-12-25T08:45:00+03:00",
+     "events": 192,
      "cats": [
       "craft",
       "watch"
@@ -15928,7 +15247,7 @@
      "username": "cimsk",
      "kind": "folder",
      "last_post": "2026-12-24T19:46:42+03:00",
-     "events": 31,
+     "events": 29,
      "cats": [
       "dance",
       "body"
@@ -15939,10 +15258,24 @@
      "image": "https://piofant.github.io/pupa/img/f8170858fdb993a0.jpg"
     },
     {
+     "title": "Obni(me) Москва",
+     "username": "cuddle_moscow",
+     "kind": "extra",
+     "last_post": "2026-12-25T01:04:15+03:00",
+     "events": 12,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные встречи в Москве 🤍 ЗАПИСЬ: @obnime_msk_bot Мы в Питере: https://t.me/cuddlepiter Мы в ВК: https://vk.com/cuddle_moscow 🤍",
+     "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
+    },
+    {
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-24T17:19:56+03:00",
+     "last_post": "2026-12-24T20:50:19+03:00",
      "events": 7,
      "cats": [
       "watch",
@@ -15968,37 +15301,6 @@
      "known": null,
      "about": "Мероприятия 18+ 💕 По вопросам размещения объявлений в канале — @adm_sram",
      "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
-    },
-    {
-     "title": "Obni(me) Москва",
-     "username": "cuddle_moscow",
-     "kind": "extra",
-     "last_post": "2026-12-23T23:33:21+03:00",
-     "events": 4,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные встречи в Москве 🤍 ЗАПИСЬ: @obnime_msk_bot Мы в Питере: https://t.me/cuddlepiter Мы в ВК: https://vk.com/cuddle_moscow 🤍",
-     "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
-    },
-    {
-     "title": "Лампопо | кинорюмочная",
-     "username": "lampopo_bar",
-     "kind": "extra",
-     "last_post": "2026-12-23T20:31:59+03:00",
-     "events": 4,
-     "cats": [
-      "watch",
-      "circles",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
-     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
      "title": "Пространство Нора",
@@ -16036,7 +15338,7 @@
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
-     "last_post": "2026-12-23T13:08:03+03:00",
+     "last_post": "2026-12-24T21:45:29+03:00",
      "events": 3,
      "cats": [
       "circles",
@@ -16050,20 +15352,20 @@
      "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
     },
     {
-     "title": "Резиденция на Чистых",
-     "username": "residencia_chistych",
+     "title": "Лампопо | кинорюмочная",
+     "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-24T16:45:19+03:00",
+     "last_post": "2026-12-23T20:31:59+03:00",
      "events": 3,
      "cats": [
-      "body",
-      "circles",
-      "calm"
+      "music",
+      "watch",
+      "circles"
      ],
-     "adult": true,
+     "adult": false,
      "known": null,
-     "about": "Место, где встречают своих Для записи и по вопросам @residence_me IG: @residence_me_",
-     "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
+     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
+     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
      "title": "Уютное пространство",
@@ -16097,37 +15399,20 @@
      "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
-     "title": "Банка джема",
-     "username": "banka_jam",
+     "title": "Резиденция на Чистых",
+     "username": "residencia_chistych",
      "kind": "extra",
-     "last_post": "2026-12-24T20:22:08+03:00",
+     "last_post": "2026-12-24T16:45:19+03:00",
      "events": 2,
      "cats": [
-      "music",
-      "watch",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
-     "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
-    },
-    {
-     "title": "Шамина шарит — дайджест импрова",
-     "username": "shamina_sharit",
-     "kind": "extra",
-     "last_post": "2026-12-24T19:41:12+03:00",
-     "events": 2,
-     "cats": [
+      "body",
       "circles",
-      "theatre",
-      "watch",
-      "dance"
+      "calm"
      ],
-     "adult": false,
+     "adult": true,
      "known": null,
-     "about": "Все о мире рус.импрова - дайджесты, полезные материалы, история, развитие в регионах, заметки с шоу🫰и мЭмы😜 Весь контент 18+ и не менее🔞 Связь - @ira_shamrock Исполнительный продюсер; импров-суетолог; живу ради прикола, сцены и денег. И похвалы😄",
-     "image": "https://piofant.github.io/pupa/img/5816b4aa1e60bbd2.jpg"
+     "about": "Место, где встречают своих Для записи и по вопросам @residence_me IG: @residence_me_",
+     "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
     },
     {
      "title": "Postдрама — театр-школа",
@@ -16160,6 +15445,21 @@
      "image": "https://piofant.github.io/pupa/img/b7c4312bcfe17e63.jpg"
     },
     {
+     "title": "Банка джема",
+     "username": "banka_jam",
+     "kind": "extra",
+     "last_post": "2026-12-24T22:47:09+03:00",
+     "events": 1,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
+     "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
+    },
+    {
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
@@ -16176,20 +15476,6 @@
      "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-12-24T09:02:31+03:00",
-     "events": 1,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
-     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
-    },
-    {
      "title": "Тактильный Дом (пространство чувственного опыта)",
      "username": "feel_family_studio",
      "kind": "folder",
@@ -16204,6 +15490,21 @@
      "known": "Тактильный Дом",
      "about": "(дом, в котором тебя обнимут) ⦙развиваем тактильность ⦙раскрываем чувственность ⇢ проводим: • телесные практики и терапию, • сессии внимательных прикосновений • тактильные вечеринки ⇢ @tactil_dom (карта) связь: @mseverjan",
      "image": "https://piofant.github.io/pupa/img/edcf57836e9fec8b.jpg"
+    },
+    {
+     "title": "Шамина шарит — дайджест импрова",
+     "username": "shamina_sharit",
+     "kind": "extra",
+     "last_post": "2026-12-24T19:41:12+03:00",
+     "events": 1,
+     "cats": [
+      "circles",
+      "dance"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Все о мире рус.импрова - дайджесты, полезные материалы, история, развитие в регионах, заметки с шоу🫰и мЭмы😜 Весь контент 18+ и не менее🔞 Связь - @ira_shamrock Исполнительный продюсер; импров-суетолог; живу ради прикола, сцены и денег. И похвалы😄",
+     "image": "https://piofant.github.io/pupa/img/5816b4aa1e60bbd2.jpg"
     },
     {
      "title": "FLUR",
@@ -16348,6 +15649,18 @@
      "known": null,
      "about": "Подполье культурных событий в центре столицы! •Как нас найти: t.me/random_culture/1538 Код от ворот: 5984 Поддержать нашу деятельность: +7 (995) 301-79-67 (Т-Банк) Алексей К. •РанДом — это event-коммуна. Больше о нас: t.me/random_culture/605",
      "image": "https://piofant.github.io/pupa/img/fab6f988e1d7cf69.jpg"
+    },
+    {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-12-25T06:35:10+03:00",
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "ТЕНЬ",
