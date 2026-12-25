@@ -8257,6 +8257,33 @@
      "found": "2026-12-17T20:45:01+03:00"
     },
     {
+     "key": "10e270ca3c9c",
+     "title": "Пижамная вечеринка в Bizarre",
+     "date": "2026-12-25",
+     "time": null,
+     "place": "Клуб Bizarre, Москва, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/bizarreclubmsk/8769",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": true,
+     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "author_url": "https://t.me/bizarreclubmsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "10e270ca3c9c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:45:00+03:00"
+    },
+    {
      "key": "22f592f49aae",
      "title": "Пятничная группа КИ для продолжающих",
      "date": "2026-12-25",
@@ -8310,6 +8337,33 @@
      "known": null,
      "about": "Последний в этом году пятничный гитарник в Лампопо: участники приносят гитары и поют любимые песни.",
      "found": "2026-12-06T14:34:23+03:00"
+    },
+    {
+     "key": "75bd41af1ca6",
+     "title": "Леван Ломидзе & Blues Cousins",
+     "date": "2026-12-25",
+     "time": null,
+     "place": "Дом винтажной музыки, Нижняя сцена",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7345",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "75bd41af1ca6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:45:00+03:00"
     },
     {
      "key": "58d955f67254",
@@ -13871,6 +13925,32 @@
      "found": "2026-12-15T20:45:00+03:00"
     },
     {
+     "key": "b990e09db147",
+     "title": "Лекция «Сила связей: психология близости и границ»",
+     "date": "2027-01-16",
+     "time": "17:00",
+     "place": "Культурное пространство «Зодчие», Москва, ул. Партизанская, 23",
+     "price": "бесплатно",
+     "link": "https://cc-zodchie.timepad.ru/event/4377175/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://cc-zodchie.timepad.ru/event/4377175/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Культурное пространство «Зодчие»",
+     "author_url": "https://cc-zodchie.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/426e2a8dd24d1285.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b990e09db147"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T12:45:00+03:00"
+    },
+    {
      "key": "5ff856d9fa27",
      "title": "Святочный вечер: русские гадания",
      "date": "2027-01-16",
@@ -15466,8 +15546,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-25T08:45:00+03:00",
-     "events": 192,
+     "last_post": "2026-12-25T12:45:00+03:00",
+     "events": 193,
      "cats": [
       "craft",
       "watch"
@@ -15510,8 +15590,8 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-24T20:50:19+03:00",
-     "events": 7,
+     "last_post": "2026-12-25T10:33:45+03:00",
+     "events": 8,
      "cats": [
       "watch",
       "music",
@@ -15526,7 +15606,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-24T11:50:15+03:00",
+     "last_post": "2026-12-25T12:01:51+03:00",
      "events": 7,
      "cats": [
       "body",
@@ -15711,6 +15791,21 @@
      "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2026-12-25T09:15:09+03:00",
+     "events": 1,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
+    },
+    {
      "title": "Тактильный Дом (пространство чувственного опыта)",
      "username": "feel_family_studio",
      "kind": "folder",
@@ -15841,7 +15936,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-24T15:05:03+03:00",
+     "last_post": "2026-12-25T11:45:22+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -15884,18 +15979,6 @@
      "known": null,
      "about": "Подполье культурных событий в центре столицы! •Как нас найти: t.me/random_culture/1538 Код от ворот: 5984 Поддержать нашу деятельность: +7 (995) 301-79-67 (Т-Банк) Алексей К. •РанДом — это event-коммуна. Больше о нас: t.me/random_culture/605",
      "image": "https://piofant.github.io/pupa/img/fab6f988e1d7cf69.jpg"
-    },
-    {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2026-12-25T06:35:10+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
-     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
     },
     {
      "title": "ТЕНЬ",
