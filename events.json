@@ -895,7 +895,8 @@
       "39ad5b0aa528",
       "3cc682cd16d9",
       "f7bb84d23240",
-      "60276e8bc814"
+      "60276e8bc814",
+      "aa3267cfc605"
      ],
      "known": null,
      "about": "Шестичасовая встреча с упражнениями, новогодней атмосферой и живой музыкой, формат-альтернатива корпоративу. Входят телесные практики и обнимашки.",
@@ -1043,32 +1044,6 @@
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
-     "key": "aa3267cfc605",
-     "title": "Обнимательная встреча КМС",
-     "date": "2026-12-26",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cuddlepiter/5648",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/a9d1b9fdeeb0ad54.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "aa3267cfc605"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-25T16:30:00+03:00"
-    },
-    {
      "key": "fd3ee24937fb",
      "title": "Ретрит «Точка перехода» от Тантра-Сити",
      "date": "2026-12-26",
@@ -1149,7 +1124,8 @@
      "hot_reason": "",
      "keys": [
       "b729b8ddc936",
-      "6025b2f79068"
+      "6025b2f79068",
+      "0e646d5d81c7"
      ],
      "known": null,
      "about": "Новогодний концерт в формате радиостанции: праздничные номера музыкантов «Живого звука», радиоведущие, песни, которые можно петь вместе со зрителями.",
@@ -1267,32 +1243,6 @@
      "known": null,
      "about": "Хоровой концерт: актёр Илья Дель читает стихи поэтов Серебряного века, Хоровая коллегия Санкт-Петербурга исполняет сочинения Дмитрия Смирнова «Приявший мир», «Кипарисовый ларец» и фрагменты цикла «Я рожден в девяносто четвертом…».",
      "found": "2026-11-25T20:30:01+03:00"
-    },
-    {
-     "key": "ec450d56ad99",
-     "title": "Пробный урок импровизации в Точке",
-     "date": "2026-12-26",
-     "time": "12:00",
-     "place": "Большая Посадская, 24/2",
-     "price": null,
-     "link": "https://t.me/tochkabest/5657",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Точка Импро",
-     "author_url": "https://t.me/tochkabest",
-     "image": "https://piofant.github.io/pupa/img/a466245f76321b58.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ec450d56ad99"
-     ],
-     "known": null,
-     "about": "Пробный урок импровизации: знакомство с импровизацией, игра без сценария и заготовок.",
-     "found": "2026-12-25T16:30:00+03:00"
     },
     {
      "key": "4401431afff1",
@@ -1787,6 +1737,7 @@
      "keys": [
       "92284109b90b",
       "e582aa39ca70",
+      "ec450d56ad99",
       "a9ed607ea13f"
      ],
      "known": null,
@@ -3020,6 +2971,33 @@
      "found": "2026-12-03T08:30:00+03:00"
     },
     {
+     "key": "a588485ce435",
+     "title": "Шоу Точки Импро",
+     "date": "2026-12-27",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tochkabest/5664",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a588485ce435"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T20:30:07+03:00"
+    },
+    {
      "key": "20226ab7043b",
      "title": "Часовая медитация Випассаны для старых студентов",
      "date": "2026-12-27",
@@ -4080,6 +4058,58 @@
      "found": "2026-12-24T20:30:12+03:00"
     },
     {
+     "key": "898c83d3398b",
+     "title": "Тарелка «кружево» из глины",
+     "date": "2026-12-29",
+     "time": "14:00",
+     "place": "пространство «Лепота», Суворовский пр., 33",
+     "price": "1800₽",
+     "link": "https://t.me/triglinki/10973",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "898c83d3398b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T20:30:07+03:00"
+    },
+    {
+     "key": "bfb4d3f03037",
+     "title": "Тарелка «кружево» из глины (второй сеанс)",
+     "date": "2026-12-29",
+     "time": "17:00",
+     "place": "пространство «Лепота», Суворовский пр., 33",
+     "price": "1800₽",
+     "link": "https://t.me/triglinki/10973",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bfb4d3f03037"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T20:30:07+03:00"
+    },
+    {
      "key": "bdc535038f7f",
      "title": "Лекция «Рождество в европейской культуре»",
      "date": "2026-12-29",
@@ -4374,7 +4404,8 @@
       "ad271a7289b4",
       "3fba91347eb7",
       "dabd70af5102",
-      "70e74f01af42"
+      "70e74f01af42",
+      "9f8dd6ee3497"
      ],
      "known": null,
      "about": null,
@@ -4860,6 +4891,33 @@
      "found": "2026-12-19T16:30:23+03:00"
     },
     {
+     "key": "d7ec8081a037",
+     "title": "Обнимательная ночь в SensCafe",
+     "date": "2027-01-04",
+     "time": "23:30",
+     "place": "SensCafe",
+     "price": "3500₽ одиночный, 6000₽ парный, 7500₽ тройной",
+     "link": "https://t.me/sensualcafe/8989",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": true,
+     "hot_reason": "ночной формат, нечастое событие",
+     "keys": [
+      "d7ec8081a037"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T20:30:07+03:00"
+    },
+    {
      "key": "489e69cd523e",
      "title": "Интегративное холотропное дыхание",
      "date": "2027-01-04",
@@ -4914,25 +4972,26 @@
      "found": "2026-12-18T16:30:02+03:00"
     },
     {
-     "key": "620f989de970",
-     "title": "Тренинг по Spokane с Алексом Микеровым",
+     "key": "6fe55b3175ed",
+     "title": "Тренинг по импровизации Spokane с Алексом Микеровым, день 1",
      "date": "2027-01-04",
      "time": "14:00",
      "place": "эМпров Театр, Малый пр. П.С., 89",
-     "price": "2490 ₽ день, 3990 ₽ два дня до 31.12",
-     "link": "https://t.me/mprovtheatre/1627",
+     "price": "2490₽ за день до 31.12, потом 3000₽",
+     "link": "https://t.me/improvplus/950",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "theatre"
      ],
      "adult": false,
-     "author": "эМпров Театр",
-     "author_url": "https://t.me/mprovtheatre",
+     "author": "Импров+",
+     "author_url": "https://t.me/improvplus",
      "image": "https://piofant.github.io/pupa/img/20853dc480cecfda.jpg",
      "hot": true,
-     "hot_reason": "приезжий тренер, ранняя цена до 31.12",
+     "hot_reason": "приезжий преподаватель, два дня",
      "keys": [
+      "6fe55b3175ed",
       "620f989de970"
      ],
      "known": null,
@@ -5020,25 +5079,26 @@
      "found": "2026-12-07T20:30:00+03:00"
     },
     {
-     "key": "ff89a1e7ac09",
-     "title": "Тренинг по импро-формату Spokane с Алексом Микеровым, день 2",
+     "key": "29a18fe135e2",
+     "title": "Тренинг по импровизации Spokane с Алексом Микеровым, день 2",
      "date": "2027-01-05",
      "time": "14:00",
-     "place": "эМпров Театр, Малый пр. П.С., 89, 2 этаж",
-     "price": "2 490 ₽ при оплате до 31 декабря, потом 3 000 ₽ (2 дня — 3…",
-     "link": "https://t.me/mprovtheatre/1627",
+     "place": "эМпров Театр, Малый пр. П.С., 89",
+     "price": "2490₽ за день до 31.12, потом 3000₽ (2 дня — 3990₽/5000₽)",
+     "link": "https://t.me/improvplus/950",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "theatre"
      ],
      "adult": false,
-     "author": "эМпров Театр",
-     "author_url": "https://t.me/mprovtheatre",
+     "author": "Импров+",
+     "author_url": "https://t.me/improvplus",
      "image": "https://piofant.github.io/pupa/img/20853dc480cecfda.jpg",
      "hot": true,
-     "hot_reason": "разовый двухдневный тренинг приезжего преподавателя",
+     "hot_reason": "приезжий преподаватель, два дня",
      "keys": [
+      "29a18fe135e2",
       "ff89a1e7ac09"
      ],
      "known": null,
@@ -7590,6 +7650,59 @@
      "found": "2026-12-16T08:30:03+03:00"
     },
     {
+     "key": "54f4cd8bd45f",
+     "title": "Завершающий концерт выставки «Электричество»",
+     "date": "2027-01-31",
+     "time": "19:00",
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2392",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": true,
+     "hot_reason": "финальный концерт выставки",
+     "keys": [
+      "54f4cd8bd45f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T20:30:07+03:00"
+    },
+    {
+     "key": "94b54690105f",
+     "title": "Выставка «Электричество» в Доме Радио",
+     "date": "2027-01-31",
+     "time": "16:00",
+     "place": "Дом Радио",
+     "price": null,
+     "link": "https://t.me/domradio_online/2392",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "art"
+     ],
+     "adult": false,
+     "author": "Дом Радио",
+     "author_url": "https://t.me/domradio_online",
+     "image": null,
+     "hot": true,
+     "hot_reason": "последний день выставки",
+     "keys": [
+      "94b54690105f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T20:30:07+03:00"
+    },
+    {
      "key": "9c2129d66dcc",
      "title": "Спектакль «Стеклянный зверинец»",
      "date": "2027-01-31",
@@ -7702,7 +7815,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-25T16:30:00+03:00",
+     "last_post": "2026-12-25T20:30:07+03:00",
      "events": 136,
      "cats": [
       "craft",
@@ -7718,8 +7831,8 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-25T16:22:15+03:00",
-     "events": 20,
+     "last_post": "2026-12-25T19:48:37+03:00",
+     "events": 21,
      "cats": [
       "body",
       "circles"
@@ -7730,25 +7843,11 @@
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
-     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "username": "cuddlepiter",
-     "kind": "folder",
-     "last_post": "2026-12-25T12:59:30+03:00",
-     "events": 14,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
-     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
-    },
-    {
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-25T16:15:37+03:00",
-     "events": 14,
+     "last_post": "2026-12-25T16:45:37+03:00",
+     "events": 16,
      "cats": [
       "watch",
       "music"
@@ -7759,10 +7858,39 @@
      "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
     },
     {
+     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "username": "cuddlepiter",
+     "kind": "folder",
+     "last_post": "2026-12-25T19:22:00+03:00",
+     "events": 13,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
+     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
+    },
+    {
+     "title": "Дом Радио",
+     "username": "domradio_online",
+     "kind": "folder",
+     "last_post": "2026-12-25T16:53:02+03:00",
+     "events": 13,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
+     "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
+    },
+    {
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-25T14:40:37+03:00",
+     "last_post": "2026-12-25T20:06:12+03:00",
      "events": 13,
      "cats": [
       "theatre",
@@ -7777,7 +7905,7 @@
      "title": "Галерея «Автограф Сквер»",
      "username": "autographlife",
      "kind": "extra",
-     "last_post": "2026-12-24T20:35:11+03:00",
+     "last_post": "2026-12-25T18:52:23+03:00",
      "events": 12,
      "cats": [
       "art"
@@ -7786,22 +7914,6 @@
      "known": null,
      "about": "Это канал моего творчества и большого проекта, к которому я шёл всю жизнь. Это место наполнено жизнью, искусством и чувствами. По вопросам и предложениям: @autograph_art ул. Некрасова 3-5в, АТС 4 этаж Вт, Чт, Пт, Сб, Вс 14:00-21:",
      "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
-    },
-    {
-     "title": "Дом Радио",
-     "username": "domradio_online",
-     "kind": "folder",
-     "last_post": "2026-12-24T20:05:48+03:00",
-     "events": 11,
-     "cats": [
-      "watch",
-      "music",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
-     "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
     },
     {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
@@ -7897,10 +8009,26 @@
      "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
     },
     {
+     "title": "Импров+",
+     "username": "improvplus",
+     "kind": "folder",
+     "last_post": "2026-12-25T17:07:17+03:00",
+     "events": 4,
+     "cats": [
+      "theatre",
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Канал авторской школы Алекса Микерова по импровизации «Импров+». Вся информация об импровизации — просто и профессионально. Ну и, конечно, все новости школы «Импров+».",
+     "image": "https://piofant.github.io/pupa/img/b984d59b52cfc417.jpg"
+    },
+    {
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-24T21:40:30+03:00",
+     "last_post": "2026-12-25T17:14:17+03:00",
      "events": 4,
      "cats": [
       "calm",
@@ -7944,20 +8072,6 @@
      "image": "https://piofant.github.io/pupa/img/7b026a2bb1a7d476.jpg"
     },
     {
-     "title": "эМпров Театр",
-     "username": "mprovtheatre",
-     "kind": "extra",
-     "last_post": "2026-12-25T15:51:57+03:00",
-     "events": 3,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Мы театр и студия импровизации со своими шоу и курсами для всех желающих🔥 Для записи на МК и курсы пишите @mprovtheatre_admin Наш сайт: https://mprovteatr.ru",
-     "image": "https://piofant.github.io/pupa/img/2996ec9707c8cc11.jpg"
-    },
-    {
      "title": "Випассана СПб",
      "username": "spb_vipassana",
      "kind": "folder",
@@ -7987,26 +8101,10 @@
      "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
     },
     {
-     "title": "Импров+",
-     "username": "improvplus",
-     "kind": "folder",
-     "last_post": "2026-12-24T14:58:53+03:00",
-     "events": 2,
-     "cats": [
-      "watch",
-      "theatre",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Канал авторской школы Алекса Микерова по импровизации «Импров+». Вся информация об импровизации — просто и профессионально. Ну и, конечно, все новости школы «Импров+».",
-     "image": "https://piofant.github.io/pupa/img/b984d59b52cfc417.jpg"
-    },
-    {
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-24T19:00:30+03:00",
+     "last_post": "2026-12-25T19:04:10+03:00",
      "events": 2,
      "cats": [
       "craft"
@@ -8050,7 +8148,7 @@
      "title": "Sacred Jam — междисциплинарный джем",
      "username": "sacredjam",
      "kind": "extra",
-     "last_post": "2026-12-24T02:22:25+03:00",
+     "last_post": "2026-12-25T20:29:57+03:00",
      "events": 1,
      "cats": [
       "dance",
@@ -8110,7 +8208,7 @@
      "title": "Стендап и импро школа Меерсона",
      "username": "meerschool",
      "kind": "extra",
-     "last_post": "2026-12-24T21:03:46+03:00",
+     "last_post": "2026-12-25T19:11:40+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -8149,6 +8247,20 @@
      "known": "КИ по средам",
      "about": "12-13 декабря Интенсив! Годовая программа интенсивов, классов и джемов ci-spb.ru",
      "image": "https://piofant.github.io/pupa/img/112c5b8ccb1f0978.jpg"
+    },
+    {
+     "title": "эМпров Театр",
+     "username": "mprovtheatre",
+     "kind": "extra",
+     "last_post": "2026-12-25T15:51:57+03:00",
+     "events": 1,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Мы театр и студия импровизации со своими шоу и курсами для всех желающих🔥 Для записи на МК и курсы пишите @mprovtheatre_admin Наш сайт: https://mprovteatr.ru",
+     "image": "https://piofant.github.io/pupa/img/2996ec9707c8cc11.jpg"
     },
     {
      "title": "bastión",
@@ -8214,7 +8326,7 @@
      "title": "Massage Band",
      "username": "sensmassagemasters",
      "kind": "folder",
-     "last_post": "2026-12-22T15:01:04+03:00",
+     "last_post": "2026-12-25T19:04:23+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8358,7 +8470,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-24T19:32:58+03:00",
+     "last_post": "2026-12-25T19:32:10+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8370,7 +8482,7 @@
      "title": "КосОкэмпе (Бундок)",
      "username": "boondockscamp",
      "kind": "extra",
-     "last_post": "2026-12-24T19:34:53+03:00",
+     "last_post": "2026-12-25T18:31:15+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -8650,7 +8762,7 @@
      "adult": true,
      "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "author_url": "https://t.me/bizarreclubmsk",
-     "image": null,
+     "image": "https://piofant.github.io/pupa/img/6d3ece38a68d9f88.jpg",
      "hot": false,
      "hot_reason": "",
      "keys": [
