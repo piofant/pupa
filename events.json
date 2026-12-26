@@ -346,7 +346,8 @@
      "keys": [
       "b729b8ddc936",
       "6025b2f79068",
-      "0e646d5d81c7"
+      "0e646d5d81c7",
+      "2ddb07a2295b"
      ],
      "known": null,
      "about": "Новогодний концерт в формате радиостанции: праздничные номера музыкантов «Живого звука», радиоведущие, песни, которые можно петь вместе со зрителями.",
@@ -3923,6 +3924,33 @@
      "found": "2026-12-06T16:30:03+03:00"
     },
     {
+     "key": "0ea563aeb8f7",
+     "title": "Большая эротическая игра",
+     "date": "2027-01-03",
+     "time": "14:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/sensualcafe/8990",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0ea563aeb8f7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:30:01+03:00"
+    },
+    {
      "key": "17428a9860e0",
      "title": "Новогодние настолки 18+",
      "date": "2027-01-03",
@@ -4435,6 +4463,32 @@
      "known": null,
      "about": "Ночная тематическая вечеринка по мотивам вселенной Хогвартса с угощениями, развлечениями и представлениями. Формат для взрослой аудитории.",
      "found": "2026-12-11T16:30:00+03:00"
+    },
+    {
+     "key": "f63a99e00b30",
+     "title": "Женский рисовальный клуб: портреты в головных уборах",
+     "date": "2027-01-06",
+     "time": "15:00",
+     "place": "Гостиная: открыто",
+     "price": null,
+     "link": "https://t.me/open_living/3290",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Гостиная: открыто",
+     "author_url": "https://t.me/open_living",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f63a99e00b30"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:30:01+03:00"
     },
     {
      "key": "f1c3aee45607",
@@ -5098,7 +5152,8 @@
      "hot": true,
      "hot_reason": "редкий формат для постоянных участников",
      "keys": [
-      "86f474b77591"
+      "86f474b77591",
+      "922bb99d805a"
      ],
      "known": null,
      "about": null,
@@ -5583,13 +5638,13 @@
      "found": "2026-12-21T12:30:00+03:00"
     },
     {
-     "key": "b266b3a67287",
-     "title": "Новый год в советском стиле в Точке Импро",
+     "key": "846dc62d68b5",
+     "title": "Новый год по-советски в Точке Импро",
      "date": "2027-01-16",
      "time": "18:00",
-     "place": "Резиденция «Точки», Большая Посадская 24/2",
-     "price": null,
-     "link": "https://t.me/tochkabest/5560",
+     "place": "Резиденция «Точки», Большая Посадская, 24/2",
+     "price": "1500 ₽",
+     "link": "https://t.me/tochkabest/5666",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -5602,6 +5657,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "846dc62d68b5",
       "b266b3a67287"
      ],
      "known": null,
@@ -6271,6 +6327,33 @@
      "known": null,
      "about": "Встреча творческого объединения «Брусника» проекта «Серебряный возраст» для людей старшего возраста о жизни и творчестве Яна Френкеля. Прозвучат песни «Журавли», «Старый вальсок», «И всё-таки море», «Любовь-кольцо».",
      "found": "2026-12-24T16:30:01+03:00"
+    },
+    {
+     "key": "1acc8771f566",
+     "title": "Пушкин в шортах: кукольные спектакли",
+     "date": "2027-01-23",
+     "time": "17:00",
+     "place": "Театр имени Которого Нельзя Называть",
+     "price": "1000 ₽",
+     "link": "https://horduratskogo.timepad.ru/event/4378379/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://horduratskogo.timepad.ru/event/4378379/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Хор Дурацкого",
+     "author_url": "https://horduratskogo.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/27178da2636b299a.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1acc8771f566"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:30:01+03:00"
     },
     {
      "key": "eed4124d68d0",
@@ -7042,8 +7125,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-26T12:30:05+03:00",
-     "events": 123,
+     "last_post": "2026-12-26T16:30:01+03:00",
+     "events": 124,
      "cats": [
       "craft",
       "watch",
@@ -7058,8 +7141,8 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-25T19:48:37+03:00",
-     "events": 19,
+     "last_post": "2026-12-26T13:20:24+03:00",
+     "events": 20,
      "cats": [
       "body",
       "circles"
@@ -7088,7 +7171,7 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-25T19:22:00+03:00",
+     "last_post": "2026-12-26T14:32:30+03:00",
      "events": 13,
      "cats": [
       "body"
@@ -7102,7 +7185,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-25T20:06:12+03:00",
+     "last_post": "2026-12-26T16:02:51+03:00",
      "events": 12,
      "cats": [
       "theatre",
@@ -7162,10 +7245,11 @@
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
-     "last_post": "2026-12-24T13:49:45+03:00",
-     "events": 6,
+     "last_post": "2026-12-26T13:34:29+03:00",
+     "events": 7,
      "cats": [
-      "watch"
+      "watch",
+      "craft"
      ],
      "adult": false,
      "known": null,
@@ -7346,7 +7430,7 @@
      "title": "Sacred Jam — междисциплинарный джем",
      "username": "sacredjam",
      "kind": "extra",
-     "last_post": "2026-12-25T20:29:57+03:00",
+     "last_post": "2026-12-26T14:46:35+03:00",
      "events": 1,
      "cats": [
       "dance",
@@ -7362,7 +7446,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-25T19:04:10+03:00",
+     "last_post": "2026-12-26T14:52:18+03:00",
      "events": 1,
      "cats": [
       "craft"
@@ -7390,7 +7474,7 @@
      "title": "Музклуб ИТМО",
      "username": "muzclubitmo",
      "kind": "extra",
-     "last_post": "2026-12-24T18:37:01+03:00",
+     "last_post": "2026-12-26T13:45:39+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -7420,7 +7504,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-25T14:54:07+03:00",
+     "last_post": "2026-12-26T14:32:38+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -7435,7 +7519,7 @@
      "title": "Школа КИ и Перфоманса СПБ",
      "username": "cischoolspb",
      "kind": "extra",
-     "last_post": "2026-12-09T00:23:46+03:00",
+     "last_post": "2026-12-26T15:51:39+03:00",
      "events": 1,
      "cats": [
       "dance"
@@ -7523,7 +7607,7 @@
      "title": "Kris | Тантра | Психотерапия",
      "username": "AradhanaPrema",
      "kind": "extra",
-     "last_post": "2026-12-24T20:45:09+03:00",
+     "last_post": "2026-12-26T16:10:31+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -7547,7 +7631,7 @@
      "title": "OWG Youth",
      "username": "owgyouth",
      "kind": "folder",
-     "last_post": "2026-12-25T14:57:30+03:00",
+     "last_post": "2026-12-26T14:44:15+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
