@@ -1974,11 +1974,39 @@
      "keys": [
       "c62266dbad5e",
       "d396caf4ec8b",
-      "5cde22118649"
+      "5cde22118649",
+      "40fb92566bcb"
      ],
      "known": null,
      "about": "Поэтический иммерсивный спектакль о семи чудесах света с участием семи поэтов. В программе мастер-класс по египетским остраконам, игры, бар, secret room, перформанс, фотозона.",
      "found": "2026-12-18T16:30:02+03:00"
+    },
+    {
+     "key": "5b94e3651045",
+     "title": "Новогодний Открытый Диктофон",
+     "date": "2026-12-27",
+     "time": "19:00",
+     "place": "Рестобар Глагол, Большой пр. П.С., 81",
+     "price": "вход свободный",
+     "link": "https://t.me/opendiktofon/604",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Открытый Диктофон | Open mic & Jam",
+     "author_url": "https://t.me/opendiktofon",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5b94e3651045"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T20:30:00+03:00"
     },
     {
      "key": "4869f825c26c",
@@ -2425,7 +2453,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "5e6a546c23e9"
+      "5e6a546c23e9",
+      "b31bf37810fb"
      ],
      "known": null,
      "about": null,
@@ -2958,6 +2987,7 @@
      "keys": [
       "430e0f5e80d4",
       "7c5bbd31615a",
+      "10dfeaba67f1",
       "0d8c67e8ad77"
      ],
      "known": null,
@@ -4093,6 +4123,32 @@
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
+     "key": "5a90b9381edc",
+     "title": "Академия зимних дел: мастер-классы в библиотеке",
+     "date": "2027-01-03",
+     "time": "13:00",
+     "place": "Библиотека «СФЕРА», ул. Лагоды 7, стр. 1",
+     "price": "бесплатно",
+     "link": "https://biblioteka-sfera.timepad.ru/event/4370855/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-sfera.timepad.ru/event/4370855/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека \"СФЕРА\"",
+     "author_url": "https://biblioteka-sfera.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b79de6997f9c2d11.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5a90b9381edc"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T20:30:00+03:00"
+    },
+    {
      "key": "fe7847fd3c31",
      "title": "Мастерская «Карта желаний»",
      "date": "2027-01-03",
@@ -4278,6 +4334,33 @@
      "known": null,
      "about": "Мастер-класс Choice Art Studio: участники создают коллаж формата А4 из журналов, распечаток, цветной бумаги и книжных страниц. Материалы включены, опыт не нужен, помощь с композицией.",
      "found": "2026-12-24T12:30:00+03:00"
+    },
+    {
+     "key": "b5425c9479ff",
+     "title": "Ночь новичков SensCafe: first in 2027",
+     "date": "2027-01-05",
+     "time": "23:30",
+     "place": "SensCafe",
+     "price": "2000 ₽",
+     "link": "https://t.me/sensualcafe/8992",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": true,
+     "hot_reason": "ночь новичков раз в год",
+     "keys": [
+      "b5425c9479ff"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T20:30:00+03:00"
     },
     {
      "key": "6f55574be6b3",
@@ -4594,6 +4677,33 @@
      "known": null,
      "about": "Спектакль Реального театра с Алексеем Серовым и Натальей Якуповой. История любви Мелиссы и Эндрю, основанная на переписке длиной в жизнь. 1 ч 30 мин без антракта.",
      "found": "2026-12-25T16:30:00+03:00"
+    },
+    {
+     "key": "1fadfd755b5c",
+     "title": "Рождественский Ecstatic White",
+     "date": "2027-01-07",
+     "time": "18:30",
+     "place": "Livebody, Кузнечный пер. 6, 3 этаж",
+     "price": "1900–2500 ₽",
+     "link": "https://t.me/ecstaticdancespb/2483",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "music"
+     ],
+     "adult": false,
+     "author": "Ecstatic Dance Spb",
+     "author_url": "https://t.me/ecstaticdancespb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "рождественский экстатик раз в год",
+     "keys": [
+      "1fadfd755b5c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T20:30:00+03:00"
     },
     {
      "key": "c8cf701ae657",
@@ -6062,6 +6172,32 @@
      "found": "2026-12-17T16:30:13+03:00"
     },
     {
+     "key": "7b2ba4a4e689",
+     "title": "Тренинг «Твой голос — твой бренд»",
+     "date": "2027-01-21",
+     "time": "19:00",
+     "place": "Открытые Мастерские, Лиговский пр. 99",
+     "price": "бесплатно",
+     "link": "https://ekaterina-kardakova.timepad.ru/event/4378070/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://ekaterina-kardakova.timepad.ru/event/4378070/",
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Екатерина Кардакова",
+     "author_url": "https://ekaterina-kardakova.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/6c7bb256edfd24d7.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7b2ba4a4e689"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T20:30:00+03:00"
+    },
+    {
      "key": "d463c0a70940",
      "title": "Нейрографика в библиотеке",
      "date": "2027-01-21",
@@ -7125,8 +7261,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-26T16:30:01+03:00",
-     "events": 124,
+     "last_post": "2026-12-26T20:30:00+03:00",
+     "events": 126,
      "cats": [
       "craft",
       "watch",
@@ -7141,8 +7277,8 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-26T13:20:24+03:00",
-     "events": 20,
+     "last_post": "2026-12-26T19:27:33+03:00",
+     "events": 21,
      "cats": [
       "body",
       "circles"
@@ -7156,7 +7292,7 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-25T16:45:37+03:00",
+     "last_post": "2026-12-26T16:49:18+03:00",
      "events": 14,
      "cats": [
       "watch",
@@ -7171,7 +7307,7 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-26T14:32:30+03:00",
+     "last_post": "2026-12-26T18:34:31+03:00",
      "events": 13,
      "cats": [
       "body"
@@ -7185,7 +7321,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-26T16:02:51+03:00",
+     "last_post": "2026-12-26T18:13:51+03:00",
      "events": 12,
      "cats": [
       "theatre",
@@ -7200,7 +7336,7 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-25T16:53:02+03:00",
+     "last_post": "2026-12-26T16:45:33+03:00",
      "events": 11,
      "cats": [
       "watch",
@@ -7257,6 +7393,22 @@
      "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
+     "title": "Ecstatic Dance Spb",
+     "username": "ecstaticdancespb",
+     "kind": "extra",
+     "last_post": "2026-12-26T17:32:51+03:00",
+     "events": 5,
+     "cats": [
+      "dance",
+      "music",
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
+     "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
+    },
+    {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
@@ -7305,22 +7457,6 @@
      "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
     },
     {
-     "title": "Ecstatic Dance Spb",
-     "username": "ecstaticdancespb",
-     "kind": "extra",
-     "last_post": "2026-12-25T21:02:25+03:00",
-     "events": 4,
-     "cats": [
-      "dance",
-      "music",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
-     "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
-    },
-    {
      "title": "Импров+",
      "username": "improvplus",
      "kind": "folder",
@@ -7340,7 +7476,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-25T17:14:17+03:00",
+     "last_post": "2026-12-26T19:07:56+03:00",
      "events": 4,
      "cats": [
       "calm",
@@ -7446,7 +7582,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-26T14:52:18+03:00",
+     "last_post": "2026-12-26T19:04:25+03:00",
      "events": 1,
      "cats": [
       "craft"
@@ -7474,7 +7610,7 @@
      "title": "Музклуб ИТМО",
      "username": "muzclubitmo",
      "kind": "extra",
-     "last_post": "2026-12-26T13:45:39+03:00",
+     "last_post": "2026-12-26T18:39:25+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -7484,6 +7620,21 @@
      "known": null,
      "about": "You can view and join @muzclubitmo right away.",
      "image": "https://piofant.github.io/pupa/img/686dd6bab3212911.jpg"
+    },
+    {
+     "title": "Открытый Диктофон | Open mic & Jam",
+     "username": "opendiktofon",
+     "kind": "extra",
+     "last_post": "2026-12-26T18:28:34+03:00",
+     "events": 1,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Музыкальный открытый микрофон и джем каждое воскресенье в рестобаре Глагол",
+     "image": "https://piofant.github.io/pupa/img/4ebccf283ed60e05.jpg"
     },
     {
      "title": "Стендап и импро школа Меерсона",
@@ -7763,7 +7914,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-25T19:32:10+03:00",
+     "last_post": "2026-12-26T19:34:02+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -7842,18 +7993,6 @@
      "known": null,
      "about": "You can view and join @playback_notabene right away.",
      "image": "https://piofant.github.io/pupa/img/feb239ee75f361ba.jpg"
-    },
-    {
-     "title": "Открытый Диктофон | Open mic & Jam",
-     "username": "opendiktofon",
-     "kind": "extra",
-     "last_post": "2026-12-19T19:52:19+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Музыкальный открытый микрофон и джем каждое воскресенье в рестобаре Глагол",
-     "image": "https://piofant.github.io/pupa/img/4ebccf283ed60e05.jpg"
     },
     {
      "title": "Плейбек-театр \"ЭХО\"",
