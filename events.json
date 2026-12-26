@@ -8008,7 +8008,8 @@
      "hot_reason": "",
      "keys": [
       "8af157122b25",
-      "849f0afd9e35"
+      "849f0afd9e35",
+      "2d1cdad3ffca"
      ],
      "known": null,
      "about": "Классическая обнимательная встреча: бережный тактильный контакт, тепло и забота. Подходит новичкам, есть абонементы и скидки за друзей.",
@@ -8073,13 +8074,13 @@
      "found": "2026-12-09T16:45:09+03:00"
     },
     {
-     "key": "d1ebf9014739",
-     "title": "Вечеринка «Корпоратив в клубе Bizarre»",
+     "key": "5a139b11def9",
+     "title": "Корпоратив в Bizarre",
      "date": "2026-12-26",
      "time": null,
      "place": "Клуб Bizarre, Ленинская Слобода 19к2",
      "price": null,
-     "link": "https://t.me/bizarreclubmsk/8770",
+     "link": "https://t.me/bizarreclubmsk/8771",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -8093,6 +8094,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "5a139b11def9",
       "d1ebf9014739"
      ],
      "known": null,
@@ -8207,20 +8209,21 @@
      "hot_reason": "",
      "keys": [
       "5a490bdb603e",
-      "f5efe404e343"
+      "f5efe404e343",
+      "8a19b7d4c471"
      ],
      "known": null,
      "about": "Новогоднее караоке: участники поют песни по выбору, есть угощение.",
      "found": "2026-12-20T08:45:00+03:00"
     },
     {
-     "key": "f720f68290b9",
+     "key": "0034d34aecf5",
      "title": "Лоренцо Джованьоли: анатомия и история итальянской песни",
      "date": "2026-12-26",
      "time": null,
-     "place": "Дом винтажной музыки",
+     "place": "Дом винтажной музыки, Нижняя сцена",
      "price": null,
-     "link": "https://t.me/house_of_vintagemusic/7328",
+     "link": "https://t.me/house_of_vintagemusic/7348",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -8232,8 +8235,9 @@
      "author_url": "https://t.me/house_of_vintagemusic",
      "image": "https://piofant.github.io/pupa/img/ee0b1d62f11d2c7e.jpg",
      "hot": true,
-     "hot_reason": "разовый концерт-лекция гостя из Италии",
+     "hot_reason": "единственный вечер в Москве",
      "keys": [
+      "0034d34aecf5",
       "f720f68290b9"
      ],
      "known": null,
@@ -8268,6 +8272,33 @@
      "known": null,
      "about": "Иммерсивная игра в стиле 2007 года: действие в редакции «Гламур Фэбрик», участники выбирают роли. Банкет и дискотека под хиты нулевых.",
      "found": "2026-12-06T14:34:23+03:00"
+    },
+    {
+     "key": "5c7b3846f4d8",
+     "title": "Фейковый корпоратив «Гламур фэбрик»",
+     "date": "2026-12-26",
+     "time": null,
+     "place": "Дом винтажной музыки, Верхняя сцена",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7348",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre",
+      "dance"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5c7b3846f4d8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T12:45:05+03:00"
     },
     {
      "key": "794b6fe1a38a",
@@ -9423,13 +9454,13 @@
      "found": "2026-12-06T14:42:50+03:00"
     },
     {
-     "key": "6db933c89735",
-     "title": "КИ: класс с Игорем Хализевым и джем",
+     "key": "8b02060e848d",
+     "title": "Класс и новогодний джем по контактной импровизации",
      "date": "2026-12-27",
      "time": "19:00",
-     "place": "Центр Басманов",
+     "place": "Басманово (Москва)",
      "price": null,
-     "link": "https://t.me/cimsk/7597",
+     "link": "https://t.me/cimsk/7619",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -9443,6 +9474,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "8b02060e848d",
       "6db933c89735"
      ],
      "known": null,
@@ -11824,25 +11856,27 @@
      "found": "2026-12-22T16:45:03+03:00"
     },
     {
-     "key": "ede09e9d5c42",
+     "key": "cbb2735c30bc",
      "title": "Киберпанк: вечеринка Шибаришной",
      "date": "2027-01-05",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/shibarish/5013",
+     "time": "22:00",
+     "place": "Центр Москвы, Шибаришная",
+     "price": "от 3000 ₽",
+     "link": "https://t.me/sram_sram18/3065",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "dance"
      ],
      "adult": true,
-     "author": "18+ Канал Шибаришной",
-     "author_url": "https://t.me/shibarish",
+     "author": "Срамота 18+",
+     "author_url": "https://t.me/sram_sram18",
      "image": "https://piofant.github.io/pupa/img/1bd60dc7982bc734.jpg",
      "hot": true,
      "hot_reason": "первая тематическая вечеринка года",
      "keys": [
+      "cbb2735c30bc",
       "ede09e9d5c42"
      ],
      "known": null,
@@ -15008,7 +15042,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-26T08:45:05+03:00",
+     "last_post": "2026-12-26T12:45:05+03:00",
      "events": 184,
      "cats": [
       "craft",
@@ -15023,7 +15057,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-25T18:21:34+03:00",
+     "last_post": "2026-12-26T09:27:53+03:00",
      "events": 27,
      "cats": [
       "dance",
@@ -15038,7 +15072,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-25T01:04:15+03:00",
+     "last_post": "2026-12-26T10:47:59+03:00",
      "events": 12,
      "cats": [
       "body"
@@ -15052,11 +15086,12 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-25T19:08:25+03:00",
-     "events": 11,
+     "last_post": "2026-12-26T11:46:10+03:00",
+     "events": 12,
      "cats": [
       "watch",
-      "music"
+      "music",
+      "theatre"
      ],
      "adult": false,
      "known": null,
@@ -15067,8 +15102,8 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-25T12:01:51+03:00",
-     "events": 6,
+     "last_post": "2026-12-26T11:18:01+03:00",
+     "events": 7,
      "cats": [
       "body",
       "dance"
@@ -15096,21 +15131,6 @@
      "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
     },
     {
-     "title": "18+ Канал Шибаришной",
-     "username": "shibarish",
-     "kind": "folder",
-     "last_post": "2026-12-25T16:51:30+03:00",
-     "events": 3,
-     "cats": [
-      "body",
-      "dance"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
-     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
-    },
-    {
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
@@ -15129,7 +15149,7 @@
      "title": "LeMoor Cloob инфо",
      "username": "lemoorcloob",
      "kind": "folder",
-     "last_post": "2026-12-25T19:12:52+03:00",
+     "last_post": "2026-12-26T11:30:30+03:00",
      "events": 3,
      "cats": [
       "circles",
@@ -15157,6 +15177,21 @@
      "known": null,
      "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
      "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
+    },
+    {
+     "title": "18+ Канал Шибаришной",
+     "username": "shibarish",
+     "kind": "folder",
+     "last_post": "2026-12-25T16:51:30+03:00",
+     "events": 2,
+     "cats": [
+      "body",
+      "dance"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
+     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "Резиденция на Чистых",
@@ -15254,7 +15289,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-25T14:04:05+03:00",
+     "last_post": "2026-12-26T09:15:15+03:00",
      "events": 1,
      "cats": [
       "body",
@@ -15360,7 +15395,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-24T12:04:39+03:00",
+     "last_post": "2026-12-26T10:42:04+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
