@@ -7978,7 +7978,8 @@
      "hot_reason": "",
      "keys": [
       "27b45435385d",
-      "2999159f01fd"
+      "2999159f01fd",
+      "4a505c1bf520"
      ],
      "known": "КИ в Йогаплатформе",
      "about": "Класс и контактный джем на тему спиралей: вращения, перекаты, переходы между уровнями, в контакте с партнёром — передача импульсов и новые траектории. Ведёт Елена Завальская.",
@@ -8271,6 +8272,32 @@
      "known": null,
      "about": "Караоке-встреча на пять часов со столом закусок. Петь необязательно, можно просто общаться.",
      "found": "2026-12-11T12:00:00+03:00"
+    },
+    {
+     "key": "e59c0699b14b",
+     "title": "Новогоднее караоке",
+     "date": "2026-12-26",
+     "time": "19:00",
+     "place": "Добролюбов Арт, м. Бутырская",
+     "price": "1000 ₽",
+     "link": "https://t.me/uyutnoeprostranstvoo/830",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Уютное пространство",
+     "author_url": "https://t.me/uyutnoeprostranstvoo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e59c0699b14b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
     },
     {
      "key": "5a490bdb603e",
@@ -9503,7 +9530,8 @@
       "0009c104fc71",
       "f51a7a333682",
       "9bcd62b139f3",
-      "3c9d2ab0595e"
+      "3c9d2ab0595e",
+      "e4d565db2504"
      ],
      "known": null,
      "about": null,
@@ -10003,6 +10031,32 @@
      "found": "2026-12-08T12:45:12+03:00"
     },
     {
+     "key": "295d4dd1e9ee",
+     "title": "Мастер-класс по нейрографике «Женственность. Уверенность. Самоценность»",
+     "date": "2026-12-27",
+     "time": "12:00",
+     "place": "Кафе «Гамбринус», м. Марксистская, Марксистская ул., 20 ст1",
+     "price": "2700–6000 ₽",
+     "link": "https://mk-po-neyrografike.timepad.ru/event/4346266/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mk-po-neyrografike.timepad.ru/event/4346266/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Мастер-класс по НЕЙРОГРАФИКЕ",
+     "author_url": "https://mk-po-neyrografike.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/1c9a6c90562ca4e0.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "295d4dd1e9ee"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
+    },
+    {
      "key": "664c7d9775ee",
      "title": "Презентация зимнего номера журнала Seasons of Life",
      "date": "2026-12-27",
@@ -10313,6 +10367,32 @@
      "known": null,
      "about": "Мастер-класс с декоратором и флористом Леной Журавлёвой: основы венков из берёзовых веток украшают ветками ели, сосны и новогодним декором, а также делают мини-букеты.",
      "found": "2026-12-08T12:45:12+03:00"
+    },
+    {
+     "key": "f5e3febf79e9",
+     "title": "Предновогодняя встреча в «Бруснике»",
+     "date": "2026-12-27",
+     "time": "17:00",
+     "place": "Кафе «Брусника», 2-я Брестская ул., 37 стр. 1",
+     "price": "бесплатно",
+     "link": "https://cds-org.timepad.ru/event/4377967/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://cds-org.timepad.ru/event/4377967/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Центр Детских Событий",
+     "author_url": "https://cds-org.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/5407d390aec86572.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f5e3febf79e9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
     },
     {
      "key": "b2ffe422e966",
@@ -11781,6 +11861,32 @@
      "found": "2026-12-24T20:45:06+03:00"
     },
     {
+     "key": "881825dde5dd",
+     "title": "Стендап «Ржулики»",
+     "date": "2027-01-04",
+     "time": "21:00",
+     "place": "Дом винтажной музыки",
+     "price": "донаты, нужна регистрация",
+     "link": "https://t.me/house_of_vintagemusic/7350",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "881825dde5dd"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
+    },
+    {
      "key": "aecf2e8cd050",
      "title": "Иммерсивный аудиоспектакль «Секретный ингредиент»",
      "date": "2027-01-04",
@@ -12021,6 +12127,32 @@
      "known": null,
      "about": "Стендап от StandUp.msk в Доме винтажной музыки: выступления комиков с популярными каверами.",
      "found": "2026-12-24T20:45:06+03:00"
+    },
+    {
+     "key": "5948795f8ece",
+     "title": "Стендап «Ржулики»",
+     "date": "2027-01-05",
+     "time": "20:00",
+     "place": "Дом винтажной музыки",
+     "price": "донаты, нужна регистрация",
+     "link": "https://t.me/house_of_vintagemusic/7350",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5948795f8ece"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
     },
     {
      "key": "e03cde3f0ec3",
@@ -12525,6 +12657,33 @@
      "found": "2026-12-24T16:45:00+03:00"
     },
     {
+     "key": "ce8e5e8439f9",
+     "title": "Концерт-медитация Piano-Cinematic",
+     "date": "2027-01-07",
+     "time": "19:00",
+     "place": "Москва, ул. Большая Дмитровка, 12/1с3",
+     "price": "2000–8000 ₽",
+     "link": "https://erickravets-event.timepad.ru/event/4377584/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://erickravets-event.timepad.ru/event/4377584/",
+     "cats": [
+      "calm",
+      "watch"
+     ],
+     "adult": false,
+     "author": "EricKravets",
+     "author_url": "https://erickravets-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/5ba11fc220eefc1f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ce8e5e8439f9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
+    },
+    {
      "key": "f51d0fd5aeb7",
      "title": "Мастер-класс «Украшения из натуральных камней»",
      "date": "2027-01-07",
@@ -12549,6 +12708,59 @@
      "known": null,
      "about": "Мастер-класс по сборке украшения из натуральных камней и фурнитуры. Мастер помогает подобрать сочетания и оформить крепления. Материалы включены. 2,5 часа, группа до 12 человек.",
      "found": "2026-12-22T16:45:03+03:00"
+    },
+    {
+     "key": "342595185f61",
+     "title": "Вечеринка желаний: карта желаний на 2027",
+     "date": "2027-01-07",
+     "time": "16:00",
+     "place": "Москва, м. Павелецкая",
+     "price": "3500–6800 ₽",
+     "link": "https://elya-minazhetdinova.timepad.ru/event/4377345/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://elya-minazhetdinova.timepad.ru/event/4377345/",
+     "cats": [
+      "craft",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Эльмира Минажетдинова",
+     "author_url": "https://elya-minazhetdinova.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/839630c52b3f9615.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "342595185f61"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
+    },
+    {
+     "key": "02a888a8ce18",
+     "title": "Стендап «Ржулики»",
+     "date": "2027-01-08",
+     "time": "21:00",
+     "place": "Дом винтажной музыки",
+     "price": "донаты, нужна регистрация",
+     "link": "https://t.me/house_of_vintagemusic/7350",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "02a888a8ce18"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
     },
     {
      "key": "8f184295b4ca",
@@ -12601,6 +12813,32 @@
      "known": null,
      "about": "Рождественский мастер-класс по росписи декоративной доски от художников Олега и Ольги Даниловых.",
      "found": "2026-12-23T12:45:08+03:00"
+    },
+    {
+     "key": "164949435531",
+     "title": "Стендап «Ржулики»",
+     "date": "2027-01-09",
+     "time": "21:00",
+     "place": "Дом винтажной музыки",
+     "price": "донаты, нужна регистрация",
+     "link": "https://t.me/house_of_vintagemusic/7350",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "164949435531"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
     },
     {
      "key": "f0bc1b85405f",
@@ -12758,6 +12996,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-25T08:45:00+03:00"
+    },
+    {
+     "key": "b674bc55595f",
+     "title": "Стендап «Ржулики»",
+     "date": "2027-01-10",
+     "time": "18:00",
+     "place": "Дом винтажной музыки",
+     "price": "донаты, нужна регистрация",
+     "link": "https://t.me/house_of_vintagemusic/7350",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b674bc55595f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
     },
     {
      "key": "d8caff6978e3",
@@ -13238,6 +13502,33 @@
      "found": "2026-11-30T08:45:13+03:00"
     },
     {
+     "key": "33697a2f67bc",
+     "title": "Плейбэк-перформанс «Дорогие сердцу игрушки»",
+     "date": "2027-01-15",
+     "time": "20:00",
+     "place": "Хамовнический вал, 28",
+     "price": "1200 ₽",
+     "link": "https://d-scene.timepad.ru/event/4375593/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://d-scene.timepad.ru/event/4375593/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Другая Сцена плейбэк-театр",
+     "author_url": "https://d-scene.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/15082f45fd9db177.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "33697a2f67bc"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
+    },
+    {
      "key": "6a82463ae1fc",
      "title": "Встреча с писательницей Анной Флит",
      "date": "2027-01-15",
@@ -13343,6 +13634,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-23T20:45:00+03:00"
+    },
+    {
+     "key": "c442ffe5d85f",
+     "title": "Спектакль «Ха-ха-Хармс. Не смешно»",
+     "date": "2027-01-16",
+     "time": "17:00",
+     "place": "Москва, ул. Сайкина, 9 стр. 1",
+     "price": "1500 ₽",
+     "link": "https://teatrlab.timepad.ru/event/4377327/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatrlab.timepad.ru/event/4377327/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Лаборатория современного театра",
+     "author_url": "https://teatrlab.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/c75d816bf770541a.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c442ffe5d85f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
     },
     {
      "key": "973832f646e0",
@@ -13635,6 +13953,33 @@
      "known": null,
      "about": "Иммерсивный спектакль о компании за новогодним столом. Среди персонажей Аркаша, Милочка, Иосиф Львович, Шурочка Зверева, Витя Гнилой, Илья Громов, Мать Любочки и Любочка. В спектакле есть интерактив.",
      "found": "2026-12-20T16:45:00+03:00"
+    },
+    {
+     "key": "8fdbcfdf05a9",
+     "title": "Кукольный спектакль «Четвёртый волхв»",
+     "date": "2027-01-18",
+     "time": "19:00",
+     "place": "КукLab Театральная лаборатория, Смоленская, 10",
+     "price": "1500 ₽",
+     "link": "https://6307-a.timepad.ru/event/4343038/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://6307-a.timepad.ru/event/4343038/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Gruzdeva. Art",
+     "author_url": "https://6307-a.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/9aa2fea0d0264271.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8fdbcfdf05a9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
     },
     {
      "key": "d357a81e720f",
@@ -14243,6 +14588,32 @@
      "known": null,
      "about": "Встреча с психологом Альбертом Сафиным и презентация его книги о скрытом давлении и манипуляциях. Разговор о том, как отличить просьбу от давления и отказать. Большая часть отведена вопросам, будет подписание книг.",
      "found": "2026-12-11T16:45:02+03:00"
+    },
+    {
+     "key": "a2f4e0d56387",
+     "title": "Встреча с психологом Татьяной Смирновой «Сила огня»",
+     "date": "2027-01-22",
+     "time": "19:00",
+     "place": "Книжный магазин «Библио-Глобус», ул. Мясницкая, 6/3 с.1",
+     "price": "бесплатно",
+     "link": "https://biblio-globus-knizhnyy.timepad.ru/event/4377814/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblio-globus-knizhnyy.timepad.ru/event/4377814/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "\"БИБЛИО-ГЛОБУС\". Книжный",
+     "author_url": "https://biblio-globus-knizhnyy.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/9462522eb47591ff.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a2f4e0d56387"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-26T16:45:00+03:00"
     },
     {
      "key": "0946eff5c600",
@@ -15126,8 +15497,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-26T12:45:05+03:00",
-     "events": 184,
+     "last_post": "2026-12-26T16:45:00+03:00",
+     "events": 192,
      "cats": [
       "craft",
       "watch"
@@ -15141,7 +15512,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-26T09:27:53+03:00",
+     "last_post": "2026-12-26T13:56:32+03:00",
      "events": 27,
      "cats": [
       "dance",
@@ -15151,6 +15522,21 @@
      "known": "КИ в Йогаплатформе",
      "about": "ВСЕ НОВОСТИ Контактной Импровизации в МОСКВЕ Чат/Вопросы? t.me/cimsk/10 Комменты t.me/cimskgroup @YuraLvov для публикации МСК КИ события Расписание ContactImprovisation.ru Контакты t.me/cimsk/5978 Ограничение ответственности t.me/cimsk/5109",
      "image": "https://piofant.github.io/pupa/img/f8170858fdb993a0.jpg"
+    },
+    {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-26T16:42:07+03:00",
+     "events": 17,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Obni(me) Москва",
@@ -15165,22 +15551,6 @@
      "known": null,
      "about": "Обнимательные встречи в Москве 🤍 ЗАПИСЬ: @obnime_msk_bot Мы в Питере: https://t.me/cuddlepiter Мы в ВК: https://vk.com/cuddle_moscow 🤍",
      "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
-    },
-    {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-26T11:46:10+03:00",
-     "events": 12,
-     "cats": [
-      "watch",
-      "music",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Срамота 18+",
@@ -15263,6 +15633,21 @@
      "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
+     "title": "Уютное пространство",
+     "username": "uyutnoeprostranstvoo",
+     "kind": "extra",
+     "last_post": "2026-12-26T13:46:15+03:00",
+     "events": 3,
+     "cats": [
+      "music",
+      "body"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
+     "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
+    },
+    {
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
@@ -15292,21 +15677,6 @@
      "known": null,
      "about": "Место, где встречают своих Для записи и по вопросам @residence_me IG: @residence_me_",
      "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
-    },
-    {
-     "title": "Уютное пространство",
-     "username": "uyutnoeprostranstvoo",
-     "kind": "extra",
-     "last_post": "2026-12-25T14:02:35+03:00",
-     "events": 2,
-     "cats": [
-      "music",
-      "body"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
-     "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
     },
     {
      "title": "Postдрама — театр-школа",
@@ -15357,7 +15727,7 @@
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2026-12-24T08:40:07+03:00",
+     "last_post": "2026-12-26T14:47:17+03:00",
      "events": 1,
      "cats": [
       "body",
@@ -15551,7 +15921,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-24T13:27:01+03:00",
+     "last_post": "2026-12-26T13:27:01+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
