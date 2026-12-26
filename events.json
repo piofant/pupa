@@ -112,7 +112,8 @@
      "keys": [
       "664d926ee254",
       "a61993c4fe08",
-      "12a1cc208661"
+      "12a1cc208661",
+      "a79d9715e940"
      ],
      "known": null,
      "about": "Новогодняя вечеринка в коливинге: тайные новогодние миссии, аукцион нематериальных подарков, игры, танцы, музыка. Вместе готовят праздничный ужин и украшают дом.",
@@ -181,8 +182,8 @@
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
-     "key": "469679f525cd",
-     "title": "Френдинг Play.Hard: разговор о сексуальности",
+     "key": "5f7ccfeee6b7",
+     "title": "Френдинг Play.Hard: разговоры о сексуальности",
      "date": "2026-12-26",
      "time": "17:00",
      "place": null,
@@ -201,11 +202,11 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "469679f525cd",
-      "5f7ccfeee6b7"
+      "5f7ccfeee6b7",
+      "469679f525cd"
      ],
      "known": null,
-     "about": "Разговорная встреча о сексуальности: участники задают вопросы, делятся опытом и историями, обсуждают влечение и отношения. Интимных и тематических практик нет, только разговор.",
+     "about": "Разговорная встреча о сексуальности, влечении и отношениях: можно задавать вопросы, делиться опытом, слушать других или наблюдать. Интимных и тематических практик нет.",
      "found": "2026-12-24T20:30:12+03:00"
     },
     {
@@ -754,32 +755,6 @@
      "known": null,
      "about": null,
      "found": "2026-12-17T16:30:13+03:00"
-    },
-    {
-     "key": "a79d9715e940",
-     "title": "Новогодняя вечеринка на Сапёрном",
-     "date": "2026-12-26",
-     "time": "16:00",
-     "place": "Сапёрный",
-     "price": null,
-     "link": "https://t.me/jf_festival/1366",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "circles"
-     ],
-     "adult": false,
-     "author": "Канал Just Friends коммьюнити",
-     "author_url": "https://t.me/jf_festival",
-     "image": "https://piofant.github.io/pupa/img/340494b243f8ba14.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "a79d9715e940"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-26T09:00:00+03:00"
     },
     {
      "key": "e4679f467ce9",
@@ -1766,8 +1741,8 @@
       "0c43198eb6a8",
       "e148dd1a7a15",
       "f07c754a21e2",
-      "ec0bdc941498",
       "a1e9ac399975",
+      "ec0bdc941498",
       "2c48b924e8b5",
       "351bcd8ba429"
      ],
@@ -7067,7 +7042,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-26T08:30:02+03:00",
+     "last_post": "2026-12-26T12:30:05+03:00",
      "events": 123,
      "cats": [
       "craft",
@@ -7198,22 +7173,6 @@
      "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
-     "title": "Канал Just Friends коммьюнити",
-     "username": "jf_festival",
-     "kind": "folder",
-     "last_post": "2026-12-25T13:21:05+03:00",
-     "events": 6,
-     "cats": [
-      "circles",
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Канал комьюнити тревэл-энтузиастов, цифровых кочевников и просто ценителей природы, саморазвития и глубоких связей — с сердцем в Петербурге ❤️ Just Friends Fest (СПб,мир); Коливинг на Саперном (СПб) https://jf-fest.ru/winter_2027 пиши: @jf_fest_admin",
-     "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
-    },
-    {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
@@ -7244,6 +7203,22 @@
      "known": null,
      "about": "Экосистема игровых развивающих мероприятий в разных городах России. Чаты сообщества Play.Event: @playevent_chat Менеджер: @playevent_manager",
      "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
+    },
+    {
+     "title": "Канал Just Friends коммьюнити",
+     "username": "jf_festival",
+     "kind": "folder",
+     "last_post": "2026-12-25T13:21:05+03:00",
+     "events": 5,
+     "cats": [
+      "body",
+      "circles",
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Канал комьюнити тревэл-энтузиастов, цифровых кочевников и просто ценителей природы, саморазвития и глубоких связей — с сердцем в Петербурге ❤️ Just Friends Fest (СПб,мир); Коливинг на Саперном (СПб) https://jf-fest.ru/winter_2027 пиши: @jf_fest_admin",
+     "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
     },
     {
      "title": "Ecstatic Dance Spb",
@@ -7341,7 +7316,7 @@
      "title": "aleksun_days (Тропа)",
      "username": "aleksun_days",
      "kind": "folder",
-     "last_post": "2026-12-21T23:05:51+03:00",
+     "last_post": "2026-12-26T12:01:51+03:00",
      "events": 1,
      "cats": [
       "calm",
