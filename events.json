@@ -2904,7 +2904,8 @@
      "hot_reason": "двухдневный интенсив от приезжего тренера",
      "keys": [
       "6fe55b3175ed",
-      "620f989de970"
+      "620f989de970",
+      "c41c18b67b2f"
      ],
      "known": null,
      "about": "Двухдневный тренинг по импровизации в формате Spokane с Алексом Микеровым: построение сцены, быстрая реакция, игры внутри длинной формы, умение слушать, создание персонажей и неожиданных поворотов.",
@@ -3065,7 +3066,8 @@
      "hot_reason": "приезжий преподаватель, два дня",
      "keys": [
       "29a18fe135e2",
-      "ff89a1e7ac09"
+      "ff89a1e7ac09",
+      "744906b44d7d"
      ],
      "known": null,
      "about": "Двухдневный тренинг по импровизации в формате Spokane с Алексом Микеровым: построение сцены, быстрая реакция, игры внутри длинной формы, умение слушать, создание персонажей и неожиданных поворотов.",
@@ -3872,6 +3874,33 @@
      "found": "2026-12-18T16:30:02+03:00"
     },
     {
+     "key": "f61ab664c11c",
+     "title": "Спектакль «Роза для тебя»",
+     "date": "2027-01-09",
+     "time": "19:30",
+     "place": "Психологический театр «Вариации», Ораниенбаумская 27, БЦ «Печатный двор», 3 этаж, студия 308",
+     "price": "бесплатно",
+     "link": "https://teatr-noosfera.timepad.ru/event/4379275/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-noosfera.timepad.ru/event/4379275/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Психологический театр \"Вариации\"",
+     "author_url": "https://teatr-noosfera.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/74dee8135bbeae42.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f61ab664c11c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T20:30:11+03:00"
+    },
+    {
      "key": "312e043f636c",
      "title": "Спектакль «Дорогая Елена Сергеевна»",
      "date": "2027-01-09",
@@ -4587,6 +4616,33 @@
      "known": null,
      "about": "Групповая практика «Театр жизни» — неклассическая расстановка: участник рассказывает о ситуации, а внутренним состояниям (страху, гневу, усталости, радости) дают голос. Ведущая: Елена Юрисон. Длится 3 часа.",
      "found": "2026-12-04T16:30:00+03:00"
+    },
+    {
+     "key": "58ddeb9de15d",
+     "title": "Спектакль «Ревизор. Сны Антон Антоновича»",
+     "date": "2027-01-16",
+     "time": "19:30",
+     "place": "Психологический театр «Вариации», Ораниенбаумская 27, БЦ «Печатный двор», 3 этаж, студия 308",
+     "price": "бесплатно",
+     "link": "https://teatr-noosfera.timepad.ru/event/4379277/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-noosfera.timepad.ru/event/4379277/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Психологический театр \"Вариации\"",
+     "author_url": "https://teatr-noosfera.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/3e7b669fbdfcc9bb.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "58ddeb9de15d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T20:30:11+03:00"
     },
     {
      "key": "afe33404404a",
@@ -5963,6 +6019,33 @@
      "found": "2026-12-25T20:30:07+03:00"
     },
     {
+     "key": "6afc2ade5bbe",
+     "title": "Комедия-импровизация «Номер 210»",
+     "date": "2027-01-31",
+     "time": "19:00",
+     "place": "Психологический театр «Вариации», Ораниенбаумская 27, БЦ «Печатный двор», 3 этаж, офис 308",
+     "price": "бесплатно",
+     "link": "https://teatr-noosfera.timepad.ru/event/4379279/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-noosfera.timepad.ru/event/4379279/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Психологический театр \"Вариации\"",
+     "author_url": "https://teatr-noosfera.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/5c36b111b2f89272.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6afc2ade5bbe"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T20:30:11+03:00"
+    },
+    {
      "key": "9c2129d66dcc",
      "title": "Спектакль «Стеклянный зверинец»",
      "date": "2027-01-31",
@@ -6075,8 +6158,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-27T16:30:00+03:00",
-     "events": 103,
+     "last_post": "2026-12-27T20:30:11+03:00",
+     "events": 106,
      "cats": [
       "watch",
       "craft",
@@ -6136,7 +6219,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-26T18:13:51+03:00",
+     "last_post": "2026-12-27T19:55:10+03:00",
      "events": 9,
      "cats": [
       "theatre",
@@ -6365,7 +6448,7 @@
      "title": "Massage Band",
      "username": "sensmassagemasters",
      "kind": "folder",
-     "last_post": "2026-12-26T23:44:50+03:00",
+     "last_post": "2026-12-27T19:01:18+03:00",
      "events": 1,
      "cats": [
       "body"
@@ -6422,7 +6505,7 @@
      "title": "Стендап и импро школа Меерсона",
      "username": "meerschool",
      "kind": "extra",
-     "last_post": "2026-12-26T22:31:30+03:00",
+     "last_post": "2026-12-27T18:44:47+03:00",
      "events": 1,
      "cats": [
       "theatre",
@@ -6684,7 +6767,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-26T19:34:02+03:00",
+     "last_post": "2026-12-27T19:35:06+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6852,7 +6935,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-27T15:20:36+03:00",
+     "last_post": "2026-12-27T19:57:15+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6864,7 +6947,7 @@
      "title": "эМпров Театр",
      "username": "mprovtheatre",
      "kind": "extra",
-     "last_post": "2026-12-25T15:51:57+03:00",
+     "last_post": "2026-12-27T16:31:02+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
