@@ -166,6 +166,33 @@
      "found": "2026-12-21T08:30:00+03:00"
     },
     {
+     "key": "e2ad1eec4d44",
+     "title": "Обнимашки: новогодний стол Obni(me)",
+     "date": "2026-12-27",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/cuddlepiter/5661",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "author_url": "https://t.me/cuddlepiter",
+     "image": null,
+     "hot": true,
+     "hot_reason": "осталось около 10 мест",
+     "keys": [
+      "e2ad1eec4d44"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T16:30:00+03:00"
+    },
+    {
      "key": "338c8ead1b20",
      "title": "Предновогодний ретрит «Точка перехода», второй день",
      "date": "2026-12-27",
@@ -363,6 +390,34 @@
      "found": "2026-12-27T08:30:01+03:00"
     },
     {
+     "key": "bd6d3b2a54b3",
+     "title": "Джем в Открытом Диктофоне",
+     "date": "2026-12-27",
+     "time": "19:00",
+     "place": "Открытый Диктофон",
+     "price": "вход свободный",
+     "link": "https://t.me/opendiktofon/605",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Открытый Диктофон | Open mic & Jam",
+     "author_url": "https://t.me/opendiktofon",
+     "image": "https://piofant.github.io/pupa/img/39b5761070b271ff.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bd6d3b2a54b3",
+      "5b94e3651045"
+     ],
+     "known": null,
+     "about": "Концерт открытого микрофона: выступают девять групп и «случайные музыканты». Разгонный джем, внезапные коллабы, пары музыкантов выбирают жребием из шляпы. Ведёт Алексей Шим.",
+     "found": "2026-12-26T20:30:00+03:00"
+    },
+    {
      "key": "c62266dbad5e",
      "title": "Литературный салон MIRACULUM",
      "date": "2026-12-27",
@@ -387,47 +442,21 @@
       "c62266dbad5e",
       "d396caf4ec8b",
       "5cde22118649",
-      "40fb92566bcb"
+      "40fb92566bcb",
+      "417e068b232d"
      ],
      "known": null,
      "about": "Поэтический иммерсивный спектакль о семи чудесах света с участием семи поэтов. В программе мастер-класс по египетским остраконам, игры, бар, secret room, перформанс, фотозона.",
      "found": "2026-12-18T16:30:02+03:00"
     },
     {
-     "key": "5b94e3651045",
-     "title": "Новогодний Открытый Диктофон",
-     "date": "2026-12-27",
-     "time": "19:00",
-     "place": "Рестобар Глагол, Большой пр. П.С., 81",
-     "price": "вход свободный",
-     "link": "https://t.me/opendiktofon/604",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "music",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Открытый Диктофон | Open mic & Jam",
-     "author_url": "https://t.me/opendiktofon",
-     "image": "https://piofant.github.io/pupa/img/39b5761070b271ff.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "5b94e3651045"
-     ],
-     "known": null,
-     "about": "Концерт открытого микрофона: выступают девять групп и «случайные музыканты». Разгонный джем, внезапные коллабы, пары музыкантов выбирают жребием из шляпы. Ведёт Алексей Шим.",
-     "found": "2026-12-26T20:30:00+03:00"
-    },
-    {
-     "key": "4869f825c26c",
-     "title": "Sound Healing и йога-нидра",
+     "key": "c7a9f97ca1d7",
+     "title": "Йога-нидра и звуковое путешествие",
      "date": "2026-12-27",
      "time": "19:30",
-     "place": "ТОТ Йога центр",
+     "place": "ТОТ Йога Центр (Коломенская)",
      "price": "1800–2200 ₽",
-     "link": "https://t.me/totyoga/3101",
+     "link": "https://t.me/totyoga/3106",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -439,9 +468,10 @@
      "author": "ТОТ ЙОГА ЦЕНТР",
      "author_url": "https://t.me/totyoga",
      "image": "https://piofant.github.io/pupa/img/468511ea39de2384.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "последнее в этом году",
      "keys": [
+      "c7a9f97ca1d7",
       "4869f825c26c"
      ],
      "known": null,
@@ -2624,7 +2654,8 @@
      "hot": true,
      "hot_reason": "баланс 50/50, мужские места ограничены",
      "keys": [
-      "93446a27267c"
+      "93446a27267c",
+      "a46ec80bb6be"
      ],
      "known": null,
      "about": "Тактильная вечеринка: сенсориум при свечах, массаж, ваксплей и тактильные практики. Участвуют мастера.",
@@ -4027,6 +4058,33 @@
      "found": "2026-12-23T12:30:02+03:00"
     },
     {
+     "key": "f4d147993f07",
+     "title": "Спектакль «Чисто женское убийство»",
+     "date": "2027-01-10",
+     "time": "19:30",
+     "place": "Театр-студия «Дом-А», Ораниенбаумская ул., 27, БЦ «Печатный двор», 3 этаж, офис 308",
+     "price": "бесплатно",
+     "link": "https://festival-eve-2019.timepad.ru/event/4379293/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://festival-eve-2019.timepad.ru/event/4379293/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр студия \"Дом-А\"",
+     "author_url": "https://festival-eve-2019.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/6d9c4abe2ce7ef92.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f4d147993f07"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T16:30:00+03:00"
+    },
+    {
      "key": "6c1e7c1d4ef5",
      "title": "Рождественский концерт-лекция (перенос)",
      "date": "2027-01-11",
@@ -4608,6 +4666,33 @@
      "known": null,
      "about": "Сольная программа Дмитрия Бозина, актёра театра «Модерн» и режиссёра: фрагменты поэтических произведений в его исполнении.",
      "found": "2026-12-03T08:30:00+03:00"
+    },
+    {
+     "key": "f3585e95dd4c",
+     "title": "Премьера «О времена! О нравы!»",
+     "date": "2027-01-17",
+     "time": "19:30",
+     "place": "Театр-студия «Дом-А», Ораниенбаумская ул., 27, БЦ «Печатный двор», 3 этаж, офис 308",
+     "price": "бесплатно",
+     "link": "https://festival-eve-2019.timepad.ru/event/4379295/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://festival-eve-2019.timepad.ru/event/4379295/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр студия \"Дом-А\"",
+     "author_url": "https://festival-eve-2019.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/59e45a11cba9157f.jpg",
+     "hot": true,
+     "hot_reason": "премьера спектакля",
+     "keys": [
+      "f3585e95dd4c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T16:30:00+03:00"
     },
     {
      "key": "088bb9ba78ca",
@@ -5990,8 +6075,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-27T12:30:02+03:00",
-     "events": 101,
+     "last_post": "2026-12-27T16:30:00+03:00",
+     "events": 103,
      "cats": [
       "watch",
       "craft",
@@ -6006,7 +6091,7 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-26T19:27:33+03:00",
+     "last_post": "2026-12-27T12:57:31+03:00",
      "events": 19,
      "cats": [
       "body",
@@ -6018,10 +6103,24 @@
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
+     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "username": "cuddlepiter",
+     "kind": "folder",
+     "last_post": "2026-12-27T15:46:50+03:00",
+     "events": 12,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
+     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
+    },
+    {
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-26T16:49:18+03:00",
+     "last_post": "2026-12-27T13:49:35+03:00",
      "events": 12,
      "cats": [
       "watch",
@@ -6032,20 +6131,6 @@
      "known": null,
      "about": "༺ Первый коливинг в России • event зал ✧ • здесь можно жить • вечеринки @partytriglinki • мы в Ереване @triglinkiyerevan • проживание @kmlskh Рузовская, 21",
      "image": "https://piofant.github.io/pupa/img/ef9a972c1339937a.jpg"
-    },
-    {
-     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "username": "cuddlepiter",
-     "kind": "folder",
-     "last_post": "2026-12-26T23:16:39+03:00",
-     "events": 11,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
-     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
      "title": "Точка Импро",
@@ -6080,7 +6165,7 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-26T16:45:33+03:00",
+     "last_post": "2026-12-27T16:15:04+03:00",
      "events": 8,
      "cats": [
       "watch",
@@ -6095,7 +6180,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-27T09:50:15+03:00",
+     "last_post": "2026-12-27T15:16:45+03:00",
      "events": 8,
      "cats": [
       "body",
@@ -6322,7 +6407,7 @@
      "title": "Открытый Диктофон | Open mic & Jam",
      "username": "opendiktofon",
      "kind": "extra",
-     "last_post": "2026-12-26T18:28:34+03:00",
+     "last_post": "2026-12-27T15:23:56+03:00",
      "events": 1,
      "cats": [
       "music",
@@ -6467,7 +6552,7 @@
      "title": "OWG Youth",
      "username": "owgyouth",
      "kind": "folder",
-     "last_post": "2026-12-27T10:04:58+03:00",
+     "last_post": "2026-12-27T13:55:36+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6767,7 +6852,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-24T19:41:12+03:00",
+     "last_post": "2026-12-27T15:20:36+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
