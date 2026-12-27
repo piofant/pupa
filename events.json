@@ -1858,6 +1858,32 @@
      "found": "2026-12-23T16:30:00+03:00"
     },
     {
+     "key": "f091ba51c73c",
+     "title": "Открытое занятие по актёрскому мастерству",
+     "date": "2026-12-29",
+     "time": "19:00",
+     "place": "Санкт-Петербург, ул. Кирочная, 1",
+     "price": "бесплатно",
+     "link": "https://teatralnaya-studiya-f6.timepad.ru/event/4379087/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatralnaya-studiya-f6.timepad.ru/event/4379087/",
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театральная студия \"Театр для жизни\"",
+     "author_url": "https://teatralnaya-studiya-f6.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/ee6d9026767bc443.jpg",
+     "hot": true,
+     "hot_reason": "открытое занятие, последнее в году",
+     "keys": [
+      "f091ba51c73c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T12:30:02+03:00"
+    },
+    {
      "key": "b447b4b419a2",
      "title": "Макраме: новогодняя игрушка",
      "date": "2026-12-29",
@@ -1910,6 +1936,32 @@
      "found": "2026-11-28T12:30:01+03:00"
     },
     {
+     "key": "4d22550a4be4",
+     "title": "Жаркий пилатес с Сашей Большаковой",
+     "date": "2026-12-30",
+     "time": "18:00",
+     "place": "ТОТ ЙОГА ЦЕНТР, Сенная",
+     "price": null,
+     "link": "https://t.me/totyoga/3105",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "ТОТ ЙОГА ЦЕНТР",
+     "author_url": "https://t.me/totyoga",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4d22550a4be4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T12:30:02+03:00"
+    },
+    {
      "key": "0249891cc452",
      "title": "Классическая обнимательная встреча",
      "date": "2026-12-30",
@@ -1936,6 +1988,33 @@
      "known": null,
      "about": "Классическая обнимательная встреча: про тепло, нежность, заботу и бережный тактильный контакт. Формат подходит новичкам.",
      "found": "2026-11-25T16:30:12+03:00"
+    },
+    {
+     "key": "e7e1f9d985d3",
+     "title": "Хатха-йога с Полиной Ветровой",
+     "date": "2026-12-30",
+     "time": "19:00",
+     "place": "ТОТ ЙОГА ЦЕНТР, Сенная",
+     "price": null,
+     "link": "https://t.me/totyoga/3105",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "ТОТ ЙОГА ЦЕНТР",
+     "author_url": "https://t.me/totyoga",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e7e1f9d985d3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T12:30:02+03:00"
     },
     {
      "key": "ec84ae39fc7d",
@@ -2074,6 +2153,58 @@
      "known": null,
      "about": "Мастер-класс по созданию ёлочных игрушек из пушистой синельной проволоки. Участники делают оригинальные украшения для праздничного декора или в подарок.",
      "found": "2026-11-27T16:30:03+03:00"
+    },
+    {
+     "key": "ad4d2a99527c",
+     "title": "Новогодний бикрам вдвоём",
+     "date": "2026-12-31",
+     "time": "11:00",
+     "place": "ТОТ ЙОГА ЦЕНТР, Сенная",
+     "price": null,
+     "link": "https://t.me/totyoga/3105",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "ТОТ ЙОГА ЦЕНТР",
+     "author_url": "https://t.me/totyoga",
+     "image": null,
+     "hot": true,
+     "hot_reason": "новогодний формат раз в год",
+     "keys": [
+      "ad4d2a99527c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T12:30:02+03:00"
+    },
+    {
+     "key": "ffb39a028e57",
+     "title": "Сильная йога с Валерой Бражниковым",
+     "date": "2026-12-31",
+     "time": "13:00",
+     "place": "ТОТ ЙОГА ЦЕНТР, Сенная",
+     "price": null,
+     "link": "https://t.me/totyoga/3105",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "ТОТ ЙОГА ЦЕНТР",
+     "author_url": "https://t.me/totyoga",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ffb39a028e57"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T12:30:02+03:00"
     },
     {
      "key": "ad271a7289b4",
@@ -2749,6 +2880,33 @@
      "found": "2026-12-24T08:30:01+03:00"
     },
     {
+     "key": "be948e394f74",
+     "title": "Звучи и танцуй: новогодняя встреча",
+     "date": "2027-01-04",
+     "time": "15:00",
+     "place": "Санкт-Петербург, Маяки, 13 Линия ВО, 64/39",
+     "price": "500–900 ₽",
+     "link": "https://mounavocalschool.timepad.ru/event/4378671/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mounavocalschool.timepad.ru/event/4378671/",
+     "cats": [
+      "music",
+      "dance"
+     ],
+     "adult": false,
+     "author": "Mouna_vocal_school",
+     "author_url": "https://mounavocalschool.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/5f0d3a74cf83b8bd.jpg",
+     "hot": true,
+     "hot_reason": "разовая новогодняя встреча",
+     "keys": [
+      "be948e394f74"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T12:30:02+03:00"
+    },
+    {
      "key": "ef36692212f8",
      "title": "Мастерская коллажей",
      "date": "2027-01-04",
@@ -2881,6 +3039,33 @@
      "known": null,
      "about": "Двухдневный тренинг по импровизации в формате Spokane с Алексом Микеровым: построение сцены, быстрая реакция, игры внутри длинной формы, умение слушать, создание персонажей и неожиданных поворотов.",
      "found": "2026-12-24T08:30:01+03:00"
+    },
+    {
+     "key": "ea25e544cc9d",
+     "title": "Спектакль «Снился мне сад»",
+     "date": "2027-01-05",
+     "time": "19:30",
+     "place": "Малый зал ДК им. Газа, пр. Стачек, 72",
+     "price": "бесплатно",
+     "link": "https://teatr-tdi.timepad.ru/event/4379141/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://teatr-tdi.timepad.ru/event/4379141/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Театр Драматических Импровизаций",
+     "author_url": "https://teatr-tdi.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/2753640fb4d67326.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ea25e544cc9d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T12:30:02+03:00"
     },
     {
      "key": "3441d5d9b0b8",
@@ -3409,6 +3594,32 @@
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
+     "key": "5682455cb9a0",
+     "title": "Мастер-класс «Млечный Путь над лесом»",
+     "date": "2027-01-08",
+     "time": "18:00",
+     "place": "Библиотека «Космос», ул. Типанова, 27/39",
+     "price": "бесплатно",
+     "link": "https://biblioteka-kosmos-event.timepad.ru/event/4303185/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-kosmos-event.timepad.ru/event/4303185/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека «Космос»",
+     "author_url": "https://biblioteka-kosmos-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/243a144f51eadbdc.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5682455cb9a0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T12:30:02+03:00"
+    },
+    {
      "key": "46d0ba99fa15",
      "title": "Спектакль «Моя мать Марлен Дитрих»",
      "date": "2027-01-08",
@@ -3520,6 +3731,33 @@
      "known": null,
      "about": "Рождественский концерт группы «Утро Большого Города». Прозвучат песни о вере, любви и надежде, известные и новые, которые исполнят впервые. Церковное мероприятие, вход свободный.",
      "found": "2026-12-14T16:30:00+03:00"
+    },
+    {
+     "key": "a3c7f2e5cbd1",
+     "title": "Квартирник Darjala: вечер песен",
+     "date": "2027-01-09",
+     "time": "19:30",
+     "place": "Дом 44, Московский пр. 57 Г",
+     "price": "донейшн",
+     "link": "https://t.me/o_dom44news/190",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Дом 44 | События",
+     "author_url": "https://t.me/o_dom44news",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a3c7f2e5cbd1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T12:30:02+03:00"
     },
     {
      "key": "0a8d4be73dfe",
@@ -4159,6 +4397,32 @@
      "known": null,
      "about": "Мастер-класс по созданию интерьерной объёмной миниатюры с ангелом в святочные дни. Участники вспоминают историю праздника и делают свою работу.",
      "found": "2026-12-17T16:30:13+03:00"
+    },
+    {
+     "key": "332ef3f3831b",
+     "title": "Зимняя открытка: акварель",
+     "date": "2027-01-15",
+     "time": "18:00",
+     "place": "Библиотека «Космос», ул. Типанова, 27/39",
+     "price": "бесплатно",
+     "link": "https://biblioteka-kosmos-event.timepad.ru/event/4303264/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://biblioteka-kosmos-event.timepad.ru/event/4303264/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека «Космос»",
+     "author_url": "https://biblioteka-kosmos-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/16ec58c202aa1a97.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "332ef3f3831b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T12:30:02+03:00"
     },
     {
      "key": "55d36bd044a2",
@@ -5726,8 +5990,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-27T08:30:01+03:00",
-     "events": 96,
+     "last_post": "2026-12-27T12:30:02+03:00",
+     "events": 101,
      "cats": [
       "watch",
       "craft",
@@ -5828,6 +6092,21 @@
      "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
     },
     {
+     "title": "ТОТ ЙОГА ЦЕНТР",
+     "username": "totyoga",
+     "kind": "extra",
+     "last_post": "2026-12-27T09:50:15+03:00",
+     "events": 8,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
+     "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
+    },
+    {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
@@ -5863,7 +6142,7 @@
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
-     "last_post": "2026-12-26T13:34:29+03:00",
+     "last_post": "2026-12-27T10:02:04+03:00",
      "events": 5,
      "cats": [
       "watch"
@@ -5893,7 +6172,7 @@
      "title": "Канал Just Friends коммьюнити",
      "username": "jf_festival",
      "kind": "folder",
-     "last_post": "2026-12-25T13:21:05+03:00",
+     "last_post": "2026-12-27T12:15:13+03:00",
      "events": 4,
      "cats": [
       "body",
@@ -5905,23 +6184,6 @@
      "known": null,
      "about": "Канал комьюнити тревэл-энтузиастов, цифровых кочевников и просто ценителей природы, саморазвития и глубоких связей — с сердцем в Петербурге ❤️ Just Friends Fest (СПб,мир); Коливинг на Саперном (СПб) https://jf-fest.ru/winter_2027 пиши: @jf_fest_admin",
      "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
-    },
-    {
-     "title": "ТОТ ЙОГА ЦЕНТР",
-     "username": "totyoga",
-     "kind": "extra",
-     "last_post": "2026-12-26T19:07:56+03:00",
-     "events": 4,
-     "cats": [
-      "calm",
-      "body",
-      "music",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
-     "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
     },
     {
      "title": "Play.Event - общение и саморазвитие",
@@ -5968,6 +6230,21 @@
      "known": null,
      "about": "Мой путь: https://t.me/sacredjam/3528 Междисциплинарный джем Синтез всех видов искусств через настоящий момент Ремонтники реальности забыли что они ремонтники и у них украли инструменты. Им нужно вспомнить кто они, найти свои инструменты и заняться делом",
      "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
+    },
+    {
+     "title": "Дом 44 | События",
+     "username": "o_dom44news",
+     "kind": "extra",
+     "last_post": "2026-12-27T10:09:21+03:00",
+     "events": 2,
+     "cats": [
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "• адрес - Московский проспект 57 Г, Санкт-Петербург музыка > концерты > квартирники > творческие мк › занятия вокалом, перкуссией, традиционным ансамблевым пением по всем вопросам: @bu_ba_ju",
+     "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
     },
     {
      "title": "aleksun_days (Тропа)",
@@ -6028,20 +6305,6 @@
      "image": "https://piofant.github.io/pupa/img/2672203dbc202e97.jpg"
     },
     {
-     "title": "Дом 44 | События",
-     "username": "o_dom44news",
-     "kind": "extra",
-     "last_post": "2026-12-13T13:46:23+03:00",
-     "events": 1,
-     "cats": [
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "• адрес - Московский проспект 57 Г, Санкт-Петербург музыка > концерты > квартирники > творческие мк › занятия вокалом, перкуссией, традиционным ансамблевым пением по всем вопросам: @bu_ba_ju",
-     "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
-    },
-    {
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
@@ -6089,7 +6352,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-26T14:32:38+03:00",
+     "last_post": "2026-12-27T11:33:36+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -6204,7 +6467,7 @@
      "title": "OWG Youth",
      "username": "owgyouth",
      "kind": "folder",
-     "last_post": "2026-12-26T14:44:15+03:00",
+     "last_post": "2026-12-27T10:04:58+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
