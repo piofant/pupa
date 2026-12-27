@@ -7198,13 +7198,13 @@
      "found": "2026-12-09T16:45:09+03:00"
     },
     {
-     "key": "7ec0b71bef2d",
+     "key": "769be86fbc27",
      "title": "Новогоднее шоу кабаре «Сказки на ночь»",
      "date": "2026-12-27",
      "time": null,
-     "place": null,
+     "place": "Дом винтажной музыки, Нижняя сцена",
      "price": null,
-     "link": "https://t.me/house_of_vintagemusic/7324",
+     "link": "https://t.me/house_of_vintagemusic/7353",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -7218,6 +7218,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "769be86fbc27",
       "7ec0b71bef2d"
      ],
      "known": null,
@@ -7987,6 +7988,32 @@
      "known": null,
      "about": "Творческая съёмка для фотографов, моделей и бьюти-мастеров в лофте по готовой концепции: много гирлянд, напитки и перекус. Участников от 15 до 25, работа над портфолио.",
      "found": "2026-12-20T12:45:00+03:00"
+    },
+    {
+     "key": "6c14c5194759",
+     "title": "Мастер-класс по керамике и живописи в Ллоке",
+     "date": "2026-12-27",
+     "time": "18:00",
+     "place": "Москва, ул. Нелидовская, 8, студия Ллока",
+     "price": "бесплатно",
+     "link": "https://lloka-event.timepad.ru/event/4379303/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://lloka-event.timepad.ru/event/4379303/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Ллока",
+     "author_url": "https://lloka-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/5a7d93f7fe2611d5.jpg",
+     "hot": true,
+     "hot_reason": "открытие филиала студии, разовый мастер-класс",
+     "keys": [
+      "6c14c5194759"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-27T16:45:08+03:00"
     },
     {
      "key": "fb6a906f9f7a",
@@ -9189,27 +9216,28 @@
      "found": "2026-12-11T20:45:08+03:00"
     },
     {
-     "key": "c79699d11bef",
-     "title": "Зимний КИ-фестиваль под Москвой",
+     "key": "c94daa6d6758",
+     "title": "Контактные Каникулы — новогодний фестиваль КИ",
      "date": "2027-01-03",
-     "time": null,
-     "place": "под Москвой",
+     "time": "19:00",
+     "place": "Загородная база за ЦКАД, главный трёхэтажный корпус",
      "price": null,
      "link": "https://t.me/cimsk/7568",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "dance",
-      "watch",
-      "calm"
+      "calm",
+      "watch"
      ],
      "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
+     "author": "Контактные Каникулы — фестиваль КИ (чат)",
+     "author_url": "https://t.me/contactfestival",
      "image": "https://piofant.github.io/pupa/img/fd68c2a203425635.jpg",
      "hot": true,
-     "hot_reason": "зимний фестиваль раз в год",
+     "hot_reason": "выездной фестиваль раз в год",
      "keys": [
+      "c94daa6d6758",
       "c79699d11bef",
       "890f912b94d9",
       "9332fa91a960",
@@ -9218,7 +9246,7 @@
       "64142e30a1b3"
      ],
      "known": null,
-     "about": null,
+     "about": "Новогодний фестиваль контактной импровизации на природе: танцы, общение и отдых. Заезд и регистрация в главном корпусе, размещение в коттеджах.",
      "found": "2026-11-19T16:45:08+03:00"
     },
     {
@@ -9667,7 +9695,8 @@
      "keys": [
       "cbb2735c30bc",
       "ede09e9d5c42",
-      "b82dff3163a7"
+      "b82dff3163a7",
+      "3b183b2f744e"
      ],
      "known": null,
      "about": "Ночная вечеринка в стиле киберпанка: взаимодействие с марионетками, битва на машинах любви, кибер-дуэли, огненные и электропрактики, костюмы из изоленты, квест «Плохая кукла», танцпол с Alex U.",
@@ -13181,8 +13210,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-27T12:45:00+03:00",
-     "events": 160,
+     "last_post": "2026-12-27T16:45:08+03:00",
+     "events": 161,
      "cats": [
       "watch",
       "craft",
@@ -13212,7 +13241,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-26T16:42:07+03:00",
+     "last_post": "2026-12-27T13:59:07+03:00",
      "events": 14,
      "cats": [
       "watch",
@@ -13256,7 +13285,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-27T12:01:05+03:00",
+     "last_post": "2026-12-27T16:00:57+03:00",
      "events": 4,
      "cats": [
       "body",
@@ -13303,7 +13332,7 @@
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-26T21:58:06+03:00",
+     "last_post": "2026-12-27T14:03:41+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -13441,7 +13470,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-24T19:41:12+03:00",
+     "last_post": "2026-12-27T15:20:36+03:00",
      "events": 1,
      "cats": [
       "circles",
@@ -13564,7 +13593,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-26T19:10:01+03:00",
+     "last_post": "2026-12-27T13:06:37+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
