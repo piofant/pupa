@@ -224,6 +224,32 @@
      "found": "2026-12-19T12:30:14+03:00"
     },
     {
+     "key": "d2ef54f04c6b",
+     "title": "Английский разговорный клуб в Каледонском Лесу",
+     "date": "2026-12-28",
+     "time": "19:00",
+     "place": "Каледонский Лес, малый зал",
+     "price": "донейшн",
+     "link": "https://t.me/kl_les/5654",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Каледонский Лес",
+     "author_url": "https://t.me/kl_les",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d2ef54f04c6b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T16:30:01+03:00"
+    },
+    {
      "key": "0d8c67e8ad77",
      "title": "Вечер заботы о мужчинах. Предновогодний",
      "date": "2026-12-28",
@@ -329,27 +355,27 @@
      "found": "2026-12-09T16:30:00+03:00"
     },
     {
-     "key": "f3fe9260c5fe",
-     "title": "Новогодняя тантра с Аруном",
+     "key": "053d3ada98f9",
+     "title": "Новогодняя тантра с Аруном и экстатик",
      "date": "2026-12-29",
      "time": "18:00",
-     "place": "пространство «Обними», Конюшенная пл. 2В",
+     "place": "Пространство «Обними», Конюшенная площадь, 2В, помещение 27",
      "price": "2000 ₽",
-     "link": "https://t.me/tantratime_spb/1924",
+     "link": "https://t.me/lifeisecstatic/5897",
      "source": "Пост в канале",
      "signup_url": "https://deeptantra.ru/lessons",
      "cats": [
-      "body",
       "dance",
-      "circles"
+      "body"
      ],
      "adult": true,
-     "author": "TANTRA🤍TIME | Санкт-Петербург",
-     "author_url": "https://t.me/tantratime_spb",
+     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
+     "author_url": "https://t.me/lifeisecstatic",
      "image": "https://piofant.github.io/pupa/img/8a35f80a0aca12d6.jpg",
      "hot": true,
-     "hot_reason": "новогодний выпуск тантры",
+     "hot_reason": "новогодняя тантра раз в год",
      "keys": [
+      "053d3ada98f9",
       "f3fe9260c5fe"
      ],
      "known": null,
@@ -1421,12 +1447,13 @@
      "author": "SensCafe 18+",
      "author_url": "https://t.me/sensualcafe",
      "image": "https://piofant.github.io/pupa/img/17895a1a432664aa.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "разовый новогодний формат",
      "keys": [
       "66ac42bde59d",
       "0ff86a5f57e7",
-      "cc5f98e245fa"
+      "cc5f98e245fa",
+      "9e04fae368de"
      ],
      "known": null,
      "about": "Участники делятся смешными и неловкими историями из сферы секс-позитива, обсуждают прошедший 2026 год и планы на следующий. Подаются угощения.",
@@ -2501,7 +2528,8 @@
      "hot_reason": "",
      "keys": [
       "eb15b0680341",
-      "c7aab295906b"
+      "c7aab295906b",
+      "39639cd845fa"
      ],
      "known": null,
      "about": null,
@@ -2745,27 +2773,28 @@
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
-     "key": "759a8d7f11e2",
+     "key": "b1fe0a16d2a2",
      "title": "Рождественская экстатичная поэзия",
      "date": "2027-01-09",
      "time": "17:30",
-     "place": null,
+     "place": "ВСМЫСЛЕ, Санкт-Петербург",
      "price": null,
-     "link": "https://t.me/lifeisecstatic/5828",
+     "link": "https://t.me/ecstaticeventsspb/351",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "circles",
-      "watch",
-      "music"
+      "music",
+      "watch"
      ],
      "adult": false,
-     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
-     "author_url": "https://t.me/lifeisecstatic",
+     "author": "Ecstatic Events SPb",
+     "author_url": "https://t.me/ecstaticeventsspb",
      "image": "https://piofant.github.io/pupa/img/976b3768e8c0da33.jpg",
      "hot": true,
-     "hot_reason": "для выступающих 5 мест",
+     "hot_reason": "первая поэзия 2027 года",
      "keys": [
+      "b1fe0a16d2a2",
       "759a8d7f11e2",
       "aaaee1ef73f4",
       "c18697e3dc39",
@@ -3791,6 +3820,32 @@
      "found": "2026-12-27T20:30:11+03:00"
     },
     {
+     "key": "f6ab335dfa5d",
+     "title": "Мастер-класс: блокнот в стиле Луис Кармен",
+     "date": "2027-01-16",
+     "time": "14:00",
+     "place": "Surf Coffee x CHIZHIK, ул. Пестеля, 13-15",
+     "price": "2200 ₽",
+     "link": "https://unostoriacommunity.timepad.ru/event/4378246/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://unostoriacommunity.timepad.ru/event/4378246/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "одна.история",
+     "author_url": "https://unostoriacommunity.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/cb2edc8021a71790.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f6ab335dfa5d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T16:30:01+03:00"
+    },
+    {
      "key": "afe33404404a",
      "title": "Мастер-класс «Зимний лес в коробочке»",
      "date": "2027-01-16",
@@ -4719,6 +4774,33 @@
      "found": "2026-12-10T08:30:00+03:00"
     },
     {
+     "key": "35130f3dad05",
+     "title": "Творческая мастерская «Вышивки»",
+     "date": "2027-01-24",
+     "time": "12:30",
+     "place": "«Севкабель Порт», Кожевенная линия 40д, Студия 42",
+     "price": "бесплатно",
+     "link": "https://line-lib.timepad.ru/event/4381495/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://line-lib.timepad.ru/event/4381495/",
+     "cats": [
+      "craft",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Библиотека имени Маяковского в «Севкабель Порту»",
+     "author_url": "https://line-lib.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/f2d405e82fb4d1e2.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "35130f3dad05"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T16:30:01+03:00"
+    },
+    {
      "key": "a4c2509ebc07",
      "title": "Мастер-класс по интерьерной съёмке на телефон",
      "date": "2027-01-26",
@@ -5331,8 +5413,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-28T12:30:10+03:00",
-     "events": 91,
+     "last_post": "2026-12-28T16:30:01+03:00",
+     "events": 93,
      "cats": [
       "watch",
       "craft",
@@ -5347,7 +5429,7 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-28T10:20:27+03:00",
+     "last_post": "2026-12-28T13:39:19+03:00",
      "events": 19,
      "cats": [
       "body",
@@ -5435,13 +5517,13 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-28T11:53:08+03:00",
+     "last_post": "2026-12-28T16:28:24+03:00",
      "events": 4,
      "cats": [
       "dance",
+      "body",
       "calm",
-      "circles",
-      "body"
+      "circles"
      ],
      "adult": false,
      "known": null,
@@ -5482,7 +5564,7 @@
      "title": "Play.Event - общение и саморазвитие",
      "username": "play_events",
      "kind": "folder",
-     "last_post": "2026-12-26T22:11:02+03:00",
+     "last_post": "2026-12-28T16:15:49+03:00",
      "events": 3,
      "cats": [
       "circles",
@@ -5492,23 +5574,6 @@
      "known": null,
      "about": "Экосистема игровых развивающих мероприятий в разных городах России. Чаты сообщества Play.Event: @playevent_chat Менеджер: @playevent_manager",
      "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
-    },
-    {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
-     "kind": "extra",
-     "last_post": "2026-12-25T12:00:00+03:00",
-     "events": 3,
-     "cats": [
-      "body",
-      "calm",
-      "dance",
-      "circles"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
-     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "Импров+",
@@ -5529,7 +5594,7 @@
      "title": "Канал Just Friends коммьюнити",
      "username": "jf_festival",
      "kind": "folder",
-     "last_post": "2026-12-27T12:15:13+03:00",
+     "last_post": "2026-12-28T16:06:09+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -5560,7 +5625,7 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-26T17:32:51+03:00",
+     "last_post": "2026-12-28T13:27:47+03:00",
      "events": 2,
      "cats": [
       "dance",
@@ -5571,6 +5636,52 @@
      "known": null,
      "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
      "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
+    },
+    {
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
+     "kind": "extra",
+     "last_post": "2026-12-25T12:00:00+03:00",
+     "events": 2,
+     "cats": [
+      "calm",
+      "body"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
+    },
+    {
+     "title": "Каледонский Лес",
+     "username": "kl_les",
+     "kind": "folder",
+     "last_post": "2026-12-28T13:04:13+03:00",
+     "events": 2,
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
+     "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
+    },
+    {
+     "title": "Ecstatic Events SPb",
+     "username": "ecstaticeventsspb",
+     "kind": "extra",
+     "last_post": "2026-12-28T15:06:41+03:00",
+     "events": 1,
+     "cats": [
+      "circles",
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Афиша событий Санкт-Петербурга по темам йоги, свободного танца (экстатик данс, ecstatic dance), тантры, и всё, что с этим связано.",
+     "image": "https://piofant.github.io/pupa/img/f95438ad4a81a399.jpg"
     },
     {
      "title": "Improv Life",
@@ -5606,7 +5717,7 @@
      "title": "Massage Band",
      "username": "sensmassagemasters",
      "kind": "folder",
-     "last_post": "2026-12-27T19:01:18+03:00",
+     "last_post": "2026-12-28T14:31:16+03:00",
      "events": 1,
      "cats": [
       "body"
@@ -5620,7 +5731,7 @@
      "title": "Sacred Jam — междисциплинарный джем",
      "username": "sacredjam",
      "kind": "extra",
-     "last_post": "2026-12-28T00:26:35+03:00",
+     "last_post": "2026-12-28T16:09:50+03:00",
      "events": 1,
      "cats": [
       "dance",
@@ -5646,20 +5757,6 @@
      "known": null,
      "about": "• адрес - Московский проспект 57 Г, Санкт-Петербург музыка > концерты > квартирники > творческие мк › занятия вокалом, перкуссией, традиционным ансамблевым пением по всем вопросам: @bu_ba_ju",
      "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
-    },
-    {
-     "title": "Каледонский Лес",
-     "username": "kl_les",
-     "kind": "folder",
-     "last_post": "2026-12-27T21:55:58+03:00",
-     "events": 1,
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
-     "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
     },
     {
      "title": "Церковь Большого Города («Слово Жизни») СПб",
@@ -5725,18 +5822,6 @@
      "known": null,
      "about": "🗓 26 июля — 1 августа 📍 СПб Трансляции шоу: @mediabrif Сайт: bestimprov.ru VK: vk.ru/bestimprov Нельзяграм: bestimprov Для связи: @Goblegoble Чат участников: @brif2026",
      "image": "https://piofant.github.io/pupa/img/595b43dbddc92845.jpg"
-    },
-    {
-     "title": "Ecstatic Events SPb",
-     "username": "ecstaticeventsspb",
-     "kind": "extra",
-     "last_post": "2026-12-25T14:38:11+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Афиша событий Санкт-Петербурга по темам йоги, свободного танца (экстатик данс, ecstatic dance), тантры, и всё, что с этим связано.",
-     "image": "https://piofant.github.io/pupa/img/f95438ad4a81a399.jpg"
     },
     {
      "title": "Feel it | Почувствуй",
