@@ -6607,6 +6607,32 @@
      "found": "2026-12-04T16:45:00+03:00"
     },
     {
+     "key": "c6a8686de015",
+     "title": "Вязание квадратов для пледов на Таганке",
+     "date": "2026-12-29",
+     "time": "12:00",
+     "place": "Нижняя Радищевская, д10 стр3, библиотека Дома русского зарубежья",
+     "price": "бесплатно",
+     "link": "https://yutka.timepad.ru/event/4379718/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://yutka.timepad.ru/event/4379718/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Благотворительный фонд «Лавка радостей»",
+     "author_url": "https://yutka.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/492688902d406055.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c6a8686de015"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:45:02+03:00"
+    },
+    {
      "key": "8c2dc333df65",
      "title": "Трансформационная игра Лила",
      "date": "2026-12-29",
@@ -6762,6 +6788,32 @@
      "known": null,
      "about": "Предновогодняя встреча КМС-обни с минимумом упражнений, 4 часа. Для тех, кто хотя бы раз был на классических обнимательных встречах.",
      "found": "2026-11-30T12:45:00+03:00"
+    },
+    {
+     "key": "4fab350a3fae",
+     "title": "PRE PARTY в Bizarre",
+     "date": "2026-12-30",
+     "time": null,
+     "place": "Свингер-клуб Bizarre, Ленинская Слобода 19к2",
+     "price": null,
+     "link": "https://t.me/shibarish/5017",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "18+ Канал Шибаришной",
+     "author_url": "https://t.me/shibarish",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4fab350a3fae"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:45:02+03:00"
     },
     {
      "key": "4fc75266d80c",
@@ -6998,7 +7050,8 @@
      "keys": [
       "c6c52ca7d2f5",
       "9dcc4724b2ce",
-      "4d85a9dbab95"
+      "4d85a9dbab95",
+      "5f429d33cf2e"
      ],
      "known": null,
      "about": null,
@@ -7389,6 +7442,32 @@
      "found": "2026-12-15T12:45:00+03:00"
     },
     {
+     "key": "3072b2258dbc",
+     "title": "Роспись стен в Социальном доме «Обручевский»",
+     "date": "2027-01-03",
+     "time": "13:00",
+     "place": "Москва, ул. Обручева, 28, корп. 4, стр. 1",
+     "price": "бесплатно",
+     "link": "https://funkoridor.timepad.ru/event/4379532/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://funkoridor.timepad.ru/event/4379532/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волонтерский арт-проект «Весёлый Коридор» Ассоциации СВОД",
+     "author_url": "https://funkoridor.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/9e13aa50ca204cc9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3072b2258dbc"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:45:02+03:00"
+    },
+    {
      "key": "d3a4fbf52605",
      "title": "Новогодняя вечеринка свободных практик",
      "date": "2027-01-04",
@@ -7680,6 +7759,32 @@
      "found": "2026-12-17T16:45:00+03:00"
     },
     {
+     "key": "7ea698610745",
+     "title": "Роспись стен в детском отделении Института иммунологии",
+     "date": "2027-01-04",
+     "time": "13:00",
+     "place": "Москва, Каширское ш., д. 24",
+     "price": "бесплатно",
+     "link": "https://funkoridor.timepad.ru/event/4379534/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://funkoridor.timepad.ru/event/4379534/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Волонтерский арт-проект «Весёлый Коридор» Ассоциации СВОД",
+     "author_url": "https://funkoridor.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/cb4ec53b11c36293.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7ea698610745"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:45:02+03:00"
+    },
+    {
      "key": "0371dd03b11c",
      "title": "Мастерская печатной графики: рождественские открытки",
      "date": "2027-01-04",
@@ -7732,6 +7837,32 @@
      "found": "2026-12-22T16:45:03+03:00"
     },
     {
+     "key": "e5bd254c212b",
+     "title": "Стендап в баре «Чук»",
+     "date": "2027-01-04",
+     "time": "19:00",
+     "place": "Бар Чук, Староваганьковский пер, 19, стр.3",
+     "price": "бесплатно",
+     "link": "https://stendap-tsekh.timepad.ru/event/4379425/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://stendap-tsekh.timepad.ru/event/4379425/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Стендап Цех",
+     "author_url": "https://stendap-tsekh.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/653efee40e1366a0.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e5bd254c212b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:45:02+03:00"
+    },
+    {
      "key": "cbb2735c30bc",
      "title": "Киберпанк: вечеринка Шибаришной",
      "date": "2027-01-05",
@@ -7755,7 +7886,8 @@
       "cbb2735c30bc",
       "ede09e9d5c42",
       "b82dff3163a7",
-      "3b183b2f744e"
+      "3b183b2f744e",
+      "5cf7f52b830f"
      ],
      "known": null,
      "about": "Ночная вечеринка в стиле киберпанка: взаимодействие с марионетками, битва на машинах любви, кибер-дуэли, огненные и электропрактики, костюмы из изоленты, квест «Плохая кукла», танцпол с Alex U.",
@@ -8423,6 +8555,32 @@
      "known": null,
      "about": "Творческая вечеринка: знакомство, лёгкие игры на самопознание, разговор о желаниях с психологической стороны и создание карты желаний на 2027 год из готовых материалов. Игристое и угощения. Проводят психологи Эльмира и Анна.",
      "found": "2026-12-26T16:45:00+03:00"
+    },
+    {
+     "key": "6dcfc6a7437e",
+     "title": "Стендап в «Панчо Вилла»",
+     "date": "2027-01-07",
+     "time": "19:30",
+     "place": "Ул. Большая Якиманка, 52",
+     "price": "бесплатно",
+     "link": "https://stendap-tsekh.timepad.ru/event/4379427/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://stendap-tsekh.timepad.ru/event/4379427/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Стендап Цех",
+     "author_url": "https://stendap-tsekh.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/45e25901e4bec6c9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6dcfc6a7437e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:45:02+03:00"
     },
     {
      "key": "4d978037ab17",
@@ -9566,6 +9724,33 @@
      "found": "2026-12-25T08:45:00+03:00"
     },
     {
+     "key": "ab05dccaf8a2",
+     "title": "Спектакль «Урод» в FoShoo",
+     "date": "2027-01-17",
+     "time": null,
+     "place": "Театр FoShoo",
+     "price": null,
+     "link": "https://t.me/fo_shoo/1494",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "FoShoo — любительский театр",
+     "author_url": "https://t.me/fo_shoo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ab05dccaf8a2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:45:02+03:00"
+    },
+    {
      "key": "d2be48cbe9be",
      "title": "Арт-терапия: знакомство с внутренним Я",
      "date": "2027-01-17",
@@ -9673,13 +9858,13 @@
      "found": "2026-12-06T20:45:00+03:00"
     },
     {
-     "key": "eb9f24bb5273",
-     "title": "Иммерсивный спектакль «Любовь Громова»",
+     "key": "fa803b0498c0",
+     "title": "Спектакль «Любовь Громова» в FoShoo",
      "date": "2027-01-18",
      "time": null,
-     "place": null,
+     "place": "Театр FoShoo",
      "price": null,
-     "link": "https://t.me/fo_shoo/1458",
+     "link": "https://t.me/fo_shoo/1494",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -9693,6 +9878,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "fa803b0498c0",
       "eb9f24bb5273"
      ],
      "known": null,
@@ -10361,6 +10547,33 @@
      "found": "2026-12-26T16:45:00+03:00"
     },
     {
+     "key": "c1edc39bd1d9",
+     "title": "Спектакль «Микрополь» в FoShoo",
+     "date": "2027-01-23",
+     "time": null,
+     "place": "Театр FoShoo",
+     "price": null,
+     "link": "https://t.me/fo_shoo/1494",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "FoShoo — любительский театр",
+     "author_url": "https://t.me/fo_shoo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c1edc39bd1d9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:45:02+03:00"
+    },
+    {
      "key": "0946eff5c600",
      "title": "«Тёплая йога»: дыхание и управление стрессом",
      "date": "2027-01-23",
@@ -10570,6 +10783,33 @@
      "known": null,
      "about": "Кис-обни ведёт Лера, для опытных обниматоров. Нежность, романтика и флирт, деликатное исследование чувственности. Правила свободнее классических: разрешены деликатные поцелуи.",
      "found": "2026-12-25T08:45:00+03:00"
+    },
+    {
+     "key": "9f8345d10cb9",
+     "title": "Спектакль «Микрополь» в FoShoo",
+     "date": "2027-01-24",
+     "time": null,
+     "place": "Театр FoShoo",
+     "price": null,
+     "link": "https://t.me/fo_shoo/1494",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "FoShoo — любительский театр",
+     "author_url": "https://t.me/fo_shoo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9f8345d10cb9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:45:02+03:00"
     },
     {
      "key": "69a1ebd13737",
@@ -10998,6 +11238,33 @@
      "found": "2026-12-27T12:45:00+03:00"
     },
     {
+     "key": "b72cea2b888b",
+     "title": "Спектакль «Цианистый калий: с молоком или без?» в FoShoo",
+     "date": "2027-01-30",
+     "time": null,
+     "place": "Театр FoShoo",
+     "price": null,
+     "link": "https://t.me/fo_shoo/1494",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "FoShoo — любительский театр",
+     "author_url": "https://t.me/fo_shoo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b72cea2b888b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:45:02+03:00"
+    },
+    {
      "key": "bdd2b63bb983",
      "title": "Лекция про катастрофизацию и тревогу в большом городе",
      "date": "2027-01-30",
@@ -11050,13 +11317,13 @@
      "found": "2026-12-25T08:45:00+03:00"
     },
     {
-     "key": "939cbd60c6e7",
-     "title": "Иммерсивный спектакль «Любовь Громова»",
+     "key": "d41a115caff4",
+     "title": "Спектакль «Любовь Громова» в FoShoo",
      "date": "2027-01-31",
      "time": null,
-     "place": null,
+     "place": "Театр FoShoo",
      "price": null,
-     "link": "https://t.me/fo_shoo/1458",
+     "link": "https://t.me/fo_shoo/1494",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -11070,6 +11337,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "d41a115caff4",
       "939cbd60c6e7"
      ],
      "known": null,
@@ -11269,8 +11537,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-28T08:45:00+03:00",
-     "events": 130,
+     "last_post": "2026-12-28T12:45:02+03:00",
+     "events": 135,
      "cats": [
       "watch",
       "theatre",
@@ -11315,7 +11583,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-27T18:27:53+03:00",
+     "last_post": "2026-12-28T11:47:20+03:00",
      "events": 10,
      "cats": [
       "body"
@@ -11324,6 +11592,21 @@
      "known": null,
      "about": "Обнимательные встречи в Москве 🤍 ЗАПИСЬ: @obnime_msk_bot Мы в Питере: https://t.me/cuddlepiter Мы в ВК: https://vk.com/cuddle_moscow 🤍",
      "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
+    },
+    {
+     "title": "FoShoo — любительский театр",
+     "username": "fo_shoo",
+     "kind": "extra",
+     "last_post": "2026-12-28T09:38:01+03:00",
+     "events": 7,
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Театр, студия и творческое комьюнити в Москве 🫂 Под руководством актеров и педагогов Ивана Фоминова и Александра Шульгина 🎭 http://foshoo-theatre.ru 📲 foshoo.theatre — в той самой соцсети 📩 по вопросам обучения — @foshoo 📍Ленинградский пр 26к1",
+     "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
     },
     {
      "title": "Пространство Нора",
@@ -11341,26 +11624,25 @@
      "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
     },
     {
-     "title": "FoShoo — любительский театр",
-     "username": "fo_shoo",
-     "kind": "extra",
-     "last_post": "2026-12-26T22:12:54+03:00",
+     "title": "18+ Канал Шибаришной",
+     "username": "shibarish",
+     "kind": "folder",
+     "last_post": "2026-12-28T12:02:57+03:00",
      "events": 3,
      "cats": [
-      "theatre",
-      "watch",
-      "craft"
+      "body",
+      "dance"
      ],
-     "adult": false,
+     "adult": true,
      "known": null,
-     "about": "Театр, студия и творческое комьюнити в Москве 🫂 Под руководством актеров и педагогов Ивана Фоминова и Александра Шульгина 🎭 http://foshoo-theatre.ru 📲 foshoo.theatre — в той самой соцсети 📩 по вопросам обучения — @foshoo 📍Ленинградский пр 26к1",
-     "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
+     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
+     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-27T16:00:57+03:00",
+     "last_post": "2026-12-28T12:02:00+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -11370,21 +11652,6 @@
      "known": null,
      "about": "Мероприятия 18+ 💕 По вопросам размещения объявлений в канале — @adm_sram",
      "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
-    },
-    {
-     "title": "18+ Канал Шибаришной",
-     "username": "shibarish",
-     "kind": "folder",
-     "last_post": "2026-12-27T14:03:41+03:00",
-     "events": 2,
-     "cats": [
-      "body",
-      "dance"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
-     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "LeMoor Cloob инфо",
@@ -11481,7 +11748,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-27T19:57:15+03:00",
+     "last_post": "2026-12-28T10:47:48+03:00",
      "events": 1,
      "cats": [
       "circles",
@@ -11677,7 +11944,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-27T09:00:25+03:00",
+     "last_post": "2026-12-28T09:15:15+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
