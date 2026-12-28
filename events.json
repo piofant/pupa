@@ -6292,6 +6292,32 @@
      "found": "2026-12-23T12:45:08+03:00"
     },
     {
+     "key": "c4ccf9bf80b6",
+     "title": "Кинопоказ «Новый год, который так и не наступил»",
+     "date": "2026-12-28",
+     "time": "20:00",
+     "place": "Лампопо, кинорюмочная",
+     "price": null,
+     "link": "https://t.me/lampopo_bar/701",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c4ccf9bf80b6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T16:45:00+03:00"
+    },
+    {
      "key": "79ee1bf7694f",
      "title": "Концерт «Хрустальные голоса»",
      "date": "2026-12-28",
@@ -6557,6 +6583,32 @@
      "known": null,
      "about": "Группа по контактной импровизации и психологии на тему «Можно. Нельзя. Моё.» — границы. Работа с внутренним Бунтарём, здоровой агрессией, правом говорить «нет». Серия из 8 классов по 3 часа, подходит начинающим.",
      "found": "2026-11-15T23:28:44+03:00"
+    },
+    {
+     "key": "68c6070c713e",
+     "title": "Кинопоказ «Отпуск по обмену»",
+     "date": "2026-12-29",
+     "time": "19:00",
+     "place": "Лампопо, кинорюмочная",
+     "price": null,
+     "link": "https://t.me/lampopo_bar/701",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Лампопо | кинорюмочная",
+     "author_url": "https://t.me/lampopo_bar",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "68c6070c713e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T16:45:00+03:00"
     },
     {
      "key": "b65cdfca4e6e",
@@ -6901,13 +6953,13 @@
      "found": "2026-12-28T12:45:02+03:00"
     },
     {
-     "key": "4fc75266d80c",
-     "title": "Показ «Крепкого орешка» в Лампопо",
+     "key": "dfebf889d4be",
+     "title": "Кинопоказ «Крепкий орешек»",
      "date": "2026-12-30",
      "time": "20:00",
      "place": "Лампопо, кинорюмочная",
      "price": "вход свободный",
-     "link": "https://t.me/lampopo_bar/675",
+     "link": "https://t.me/lampopo_bar/701",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -6920,6 +6972,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "dfebf889d4be",
       "4fc75266d80c"
      ],
      "known": null,
@@ -11622,7 +11675,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-28T12:45:02+03:00",
+     "last_post": "2026-12-28T16:45:00+03:00",
      "events": 135,
      "cats": [
       "watch",
@@ -11653,7 +11706,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-27T20:20:07+03:00",
+     "last_post": "2026-12-28T15:39:17+03:00",
      "events": 13,
      "cats": [
       "watch",
@@ -11709,6 +11762,20 @@
      "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
     },
     {
+     "title": "Лампопо | кинорюмочная",
+     "username": "lampopo_bar",
+     "kind": "extra",
+     "last_post": "2026-12-28T15:07:27+03:00",
+     "events": 4,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
+     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
+    },
+    {
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
@@ -11753,20 +11820,6 @@
      "known": null,
      "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
      "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
-    },
-    {
-     "title": "Лампопо | кинорюмочная",
-     "username": "lampopo_bar",
-     "kind": "extra",
-     "last_post": "2026-12-27T18:33:44+03:00",
-     "events": 2,
-     "cats": [
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
-     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
      "title": "Уютное пространство",
@@ -11969,7 +12022,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-27T13:06:37+03:00",
+     "last_post": "2026-12-28T16:32:30+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
