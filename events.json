@@ -7097,7 +7097,7 @@
      "date": "2026-12-30",
      "time": "19:00",
      "place": "Obni(me) Москва",
-     "price": null,
+     "price": "2900₽",
      "link": "https://t.me/cuddle_moscow/4958",
      "source": "Пост в канале",
      "signup_url": null,
@@ -7112,7 +7112,8 @@
      "hot_reason": "нечастый формат, запись по отбору",
      "keys": [
       "5f848386b54a",
-      "8db09df3038a"
+      "8db09df3038a",
+      "b33d4f553502"
      ],
      "known": null,
      "about": "Предновогодняя встреча КМС-обни с минимумом упражнений, 4 часа. Для тех, кто хотя бы раз был на классических обнимательных встречах.",
@@ -7844,7 +7845,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "3cf5b013e809"
+      "3cf5b013e809",
+      "c4c5c97bedd8"
      ],
      "known": null,
      "about": "Вечер телесных практик для новичков и опытных: шибари, ваксплей, сенсориум, электроплей, массаж, чайная церемония, маркет. Безопасное несексуализированное пространство, правило активного согласия. Ведёт Наталка.",
@@ -8217,7 +8219,8 @@
       "ede09e9d5c42",
       "b82dff3163a7",
       "3b183b2f744e",
-      "5cf7f52b830f"
+      "5cf7f52b830f",
+      "d8a29bf2b3f2"
      ],
      "known": null,
      "about": "Ночная вечеринка в стиле киберпанка: взаимодействие с марионетками, битва на машинах любви, кибер-дуэли, огненные и электропрактики, костюмы из изоленты, квест «Плохая кукла», танцпол с Alex U.",
@@ -8780,6 +8783,33 @@
      "found": "2026-12-19T12:45:00+03:00"
     },
     {
+     "key": "794aed8a1c33",
+     "title": "Альянс: рождественский акустический концерт",
+     "date": "2027-01-07",
+     "time": null,
+     "place": "Дом винтажной музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7367",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": true,
+     "hot_reason": "концерт раз в год",
+     "keys": [
+      "794aed8a1c33"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T20:45:04+03:00"
+    },
+    {
      "key": "32ade011aed5",
      "title": "Иммерсивный аудиоспектакль «Секретный ингредиент»",
      "date": "2027-01-07",
@@ -9017,6 +9047,32 @@
      "known": null,
      "about": "Рождественский мастер-класс по росписи декоративной доски от художников Олега и Ольги Даниловых.",
      "found": "2026-12-23T12:45:08+03:00"
+    },
+    {
+     "key": "3ccad0dbad42",
+     "title": "Вечер практик в Уютном пространстве",
+     "date": "2027-01-09",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/uyutnoeprostranstvoo/832",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Уютное пространство",
+     "author_url": "https://t.me/uyutnoeprostranstvoo",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3ccad0dbad42"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T20:45:04+03:00"
     },
     {
      "key": "c4d9d3aca9c6",
@@ -10052,6 +10108,33 @@
      "known": null,
      "about": "Классические обнимательные встречи: тепло, забота и бережный тактильный контакт. Формат подходит новичкам, есть абонементы и скидки за приведённых друзей.",
      "found": "2026-12-25T08:45:00+03:00"
+    },
+    {
+     "key": "f43a5894bd9b",
+     "title": "Банка джема: фестиваль в Шотском 4.0",
+     "date": "2027-01-17",
+     "time": "18:30",
+     "place": "Бар Евгений Шотский, ул. Арбат, 6/2",
+     "price": null,
+     "link": "https://t.me/banka_jam/2035",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Банка джема",
+     "author_url": "https://t.me/banka_jam",
+     "image": null,
+     "hot": true,
+     "hot_reason": "фестиваль раз в сезон",
+     "keys": [
+      "f43a5894bd9b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T20:45:04+03:00"
     },
     {
      "key": "ab05dccaf8a2",
@@ -11867,7 +11950,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-28T16:45:00+03:00",
+     "last_post": "2026-12-28T20:45:04+03:00",
      "events": 135,
      "cats": [
       "watch",
@@ -11898,8 +11981,8 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-28T15:39:17+03:00",
-     "events": 13,
+     "last_post": "2026-12-28T19:03:40+03:00",
+     "events": 14,
      "cats": [
       "watch",
       "music"
@@ -11913,7 +11996,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-28T11:47:20+03:00",
+     "last_post": "2026-12-28T16:59:12+03:00",
      "events": 10,
      "cats": [
       "body"
@@ -11971,7 +12054,7 @@
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-28T12:02:57+03:00",
+     "last_post": "2026-12-28T18:10:48+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -11986,7 +12069,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-28T12:02:00+03:00",
+     "last_post": "2026-12-28T18:07:01+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -11996,6 +12079,21 @@
      "known": null,
      "about": "Мероприятия 18+ 💕 По вопросам размещения объявлений в канале — @adm_sram",
      "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
+    },
+    {
+     "title": "Уютное пространство",
+     "username": "uyutnoeprostranstvoo",
+     "kind": "extra",
+     "last_post": "2026-12-28T17:36:18+03:00",
+     "events": 3,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
+     "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
     },
     {
      "title": "LeMoor Cloob инфо",
@@ -12014,19 +12112,19 @@
      "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
     },
     {
-     "title": "Уютное пространство",
-     "username": "uyutnoeprostranstvoo",
+     "title": "Банка джема",
+     "username": "banka_jam",
      "kind": "extra",
-     "last_post": "2026-12-26T19:37:44+03:00",
+     "last_post": "2026-12-28T19:50:46+03:00",
      "events": 2,
      "cats": [
-      "body",
-      "calm"
+      "watch",
+      "music"
      ],
-     "adult": true,
+     "adult": false,
      "known": null,
-     "about": "Студия чувственных практик. Москва Проводим различные мероприятия! 18+ Контакты: @Natalka_l",
-     "image": "https://piofant.github.io/pupa/img/757ea220ac71ce6f.jpg"
+     "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
+     "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
     },
     {
      "title": "Postдрама — театр-школа",
@@ -12042,21 +12140,6 @@
      "known": null,
      "about": "Школа postдрама ­– Школа, в которой вы научитесь основам актерского мастерства, ораторскому искусству и пластической выразительности.",
      "image": "https://piofant.github.io/pupa/img/962686d3ba04e672.jpg"
-    },
-    {
-     "title": "Банка джема",
-     "username": "banka_jam",
-     "kind": "extra",
-     "last_post": "2026-12-24T22:47:09+03:00",
-     "events": 1,
-     "cats": [
-      "music",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Музыка - повсюду! Сообщество вк: 🎶Банка джема — https://vk.com/banka_jam; По всем вопросам @evsinaevs.",
-     "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
     },
     {
      "title": "Тактильный Дом (пространство чувственного опыта)",
@@ -12078,7 +12161,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-28T10:47:48+03:00",
+     "last_post": "2026-12-28T17:08:31+03:00",
      "events": 1,
      "cats": [
       "circles",
@@ -12178,7 +12261,7 @@
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2026-12-26T14:47:17+03:00",
+     "last_post": "2026-12-28T19:02:45+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
