@@ -86,6 +86,7 @@
       "7c5bbd31615a",
       "10dfeaba67f1",
       "bc52a86b9b8b",
+      "d2e3e73c6718",
       "16a15c92c108"
      ],
      "known": null,
@@ -369,7 +370,7 @@
       "circles",
       "body"
      ],
-     "adult": false,
+     "adult": true,
      "author": "SensCafe 18+",
      "author_url": "https://t.me/sensualcafe",
      "image": "https://piofant.github.io/pupa/img/1dc1646e728e85d6.jpg",
@@ -378,6 +379,7 @@
      "keys": [
       "c331226defcf",
       "b94bae206452",
+      "00f0dc2e7791",
       "a2affaf1394a"
      ],
      "known": null,
@@ -832,6 +834,7 @@
       "de9d5913ebe4",
       "4c0bf58f72bc",
       "d8c7f31aefff",
+      "f8edd98ffbbe",
       "a8dd69c76962"
      ],
      "known": null,
@@ -1055,7 +1058,8 @@
       "66f227007706",
       "d1cded427417",
       "c3cab837ba83",
-      "d811f9985947"
+      "d811f9985947",
+      "12d76616c7e9"
      ],
      "known": null,
      "about": null,
@@ -1253,7 +1257,8 @@
      "keys": [
       "1c75dc8d9988",
       "4df17f909b36",
-      "14204834dab8"
+      "14204834dab8",
+      "2b9b39bba981"
      ],
      "known": null,
      "about": null,
@@ -1283,7 +1288,8 @@
      "keys": [
       "ca02858db67d",
       "59e55b826130",
-      "7d922be23ad7"
+      "7d922be23ad7",
+      "f43d26cdc8c7"
      ],
      "known": null,
      "about": "Ночной показ короткометражной анимации и фильмов 18+ о телесности, сексуальности и границах. После каждого показа обсуждение с психологом Ириной Кузнецовой. Подушки и пледы, до утра.",
@@ -1419,7 +1425,8 @@
      "hot_reason": "",
      "keys": [
       "66ac42bde59d",
-      "0ff86a5f57e7"
+      "0ff86a5f57e7",
+      "cc5f98e245fa"
      ],
      "known": null,
      "about": "Участники делятся смешными и неловкими историями из сферы секс-позитива, обсуждают прошедший 2026 год и планы на следующий. Подаются угощения.",
@@ -1447,7 +1454,8 @@
      "keys": [
       "93446a27267c",
       "a46ec80bb6be",
-      "3d28fd035da1"
+      "3d28fd035da1",
+      "0959f324d62e"
      ],
      "known": null,
      "about": "Тактильная вечеринка: сенсориум при свечах, массаж, ваксплей и тактильные практики. Участвуют мастера.",
@@ -1644,6 +1652,7 @@
      "keys": [
       "d7ec8081a037",
       "a7c1b991f1b5",
+      "a89c5456306f",
       "f4e97d069394"
      ],
      "known": null,
@@ -1840,6 +1849,32 @@
      "found": "2026-12-07T20:30:00+03:00"
     },
     {
+     "key": "36bc412a39ac",
+     "title": "Стендап-разгоны с Галиной Подкопаевой",
+     "date": "2027-01-05",
+     "time": "13:00",
+     "place": "Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5674",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "36bc412a39ac"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
      "key": "29a18fe135e2",
      "title": "Тренинг по импровизации Spokane с Алексом Микеровым, день 2",
      "date": "2027-01-05",
@@ -1868,6 +1903,32 @@
      "found": "2026-12-24T08:30:01+03:00"
     },
     {
+     "key": "da8dedb65cb3",
+     "title": "Точка Импро: пробный урок «Свобода быть собой»",
+     "date": "2027-01-05",
+     "time": "16:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tochkabest/5674",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "da8dedb65cb3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
      "key": "61221601d4cb",
      "title": "Банный день с Kris",
      "date": "2027-01-05",
@@ -1888,33 +1949,7 @@
      "hot": true,
      "hot_reason": "разовая баня, сбор желающих до 2 января",
      "keys": [
-      "61221601d4cb"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-28T09:00:00+03:00"
-    },
-    {
-     "key": "6407a1a0d8a4",
-     "title": "Новогодняя баня с Крис",
-     "date": "2027-01-05",
-     "time": null,
-     "place": null,
-     "price": "аренда бани делится поровну",
-     "link": "https://t.me/AradhanaPrema/928",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Kris | Тантра | Психотерапия",
-     "author_url": "https://t.me/AradhanaPrema",
-     "image": null,
-     "hot": true,
-     "hot_reason": "разовая баня, сбор до 2 января",
-     "keys": [
+      "61221601d4cb",
       "6407a1a0d8a4"
      ],
      "known": null,
@@ -2053,6 +2088,32 @@
      "found": "2026-12-11T16:30:00+03:00"
     },
     {
+     "key": "39a198d9772a",
+     "title": "Лабораторка «Сцены из шляпы»",
+     "date": "2027-01-06",
+     "time": "13:00",
+     "place": "Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5674",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "39a198d9772a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
      "key": "f63a99e00b30",
      "title": "Женский рисовальный клуб: портреты в головных уборах",
      "date": "2027-01-06",
@@ -2158,6 +2219,32 @@
      "found": "2026-12-24T12:30:00+03:00"
     },
     {
+     "key": "6db1908b1f02",
+     "title": "Мастер-класс «Рождественская овечка»",
+     "date": "2027-01-06",
+     "time": "16:00",
+     "place": "Московский проспект, 86 (Маяковка. М-86)",
+     "price": "бесплатно",
+     "link": "https://dosugcentrm86.timepad.ru/event/4379428/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://dosugcentrm86.timepad.ru/event/4379428/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Маяковка. М-86",
+     "author_url": "https://dosugcentrm86.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/94dae8065a482fa0.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "6db1908b1f02"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
      "key": "ae8cc60082e6",
      "title": "Спектакль «Письма любви»",
      "date": "2027-01-06",
@@ -2211,6 +2298,32 @@
      "found": "2026-12-26T20:30:00+03:00"
     },
     {
+     "key": "4e27af27e034",
+     "title": "Рождественский джем с Тимуром Альмяшевым",
+     "date": "2027-01-07",
+     "time": "13:00",
+     "place": "Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5674",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4e27af27e034"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
      "key": "c8cf701ae657",
      "title": "Импро-вечеринка «Оливье 2027»",
      "date": "2027-01-07",
@@ -2238,6 +2351,32 @@
      "found": "2026-12-18T12:30:01+03:00"
     },
     {
+     "key": "9a814b852039",
+     "title": "Точка Импро: пробный урок «Искусство спонтанности»",
+     "date": "2027-01-07",
+     "time": "16:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tochkabest/5674",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9a814b852039"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
      "key": "1f4a68ed101b",
      "title": "Твёрдые духи своими руками",
      "date": "2027-01-07",
@@ -2262,6 +2401,58 @@
      "known": null,
      "about": "Мастер-класс Choice Art Studio: из коллекции ароматических масел и отдушек участники составляют собственную композицию и делают твёрдые духи в баночке 15 мл. Опыт не нужен.",
      "found": "2026-12-24T12:30:00+03:00"
+    },
+    {
+     "key": "9c28ed1ac733",
+     "title": "Рэп-фристайл с Анастасией Захаровой",
+     "date": "2027-01-08",
+     "time": "13:00",
+     "place": "Большая Посадская, 24/2",
+     "price": null,
+     "link": "https://t.me/tochkabest/5674",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9c28ed1ac733"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
+     "key": "80bde88df5e7",
+     "title": "Курс импровизации, 1 этап (Калмыков)",
+     "date": "2027-01-08",
+     "time": "15:30",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tochkabest/5674",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "80bde88df5e7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
     },
     {
      "key": "1920d3df1eac",
@@ -2641,6 +2832,59 @@
      "found": "2026-12-27T12:30:02+03:00"
     },
     {
+     "key": "8cc7b8d8e6a5",
+     "title": "Точка Импро: пробный урок «Истории из ничего»",
+     "date": "2027-01-09",
+     "time": "12:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tochkabest/5674",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8cc7b8d8e6a5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
+     "key": "3cf69f0af961",
+     "title": "Шоу «Но это не точно»",
+     "date": "2027-01-09",
+     "time": "16:00",
+     "place": "Мира, 3 (Точка Импро)",
+     "price": null,
+     "link": "https://t.me/tochkabest/5674",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3cf69f0af961"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
      "key": "0a8d4be73dfe",
      "title": "Киноклуб на Сапёрном",
      "date": "2027-01-09",
@@ -2776,6 +3020,32 @@
      "found": "2026-12-13T16:30:00+03:00"
     },
     {
+     "key": "f9eeebf5d5f9",
+     "title": "Карта желаний 2027",
+     "date": "2027-01-09",
+     "time": "14:00",
+     "place": "Фудмолл Balagan, Малый проспект Петроградской стороны, 54–56",
+     "price": "2500 ₽",
+     "link": "https://choice-art-studio.timepad.ru/event/4379588/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://choice-art-studio.timepad.ru/event/4379588/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Choice Art Studio",
+     "author_url": "https://choice-art-studio.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/0ffa275f86c6f043.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f9eeebf5d5f9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
      "key": "458028116bbc",
      "title": "Роспись шкатулки-неваляшки с чаепитием",
      "date": "2027-01-09",
@@ -2879,6 +3149,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-25T12:30:04+03:00"
+    },
+    {
+     "key": "86a46cced2c3",
+     "title": "Шоу «Хранилище Ковров»",
+     "date": "2027-01-10",
+     "time": "19:00",
+     "place": "Мира, 3 (Точка Импро)",
+     "price": null,
+     "link": "https://t.me/tochkabest/5674",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Точка Импро",
+     "author_url": "https://t.me/tochkabest",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "86a46cced2c3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T12:30:10+03:00"
     },
     {
      "key": "1c4eb5784dfb",
@@ -3386,13 +3683,13 @@
      "found": "2026-12-25T12:30:04+03:00"
     },
     {
-     "key": "2fa2c4b82007",
-     "title": "Старт курса импровизации, 1 этап",
+     "key": "fe4682ce05e2",
+     "title": "Курс импровизации, 1 этап (Шимбереева)",
      "date": "2027-01-16",
      "time": "12:00",
      "place": null,
      "price": null,
-     "link": "https://t.me/tochkabest/5616",
+     "link": "https://t.me/tochkabest/5674",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -3405,6 +3702,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "fe4682ce05e2",
       "2fa2c4b82007"
      ],
      "known": null,
@@ -3651,13 +3949,13 @@
      "found": "2026-12-13T16:30:00+03:00"
     },
     {
-     "key": "b706df555b51",
-     "title": "Старт курса импровизации, 1 этап",
+     "key": "29055f2d92f7",
+     "title": "Курс импровизации, 1 этап (Кленова)",
      "date": "2027-01-18",
      "time": "19:30",
      "place": null,
      "price": null,
-     "link": "https://t.me/tochkabest/5616",
+     "link": "https://t.me/tochkabest/5674",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -3670,6 +3968,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "29055f2d92f7",
       "b706df555b51"
      ],
      "known": null,
@@ -5032,8 +5331,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-28T08:30:00+03:00",
-     "events": 89,
+     "last_post": "2026-12-28T12:30:10+03:00",
+     "events": 91,
      "cats": [
       "watch",
       "craft",
@@ -5048,7 +5347,7 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-27T21:22:27+03:00",
+     "last_post": "2026-12-28T10:20:27+03:00",
      "events": 19,
      "cats": [
       "body",
@@ -5060,10 +5359,24 @@
      "image": "https://piofant.github.io/pupa/img/1672a27b141c3940.jpg"
     },
     {
+     "title": "Точка Импро",
+     "username": "tochkaBest",
+     "kind": "extra",
+     "last_post": "2026-12-28T12:09:02+03:00",
+     "events": 13,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
+     "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
+    },
+    {
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-27T15:46:50+03:00",
+     "last_post": "2026-12-28T11:56:27+03:00",
      "events": 11,
      "cats": [
       "body"
@@ -5122,7 +5435,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-27T08:00:54+03:00",
+     "last_post": "2026-12-28T11:53:08+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -5230,20 +5543,6 @@
      "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
     },
     {
-     "title": "Точка Импро",
-     "username": "tochkaBest",
-     "kind": "extra",
-     "last_post": "2026-12-27T19:55:10+03:00",
-     "events": 3,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Школа для тех, кто хочет проявляться. Импровизация, стендап, ораторское и актёрское, шоу, команды и сцена. Бот для записи на любые мероприятия @tochkaimpro_bot Связаться с менеджерами: @tochkaimpro Сотрудничество: @improvit",
-     "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
-    },
-    {
      "title": "Чаща Попроще",
      "username": "chapopro",
      "kind": "folder",
@@ -5274,21 +5573,6 @@
      "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
     },
     {
-     "title": "Kris | Тантра | Психотерапия",
-     "username": "AradhanaPrema",
-     "kind": "extra",
-     "last_post": "2026-12-27T22:48:07+03:00",
-     "events": 2,
-     "cats": [
-      "calm",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Психолог, Сертифицированный Мастер телесных, психоэнергетических, тантрических практик. 🕉️Групповые трипы 🕉️Индивидуальный коучинг/ психотерапия 🕉️Тантра для пар (искусство близости) 🕉️Тантрический массаж(искусство прикосновений) @KristinaAgahanova",
-     "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
-    },
-    {
      "title": "Improv Life",
      "username": "ImprovLifeblog",
      "kind": "extra",
@@ -5302,6 +5586,21 @@
      "known": null,
      "about": "Improv Life - канал про импровизацию от экспертов с авторским материалом (анонсы, афиши, интервью, аналитика, трансляции, чат единомышленников, рендом кофе).",
      "image": "https://piofant.github.io/pupa/img/b7f9a523c37d9bf0.jpg"
+    },
+    {
+     "title": "Kris | Тантра | Психотерапия",
+     "username": "AradhanaPrema",
+     "kind": "extra",
+     "last_post": "2026-12-27T22:48:07+03:00",
+     "events": 1,
+     "cats": [
+      "calm",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Психолог, Сертифицированный Мастер телесных, психоэнергетических, тантрических практик. 🕉️Групповые трипы 🕉️Индивидуальный коучинг/ психотерапия 🕉️Тантра для пар (искусство близости) 🕉️Тантрический массаж(искусство прикосновений) @KristinaAgahanova",
+     "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
     },
     {
      "title": "Massage Band",
@@ -5731,7 +6030,7 @@
      "title": "Плейбек-театр \"ЭХО\"",
      "username": "playback_812",
      "kind": "extra",
-     "last_post": "2026-12-15T13:45:55+03:00",
+     "last_post": "2026-12-28T12:09:50+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -5803,7 +6102,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-27T19:57:15+03:00",
+     "last_post": "2026-12-28T10:47:48+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
