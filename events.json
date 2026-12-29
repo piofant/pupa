@@ -959,7 +959,8 @@
      "hot": true,
      "hot_reason": "новогодняя мистерия раз в год",
      "keys": [
-      "86af92dbfddc"
+      "86af92dbfddc",
+      "e1297a3df426"
      ],
      "known": null,
      "about": "Новогодняя мистерия-карнавал в ночь на 1 января 2027 года: музыка, живой звук, маски. Программа из трёх «врат»: отпустить старый год, полночь, зажечь новое карнавалом.",
@@ -994,7 +995,8 @@
       "98933b0e37b8",
       "5e4e449b9573",
       "b5e4fafaada8",
-      "f1fec149f9e6"
+      "f1fec149f9e6",
+      "f1f71bb918c6"
      ],
      "known": null,
      "about": null,
@@ -1855,6 +1857,33 @@
      "found": "2026-12-28T08:30:00+03:00"
     },
     {
+     "key": "94db02fb0b97",
+     "title": "Презентация фотокниги «DetroBack»",
+     "date": "2027-01-05",
+     "time": "16:00",
+     "place": "Triglinki, Рузовская, 21",
+     "price": "вход свободный",
+     "link": "https://t.me/triglinki/10980",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "94db02fb0b97"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
+    },
+    {
      "key": "ea25e544cc9d",
      "title": "Спектакль «Снился мне сад»",
      "date": "2027-01-05",
@@ -2115,6 +2144,32 @@
      "known": null,
      "about": "Музыкальный вечер в формате гитарных посиделок: песни из советских фильмов и современные, совместное пение, разговоры, угощения, чай. Ведущая Тома Стулова; музыканты и слушатели любого уровня.",
      "found": "2026-12-06T16:30:03+03:00"
+    },
+    {
+     "key": "4b1909f9f533",
+     "title": "Мастер-класс «Рождественские коллажи»",
+     "date": "2027-01-06",
+     "time": "15:00",
+     "place": "Центр Добрососедства Театров «Дом», Мончегорская 10б",
+     "price": "бесплатно",
+     "link": "https://tsentr-dobrososedstva-tea.timepad.ru/event/4361849/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tsentr-dobrososedstva-tea.timepad.ru/event/4361849/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Центр Добрососедства Театров \"Дом\"",
+     "author_url": "https://tsentr-dobrososedstva-tea.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/35545babb877934f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4b1909f9f533"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
     },
     {
      "key": "b3c43c676ad0",
@@ -2459,6 +2514,33 @@
      "found": "2026-11-24T20:30:11+03:00"
     },
     {
+     "key": "13c724ed78d8",
+     "title": "Рождественский квартирник",
+     "date": "2027-01-08",
+     "time": "17:00",
+     "place": "Центр Добрососедства Театров «Дом», Мончегорская 10б",
+     "price": "бесплатно",
+     "link": "https://tsentr-dobrososedstva-tea.timepad.ru/event/4361942/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tsentr-dobrososedstva-tea.timepad.ru/event/4361942/",
+     "cats": [
+      "music",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Центр Добрососедства Театров \"Дом\"",
+     "author_url": "https://tsentr-dobrososedstva-tea.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/af10d9e43dfa4dfd.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "13c724ed78d8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
+    },
+    {
      "key": "45c9a6add495",
      "title": "Сказка-импровизация «Сказка о рыцаре Ланцелоте»",
      "date": "2027-01-08",
@@ -2511,6 +2593,32 @@
      "known": null,
      "about": "Психологическая драма о границе между принципами, совестью и соблазном. Спектакль коллектива «Мастерская народного артиста В.В. Лобанова».",
      "found": "2026-12-13T16:30:00+03:00"
+    },
+    {
+     "key": "d367352e6ac2",
+     "title": "Новогодняя встреча «Заряжаем Новый Год!»",
+     "date": "2027-01-08",
+     "time": "11:00",
+     "place": "деревня Мухоловка, ул. Новоселов, 5, Ломоносовский район",
+     "price": "бесплатно",
+     "link": "https://ano-zagorodnyy-tsentr.timepad.ru/event/4376875/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://ano-zagorodnyy-tsentr.timepad.ru/event/4376875/",
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "АНО \"Загородный центр развития человека\"",
+     "author_url": "https://ano-zagorodnyy-tsentr.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e5784a9ff9889cad.jpg",
+     "hot": true,
+     "hot_reason": "выезд, день открытых дверей",
+     "keys": [
+      "d367352e6ac2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
     },
     {
      "key": "2188fbedbb89",
@@ -2589,6 +2697,32 @@
      "known": null,
      "about": "Мастер-класс Choice Art Studio: участники расписывают красками два гипсовых подсвечника в форме цветов по собственному дизайну. Опыт в живописи не нужен, помощь с идеей.",
      "found": "2026-12-24T12:30:00+03:00"
+    },
+    {
+     "key": "ecf583dd938c",
+     "title": "Мастер-класс «Рождественские свечи»",
+     "date": "2027-01-08",
+     "time": "16:00",
+     "place": "Центр Добрососедства Театров «Дом», Мончегорская 10б",
+     "price": "бесплатно",
+     "link": "https://tsentr-dobrososedstva-tea.timepad.ru/event/4361937/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://tsentr-dobrososedstva-tea.timepad.ru/event/4361937/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Центр Добрососедства Театров \"Дом\"",
+     "author_url": "https://tsentr-dobrososedstva-tea.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e7dcc9bc8536ef2d.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ecf583dd938c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
     },
     {
      "key": "4c0c4355b3f8",
@@ -2890,6 +3024,32 @@
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
+     "key": "0209dbf2e20c",
+     "title": "Мульт-квиз",
+     "date": "2027-01-09",
+     "time": "17:00",
+     "place": "Triglinki, Рузовская, 21",
+     "price": null,
+     "link": "https://t.me/triglinki/10978",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0209dbf2e20c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
+    },
+    {
      "key": "48abc913f598",
      "title": "Русская баня в центре СПб",
      "date": "2027-01-09",
@@ -3156,13 +3316,13 @@
      "found": "2026-12-28T12:30:10+03:00"
     },
     {
-     "key": "1c4eb5784dfb",
-     "title": "Ecstatic Dance во дворце",
+     "key": "84fe839942d2",
+     "title": "Tropical Ecstatic Party во Дворце Кваренги",
      "date": "2027-01-10",
-     "time": null,
-     "place": "дворец (подробности на канале)",
-     "price": null,
-     "link": "https://t.me/lifeisecstatic/5873",
+     "time": "17:30",
+     "place": "Дворец Кваренги (FREEDOM), Казанская, 7, второй этаж",
+     "price": "от 1600 ₽",
+     "link": "https://t.me/lifeisecstatic/5902",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -3175,6 +3335,7 @@
      "hot": true,
      "hot_reason": "разовый формат во дворце",
      "keys": [
+      "84fe839942d2",
       "1c4eb5784dfb"
      ],
      "known": null,
@@ -3394,6 +3555,33 @@
      "known": null,
      "about": "Творческая встреча с поэтом Олегом Столяровым и презентация его новой поэтической книги «Судный день». Выступят приглашённые гости из Санкт-Петербурга: авторы-исполнители, поэты, писатели, историк Андрей Буровский.",
      "found": "2026-12-17T12:30:00+03:00"
+    },
+    {
+     "key": "b8399595fd1e",
+     "title": "Клуб манги и аниме «Осаму-сама»",
+     "date": "2027-01-13",
+     "time": "17:00",
+     "place": "Библиотека «Семья и книга», ул. Маяковского, 27А",
+     "price": "бесплатно",
+     "link": "https://stsdb-im-as-pushkina-bibl.timepad.ru/event/4383348/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://stsdb-im-as-pushkina-bibl.timepad.ru/event/4383348/",
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "СЦДБ им. А.С. Пушкина, библиотека \"Семья и книга\"",
+     "author_url": "https://stsdb-im-as-pushkina-bibl.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/21e4f7cef38f28f9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b8399595fd1e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
     },
     {
      "key": "43283f913045",
@@ -4194,6 +4382,32 @@
      "found": "2026-12-23T16:30:00+03:00"
     },
     {
+     "key": "502dcfd25468",
+     "title": "Коллажная встреча «Текстуры и фактуры. Натюрморт»",
+     "date": "2027-01-20",
+     "time": "10:20",
+     "place": "Открытые мастерские, Лиговский пр-кт, 99",
+     "price": "бесплатно",
+     "link": "https://otkrytye--masterskie.timepad.ru/event/4381773/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://otkrytye--masterskie.timepad.ru/event/4381773/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "ОТКРЫТЫЕ МАСТЕРСКИЕ",
+     "author_url": "https://otkrytye--masterskie.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b472f69eec3bd2ab.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "502dcfd25468"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
+    },
+    {
      "key": "0c160e6aad5c",
      "title": "Встреча «Жизнь: выборы и перемены»",
      "date": "2027-01-20",
@@ -4961,6 +5175,33 @@
      "found": "2026-12-13T08:30:03+03:00"
     },
     {
+     "key": "18cd8d744402",
+     "title": "Клуб манги и аниме «Осаму-сама»",
+     "date": "2027-01-27",
+     "time": "17:00",
+     "place": "Библиотека «Семья и книга», ул. Маяковского, 27А",
+     "price": "бесплатно",
+     "link": "https://stsdb-im-as-pushkina-bibl.timepad.ru/event/4383348/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://stsdb-im-as-pushkina-bibl.timepad.ru/event/4383348/",
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "СЦДБ им. А.С. Пушкина, библиотека \"Семья и книга\"",
+     "author_url": "https://stsdb-im-as-pushkina-bibl.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/21e4f7cef38f28f9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "18cd8d744402"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
+    },
+    {
      "key": "7f3b000c331e",
      "title": "Иллюстрация. Коллажная среда",
      "date": "2027-01-27",
@@ -5412,6 +5653,32 @@
      "found": "2026-12-17T08:30:00+03:00"
     },
     {
+     "key": "0fcdd3499485",
+     "title": "Мастер-класс «Фабрика бумаги»",
+     "date": "2027-02-03",
+     "time": "19:00",
+     "place": "Маяковка, Гражданский проспект, 121/100",
+     "price": "бесплатно",
+     "link": "https://molodyozhka.timepad.ru/event/4381747/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://molodyozhka.timepad.ru/event/4381747/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Маяковка. Молодёжная библиотека",
+     "author_url": "https://molodyozhka.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/644c5b8e31f1354b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0fcdd3499485"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
+    },
+    {
      "key": "623d8314920d",
      "title": "Книжный клуб: «Глазами клоуна» Белля",
      "date": "2027-02-06",
@@ -5436,6 +5703,85 @@
      "known": null,
      "about": "Книжный клуб для девушек: обсуждение романа Белля «Глазами клоуна», героев и сюжета, знакомство с читателями. Формат неторопливой беседы, участие только для девушек.",
      "found": "2026-12-23T08:30:00+03:00"
+    },
+    {
+     "key": "843e82442e48",
+     "title": "Клуб манги и аниме «Осаму-сама»",
+     "date": "2027-02-10",
+     "time": "17:00",
+     "place": "Библиотека «Семья и книга», ул. Маяковского, 27А",
+     "price": "бесплатно",
+     "link": "https://stsdb-im-as-pushkina-bibl.timepad.ru/event/4383348/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://stsdb-im-as-pushkina-bibl.timepad.ru/event/4383348/",
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "СЦДБ им. А.С. Пушкина, библиотека \"Семья и книга\"",
+     "author_url": "https://stsdb-im-as-pushkina-bibl.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/21e4f7cef38f28f9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "843e82442e48"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
+    },
+    {
+     "key": "adfda0288079",
+     "title": "Мастер-класс по комиксам «Анекдоты из жизни Пушкина»",
+     "date": "2027-02-10",
+     "time": "18:30",
+     "place": "Библиотечный Центр Общения «Современник», Заневский пр., 28",
+     "price": "бесплатно",
+     "link": "https://sovremennik-events.timepad.ru/event/4383623/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://sovremennik-events.timepad.ru/event/4383623/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотечный Центр Общения \"Современник\"",
+     "author_url": "https://sovremennik-events.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a6fd567eb14f07f9.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "adfda0288079"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
+    },
+    {
+     "key": "b145402305fe",
+     "title": "Мастер-класс «Бумажное ткачество»",
+     "date": "2027-02-10",
+     "time": "19:00",
+     "place": "Маяковка, Гражданский проспект, 121/100",
+     "price": "бесплатно",
+     "link": "https://molodyozhka.timepad.ru/event/4381754/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://molodyozhka.timepad.ru/event/4381754/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Маяковка. Молодёжная библиотека",
+     "author_url": "https://molodyozhka.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/beb97e25f8056da0.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b145402305fe"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:30:00+03:00"
     },
     {
      "key": "c487c3b8ae49",
@@ -5469,11 +5815,11 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-29T12:30:00+03:00",
-     "events": 93,
+     "last_post": "2026-12-29T16:30:00+03:00",
+     "events": 104,
      "cats": [
-      "watch",
       "craft",
+      "watch",
       "theatre"
      ],
      "adult": false,
@@ -5500,8 +5846,8 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-28T19:15:47+03:00",
-     "events": 13,
+     "last_post": "2026-12-29T16:14:11+03:00",
+     "events": 15,
      "cats": [
       "watch"
      ],
@@ -5528,7 +5874,7 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-28T11:56:27+03:00",
+     "last_post": "2026-12-29T15:51:21+03:00",
      "events": 11,
      "cats": [
       "body"
@@ -5572,7 +5918,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-29T11:45:06+03:00",
+     "last_post": "2026-12-29T15:01:39+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -5604,7 +5950,7 @@
      "title": "TANTRA🤍TIME | Санкт-Петербург",
      "username": "tantratime_spb",
      "kind": "extra",
-     "last_post": "2026-12-29T10:38:27+03:00",
+     "last_post": "2026-12-29T14:41:16+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -5787,7 +6133,7 @@
      "title": "Sacred Jam — междисциплинарный джем",
      "username": "sacredjam",
      "kind": "extra",
-     "last_post": "2026-12-28T16:09:50+03:00",
+     "last_post": "2026-12-29T15:32:53+03:00",
      "events": 1,
      "cats": [
       "dance",
