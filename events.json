@@ -6298,13 +6298,67 @@
    "name": "Москва",
    "events": [
     {
-     "key": "e434d8f61134",
-     "title": "Открытый микрофон-квартирник Chilit",
+     "key": "29046dedc467",
+     "title": "Завершающий каддл 2026 в Норе",
+     "date": "2026-12-29",
+     "time": "19:30",
+     "place": "Пространство Нора",
+     "price": null,
+     "link": "https://t.me/da_budet_cuddle/1910",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Каддл пати Марии Зобниной и команды",
+     "author_url": "https://t.me/da_budet_cuddle",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "29046dedc467"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T12:45:02+03:00"
+    },
+    {
+     "key": "e40318d83255",
+     "title": "БДСМ Новый год в Bizarre",
      "date": "2026-12-29",
      "time": null,
-     "place": null,
+     "place": "Клуб Bizarre, Ленинская слобода, 19к2",
+     "price": "столик от 8000 ₽ (невозвратный депозит)",
+     "link": "https://t.me/bizarreclubmsk/8776",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": true,
+     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "author_url": "https://t.me/bizarreclubmsk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e40318d83255"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T12:45:02+03:00"
+    },
+    {
+     "key": "28ad7772dfcc",
+     "title": "Открытый микрофон в Доме винтажной музыки",
+     "date": "2026-12-29",
+     "time": null,
+     "place": "Дом винтажной музыки, Нижняя сцена",
      "price": null,
-     "link": "https://t.me/house_of_vintagemusic/7346",
+     "link": "https://t.me/house_of_vintagemusic/7368",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
@@ -6318,6 +6372,7 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
+      "28ad7772dfcc",
       "e434d8f61134"
      ],
      "known": null,
@@ -6907,6 +6962,36 @@
      "found": "2026-11-23T12:45:07+03:00"
     },
     {
+     "key": "9d5d0cb664b6",
+     "title": "Контактный Новый год 2027 в Yogaplatforma",
+     "date": "2026-12-31",
+     "time": "20:00",
+     "place": "Yogaplatforma, Спартаковский пер., 2с1, 6-й подъезд, 3-й этаж",
+     "price": "3500 ₽ (4000 ₽ при оплате 31 декабря)",
+     "link": "https://t.me/cimsk/7622",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Контактная Импровизация в Москве",
+     "author_url": "https://t.me/cimsk",
+     "image": "https://piofant.github.io/pupa/img/d1c1174c6bc48f5d.jpg",
+     "hot": true,
+     "hot_reason": "новогодняя ночь раз в год",
+     "keys": [
+      "9d5d0cb664b6",
+      "710690ee71f0",
+      "dbb2b4d623e0"
+     ],
+     "known": "Йогаплатформа",
+     "about": "Новогодняя ночь в Платформе с зонами: танцы и джемы, кино, детская зона, тишина, чай и угощения. Будет место для Тайного Санты.",
+     "found": "2026-11-24T20:45:06+03:00"
+    },
+    {
      "key": "39e584f1db39",
      "title": "Новогодний тактильник",
      "date": "2026-12-31",
@@ -6990,34 +7075,6 @@
      "known": null,
      "about": "Новогодняя шибари-вечеринка в формате «отеля» 18+ с подарками и развлечениями. Есть обычные и VIP-билеты, можно забронировать столик.",
      "found": "2026-12-13T16:45:03+03:00"
-    },
-    {
-     "key": "710690ee71f0",
-     "title": "Контактный Новый год",
-     "date": "2026-12-31",
-     "time": null,
-     "place": "Платформа",
-     "price": null,
-     "link": "https://t.me/cimsk/7613",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "calm"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/d1c1174c6bc48f5d.jpg",
-     "hot": true,
-     "hot_reason": "новогодняя ночь раз в год",
-     "keys": [
-      "710690ee71f0",
-      "dbb2b4d623e0"
-     ],
-     "known": null,
-     "about": "Новогодняя ночь в Платформе с зонами: танцы и джемы, кино, детская зона, тишина, чай и угощения. Будет место для Тайного Санты.",
-     "found": "2026-11-24T20:45:06+03:00"
     },
     {
      "key": "8db0958b057e",
@@ -8808,6 +8865,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-29T08:45:16+03:00"
+    },
+    {
+     "key": "fd32d7ba07f0",
+     "title": "Free People: открытие сезона",
+     "date": "2027-01-09",
+     "time": null,
+     "place": "Москва",
+     "price": null,
+     "link": "https://t.me/sram_sram18/3071",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "watch"
+     ],
+     "adult": true,
+     "author": "Срамота 18+",
+     "author_url": "https://t.me/sram_sram18",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fd32d7ba07f0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T12:45:02+03:00"
     },
     {
      "key": "3ccad0dbad42",
@@ -11713,7 +11797,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-29T08:45:16+03:00",
+     "last_post": "2026-12-29T12:45:02+03:00",
      "events": 127,
      "cats": [
       "watch",
@@ -11729,7 +11813,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-27T12:01:27+03:00",
+     "last_post": "2026-12-29T08:46:01+03:00",
      "events": 15,
      "cats": [
       "dance",
@@ -11744,7 +11828,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-28T19:03:40+03:00",
+     "last_post": "2026-12-29T12:27:44+03:00",
      "events": 14,
      "cats": [
       "watch",
@@ -11773,8 +11857,8 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-28T23:13:47+03:00",
-     "events": 9,
+     "last_post": "2026-12-29T09:15:12+03:00",
+     "events": 10,
      "cats": [
       "body"
      ],
@@ -11802,7 +11886,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-28T21:44:19+03:00",
+     "last_post": "2026-12-29T12:34:40+03:00",
      "events": 5,
      "cats": [
       "craft",
@@ -11827,6 +11911,22 @@
      "known": null,
      "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
      "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
+    },
+    {
+     "title": "Срамота 18+",
+     "username": "sram_sram18",
+     "kind": "folder",
+     "last_post": "2026-12-29T12:01:56+03:00",
+     "events": 3,
+     "cats": [
+      "body",
+      "dance",
+      "watch"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Мероприятия 18+ 💕 По вопросам размещения объявлений в канале — @adm_sram",
+     "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
     },
     {
      "title": "18+ Канал Шибаришной",
@@ -11875,21 +11975,6 @@
      "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
     },
     {
-     "title": "Срамота 18+",
-     "username": "sram_sram18",
-     "kind": "folder",
-     "last_post": "2026-12-28T18:07:01+03:00",
-     "events": 2,
-     "cats": [
-      "body",
-      "dance"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Мероприятия 18+ 💕 По вопросам размещения объявлений в канале — @adm_sram",
-     "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
-    },
-    {
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
@@ -11918,6 +12003,21 @@
      "known": null,
      "about": "Школа postдрама ­– Школа, в которой вы научитесь основам актерского мастерства, ораторскому искусству и пластической выразительности.",
      "image": "https://piofant.github.io/pupa/img/962686d3ba04e672.jpg"
+    },
+    {
+     "title": "Каддл пати Марии Зобниной и команды",
+     "username": "da_budet_cuddle",
+     "kind": "extra",
+     "last_post": "2026-12-29T10:31:07+03:00",
+     "events": 1,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
+     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
      "title": "Тактильный Дом (пространство чувственного опыта)",
@@ -12034,18 +12134,6 @@
      "known": null,
      "about": "Агрегатор событий для технологических предпринимателей ✔️онлайн и оффлайн встречи, ✔️ акселераторы, ✔️ конкурсы, ✔️ гранты, меры поддержки, ✔️ питчи, инвестиции, Реклама @byalyy",
      "image": "https://piofant.github.io/pupa/img/e917174eaeb4760d.jpg"
-    },
-    {
-     "title": "Каддл пати Марии Зобниной и команды",
-     "username": "da_budet_cuddle",
-     "kind": "extra",
-     "last_post": "2026-12-28T19:02:45+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
-     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
      "title": "Клуб «Быть РАзным»",
