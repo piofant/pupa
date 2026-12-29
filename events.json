@@ -1167,6 +1167,33 @@
      "found": "2026-12-06T16:30:03+03:00"
     },
     {
+     "key": "1e8d60038c29",
+     "title": "Тантра-Сити: оливье-пати, марафон контакта и танца",
+     "date": "2027-01-03",
+     "time": "11:00",
+     "place": "СПб, у м. «Лиговский проспект»",
+     "price": null,
+     "link": "https://t.me/tantratime_spb/1928",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "body"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый 10-часовой марафон после Нового года",
+     "keys": [
+      "1e8d60038c29"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T12:30:00+03:00"
+    },
+    {
      "key": "0ea563aeb8f7",
      "title": "Большая эротическая игра",
      "date": "2027-01-03",
@@ -1535,6 +1562,32 @@
      "found": "2026-12-24T08:30:01+03:00"
     },
     {
+     "key": "d52685cf0731",
+     "title": "Сырный вечер: дегустация сыра",
+     "date": "2027-01-04",
+     "time": "18:00",
+     "place": "SensCafe (Ковчег), тайм-кафе",
+     "price": "тариф тайм-кафе + донат от 1000₽",
+     "link": "https://t.me/sensualcafe/9001",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d52685cf0731"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T12:30:00+03:00"
+    },
+    {
      "key": "f4e97d069394",
      "title": "Обнимательная ночь в SensCafe",
      "date": "2027-01-04",
@@ -1773,34 +1826,6 @@
      "found": "2026-12-28T12:30:10+03:00"
     },
     {
-     "key": "61221601d4cb",
-     "title": "Банный день с Kris",
-     "date": "2027-01-05",
-     "time": null,
-     "place": null,
-     "price": "аренда бани делится поровну",
-     "link": "https://t.me/AradhanaPrema/928",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "calm",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Kris | Тантра | Психотерапия",
-     "author_url": "https://t.me/AradhanaPrema",
-     "image": null,
-     "hot": true,
-     "hot_reason": "разовая баня, сбор желающих до 2 января",
-     "keys": [
-      "61221601d4cb",
-      "6407a1a0d8a4"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-28T08:30:00+03:00"
-    },
-    {
      "key": "fda1dc27d253",
      "title": "Банный день с Крис",
      "date": "2027-01-05",
@@ -1821,11 +1846,13 @@
      "hot": true,
      "hot_reason": "сбор желающих до 2 января",
      "keys": [
-      "fda1dc27d253"
+      "fda1dc27d253",
+      "61221601d4cb",
+      "6407a1a0d8a4"
      ],
      "known": null,
      "about": null,
-     "found": "2026-12-29T09:00:00+03:00"
+     "found": "2026-12-28T08:30:00+03:00"
     },
     {
      "key": "ea25e544cc9d",
@@ -3528,6 +3555,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-24T16:30:01+03:00"
+    },
+    {
+     "key": "a7f0461135e1",
+     "title": "Мастер-класс «Маска» из папье-маше",
+     "date": "2027-01-14",
+     "time": "17:00",
+     "place": "Музей книги блокадного города, Бассейная ул., 59",
+     "price": "бесплатно",
+     "link": "https://knigigoroda.timepad.ru/event/4381812/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://knigigoroda.timepad.ru/event/4381812/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека \"Музей книги блокадного города\"",
+     "author_url": "https://knigigoroda.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a194f24d1ceea6f5.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a7f0461135e1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T12:30:00+03:00"
     },
     {
      "key": "b275344efc70",
@@ -5416,8 +5469,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-29T08:30:02+03:00",
-     "events": 92,
+     "last_post": "2026-12-29T12:30:00+03:00",
+     "events": 93,
      "cats": [
       "watch",
       "craft",
@@ -5432,8 +5485,8 @@
      "title": "SensCafe 18+",
      "username": "sensualcafe",
      "kind": "folder",
-     "last_post": "2026-12-28T19:01:07+03:00",
-     "events": 17,
+     "last_post": "2026-12-29T11:35:25+03:00",
+     "events": 18,
      "cats": [
       "body",
       "circles"
@@ -5504,7 +5557,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-28T17:13:40+03:00",
+     "last_post": "2026-12-29T10:13:44+03:00",
      "events": 7,
      "cats": [
       "body",
@@ -5519,7 +5572,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-28T16:28:24+03:00",
+     "last_post": "2026-12-29T11:45:06+03:00",
      "events": 4,
      "cats": [
       "dance",
@@ -5548,10 +5601,26 @@
      "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
     },
     {
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
+     "kind": "extra",
+     "last_post": "2026-12-29T10:38:27+03:00",
+     "events": 3,
+     "cats": [
+      "body",
+      "calm",
+      "dance"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
+    },
+    {
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
-     "last_post": "2026-12-27T10:02:04+03:00",
+     "last_post": "2026-12-29T10:03:04+03:00",
      "events": 3,
      "cats": [
       "watch",
@@ -5582,7 +5651,7 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-28T13:27:47+03:00",
+     "last_post": "2026-12-29T09:25:22+03:00",
      "events": 2,
      "cats": [
       "dance",
@@ -5593,21 +5662,6 @@
      "known": null,
      "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице Ecstaticspb.ru",
      "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
-    },
-    {
-     "title": "Kris | Тантра | Психотерапия",
-     "username": "AradhanaPrema",
-     "kind": "extra",
-     "last_post": "2026-12-27T22:48:07+03:00",
-     "events": 2,
-     "cats": [
-      "calm",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Психолог, Сертифицированный Мастер телесных, психоэнергетических, тантрических практик. 🕉️Групповые трипы 🕉️Индивидуальный коучинг/ психотерапия 🕉️Тантра для пар (искусство близости) 🕉️Тантрический массаж(искусство прикосновений) @KristinaAgahanova",
-     "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
     },
     {
      "title": "Massage Band",
@@ -5623,21 +5677,6 @@
      "known": "Massage Band",
      "about": "Канал мастеров массажа команды Sensual https://t.me/sensmassagemasters/179 - навигация по каналу Пока базируемся в СПб",
      "image": "https://piofant.github.io/pupa/img/12c127f57c1a4bb6.jpg"
-    },
-    {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
-     "kind": "extra",
-     "last_post": "2026-12-25T12:00:00+03:00",
-     "events": 2,
-     "cats": [
-      "calm",
-      "body"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
-     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "Галерея «Автограф Сквер»",
@@ -5730,6 +5769,21 @@
      "image": "https://piofant.github.io/pupa/img/b7f9a523c37d9bf0.jpg"
     },
     {
+     "title": "Kris | Тантра | Психотерапия",
+     "username": "AradhanaPrema",
+     "kind": "extra",
+     "last_post": "2026-12-27T22:48:07+03:00",
+     "events": 1,
+     "cats": [
+      "calm",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Психолог, Сертифицированный Мастер телесных, психоэнергетических, тантрических практик. 🕉️Групповые трипы 🕉️Индивидуальный коучинг/ психотерапия 🕉️Тантра для пар (искусство близости) 🕉️Тантрический массаж(искусство прикосновений) @KristinaAgahanova",
+     "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
+    },
+    {
      "title": "Sacred Jam — междисциплинарный джем",
      "username": "sacredjam",
      "kind": "extra",
@@ -5778,7 +5832,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-27T11:33:36+03:00",
+     "last_post": "2026-12-29T12:01:16+03:00",
      "events": 1,
      "cats": [
       "watch",
