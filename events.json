@@ -7089,7 +7089,8 @@
      "keys": [
       "5f848386b54a",
       "8db09df3038a",
-      "b33d4f553502"
+      "b33d4f553502",
+      "f677ef3ef816"
      ],
      "known": null,
      "about": "Предновогодняя встреча КМС-обни с минимумом упражнений, 4 часа. Для тех, кто хотя бы раз был на классических обнимательных встречах.",
@@ -7744,7 +7745,8 @@
       "9332fa91a960",
       "9349a1765740",
       "2cede12ab146",
-      "64142e30a1b3"
+      "64142e30a1b3",
+      "d12642896e1c"
      ],
      "known": null,
      "about": "Новогодний фестиваль контактной импровизации на природе: танцы, общение и отдых. Заезд и регистрация в главном корпусе, размещение в коттеджах.",
@@ -8922,6 +8924,33 @@
      "found": "2026-12-28T20:45:04+03:00"
     },
     {
+     "key": "613d45f9a84a",
+     "title": "Леа Кисса: рождественский концерт",
+     "date": "2027-01-07",
+     "time": null,
+     "place": "Дом винтажной музыки",
+     "price": null,
+     "link": "https://t.me/house_of_vintagemusic/7370",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "Дом винтажной музыки",
+     "author_url": "https://t.me/house_of_vintagemusic",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "613d45f9a84a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:45:03+03:00"
+    },
+    {
      "key": "32ade011aed5",
      "title": "Иммерсивный аудиоспектакль «Секретный ингредиент»",
      "date": "2027-01-07",
@@ -9185,6 +9214,32 @@
      "known": null,
      "about": "Рождественский мастер-класс по росписи декоративной доски от художников Олега и Ольги Даниловых.",
      "found": "2026-12-23T12:45:08+03:00"
+    },
+    {
+     "key": "cce5562ba6c1",
+     "title": "Дискуссионный клуб «Не мешки ворочать»",
+     "date": "2027-01-08",
+     "time": "18:00",
+     "place": "Москва, ул. Большая Семёновская, 11, стр. 1",
+     "price": "бесплатно",
+     "link": "https://provocation.timepad.ru/event/4382080/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://provocation.timepad.ru/event/4382080/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "ИП Четвериков М.В.",
+     "author_url": "https://provocation.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a8b3710dba284de3.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cce5562ba6c1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:45:03+03:00"
     },
     {
      "key": "f7b4c3c29793",
@@ -11074,6 +11129,33 @@
      "found": "2026-12-16T16:45:08+03:00"
     },
     {
+     "key": "bbe1c29a06dd",
+     "title": "Спектакль «Набоков: в изгнании из Рая»",
+     "date": "2027-01-22",
+     "time": "20:00",
+     "place": "Москва, Красина, 9, стр. 1",
+     "price": "3500 ₽",
+     "link": "https://peter-and-wolf.timepad.ru/event/4382140/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://peter-and-wolf.timepad.ru/event/4382140/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Peter and Wolf",
+     "author_url": "https://peter-and-wolf.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/94fbd931f81a154f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bbe1c29a06dd"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:45:03+03:00"
+    },
+    {
      "key": "77b6a42bd90c",
      "title": "Творческая встреча с акварелистом Николасом Лопесом Арони",
      "date": "2027-01-22",
@@ -11817,6 +11899,33 @@
      "found": "2026-12-15T08:45:00+03:00"
     },
     {
+     "key": "fc30a50f346a",
+     "title": "Спектакль-лекция «О Красоте»",
+     "date": "2027-01-29",
+     "time": "20:00",
+     "place": "Москва, Красина, 9, стр. 1",
+     "price": "3500 ₽",
+     "link": "https://peter-and-wolf.timepad.ru/event/4382130/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://peter-and-wolf.timepad.ru/event/4382130/",
+     "cats": [
+      "watch",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Peter and Wolf",
+     "author_url": "https://peter-and-wolf.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/744a0992602c81bd.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fc30a50f346a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T16:45:03+03:00"
+    },
+    {
      "key": "4a9fed22c15c",
      "title": "Встреча клуба «В поисках смысла»: недобровольное лечение в психиатрии",
      "date": "2027-01-29",
@@ -12143,17 +12252,31 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-29T12:45:02+03:00",
-     "events": 127,
+     "last_post": "2026-12-29T16:45:03+03:00",
+     "events": 130,
      "cats": [
       "watch",
-      "theatre",
-      "craft"
+      "theatre"
      ],
      "adult": false,
      "known": null,
      "about": null,
      "image": null
+    },
+    {
+     "title": "Дом винтажной музыки",
+     "username": "house_of_vintagemusic",
+     "kind": "extra",
+     "last_post": "2026-12-29T15:47:46+03:00",
+     "events": 15,
+     "cats": [
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
+     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
     },
     {
      "title": "Контактная Импровизация в Москве",
@@ -12171,25 +12294,10 @@
      "image": "https://piofant.github.io/pupa/img/f8170858fdb993a0.jpg"
     },
     {
-     "title": "Дом винтажной музыки",
-     "username": "house_of_vintagemusic",
-     "kind": "extra",
-     "last_post": "2026-12-29T12:27:44+03:00",
-     "events": 14,
-     "cats": [
-      "watch",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Уникальное арт-пространство. -музыкальный клуб -крупнейший музей ретро-аппаратуры -магазин винила и винтажной техники -музыкальный кафе-бар. Сайт - https://music-vintage.ru Адрес: Москва, ул. Орджоникидзе, д. 1 +7 (495) 147-78-74",
-     "image": "https://piofant.github.io/pupa/img/fc69d48ed8cdb331.jpg"
-    },
-    {
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-28T16:59:12+03:00",
+     "last_post": "2026-12-29T16:20:56+03:00",
      "events": 10,
      "cats": [
       "body"
@@ -12217,7 +12325,7 @@
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-28T09:38:01+03:00",
+     "last_post": "2026-12-29T13:53:07+03:00",
      "events": 7,
      "cats": [
       "theatre",
@@ -12232,7 +12340,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-29T12:34:40+03:00",
+     "last_post": "2026-12-29T13:24:16+03:00",
      "events": 5,
      "cats": [
       "craft",
@@ -12473,7 +12581,7 @@
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-27T11:29:20+03:00",
+     "last_post": "2026-12-29T14:07:18+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -12509,7 +12617,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-28T16:32:30+03:00",
+     "last_post": "2026-12-29T13:13:27+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
