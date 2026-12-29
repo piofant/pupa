@@ -659,6 +659,32 @@
      "found": "2026-11-18T08:30:00+03:00"
     },
     {
+     "key": "2c208f29899a",
+     "title": "Цианотипия в Каледонском Лесу",
+     "date": "2026-12-30",
+     "time": "14:00",
+     "place": "Каледонский Лес, звёздный зал",
+     "price": "вход и донейшн свободные",
+     "link": "https://t.me/kl_les/5661",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Каледонский Лес",
+     "author_url": "https://t.me/kl_les",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2c208f29899a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T20:30:07+03:00"
+    },
+    {
      "key": "3c2511f90343",
      "title": "Мастер-класс по упаковке подарков",
      "date": "2026-12-30",
@@ -841,10 +867,11 @@
       "3fba91347eb7",
       "dabd70af5102",
       "70e74f01af42",
-      "9f8dd6ee3497"
+      "9f8dd6ee3497",
+      "0fede1b4cdda"
      ],
      "known": null,
-     "about": null,
+     "about": "Новогодний совместный стол: оливье (с курицей, столичный, веганский), крабовый салат, закуски с креветками, хумус, сыры и нарезки, маринады, фрукты, сладкое, шарлотка с грушами. Мест осталось около 10.",
      "found": "2026-11-18T16:30:01+03:00"
     },
     {
@@ -909,33 +936,6 @@
      "known": null,
      "about": null,
      "found": "2026-12-01T16:30:00+03:00"
-    },
-    {
-     "key": "0fede1b4cdda",
-     "title": "Новогодний обнимательный стол Obni(me)",
-     "date": "2026-12-31",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cuddlepiter/5661",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/9440b85701dca968.jpg",
-     "hot": true,
-     "hot_reason": "осталось 10 мест, 8 для мужчин",
-     "keys": [
-      "0fede1b4cdda"
-     ],
-     "known": null,
-     "about": "Новогодний совместный стол: оливье (с курицей, столичный, веганский), крабовый салат, закуски с креветками, хумус, сыры и нарезки, маринады, фрукты, сладкое, шарлотка с грушами. Мест осталось около 10.",
-     "found": "2026-12-28T09:00:00+03:00"
     },
     {
      "key": "86af92dbfddc",
@@ -2408,6 +2408,32 @@
      "found": "2026-12-24T12:30:00+03:00"
     },
     {
+     "key": "01240b6435c1",
+     "title": "Ретрит прикосновений: тантрический СПА-массаж на матах",
+     "date": "2027-01-08",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tantratime_spb/1931",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "трёхдневный интенсив, нечастый формат",
+     "keys": [
+      "01240b6435c1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T20:30:07+03:00"
+    },
+    {
      "key": "9c28ed1ac733",
      "title": "Рэп-фристайл с Анастасией Захаровой",
      "date": "2027-01-08",
@@ -2458,6 +2484,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
+     "key": "b7bcbb3fc18e",
+     "title": "Вечер импровизации: субличности",
+     "date": "2027-01-08",
+     "time": "19:00",
+     "place": "Невский проспект, 63, м. Маяковская",
+     "price": "2500 ₽ до 31 декабря, 3000 ₽ с 1 по 7 января, 3500 ₽ в день…",
+     "link": "https://t.me/metatheatre/253",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre",
+      "dance"
+     ],
+     "adult": false,
+     "author": "МЕТАТЕАТР",
+     "author_url": "https://t.me/metatheatre",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый вечер, мест немного",
+     "keys": [
+      "b7bcbb3fc18e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T20:30:07+03:00"
     },
     {
      "key": "1920d3df1eac",
@@ -2856,12 +2909,38 @@
      "found": "2026-12-25T16:30:00+03:00"
     },
     {
+     "key": "b65b0189cc8a",
+     "title": "Ретрит прикосновений: СПА-массаж Тантра + Дао на столах",
+     "date": "2027-01-09",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tantratime_spb/1931",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "трёхдневный интенсив, нечастый формат",
+     "keys": [
+      "b65b0189cc8a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T20:30:07+03:00"
+    },
+    {
      "key": "b1fe0a16d2a2",
      "title": "Рождественская экстатичная поэзия",
      "date": "2027-01-09",
      "time": "17:30",
      "place": "ВСМЫСЛЕ",
-     "price": null,
+     "price": "выступающим 1200–1600 ₽, зрителям 1000–1500 ₽",
      "link": "https://t.me/ecstaticeventsspb/351",
      "source": "Пост в канале",
      "signup_url": null,
@@ -2883,7 +2962,8 @@
       "c18697e3dc39",
       "adfa8ee46bb9",
       "9830eb427e0b",
-      "d207999309d4"
+      "d207999309d4",
+      "346bff3e98b8"
      ],
      "known": null,
      "about": "Встреча экстатичной поэзии: участники делятся стихами, историями, песнями. Ведёт ВанкаВанка, на фортепиано играет Саша Вериш. Можно выступить или просто слушать.",
@@ -3048,6 +3128,32 @@
      "known": null,
      "about": "Квиз по любимым анимационным фильмам с призами. Команду можно собрать на месте, если нет компании.",
      "found": "2026-12-29T16:30:00+03:00"
+    },
+    {
+     "key": "4e57e06ba6d7",
+     "title": "Лекция «Лиминальность: от свадьбы до похорон»",
+     "date": "2027-01-09",
+     "time": "20:00",
+     "place": "Triglinki, Рузовская, 21",
+     "price": null,
+     "link": "https://t.me/triglinki/10983",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4e57e06ba6d7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T20:30:07+03:00"
     },
     {
      "key": "48abc913f598",
@@ -3289,6 +3395,33 @@
      "found": "2026-12-25T12:30:04+03:00"
     },
     {
+     "key": "7bb13aeb1279",
+     "title": "Ретрит прикосновений: дао-практики и обвязки",
+     "date": "2027-01-10",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/tantratime_spb/1931",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author_url": "https://t.me/tantratime_spb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "трёхдневный интенсив, нечастый формат",
+     "keys": [
+      "7bb13aeb1279"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T20:30:07+03:00"
+    },
+    {
      "key": "86a46cced2c3",
      "title": "Шоу «Хранилище Ковров»",
      "date": "2027-01-10",
@@ -3527,6 +3660,32 @@
      "known": null,
      "about": "Мастер-класс по созданию коллажных закладок на зимнюю тему. Рассказ о колядках, ряженых и угощении гостей. Подготовка не нужна, материалы предоставляются.",
      "found": "2026-12-23T16:30:00+03:00"
+    },
+    {
+     "key": "11a71c18762d",
+     "title": "Мастер-класс по импровизации с Дашей Шевелько",
+     "date": "2027-01-13",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/meerschool/2594",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Стендап и импро школа Меерсона",
+     "author_url": "https://t.me/meerschool",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "11a71c18762d"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T20:30:07+03:00"
     },
     {
      "key": "a3ef2ea11cbc",
@@ -4246,6 +4405,32 @@
      "known": null,
      "about": "Старт курса «Импровизация, 1 этап» с Татьяной Кленовой в студии «Точка Импро».",
      "found": "2026-12-21T12:30:00+03:00"
+    },
+    {
+     "key": "ce064dffe73f",
+     "title": "Мастер-класс по импровизации с Дашей Шевелько",
+     "date": "2027-01-18",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/meerschool/2594",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Стендап и импро школа Меерсона",
+     "author_url": "https://t.me/meerschool",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "ce064dffe73f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T20:30:07+03:00"
     },
     {
      "key": "1ac286380a92",
@@ -5044,6 +5229,32 @@
      "found": "2026-12-28T16:30:01+03:00"
     },
     {
+     "key": "2ffdf68c92d4",
+     "title": "Старт курса импровизации с Дашей Шевелько",
+     "date": "2027-01-25",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/meerschool/2594",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Стендап и импро школа Меерсона",
+     "author_url": "https://t.me/meerschool",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2ffdf68c92d4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T20:30:07+03:00"
+    },
+    {
      "key": "a4c2509ebc07",
      "title": "Мастер-класс по интерьерной съёмке на телефон",
      "date": "2027-01-26",
@@ -5653,6 +5864,32 @@
      "found": "2026-12-17T08:30:00+03:00"
     },
     {
+     "key": "a64341f3ee1b",
+     "title": "Старт стендап-практикума",
+     "date": "2027-02-02",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/meerschool/2594",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "author": "Стендап и импро школа Меерсона",
+     "author_url": "https://t.me/meerschool",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a64341f3ee1b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T20:30:07+03:00"
+    },
+    {
      "key": "0fcdd3499485",
      "title": "Мастер-класс «Фабрика бумаги»",
      "date": "2027-02-03",
@@ -5808,6 +6045,33 @@
      "known": null,
      "about": null,
      "found": "2026-12-28T08:30:00+03:00"
+    },
+    {
+     "key": "e2ff67743c58",
+     "title": "Зимний фест Just Friends",
+     "date": "2027-02-12",
+     "time": null,
+     "place": "«Глубокое» под Петербургом",
+     "price": "от 22 000 ₽ с проживанием, питанием, баней и программой (це…",
+     "link": "https://t.me/jf_festival/1377",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Канал Just Friends коммьюнити",
+     "author_url": "https://t.me/jf_festival",
+     "image": null,
+     "hot": true,
+     "hot_reason": "выездной фест раз в сезон",
+     "keys": [
+      "e2ff67743c58"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-29T20:30:07+03:00"
     }
    ],
    "sources": [
@@ -5815,7 +6079,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-29T16:30:00+03:00",
+     "last_post": "2026-12-29T20:30:07+03:00",
      "events": 104,
      "cats": [
       "craft",
@@ -5846,8 +6110,8 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-29T16:14:11+03:00",
-     "events": 15,
+     "last_post": "2026-12-29T18:12:01+03:00",
+     "events": 16,
      "cats": [
       "watch"
      ],
@@ -5860,7 +6124,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-28T12:09:02+03:00",
+     "last_post": "2026-12-29T19:10:40+03:00",
      "events": 13,
      "cats": [
       "theatre"
@@ -5875,7 +6139,7 @@
      "username": "cuddlepiter",
      "kind": "folder",
      "last_post": "2026-12-29T15:51:21+03:00",
-     "events": 11,
+     "events": 10,
      "cats": [
       "body"
      ],
@@ -5903,7 +6167,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-29T10:13:44+03:00",
+     "last_post": "2026-12-29T17:17:33+03:00",
      "events": 7,
      "cats": [
       "body",
@@ -5913,6 +6177,21 @@
      "known": null,
      "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
      "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
+    },
+    {
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
+     "kind": "extra",
+     "last_post": "2026-12-29T19:59:58+03:00",
+     "events": 6,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -5932,10 +6211,24 @@
      "image": "https://piofant.github.io/pupa/img/ffc00098a05952fa.jpg"
     },
     {
+     "title": "Стендап и импро школа Меерсона",
+     "username": "meerschool",
+     "kind": "extra",
+     "last_post": "2026-12-29T20:00:43+03:00",
+     "events": 4,
+     "cats": [
+      "theatre"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Стендап школа Игоря Меерсона 🎤 Онлайн и офлайн обучение ▫️Стендап ◾️Импровизация ▫️Корпоративные тренинги ◾️Публичные выступления ▫️Актёрское мастерство Актуальные программы: https://igormeerson.ru/",
+     "image": "https://piofant.github.io/pupa/img/808848f9a4eba0ac.jpg"
+    },
+    {
      "title": "Play.Event - общение и саморазвитие",
      "username": "play_events",
      "kind": "folder",
-     "last_post": "2026-12-28T16:15:49+03:00",
+     "last_post": "2026-12-29T17:06:25+03:00",
      "events": 3,
      "cats": [
       "circles",
@@ -5945,22 +6238,6 @@
      "known": null,
      "about": "Экосистема игровых развивающих мероприятий в разных городах России. Чаты сообщества Play.Event: @playevent_chat Менеджер: @playevent_manager",
      "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
-    },
-    {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
-     "kind": "extra",
-     "last_post": "2026-12-29T14:41:16+03:00",
-     "events": 3,
-     "cats": [
-      "body",
-      "calm",
-      "dance"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
-     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "Гостиная: открыто",
@@ -5992,6 +6269,37 @@
      "known": null,
      "about": "Канал авторской школы Алекса Микерова по импровизации «Импров+». Вся информация об импровизации — просто и профессионально. Ну и, конечно, все новости школы «Импров+».",
      "image": "https://piofant.github.io/pupa/img/b984d59b52cfc417.jpg"
+    },
+    {
+     "title": "Каледонский Лес",
+     "username": "kl_les",
+     "kind": "folder",
+     "last_post": "2026-12-29T19:04:10+03:00",
+     "events": 3,
+     "cats": [
+      "craft",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
+     "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
+    },
+    {
+     "title": "Канал Just Friends коммьюнити",
+     "username": "jf_festival",
+     "kind": "folder",
+     "last_post": "2026-12-29T18:21:49+03:00",
+     "events": 3,
+     "cats": [
+      "calm",
+      "circles",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Канал комьюнити тревэл-энтузиастов, цифровых кочевников и просто ценителей природы, саморазвития и глубоких связей — с сердцем в Петербурге ❤️ Just Friends Fest (СПб,мир); Коливинг на Саперном (СПб) https://jf-fest.ru/winter_2027 пиши: @jf_fest_admin",
+     "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
     },
     {
      "title": "Ecstatic Dance Spb",
@@ -6037,37 +6345,6 @@
      "known": null,
      "about": "Это канал моего творчества и большого проекта, к которому я шёл всю жизнь. Это место наполнено жизнью, искусством и чувствами. По вопросам и предложениям: @autograph_art ул. Некрасова 3-5в, АТС 4 этаж Вт, Чт, Пт, Сб, Вс 14:00-21:",
      "image": "https://piofant.github.io/pupa/img/f09dff244ec448b5.jpg"
-    },
-    {
-     "title": "Каледонский Лес",
-     "username": "kl_les",
-     "kind": "folder",
-     "last_post": "2026-12-28T19:01:24+03:00",
-     "events": 2,
-     "cats": [
-      "craft",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Donation пространство в центре Питера. Настолки, чаи, кофе и волшебная атмосфера. Пер. Гривцова, 22, во дворе, код на воротах 22222 Пн-Ср: 14.00 - 22.00 Чт-Пт: 14.00 - 23.00 Сб: 13.00 - 23.00 Вс: 13.00 - 22.30 vk.com/klles +7 (931) 258 75 38 @tigularius",
-     "image": "https://piofant.github.io/pupa/img/d56e79596d278eff.jpg"
-    },
-    {
-     "title": "Канал Just Friends коммьюнити",
-     "username": "jf_festival",
-     "kind": "folder",
-     "last_post": "2026-12-28T16:06:09+03:00",
-     "events": 2,
-     "cats": [
-      "calm",
-      "circles",
-      "watch"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Канал комьюнити тревэл-энтузиастов, цифровых кочевников и просто ценителей природы, саморазвития и глубоких связей — с сердцем в Петербурге ❤️ Just Friends Fest (СПб,мир); Коливинг на Саперном (СПб) https://jf-fest.ru/winter_2027 пиши: @jf_fest_admin",
-     "image": "https://piofant.github.io/pupa/img/632589d607211157.jpg"
     },
     {
      "title": "Чаща Попроще",
@@ -6175,10 +6452,25 @@
      "image": "https://piofant.github.io/pupa/img/559e208cf8eff008.jpg"
     },
     {
+     "title": "МЕТАТЕАТР",
+     "username": "metatheatre",
+     "kind": "extra",
+     "last_post": "2026-12-29T17:08:36+03:00",
+     "events": 1,
+     "cats": [
+      "theatre",
+      "dance"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Театрально-психологическая лаборатория МЕТА ТЕАТР Театр как путь к себе. Здесь где игра рождает глубину 🎭 https://metatheater.ru Тренинги, курсы, прогулки, ретриты и постановки в СПб @Metatheater_bot запись, инфо Основатель, куратор @olia_whynot",
+     "image": "https://piofant.github.io/pupa/img/7ba19896093f2699.jpg"
+    },
+    {
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-29T12:01:16+03:00",
+     "last_post": "2026-12-29T18:02:21+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -6414,7 +6706,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-29T01:51:34+03:00",
+     "last_post": "2026-12-29T19:33:27+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6457,18 +6749,6 @@
      "known": null,
      "about": "— Коллективные медитации в Санкт-Петербурге: — Простой и ёмкий способ медитации — Для новичков и опытных — Испытайте на собственных ощущениях — Бесплатные занятия",
      "image": "https://piofant.github.io/pupa/img/9580cc7d9c568ebc.jpg"
-    },
-    {
-     "title": "МЕТАТЕАТР",
-     "username": "metatheatre",
-     "kind": "extra",
-     "last_post": "2026-12-11T13:52:46+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Театрально-психологическая лаборатория МЕТА ТЕАТР Театр как путь к себе. Здесь где игра рождает глубину 🎭 https://metatheater.ru Тренинги, курсы, прогулки, ретриты и постановки в СПб @Metatheater_bot запись, инфо Основатель, куратор @olia_whynot",
-     "image": "https://piofant.github.io/pupa/img/7ba19896093f2699.jpg"
     },
     {
      "title": "Музклуб ИТМО",
@@ -6522,7 +6802,7 @@
      "title": "Открытый Диктофон | Open mic & Jam",
      "username": "opendiktofon",
      "kind": "extra",
-     "last_post": "2026-12-27T15:23:56+03:00",
+     "last_post": "2026-12-29T16:42:37+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6567,22 +6847,10 @@
      "image": null
     },
     {
-     "title": "Стендап и импро школа Меерсона",
-     "username": "meerschool",
-     "kind": "extra",
-     "last_post": "2026-12-28T17:51:52+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Стендап школа Игоря Меерсона 🎤 Онлайн и офлайн обучение ▫️Стендап ◾️Импровизация ▫️Корпоративные тренинги ◾️Публичные выступления ▫️Актёрское мастерство Актуальные программы: https://igormeerson.ru/",
-     "image": "https://piofant.github.io/pupa/img/808848f9a4eba0ac.jpg"
-    },
-    {
      "title": "Театр «Свой вариант»",
      "username": "tssvoyvariant",
      "kind": "folder",
-     "last_post": "2026-12-24T17:03:27+03:00",
+     "last_post": "2026-12-29T17:04:43+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
