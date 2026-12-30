@@ -6604,7 +6604,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "dance"
      ],
      "adult": true,
      "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
@@ -6614,7 +6615,8 @@
      "hot_reason": "",
      "keys": [
       "fa3330542448",
-      "4fab350a3fae"
+      "4fab350a3fae",
+      "9acc07a747aa"
      ],
      "known": null,
      "about": null,
@@ -6888,7 +6890,8 @@
       "9dcc4724b2ce",
       "4d85a9dbab95",
       "5f429d33cf2e",
-      "637d4d0f7d50"
+      "637d4d0f7d50",
+      "35cd9eabd688"
      ],
      "known": null,
      "about": null,
@@ -11778,7 +11781,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-30T08:45:00+03:00",
+     "last_post": "2026-12-30T12:45:00+03:00",
      "events": 120,
      "cats": [
       "watch",
@@ -11809,7 +11812,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-29T08:46:01+03:00",
+     "last_post": "2026-12-30T10:43:21+03:00",
      "events": 14,
      "cats": [
       "dance",
@@ -11824,7 +11827,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-29T16:20:56+03:00",
+     "last_post": "2026-12-30T12:12:58+03:00",
      "events": 10,
      "cats": [
       "body"
@@ -11838,7 +11841,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-28T23:13:47+03:00",
+     "last_post": "2026-12-30T12:34:12+03:00",
      "events": 9,
      "cats": [
       "body"
@@ -11989,7 +11992,7 @@
      "title": "Тактильный Дом (пространство чувственного опыта)",
      "username": "feel_family_studio",
      "kind": "folder",
-     "last_post": "2026-12-24T14:33:06+03:00",
+     "last_post": "2026-12-30T10:51:58+03:00",
      "events": 1,
      "cats": [
       "body",
@@ -12141,7 +12144,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-29T13:13:27+03:00",
+     "last_post": "2026-12-30T11:00:31+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -12177,7 +12180,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-26T13:27:01+03:00",
+     "last_post": "2026-12-30T11:55:30+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
