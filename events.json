@@ -174,7 +174,7 @@
      "date": "2026-12-30",
      "time": "15:30",
      "place": "Ошо центр",
-     "price": null,
+     "price": "участие безоплатное, донаты на аренду",
      "link": "https://t.me/lifeisecstatic/5872",
      "source": "Пост в канале",
      "signup_url": null,
@@ -196,6 +196,7 @@
       "4c0bf58f72bc",
       "d8c7f31aefff",
       "f8edd98ffbbe",
+      "bdd33ef8d2d2",
       "a8dd69c76962",
       "1de207e98947"
      ],
@@ -568,7 +569,8 @@
       "5e4e449b9573",
       "b5e4fafaada8",
       "f1fec149f9e6",
-      "f1f71bb918c6"
+      "f1f71bb918c6",
+      "9edc2fa7bc27"
      ],
      "known": null,
      "about": null,
@@ -2027,36 +2029,11 @@
      "hot": true,
      "hot_reason": "трёхдневный ретрит, можно один день",
      "keys": [
-      "f6171e41371a"
-     ],
-     "known": null,
-     "about": "Трёхдневный интенсив от сообщества «Тантра-Сити» с Дмитрием Арно: тантрический СПА-массаж на матах, микс тантра и дао на столах, дао-практики и даосские обвязки. Можно выбрать один день или весь цикл.",
-     "found": "2026-12-30T09:00:01+03:00"
-    },
-    {
-     "key": "01240b6435c1",
-     "title": "Ретрит прикосновений: тантрический СПА-массаж на матах",
-     "date": "2027-01-08",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/tantratime_spb/1931",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "TANTRA🤍TIME | Санкт-Петербург",
-     "author_url": "https://t.me/tantratime_spb",
-     "image": "https://piofant.github.io/pupa/img/f36df2f91d8787da.jpg",
-     "hot": true,
-     "hot_reason": "трёхдневный интенсив, нечастый формат",
-     "keys": [
+      "f6171e41371a",
       "01240b6435c1"
      ],
      "known": null,
-     "about": "Тантрический релаксационный СПА-массаж на матах в паре: непрерывное скольжение с тёплым маслом, опора на собственный вес без мышечного усилия, перевод внимания на телесные ощущения. Опыт не нужен. Ведёт Дмитрий Арно.",
+     "about": "Трёхдневный интенсив от сообщества «Тантра-Сити» с Дмитрием Арно: тантрический СПА-массаж на матах, микс тантра и дао на столах, дао-практики и даосские обвязки. Можно выбрать один день или весь цикл.",
      "found": "2026-12-29T20:30:07+03:00"
     },
     {
@@ -5758,7 +5735,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-30T08:30:00+03:00",
+     "last_post": "2026-12-30T12:30:11+03:00",
      "events": 102,
      "cats": [
       "craft",
@@ -5844,21 +5821,6 @@
      "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
     },
     {
-     "title": "TANTRA🤍TIME | Санкт-Петербург",
-     "username": "tantratime_spb",
-     "kind": "extra",
-     "last_post": "2026-12-29T19:59:58+03:00",
-     "events": 7,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
-     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
-    },
-    {
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
@@ -5872,6 +5834,21 @@
      "known": null,
      "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
      "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
+    },
+    {
+     "title": "TANTRA🤍TIME | Санкт-Петербург",
+     "username": "tantratime_spb",
+     "kind": "extra",
+     "last_post": "2026-12-29T19:59:58+03:00",
+     "events": 6,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
+     "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
     },
     {
      "title": "Стендап и импро школа Меерсона",
@@ -5891,7 +5868,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-29T15:01:39+03:00",
+     "last_post": "2026-12-30T12:08:38+03:00",
      "events": 3,
      "cats": [
       "dance",
@@ -5939,7 +5916,7 @@
      "title": "Ecstatic Dance Spb",
      "username": "ecstaticdancespb",
      "kind": "extra",
-     "last_post": "2026-12-29T23:07:13+03:00",
+     "last_post": "2026-12-30T11:11:01+03:00",
      "events": 2,
      "cats": [
       "dance",
@@ -5970,7 +5947,7 @@
      "title": "Гостиная: открыто",
      "username": "open_living",
      "kind": "folder",
-     "last_post": "2026-12-29T10:03:04+03:00",
+     "last_post": "2026-12-30T10:02:07+03:00",
      "events": 2,
      "cats": [
       "craft",
@@ -6031,7 +6008,7 @@
      "title": "Kris | Тантра | Психотерапия",
      "username": "AradhanaPrema",
      "kind": "extra",
-     "last_post": "2026-12-27T22:48:07+03:00",
+     "last_post": "2026-12-30T10:36:26+03:00",
      "events": 1,
      "cats": [
       "calm",
@@ -6046,7 +6023,7 @@
      "title": "Sacred Jam — междисциплинарный джем",
      "username": "sacredjam",
      "kind": "extra",
-     "last_post": "2026-12-30T06:51:18+03:00",
+     "last_post": "2026-12-30T11:36:10+03:00",
      "events": 1,
      "cats": [
       "music",
@@ -6502,7 +6479,7 @@
      "title": "Путь театра | Андрей Черепанов",
      "username": "rabbitholelab",
      "kind": "folder",
-     "last_post": "2026-12-22T18:10:36+03:00",
+     "last_post": "2026-12-30T10:16:00+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
