@@ -973,6 +973,34 @@
      "found": "2026-12-01T16:30:00+03:00"
     },
     {
+     "key": "e06f0c317da2",
+     "title": "Новогодний импров-джем в Манеже",
+     "date": "2027-01-03",
+     "time": "19:00",
+     "place": "Манеж",
+     "price": null,
+     "link": "https://t.me/improvplus/952",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre",
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Импров+",
+     "author_url": "https://t.me/improvplus",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e06f0c317da2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T20:30:00+03:00"
+    },
+    {
      "key": "2914babdd0b7",
      "title": "Лекция «Основные положения буддизма»",
      "date": "2027-01-03",
@@ -2006,6 +2034,32 @@
      "known": null,
      "about": "Спектакль Реального театра с Алексеем Серовым и Натальей Якуповой. История любви Мелиссы и Эндрю, основанная на переписке длиной в жизнь. 1 ч 30 мин без антракта.",
      "found": "2026-12-25T16:30:00+03:00"
+    },
+    {
+     "key": "2a5a2b46f1f1",
+     "title": "Последняя ночь в PG (Playground 18+)",
+     "date": "2027-01-07",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/playground_spb/4418",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "Playground.SPb 18+",
+     "author_url": "https://t.me/playground_spb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "последняя встреча перед паузой, мест мало",
+     "keys": [
+      "2a5a2b46f1f1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T20:30:00+03:00"
     },
     {
      "key": "1fadfd755b5c",
@@ -3291,6 +3345,33 @@
      "found": "2026-12-24T16:30:01+03:00"
     },
     {
+     "key": "0fe3b08a6a6c",
+     "title": "Принципы клоунады: лекция и практикум",
+     "date": "2027-01-10",
+     "time": "16:00",
+     "place": "Библиотека и арт-резиденция ШКАФ, ул. Маршала Тухачевского 31Б",
+     "price": "бесплатно",
+     "link": "https://shkaf--art-rezidentsiya-b.timepad.ru/event/4384901/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://shkaf--art-rezidentsiya-b.timepad.ru/event/4384901/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Библиотека и арт-резиденция ШКАФ",
+     "author_url": "https://shkaf--art-rezidentsiya-b.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/78b86aa017ac9152.jpg",
+     "hot": true,
+     "hot_reason": "разовое открытие программы «Песочница»",
+     "keys": [
+      "0fe3b08a6a6c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T20:30:00+03:00"
+    },
+    {
      "key": "edc3a8bb3fba",
      "title": "«И ничего не случилось» — импро-спектакль по желаниям зрителей",
      "date": "2027-01-10",
@@ -3344,6 +3425,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-27T16:30:00+03:00"
+    },
+    {
+     "key": "d17f7fbf5de5",
+     "title": "Мастер-класс «Новогодняя игрушка блокадного города»",
+     "date": "2027-01-10",
+     "time": "14:00",
+     "place": "Музей книги блокадного города, Бассейная ул., 59",
+     "price": "бесплатно",
+     "link": "https://knigigoroda.timepad.ru/event/4383767/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://knigigoroda.timepad.ru/event/4383767/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Библиотека \"Музей книги блокадного города\"",
+     "author_url": "https://knigigoroda.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/714c9ec970615410.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d17f7fbf5de5"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T20:30:00+03:00"
     },
     {
      "key": "6c1e7c1d4ef5",
@@ -3904,6 +4011,32 @@
      "found": "2026-12-30T16:30:06+03:00"
     },
     {
+     "key": "0516793512b8",
+     "title": "Лекция про СДВГ и управление задачами",
+     "date": "2027-01-15",
+     "time": "19:00",
+     "place": "кафе «Огурцы», наб. реки Фонтанки, 96",
+     "price": "бесплатно",
+     "link": "https://kafe-ogurtsy.timepad.ru/event/4384767/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://kafe-ogurtsy.timepad.ru/event/4384767/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "кафе «Огурцы»",
+     "author_url": "https://kafe-ogurtsy.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/67fa740a3617907b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0516793512b8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T20:30:00+03:00"
+    },
+    {
      "key": "55d36bd044a2",
      "title": "Классическая обнимательная встреча",
      "date": "2027-01-16",
@@ -3928,6 +4061,34 @@
      "known": null,
      "about": "Классическая обнимательная встреча: про тепло, нежность, заботу и бережный тактильный контакт. Формат подходит новичкам.",
      "found": "2026-12-25T12:30:04+03:00"
+    },
+    {
+     "key": "71b22d152a6b",
+     "title": "Святки fest в Triglinki",
+     "date": "2027-01-16",
+     "time": "13:00",
+     "place": "Triglinki art-residence, исторический особняк XIX века",
+     "price": null,
+     "link": "https://t.me/triglinki/10989",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "craft",
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый фестиваль святочной культуры",
+     "keys": [
+      "71b22d152a6b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T20:30:00+03:00"
     },
     {
      "key": "fe4682ce05e2",
@@ -6028,8 +6189,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-30T16:30:06+03:00",
-     "events": 111,
+     "last_post": "2026-12-30T20:30:00+03:00",
+     "events": 114,
      "cats": [
       "craft",
       "watch",
@@ -6059,10 +6220,11 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-30T15:50:33+03:00",
-     "events": 13,
+     "last_post": "2026-12-30T17:50:36+03:00",
+     "events": 14,
      "cats": [
       "watch",
+      "music",
       "circles"
      ],
      "adult": false,
@@ -6074,7 +6236,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-29T19:10:40+03:00",
+     "last_post": "2026-12-30T17:14:55+03:00",
      "events": 13,
      "cats": [
       "theatre"
@@ -6117,7 +6279,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-30T14:55:12+03:00",
+     "last_post": "2026-12-30T18:02:35+03:00",
      "events": 8,
      "cats": [
       "body",
@@ -6147,7 +6309,7 @@
      "title": "Стендап и импро школа Меерсона",
      "username": "meerschool",
      "kind": "extra",
-     "last_post": "2026-12-29T21:08:15+03:00",
+     "last_post": "2026-12-30T20:22:02+03:00",
      "events": 4,
      "cats": [
       "theatre"
@@ -6188,6 +6350,22 @@
      "known": null,
      "about": "Экосистема игровых развивающих мероприятий в разных городах России. Чаты сообщества Play.Event: @playevent_chat Менеджер: @playevent_manager",
      "image": "https://piofant.github.io/pupa/img/b04c43ebc7836c01.jpg"
+    },
+    {
+     "title": "Импров+",
+     "username": "improvplus",
+     "kind": "folder",
+     "last_post": "2026-12-30T20:10:46+03:00",
+     "events": 3,
+     "cats": [
+      "theatre",
+      "music",
+      "watch"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Канал авторской школы Алекса Микерова по импровизации «Импров+». Вся информация об импровизации — просто и профессионально. Ну и, конечно, все новости школы «Импров+».",
+     "image": "https://piofant.github.io/pupa/img/b984d59b52cfc417.jpg"
     },
     {
      "title": "Канал Just Friends коммьюнити",
@@ -6253,20 +6431,6 @@
      "image": "https://piofant.github.io/pupa/img/ee7cafadd1d7cb9d.jpg"
     },
     {
-     "title": "Импров+",
-     "username": "improvplus",
-     "kind": "folder",
-     "last_post": "2026-12-25T17:07:17+03:00",
-     "events": 2,
-     "cats": [
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Канал авторской школы Алекса Микерова по импровизации «Импров+». Вся информация об импровизации — просто и профессионально. Ну и, конечно, все новости школы «Импров+».",
-     "image": "https://piofant.github.io/pupa/img/b984d59b52cfc417.jpg"
-    },
-    {
      "title": "Ecstatic Events SPb",
      "username": "ecstaticeventsspb",
      "kind": "extra",
@@ -6313,10 +6477,24 @@
      "image": "https://piofant.github.io/pupa/img/88f4f8821c4b53b2.jpg"
     },
     {
+     "title": "Playground.SPb 18+",
+     "username": "playground_spb",
+     "kind": "folder",
+     "last_post": "2026-12-30T19:29:52+03:00",
+     "events": 1,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Внимание! 18+ Подписываясь на канал, Вы подтверждаете, что Вам есть 18. Канал клуба Playground (СПб). Новости и анонсы мероприятий🤗 Бот @playgroundclub_bot Запись: @pg_manager Инфо: www.vk.com/playground_public @playground_info #сообщения #анонсы",
+     "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
+    },
+    {
      "title": "Sacred Jam — междисциплинарный джем",
      "username": "sacredjam",
      "kind": "extra",
-     "last_post": "2026-12-30T13:48:50+03:00",
+     "last_post": "2026-12-30T16:44:44+03:00",
      "events": 1,
      "cats": [
       "music",
@@ -6361,7 +6539,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-29T19:04:10+03:00",
+     "last_post": "2026-12-30T19:00:53+03:00",
      "events": 1,
      "cats": [
       "craft"
@@ -6390,7 +6568,7 @@
      "title": "Церковь Большого Города («Слово Жизни») СПб",
      "username": "wolspb",
      "kind": "folder",
-     "last_post": "2026-12-29T18:02:21+03:00",
+     "last_post": "2026-12-30T16:34:50+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -6529,18 +6707,6 @@
      "image": "https://piofant.github.io/pupa/img/bf77a8b62ce56b51.jpg"
     },
     {
-     "title": "Playground.SPb 18+",
-     "username": "playground_spb",
-     "kind": "folder",
-     "last_post": "2026-12-19T15:10:03+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Внимание! 18+ Подписываясь на канал, Вы подтверждаете, что Вам есть 18. Канал клуба Playground (СПб). Новости и анонсы мероприятий🤗 Бот @playgroundclub_bot Запись: @pg_manager Инфо: www.vk.com/playground_public @playground_info #сообщения #анонсы",
-     "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
-    },
-    {
      "title": "Sensual Party 6 февраля",
      "username": "sensualparty",
      "kind": "folder",
@@ -6640,7 +6806,7 @@
      "title": "Домашняя конференция Петербург",
      "username": "homeconference",
      "kind": "folder",
-     "last_post": "2026-12-28T23:34:30+03:00",
+     "last_post": "2026-12-30T19:53:29+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6652,7 +6818,7 @@
      "title": "ИТМОМЕНТ",
      "username": "momentitmo",
      "kind": "folder",
-     "last_post": "2026-12-29T19:33:27+03:00",
+     "last_post": "2026-12-30T19:33:41+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
