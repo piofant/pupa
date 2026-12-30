@@ -6868,7 +6868,8 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "calm"
      ],
      "adult": false,
      "author": "Obni(me) Москва",
@@ -6880,7 +6881,8 @@
       "5f848386b54a",
       "8db09df3038a",
       "b33d4f553502",
-      "f677ef3ef816"
+      "f677ef3ef816",
+      "68243d029b31"
      ],
      "known": null,
      "about": "Предновогодняя встреча КМС-обни с минимумом упражнений, 4 часа. Для тех, кто хотя бы раз был на классических обнимательных встречах.",
@@ -7838,6 +7840,33 @@
      "found": "2026-12-26T16:45:00+03:00"
     },
     {
+     "key": "8f907e421e2e",
+     "title": "Йога голоса: цветок звука",
+     "date": "2027-01-04",
+     "time": "19:00",
+     "place": "Культурный центр Рипа, Аптекарский пер., 9, м. Бауманская",
+     "price": "бесплатно",
+     "link": "https://kult-center-ripa-event.timepad.ru/event/4383890/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://kult-center-ripa-event.timepad.ru/event/4383890/",
+     "cats": [
+      "music",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Культурный центр Рипа",
+     "author_url": "https://kult-center-ripa-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b42ad7a2a17db2e6.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8f907e421e2e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
+    },
+    {
      "key": "aecf2e8cd050",
      "title": "Иммерсивный аудиоспектакль «Секретный ингредиент»",
      "date": "2027-01-04",
@@ -8021,6 +8050,32 @@
      "known": null,
      "about": "Мастер-класс по живописи: зимняя картина для дома на холсте. Мастер объясняет основы и помогает с цветом и композицией. Материалы включены, опыт не нужен. 2,5 часа, группа до 12 человек.",
      "found": "2026-12-22T16:45:03+03:00"
+    },
+    {
+     "key": "c06b75deeb99",
+     "title": "Роспись имбирных пряников",
+     "date": "2027-01-04",
+     "time": "18:00",
+     "place": "Фудмолл «ПРИВОЗ», улица Авиаконструктора Миля, 3А",
+     "price": "бесплатно",
+     "link": "https://foodmall-privoz.timepad.ru/event/4384441/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://foodmall-privoz.timepad.ru/event/4384441/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудмолл ПРИВОЗ",
+     "author_url": "https://foodmall-privoz.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/a58daf31cc8da347.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c06b75deeb99"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
     },
     {
      "key": "e5bd254c212b",
@@ -9403,6 +9458,32 @@
      "found": "2026-12-22T16:45:03+03:00"
     },
     {
+     "key": "c751337a37bb",
+     "title": "Рождественский мастер-класс в Дружба-Парк",
+     "date": "2027-01-10",
+     "time": "15:00",
+     "place": "Фудхолл Дружба-Парк, пр-кт Андропова, 10, 2 этаж",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-park.timepad.ru/event/4384171/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-park.timepad.ru/event/4384171/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Парк\"",
+     "author_url": "https://fudkholl-druzhba-park.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/382a6f2cf93398d3.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c751337a37bb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
+    },
+    {
      "key": "31b680b4d037",
      "title": "Контактная импровизация, большой класс",
      "date": "2027-01-11",
@@ -9538,6 +9619,32 @@
      "known": null,
      "about": "Встреча клуба сторителлинга: лекция Дмитрия Захарова о том, чем цепляющая история отличается от рассказа. Затем желающие рассказывают истории из жизни, ведущий разбирает каждую.",
      "found": "2026-12-25T20:45:07+03:00"
+    },
+    {
+     "key": "3fcc4de536bd",
+     "title": "Мастер-класс с художницами в Дружба-Сити",
+     "date": "2027-01-12",
+     "time": "18:30",
+     "place": "Фудхолл «Дружба-Сити», Пресненская наб., 10, башня «На Набережной», блок С, этаж −1",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-city.timepad.ru/event/4384205/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-city.timepad.ru/event/4384205/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Сити\"",
+     "author_url": "https://fudkholl-druzhba-city.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/b9e41dbbe4ff23d7.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3fcc4de536bd"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
     },
     {
      "key": "ffad6ea5b316",
@@ -10684,6 +10791,32 @@
      "found": "2026-12-25T16:45:09+03:00"
     },
     {
+     "key": "77763a30bbb3",
+     "title": "Роспись винила в Дружба-Сити",
+     "date": "2027-01-20",
+     "time": "19:00",
+     "place": "Фудхолл «Дружба-Сити», Пресненская наб., 10, башня «На Набережной», блок С, этаж −1",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-city.timepad.ru/event/4384213/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-city.timepad.ru/event/4384213/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Сити\"",
+     "author_url": "https://fudkholl-druzhba-city.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/35e0836c841a70d8.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "77763a30bbb3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
+    },
+    {
      "key": "646f98d7791c",
      "title": "Трансформационная игра Лила",
      "date": "2027-01-20",
@@ -10977,6 +11110,32 @@
      "found": "2026-12-08T08:45:01+03:00"
     },
     {
+     "key": "bc98e086e5a9",
+     "title": "Роспись винила в Дружба-Парк",
+     "date": "2027-01-22",
+     "time": "18:00",
+     "place": "Фудхолл Дружба-Парк, пр-кт Андропова, 10, 2 этаж",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-park.timepad.ru/event/4384188/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-park.timepad.ru/event/4384188/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Парк\"",
+     "author_url": "https://fudkholl-druzhba-park.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/8a9e30e9490c93cb.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bc98e086e5a9"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
+    },
+    {
      "key": "19f939ed8635",
      "title": "Встреча с Альбертом Сафиным о скрытом давлении",
      "date": "2027-01-22",
@@ -11163,6 +11322,32 @@
      "found": "2026-12-15T20:45:00+03:00"
     },
     {
+     "key": "3ed364641877",
+     "title": "Творческий мастер-класс «Домовик» в Дружба-Парк",
+     "date": "2027-01-23",
+     "time": "14:00",
+     "place": "Фудхолл Дружба-Парк, пр-кт Андропова, 10, 2 этаж",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-park.timepad.ru/event/4384190/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-park.timepad.ru/event/4384190/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Парк\"",
+     "author_url": "https://fudkholl-druzhba-park.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/9ed3d2a8dc5de49b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3ed364641877"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
+    },
+    {
      "key": "8c4d9a483dd5",
      "title": "Концерт «Мой голос»",
      "date": "2027-01-23",
@@ -11319,6 +11504,33 @@
      "known": null,
      "about": "Праздничный вечер и спектакль по рассказу Ульфа Старка в исполнении воспитанников и сотрудников Свято-Софийского социального дома: история о кроликах, ждущих гнома и Рождество, с мультипликацией и игровыми сценами.",
      "found": "2026-12-23T12:45:08+03:00"
+    },
+    {
+     "key": "21a55a892862",
+     "title": "Послесловие к празднику: творческое письмо",
+     "date": "2027-01-24",
+     "time": "12:00",
+     "place": "Школа Seasons, Лихов пер., 12 корпус 2, 1 этаж",
+     "price": "3500 ₽",
+     "link": "https://school-seasons.timepad.ru/event/4383217/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://school-seasons.timepad.ru/event/4383217/",
+     "cats": [
+      "craft",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Школа Seasons",
+     "author_url": "https://school-seasons.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/2485df08871d69cb.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "21a55a892862"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
     },
     {
      "key": "fc373543a6c4",
@@ -11531,6 +11743,32 @@
      "found": "2026-12-23T12:45:08+03:00"
     },
     {
+     "key": "fa9cc2810c83",
+     "title": "Рисование кофе или вином",
+     "date": "2027-01-27",
+     "time": "19:00",
+     "place": "Фудхолл «Дружба-Сити», Пресненская наб., 10, башня «На Набережной», блок С, этаж −1",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-city.timepad.ru/event/4384218/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-city.timepad.ru/event/4384218/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Сити\"",
+     "author_url": "https://fudkholl-druzhba-city.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/935c10354dbcfc63.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "fa9cc2810c83"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
+    },
+    {
      "key": "3a0e837acbdf",
      "title": "Контактная импровизация для начинающих",
      "date": "2027-01-28",
@@ -11611,6 +11849,32 @@
      "known": null,
      "about": "Музыкальный моноспектакль «Театра Вкуса», романтический мюзикл о знакомстве официанта Марио и туристки Марии в ресторанчике у Неаполитанского залива. Звучат неаполитанские песни, в билет входит бокал вина.",
      "found": "2026-12-17T16:45:00+03:00"
+    },
+    {
+     "key": "1a0fc7a423ae",
+     "title": "Мастер-класс с художницами «Домовик» в Дружба-Сити",
+     "date": "2027-01-28",
+     "time": "18:30",
+     "place": "Фудхолл «Дружба-Сити», Пресненская наб., 10, башня «На Набережной», блок С, этаж −1",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-city.timepad.ru/event/4384223/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-city.timepad.ru/event/4384223/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Сити\"",
+     "author_url": "https://fudkholl-druzhba-city.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/7ff6ca9bca795c27.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1a0fc7a423ae"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
     },
     {
      "key": "138d011303d1",
@@ -11747,6 +12011,32 @@
      "found": "2026-12-27T12:45:00+03:00"
     },
     {
+     "key": "95bd14dc1898",
+     "title": "Лекция «Конфуций о человечности»",
+     "date": "2027-01-29",
+     "time": "19:00",
+     "place": "Центральная городская молодёжная библиотека им. Светлова, Большая Садовая, 1",
+     "price": "бесплатно",
+     "link": "https://svetlovka.timepad.ru/event/4384823/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://svetlovka.timepad.ru/event/4384823/",
+     "cats": [
+      "watch"
+     ],
+     "adult": false,
+     "author": "Центральная городская молодежная библиотека им. М.А. Светлова",
+     "author_url": "https://svetlovka.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/555ed691e2d35009.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "95bd14dc1898"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
+    },
+    {
      "key": "b72cea2b888b",
      "title": "Спектакль «Цианистый калий: с молоком или без?» в FoShoo",
      "date": "2027-01-30",
@@ -11798,6 +12088,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-16T08:45:13+03:00"
+    },
+    {
+     "key": "928d66d91839",
+     "title": "Браслеты своими руками",
+     "date": "2027-01-30",
+     "time": "16:00",
+     "place": "Фудхолл «Дружба-Сити», Пресненская наб., 10, башня «На Набережной», блок С, этаж −1",
+     "price": "бесплатно",
+     "link": "https://fudkholl-druzhba-city.timepad.ru/event/4384224/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://fudkholl-druzhba-city.timepad.ru/event/4384224/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Фудхолл \"Дружба-Сити\"",
+     "author_url": "https://fudkholl-druzhba-city.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/392b93a35d254ff3.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "928d66d91839"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-30T16:45:10+03:00"
     },
     {
      "key": "9f86deb3230b",
@@ -12074,12 +12390,12 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-30T12:45:00+03:00",
-     "events": 120,
+     "last_post": "2026-12-30T16:45:10+03:00",
+     "events": 132,
      "cats": [
       "watch",
-      "theatre",
-      "circles"
+      "craft",
+      "theatre"
      ],
      "adult": false,
      "known": null,
@@ -12090,7 +12406,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-29T21:10:23+03:00",
+     "last_post": "2026-12-30T15:02:44+03:00",
      "events": 14,
      "cats": [
       "watch",
@@ -12120,7 +12436,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-30T12:12:58+03:00",
+     "last_post": "2026-12-30T13:42:06+03:00",
      "events": 10,
      "cats": [
       "body"
@@ -12163,7 +12479,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-29T13:24:16+03:00",
+     "last_post": "2026-12-30T16:29:54+03:00",
      "events": 5,
      "cats": [
       "craft",
@@ -12401,7 +12717,7 @@
      "title": "Каддл пати Марии Зобниной и команды",
      "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2026-12-29T18:00:26+03:00",
+     "last_post": "2026-12-30T16:22:12+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -12485,7 +12801,7 @@
      "title": "Резиденция на Чистых",
      "username": "residencia_chistych",
      "kind": "extra",
-     "last_post": "2026-12-26T17:22:09+03:00",
+     "last_post": "2026-12-30T14:00:12+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
