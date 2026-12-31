@@ -141,7 +141,8 @@
       "70e74f01af42",
       "9f8dd6ee3497",
       "0fede1b4cdda",
-      "1e4c5e52831a"
+      "1e4c5e52831a",
+      "d0baa97a2a1f"
      ],
      "known": null,
      "about": null,
@@ -209,32 +210,6 @@
      "known": null,
      "about": null,
      "found": "2026-12-01T16:30:00+03:00"
-    },
-    {
-     "key": "d0baa97a2a1f",
-     "title": "Обнимательная встреча Obni(me) на Новый год",
-     "date": "2026-12-31",
-     "time": null,
-     "place": "Петербург, Obni(me)",
-     "price": null,
-     "link": "https://t.me/cuddlepiter/5667",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/a9d1b9fdeeb0ad54.jpg",
-     "hot": true,
-     "hot_reason": "осталось 6–7 билетов",
-     "keys": [
-      "d0baa97a2a1f"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-31T09:00:00+03:00"
     },
     {
      "key": "86af92dbfddc",
@@ -355,6 +330,34 @@
      "known": null,
      "about": null,
      "found": "2026-12-30T09:00:01+03:00"
+    },
+    {
+     "key": "da3b4f44a099",
+     "title": "Новогодняя ночь Underground Experience",
+     "date": "2027-01-01",
+     "time": "23:00",
+     "place": "Клуб «Ритмы», Севкабель Порт",
+     "price": null,
+     "link": "https://t.me/shadow_ecstatic/470",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance",
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "author": "SHADOW ECSTATIC DANCE SPB",
+     "author_url": "https://t.me/shadow_ecstatic",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовая новогодняя ночь",
+     "keys": [
+      "da3b4f44a099"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:30:02+03:00"
     },
     {
      "key": "840a9424b541",
@@ -2534,7 +2537,8 @@
       "adfa8ee46bb9",
       "9830eb427e0b",
       "d207999309d4",
-      "346bff3e98b8"
+      "346bff3e98b8",
+      "0082209ce072"
      ],
      "known": null,
      "about": "Встреча экстатичной поэзии: участники делятся стихами, историями, песнями. Ведёт ВанкаВанка, на фортепиано играет Саша Вериш. Можно выступить или просто слушать.",
@@ -6027,7 +6031,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-31T08:30:10+03:00",
+     "last_post": "2026-12-31T12:30:02+03:00",
      "events": 114,
      "cats": [
       "craft",
@@ -6074,7 +6078,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-30T17:14:55+03:00",
+     "last_post": "2026-12-31T11:48:29+03:00",
      "events": 13,
      "cats": [
       "theatre"
@@ -6089,7 +6093,7 @@
      "username": "cuddlepiter",
      "kind": "folder",
      "last_post": "2026-12-30T23:50:22+03:00",
-     "events": 11,
+     "events": 10,
      "cats": [
       "body"
      ],
@@ -6132,7 +6136,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-30T18:02:35+03:00",
+     "last_post": "2026-12-31T11:57:39+03:00",
      "events": 6,
      "cats": [
       "body",
@@ -6147,7 +6151,7 @@
      "title": "Стендап и импро школа Меерсона",
      "username": "meerschool",
      "kind": "extra",
-     "last_post": "2026-12-30T20:22:02+03:00",
+     "last_post": "2026-12-31T12:14:42+03:00",
      "events": 4,
      "cats": [
       "theatre"
@@ -6208,7 +6212,7 @@
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "username": "lifeisecstatic",
      "kind": "extra",
-     "last_post": "2026-12-30T12:59:18+03:00",
+     "last_post": "2026-12-31T11:32:37+03:00",
      "events": 2,
      "cats": [
       "dance",
@@ -6360,6 +6364,22 @@
      "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
     },
     {
+     "title": "SHADOW ECSTATIC DANCE SPB",
+     "username": "shadow_ecstatic",
+     "kind": "extra",
+     "last_post": "2026-12-31T10:04:49+03:00",
+     "events": 1,
+     "cats": [
+      "dance",
+      "watch",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Анонсы мероприятий Shadow Ecstatic Dance Экстатик-сеты от наших проводников: 🎧 https://t.me/shadow_ecstatic_sets 🗣️ Чат для общения: https://t.me/shadowecstatic",
+     "image": "https://piofant.github.io/pupa/img/58453e4263a15bc0.jpg"
+    },
+    {
      "title": "Дом 44 | События",
      "username": "o_dom44news",
      "kind": "extra",
@@ -6502,18 +6522,6 @@
      "known": null,
      "about": "Вечеринки чувственности, осознанности и этичности. Мы за культуру согласия и секс-просвет. Санкт-Петербург Те, кто пишет в личку участникам сообщества, попадают в бан. http://sensualparty.tilda.ws/ - наш сайт t.me/sensualcafe - наше антикафе",
      "image": "https://piofant.github.io/pupa/img/220d538dd598ff55.jpg"
-    },
-    {
-     "title": "SHADOW ECSTATIC DANCE SPB",
-     "username": "shadow_ecstatic",
-     "kind": "extra",
-     "last_post": "2026-12-19T12:43:20+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Анонсы мероприятий Shadow Ecstatic Dance Экстатик-сеты от наших проводников: 🎧 https://t.me/shadow_ecstatic_sets 🗣️ Чат для общения: https://t.me/shadowecstatic",
-     "image": "https://piofant.github.io/pupa/img/58453e4263a15bc0.jpg"
     },
     {
      "title": "Антиквартирник | Каюты Уюта",
@@ -6771,7 +6779,7 @@
      "title": "Театр «Свой вариант»",
      "username": "tssvoyvariant",
      "kind": "folder",
-     "last_post": "2026-12-29T17:04:43+03:00",
+     "last_post": "2026-12-31T12:00:28+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
