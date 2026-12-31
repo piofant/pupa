@@ -236,6 +236,7 @@
       "86af92dbfddc",
       "e1297a3df426",
       "e77e33ff5e35",
+      "b77d6e31eb64",
       "f2e75321071a"
      ],
      "known": null,
@@ -922,6 +923,33 @@
      "found": "2026-12-18T16:30:02+03:00"
     },
     {
+     "key": "75734bc147cb",
+     "title": "Гитарник в лофте Букацудо",
+     "date": "2027-01-04",
+     "time": "18:00",
+     "place": "Лофт Букацудо, ул. Швецова 23Б, м. Нарвская",
+     "price": "400 ₽",
+     "link": "https://t.me/gitarniki_spb/903",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Гитарники СПб",
+     "author_url": "https://t.me/gitarniki_spb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "75734bc147cb"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T16:30:00+03:00"
+    },
+    {
      "key": "6fe55b3175ed",
      "title": "Импро-тренинг с Алексом Микеровым",
      "date": "2027-01-04",
@@ -943,7 +971,8 @@
      "keys": [
       "6fe55b3175ed",
       "620f989de970",
-      "c41c18b67b2f"
+      "c41c18b67b2f",
+      "29369742bbb6"
      ],
      "known": null,
      "about": "Двухдневный тренинг по импровизации в формате Spokane с Алексом Микеровым: построение сцены, быстрая реакция, игры внутри длинной формы, умение слушать, создание персонажей и неожиданных поворотов.",
@@ -1234,7 +1263,8 @@
      "keys": [
       "29a18fe135e2",
       "ff89a1e7ac09",
-      "744906b44d7d"
+      "744906b44d7d",
+      "c2139566d75c"
      ],
      "known": null,
      "about": "Двухдневный тренинг по импровизации в формате Spokane с Алексом Микеровым: построение сцены, быстрая реакция, игры внутри длинной формы, умение слушать, создание персонажей и неожиданных поворотов.",
@@ -3667,6 +3697,33 @@
      "found": "2026-12-04T16:30:00+03:00"
     },
     {
+     "key": "a861a31c2e5e",
+     "title": "Открытая встреча по граффити",
+     "date": "2027-01-14",
+     "time": "19:00",
+     "place": "ул. Псковская, 14, Молодёжный клуб «Эллада»",
+     "price": "бесплатно",
+     "link": "https://mk-ellada-event.timepad.ru/event/4384979/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mk-ellada-event.timepad.ru/event/4384979/",
+     "cats": [
+      "craft",
+      "circles"
+     ],
+     "adult": false,
+     "author": "Молодежный клуб «Эллада»",
+     "author_url": "https://mk-ellada-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/f3f8993d24e771fb.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "a861a31c2e5e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T16:30:00+03:00"
+    },
+    {
      "key": "dfb21165c500",
      "title": "Dark disco",
      "date": "2027-01-15",
@@ -3719,6 +3776,32 @@
      "known": null,
      "about": "Мастер-класс по созданию интерьерной объёмной миниатюры с ангелом в святочные дни. Участники вспоминают историю праздника и делают свою работу.",
      "found": "2026-12-17T16:30:13+03:00"
+    },
+    {
+     "key": "2056758e2649",
+     "title": "Арт-практика: знакомство с теневой стороной",
+     "date": "2027-01-15",
+     "time": "18:00",
+     "place": "ул. Псковская, 14, Молодёжный клуб «Эллада»",
+     "price": "бесплатно",
+     "link": "https://mk-ellada-event.timepad.ru/event/4384996/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mk-ellada-event.timepad.ru/event/4384996/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Молодежный клуб «Эллада»",
+     "author_url": "https://mk-ellada-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/f5b212b64771af84.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2056758e2649"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T16:30:00+03:00"
     },
     {
      "key": "332ef3f3831b",
@@ -5100,6 +5183,32 @@
      "found": "2026-12-29T20:30:07+03:00"
     },
     {
+     "key": "9274a361f58c",
+     "title": "Контурный баттл по граффити",
+     "date": "2027-01-25",
+     "time": "19:00",
+     "place": "ул. Псковская, 14, Молодёжный клуб «Эллада»",
+     "price": "бесплатно",
+     "link": "https://mk-ellada-event.timepad.ru/event/4384986/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mk-ellada-event.timepad.ru/event/4384986/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "Молодежный клуб «Эллада»",
+     "author_url": "https://mk-ellada-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/f3f8993d24e771fb.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "9274a361f58c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T16:30:00+03:00"
+    },
+    {
      "key": "a4c2509ebc07",
      "title": "Мастер-класс по интерьерной съёмке на телефон",
      "date": "2027-01-26",
@@ -5177,6 +5286,32 @@
      "known": null,
      "about": "Лекция-дискуссия о том, как жить без гарантий, что делать с ощущением «лучшие годы прошли» и что такое успех — культ или тернистый путь. Ведущая — психолог Ася Гавань.",
      "found": "2026-12-24T16:30:01+03:00"
+    },
+    {
+     "key": "568935492e21",
+     "title": "Тихий свет памяти: чтение по кругу",
+     "date": "2027-01-26",
+     "time": "19:00",
+     "place": "ул. Псковская, 14, Молодёжный клуб «Эллада»",
+     "price": "бесплатно",
+     "link": "https://mk-ellada-event.timepad.ru/event/4384998/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://mk-ellada-event.timepad.ru/event/4384998/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Молодежный клуб «Эллада»",
+     "author_url": "https://mk-ellada-event.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/660c43e202d28275.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "568935492e21"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T16:30:00+03:00"
     },
     {
      "key": "5076bd74cb9e",
@@ -6031,8 +6166,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-31T12:30:02+03:00",
-     "events": 114,
+     "last_post": "2026-12-31T16:30:00+03:00",
+     "events": 118,
      "cats": [
       "craft",
       "watch",
@@ -6062,7 +6197,7 @@
      "title": "Triglinki • art-residence",
      "username": "triglinki",
      "kind": "extra",
-     "last_post": "2026-12-30T17:50:36+03:00",
+     "last_post": "2026-12-31T15:56:53+03:00",
      "events": 14,
      "cats": [
       "watch",
@@ -6106,7 +6241,7 @@
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
-     "last_post": "2026-12-30T21:01:06+03:00",
+     "last_post": "2026-12-31T12:37:20+03:00",
      "events": 9,
      "cats": [
       "watch",
@@ -6136,7 +6271,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-31T11:57:39+03:00",
+     "last_post": "2026-12-31T14:51:19+03:00",
      "events": 6,
      "cats": [
       "body",
@@ -6165,7 +6300,7 @@
      "title": "Play.Event - общение и саморазвитие",
      "username": "play_events",
      "kind": "folder",
-     "last_post": "2026-12-29T17:06:25+03:00",
+     "last_post": "2026-12-31T13:10:15+03:00",
      "events": 3,
      "cats": [
       "circles",
@@ -6180,7 +6315,7 @@
      "title": "Импров+",
      "username": "improvplus",
      "kind": "folder",
-     "last_post": "2026-12-30T21:14:11+03:00",
+     "last_post": "2026-12-31T15:12:10+03:00",
      "events": 3,
      "cats": [
       "theatre",
@@ -6351,7 +6486,7 @@
      "title": "Sacred Jam — междисциплинарный джем",
      "username": "sacredjam",
      "kind": "extra",
-     "last_post": "2026-12-31T02:10:27+03:00",
+     "last_post": "2026-12-31T16:07:45+03:00",
      "events": 1,
      "cats": [
       "music",
@@ -6378,6 +6513,21 @@
      "known": null,
      "about": "Анонсы мероприятий Shadow Ecstatic Dance Экстатик-сеты от наших проводников: 🎧 https://t.me/shadow_ecstatic_sets 🗣️ Чат для общения: https://t.me/shadowecstatic",
      "image": "https://piofant.github.io/pupa/img/58453e4263a15bc0.jpg"
+    },
+    {
+     "title": "Гитарники СПб",
+     "username": "gitarniki_spb",
+     "kind": "extra",
+     "last_post": "2026-12-31T14:59:22+03:00",
+     "events": 1,
+     "cats": [
+      "music",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Канал душевных атмосферных гитарных встреч в СПб✨ Чатик 👉 https://t.me/gitarniki_spb_chat",
+     "image": "https://piofant.github.io/pupa/img/2cac24f31b70f4f1.jpg"
     },
     {
      "title": "Дом 44 | События",
@@ -6428,7 +6578,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-28T17:08:31+03:00",
+     "last_post": "2026-12-31T14:34:52+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -6503,7 +6653,7 @@
      "title": "Play.Primal - праймал в России",
      "username": "primal_events",
      "kind": "folder",
-     "last_post": "2026-12-19T18:50:13+03:00",
+     "last_post": "2026-12-31T14:13:02+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6563,25 +6713,13 @@
      "title": "Гильдия Мастеров Автостопа",
      "username": "gmautostop",
      "kind": "folder",
-     "last_post": "2026-12-28T19:05:56+03:00",
+     "last_post": "2026-12-31T15:45:12+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
      "known": null,
      "about": "Гильдия Мастеров Автостопа (ГМА) Наш клуб - один из старейших автостопных клубов Петербурга и России. Встречи клуба проходят каждую неделю по средам. Ждем всех, кто интересуется автостопом и самостоятельными путешествиями! Добро пожаловать!",
      "image": "https://piofant.github.io/pupa/img/6a15eb6867ca5c74.jpg"
-    },
-    {
-     "title": "Гитарники СПб",
-     "username": "gitarniki_spb",
-     "kind": "extra",
-     "last_post": "2026-12-13T14:51:16+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Канал душевных атмосферных гитарных встреч в СПб✨ Чатик 👉 https://t.me/gitarniki_spb_chat",
-     "image": "https://piofant.github.io/pupa/img/2cac24f31b70f4f1.jpg"
     },
     {
      "title": "ГОВОРИ",
