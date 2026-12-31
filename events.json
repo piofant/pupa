@@ -6935,7 +6935,8 @@
      "signup_url": null,
      "cats": [
       "body",
-      "dance"
+      "dance",
+      "watch"
      ],
      "adult": true,
      "author": "18+ Канал Шибаришной",
@@ -6949,7 +6950,8 @@
       "4d85a9dbab95",
       "5f429d33cf2e",
       "637d4d0f7d50",
-      "35cd9eabd688"
+      "35cd9eabd688",
+      "b315503e5487"
      ],
      "known": null,
      "about": null,
@@ -8296,6 +8298,32 @@
      "found": "2026-12-25T16:45:09+03:00"
     },
     {
+     "key": "c88d39aa5ae2",
+     "title": "Мастер-класс «Луна с подсветкой»",
+     "date": "2027-01-05",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/224843c1db78532f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c88d39aa5ae2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
      "key": "72c14d8b0ea6",
      "title": "Классические обни-встречи",
      "date": "2027-01-06",
@@ -8533,6 +8561,32 @@
      "known": null,
      "about": "Мастер-класс по масляной живописи с Ольгой Пшеничкиной: вводная беседа о новогодней и рождественской теме в живописи, затем картина в стиле наивного искусства. Для любого уровня подготовки.",
      "found": "2026-12-30T20:45:01+03:00"
+    },
+    {
+     "key": "d59f7a4c95aa",
+     "title": "Мастер-класс «Луна с подсветкой»",
+     "date": "2027-01-06",
+     "time": "13:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/224843c1db78532f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d59f7a4c95aa"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
     },
     {
      "key": "d3b9d05405da",
@@ -8800,6 +8854,58 @@
      "found": "2026-12-26T16:45:00+03:00"
     },
     {
+     "key": "eb819a129b8f",
+     "title": "Мастер-класс «Дофаминовая ваза»",
+     "date": "2027-01-07",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "7150 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379455/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379455/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/1265d2c7a7da6de0.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "eb819a129b8f"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
+     "key": "b784d357b17e",
+     "title": "Новогодняя роспись: Щелкунчик, шкатулка, украшения",
+     "date": "2027-01-07",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "3850 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4385119/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4385119/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/baae14664f94389d.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b784d357b17e"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
      "key": "6dcfc6a7437e",
      "title": "Стендап в «Панчо Вилла»",
      "date": "2027-01-07",
@@ -8984,6 +9090,112 @@
      "found": "2026-12-29T16:45:03+03:00"
     },
     {
+     "key": "f6c6d619363b",
+     "title": "Картина акрилом на холсте или в раме",
+     "date": "2027-01-08",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "4950 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379461/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379461/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e1ec2e37cd222597.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f6c6d619363b"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
+     "key": "5fcf553224f4",
+     "title": "Мастер-класс «Луна с подсветкой»",
+     "date": "2027-01-08",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/224843c1db78532f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5fcf553224f4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
+     "key": "5b5dd97576b2",
+     "title": "Текстурная картина с подсветкой или без",
+     "date": "2027-01-08",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "7150 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379459/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379459/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/cd639c381a95b507.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "5b5dd97576b2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
+     "key": "cb3cbfac6c4f",
+     "title": "Отличная суббота: вечер практик",
+     "date": "2027-01-09",
+     "time": "18:30",
+     "place": "Уютное пространство, м. Бутырская",
+     "price": "1800 ₽",
+     "link": "https://t.me/uyutnoeprostranstvoo/833",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "calm"
+     ],
+     "adult": true,
+     "author": "Уютное пространство",
+     "author_url": "https://t.me/uyutnoeprostranstvoo",
+     "image": "https://piofant.github.io/pupa/img/c64576b86dd4580b.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cb3cbfac6c4f",
+      "3ccad0dbad42"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-28T20:45:04+03:00"
+    },
+    {
      "key": "f7b4c3c29793",
      "title": "Bizarre: Твои кинки",
      "date": "2027-01-09",
@@ -9035,32 +9247,6 @@
      "known": null,
      "about": "Вечеринка Free People, открывающая сезон в Москве: церемония открытия года, ведущий-модератор Актуальный Ос, арт-программа с перформансами и играми, игристое.",
      "found": "2026-12-29T12:45:02+03:00"
-    },
-    {
-     "key": "3ccad0dbad42",
-     "title": "Вечер практик в Уютном пространстве",
-     "date": "2027-01-09",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/uyutnoeprostranstvoo/832",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Уютное пространство",
-     "author_url": "https://t.me/uyutnoeprostranstvoo",
-     "image": "https://piofant.github.io/pupa/img/c64576b86dd4580b.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "3ccad0dbad42"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-28T20:45:04+03:00"
     },
     {
      "key": "c4d9d3aca9c6",
@@ -9351,6 +9537,32 @@
      "found": "2026-12-17T16:45:00+03:00"
     },
     {
+     "key": "8e872a12abf7",
+     "title": "Мастер-класс «Луна с подсветкой»",
+     "date": "2027-01-10",
+     "time": "13:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/224843c1db78532f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "8e872a12abf7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
      "key": "265b48678e99",
      "title": "Мастер-класс «Кофейный арт»",
      "date": "2027-01-10",
@@ -9401,6 +9613,85 @@
      "known": null,
      "about": "Рождественский мастер-класс за творческим столом: участники делают праздничную работу своими руками.",
      "found": "2026-12-30T16:45:10+03:00"
+    },
+    {
+     "key": "b205a59a9785",
+     "title": "Ночник «Луна» в кофейне «Соавторы»",
+     "date": "2027-01-10",
+     "time": "17:00",
+     "place": "Москва, ул Складочная, д 2, кофейня «Соавторы»",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4385120/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4385120/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/224843c1db78532f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "b205a59a9785"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
+     "key": "c8c7684f4607",
+     "title": "Женская встреча «Женские архетипы»",
+     "date": "2027-01-10",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379465/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379465/",
+     "cats": [
+      "circles",
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/66889d1f1906ac8f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c8c7684f4607"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
+     "key": "1c669cc02bf2",
+     "title": "Море из эпоксидной смолы",
+     "date": "2027-01-10",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379463/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379463/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/70c660dd5792ee34.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "1c669cc02bf2"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
     },
     {
      "key": "31b680b4d037",
@@ -9513,6 +9804,32 @@
      "found": "2026-12-25T16:45:09+03:00"
     },
     {
+     "key": "33ba6854a2d4",
+     "title": "Свечи-розы: лепка из воска",
+     "date": "2027-01-12",
+     "time": "13:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379464/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379464/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/c5208991176138f8.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "33ba6854a2d4"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
      "key": "9504e2895cf3",
      "title": "Клуб сторителлинга «Мотылёк»",
      "date": "2027-01-12",
@@ -9538,6 +9855,32 @@
      "known": null,
      "about": "Встреча клуба сторителлинга: лекция Дмитрия Захарова о том, чем цепляющая история отличается от рассказа. Затем желающие рассказывают истории из жизни, ведущий разбирает каждую.",
      "found": "2026-12-25T20:45:07+03:00"
+    },
+    {
+     "key": "f4114b4ca12a",
+     "title": "Мастер-класс «Луна с подсветкой»",
+     "date": "2027-01-12",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/224843c1db78532f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "f4114b4ca12a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
     },
     {
      "key": "3fcc4de536bd",
@@ -9617,6 +9960,32 @@
      "known": null,
      "about": "Практикум по знакомству с методом соматической терапии Хакоми: принципы метода, практики осознанности, наблюдение за телесными ощущениями, небольшие эксперименты. Спикер Анна Торгашёва, Московский институт психологии.",
      "found": "2026-12-17T16:45:00+03:00"
+    },
+    {
+     "key": "728984321176",
+     "title": "Текстурная картина с подсветкой или без",
+     "date": "2027-01-13",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "7150 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379459/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379459/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/cd639c381a95b507.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "728984321176"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
     },
     {
      "key": "a4146f25a7d9",
@@ -9805,6 +10174,32 @@
      "known": null,
      "about": "Спектакль-рейв театра RAT по авторской пьесе о любви, потере и выборе. Главную роль играет автор. Сидячих мест нет, длится 1 час 15 минут, после него рейв.",
      "found": "2026-12-27T12:45:00+03:00"
+    },
+    {
+     "key": "e7bb1b63f074",
+     "title": "Мастер-класс «Луна с подсветкой»",
+     "date": "2027-01-14",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379429/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/224843c1db78532f.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e7bb1b63f074"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
     },
     {
      "key": "baca48c87e61",
@@ -10123,6 +10518,32 @@
      "known": null,
      "about": "Мастер-класс по живописи по мотивам ночных пейзажей Архипа Куинджи: короткая лекция о композиции, цвете и передаче света, затем собственная картина. Материалы предоставляются, опыт не нужен.",
      "found": "2026-12-30T20:45:01+03:00"
+    },
+    {
+     "key": "85e56fa71003",
+     "title": "Мастер-класс «Дофаминовая ваза»",
+     "date": "2027-01-16",
+     "time": "14:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "7150 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379455/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379455/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/1265d2c7a7da6de0.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "85e56fa71003"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
     },
     {
      "key": "5843e93c49aa",
@@ -10575,6 +10996,32 @@
      "known": null,
      "about": "Актёрский тренинг-знакомство по авторской системе Степана Николишина. Упражнения на управление эмоциями, работу лицом и голосом, удержание внимания. Организует Лаборатория современного театра.",
      "found": "2026-12-16T16:45:08+03:00"
+    },
+    {
+     "key": "41357ddefc41",
+     "title": "Картина акрилом на холсте или в раме",
+     "date": "2027-01-19",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "4950 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379461/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379461/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e1ec2e37cd222597.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "41357ddefc41"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
     },
     {
      "key": "55d2261bd977",
@@ -11371,6 +11818,32 @@
      "found": "2026-12-19T12:45:00+03:00"
     },
     {
+     "key": "91cf5f343568",
+     "title": "Флюид-арт: картина жидким акрилом",
+     "date": "2027-01-23",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "4950 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379466/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379466/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/29364b7ca012ca29.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "91cf5f343568"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
      "key": "565d958a672b",
      "title": "Спектакль «Колыбель»",
      "date": "2027-01-23",
@@ -11554,6 +12027,58 @@
      "known": null,
      "about": "Фестиваль трансформационных игр: две игры, интеллектуальная разминка, нетворкинг, авторская музыкальная подборка и розыгрыш призов.",
      "found": "2026-12-10T08:45:13+03:00"
+    },
+    {
+     "key": "10a7cf75dda7",
+     "title": "Море из эпоксидной смолы",
+     "date": "2027-01-24",
+     "time": "13:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379463/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379463/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/70c660dd5792ee34.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "10a7cf75dda7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
+     "key": "526ad2e1ea1a",
+     "title": "Мастер-класс «Дофаминовая ваза»",
+     "date": "2027-01-24",
+     "time": "14:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "7150 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379455/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379455/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/1265d2c7a7da6de0.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "526ad2e1ea1a"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
     },
     {
      "key": "07ef250fd0fa",
@@ -11848,6 +12373,32 @@
      "found": "2026-12-17T16:45:00+03:00"
     },
     {
+     "key": "7822f5edfcd7",
+     "title": "Текстурная картина с подсветкой или без",
+     "date": "2027-01-28",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "7150 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379459/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379459/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/cd639c381a95b507.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "7822f5edfcd7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
      "key": "1a0fc7a423ae",
      "title": "Мастер-класс с художницами «Домовик» в Дружба-Сити",
      "date": "2027-01-28",
@@ -11979,6 +12530,32 @@
      "known": null,
      "about": "Спектакль-лекция о спасительной силе красоты от лица бывшей заключённой Светланы, собранный из личного опыта и истории мировой культуры. Режиссёр Данна Афаунова, в роли Арина Емелина.",
      "found": "2026-12-29T16:45:03+03:00"
+    },
+    {
+     "key": "3c7c915dbc95",
+     "title": "Свечи-розы: лепка из воска",
+     "date": "2027-01-29",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "6050 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379464/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379464/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/c5208991176138f8.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "3c7c915dbc95"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
     },
     {
      "key": "4a9fed22c15c",
@@ -12139,6 +12716,32 @@
      "found": "2026-12-30T16:45:10+03:00"
     },
     {
+     "key": "c61519c05ca1",
+     "title": "Картина акрилом на холсте или в раме",
+     "date": "2027-01-30",
+     "time": "18:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "4950 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379461/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379461/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/e1ec2e37cd222597.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c61519c05ca1"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
      "key": "9f86deb3230b",
      "title": "Классические обни-встречи",
      "date": "2027-01-31",
@@ -12245,6 +12848,58 @@
      "known": null,
      "about": "Авторская трансформационная игра о четырёх женских архетипах: Девочке, Любовнице, Королеве и Хозяйке. Работа с метафорическими картами, желаниями, установками, страхами и ресурсами.",
      "found": "2026-12-23T12:45:08+03:00"
+    },
+    {
+     "key": "dbef6c0ef700",
+     "title": "Мастер-класс «Дофаминовая ваза»",
+     "date": "2027-01-31",
+     "time": "14:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "7150 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379455/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379455/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/1265d2c7a7da6de0.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "dbef6c0ef700"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
+    },
+    {
+     "key": "71af6414ec06",
+     "title": "Текстурная картина с подсветкой или без",
+     "date": "2027-01-31",
+     "time": "14:00",
+     "place": "Москва, ул Лесная, д 10-16, арт-студия Давай мечтать",
+     "price": "7150 ₽",
+     "link": "https://davaimechtatart.timepad.ru/event/4379459/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://davaimechtatart.timepad.ru/event/4379459/",
+     "cats": [
+      "craft"
+     ],
+     "adult": false,
+     "author": "арт-студия Давай мечтать",
+     "author_url": "https://davaimechtatart.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/cd639c381a95b507.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "71af6414ec06"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T12:45:04+03:00"
     },
     {
      "key": "a11c19d501d6",
@@ -12413,12 +13068,11 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-31T08:45:11+03:00",
-     "events": 137,
+     "last_post": "2026-12-31T12:45:04+03:00",
+     "events": 162,
      "cats": [
-      "watch",
       "craft",
-      "theatre"
+      "watch"
      ],
      "adult": false,
      "known": null,
@@ -12429,7 +13083,7 @@
      "title": "Дом винтажной музыки",
      "username": "house_of_vintagemusic",
      "kind": "extra",
-     "last_post": "2026-12-30T18:05:27+03:00",
+     "last_post": "2026-12-31T12:03:06+03:00",
      "events": 14,
      "cats": [
       "watch",
@@ -12444,7 +13098,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2026-12-31T08:14:01+03:00",
+     "last_post": "2026-12-31T12:04:07+03:00",
      "events": 13,
      "cats": [
       "dance",
@@ -12473,7 +13127,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-30T12:34:12+03:00",
+     "last_post": "2026-12-31T12:16:55+03:00",
      "events": 8,
      "cats": [
       "body"
@@ -12538,7 +13192,8 @@
      "events": 2,
      "cats": [
       "body",
-      "dance"
+      "dance",
+      "watch"
      ],
      "adult": true,
      "known": null,
@@ -12580,7 +13235,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-28T17:36:18+03:00",
+     "last_post": "2026-12-31T10:30:44+03:00",
      "events": 2,
      "cats": [
       "body",
