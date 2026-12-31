@@ -119,7 +119,7 @@
      "date": "2026-12-31",
      "time": "21:00",
      "place": "район Сенной",
-     "price": null,
+     "price": "билет с парной скидкой",
      "link": "https://t.me/cuddlepiter/5561",
      "source": "Пост в канале",
      "signup_url": null,
@@ -142,7 +142,8 @@
       "9f8dd6ee3497",
       "0fede1b4cdda",
       "1e4c5e52831a",
-      "d0baa97a2a1f"
+      "d0baa97a2a1f",
+      "2600d1497367"
      ],
      "known": null,
      "about": null,
@@ -237,6 +238,7 @@
       "e1297a3df426",
       "e77e33ff5e35",
       "b77d6e31eb64",
+      "bb2d03d120ba",
       "f2e75321071a"
      ],
      "known": null,
@@ -524,7 +526,7 @@
       "e0978b0fc6cf"
      ],
      "known": null,
-     "about": null,
+     "about": "Иммерсивное шоу по роману Достоевского о Раскольникове: живые выступления актёров в ролях персонажей и интерактивные элементы, где зрители берут на себя роли героев.",
      "found": "2026-12-31T19:00:00+03:00"
     },
     {
@@ -611,34 +613,6 @@
      "found": "2026-12-21T20:30:00+03:00"
     },
     {
-     "key": "0bc3edd78b9c",
-     "title": "Stand up в SensCafe: вечер историй",
-     "date": "2027-01-03",
-     "time": "18:00",
-     "place": "SensCafe",
-     "price": "соло мужчина 3000 ₽, девушка 2000 ₽, пара 4000 ₽",
-     "link": "https://t.me/sensualcafe/8999",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "circles",
-      "watch"
-     ],
-     "adult": true,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensualcafe",
-     "image": null,
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "0bc3edd78b9c"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-31T19:00:00+03:00"
-    },
-    {
      "key": "66ac42bde59d",
      "title": "Стендап: вечер историй из секс-позитива",
      "date": "2027-01-03",
@@ -663,7 +637,8 @@
       "66ac42bde59d",
       "0ff86a5f57e7",
       "cc5f98e245fa",
-      "9e04fae368de"
+      "9e04fae368de",
+      "0bc3edd78b9c"
      ],
      "known": null,
      "about": "Участники делятся смешными и неловкими историями из сферы секс-позитива, обсуждают прошедший 2026 год и планы на следующий. Подаются угощения.",
@@ -2763,6 +2738,32 @@
      "known": null,
      "about": "Импровизационное шоу «Но это не точно» на сцене «Точка Импро». При себе нужен паспорт.",
      "found": "2026-12-28T12:30:10+03:00"
+    },
+    {
+     "key": "2ca29b2a2250",
+     "title": "Часовая предварительная встреча по випассане",
+     "date": "2027-01-09",
+     "time": "10:00",
+     "place": null,
+     "price": null,
+     "link": "https://t.me/spb_vipassana/1371",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "Випассана СПб",
+     "author_url": "https://t.me/spb_vipassana",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "2ca29b2a2250"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T20:30:07+03:00"
     },
     {
      "key": "ce3aae7b2b7c",
@@ -5160,6 +5161,32 @@
      "found": "2026-12-09T16:30:00+03:00"
     },
     {
+     "key": "f6aa84700296",
+     "title": "Однодневный курс випассаны",
+     "date": "2027-01-24",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/spb_vipassana/1371",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "author": "Випассана СПб",
+     "author_url": "https://t.me/spb_vipassana",
+     "image": null,
+     "hot": true,
+     "hot_reason": "однодневный курс, нечастый формат",
+     "keys": [
+      "f6aa84700296"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T20:30:07+03:00"
+    },
+    {
      "key": "07a2f4c945b0",
      "title": "Уикенд Роберта Уилсона: «Пеллеас и Мелизанда»",
      "date": "2027-01-24",
@@ -6249,7 +6276,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-31T16:30:00+03:00",
+     "last_post": "2026-12-31T20:30:07+03:00",
      "events": 120,
      "cats": [
       "craft",
@@ -6266,7 +6293,7 @@
      "username": "sensualcafe",
      "kind": "folder",
      "last_post": "2026-12-31T08:02:58+03:00",
-     "events": 20,
+     "events": 19,
      "cats": [
       "body",
       "circles"
@@ -6310,7 +6337,7 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-30T23:50:22+03:00",
+     "last_post": "2026-12-31T17:37:19+03:00",
      "events": 10,
      "cats": [
       "body"
@@ -6354,7 +6381,7 @@
      "title": "ТОТ ЙОГА ЦЕНТР",
      "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-31T14:51:19+03:00",
+     "last_post": "2026-12-31T17:54:29+03:00",
      "events": 6,
      "cats": [
       "body",
@@ -6457,6 +6484,20 @@
      "known": "Massage Band",
      "about": "Канал мастеров массажа команды Sensual https://t.me/sensmassagemasters/179 - навигация по каналу Пока базируемся в СПб",
      "image": "https://piofant.github.io/pupa/img/12c127f57c1a4bb6.jpg"
+    },
+    {
+     "title": "Випассана СПб",
+     "username": "spb_vipassana",
+     "kind": "folder",
+     "last_post": "2026-12-31T18:10:46+03:00",
+     "events": 2,
+     "cats": [
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Vipassana as taught by S.N.Goenka St.-Petersburg area newsfeed Випассана, как преподает С.Н.Гоенка Новостной канал Санкт-Петербурга",
+     "image": "https://piofant.github.io/pupa/img/2672203dbc202e97.jpg"
     },
     {
      "title": "Гостиная: открыто",
@@ -6569,7 +6610,7 @@
      "title": "Sacred Jam — междисциплинарный джем",
      "username": "sacredjam",
      "kind": "extra",
-     "last_post": "2026-12-31T16:07:45+03:00",
+     "last_post": "2026-12-31T18:13:42+03:00",
      "events": 1,
      "cats": [
       "music",
@@ -6676,7 +6717,7 @@
      "title": "aleksun_days (Тропа)",
      "username": "aleksun_days",
      "kind": "folder",
-     "last_post": "2026-12-26T12:01:51+03:00",
+     "last_post": "2026-12-31T19:00:57+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6769,18 +6810,6 @@
      "image": "https://piofant.github.io/pupa/img/179374644a3cbc7d.jpg"
     },
     {
-     "title": "Випассана СПб",
-     "username": "spb_vipassana",
-     "kind": "folder",
-     "last_post": "2026-12-25T12:41:05+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Vipassana as taught by S.N.Goenka St.-Petersburg area newsfeed Випассана, как преподает С.Н.Гоенка Новостной канал Санкт-Петербурга",
-     "image": "https://piofant.github.io/pupa/img/2672203dbc202e97.jpg"
-    },
-    {
      "title": "Галерея «Автограф Сквер»",
      "username": "autographlife",
      "kind": "extra",
@@ -6856,7 +6885,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2026-12-30T19:00:53+03:00",
+     "last_post": "2026-12-31T16:55:26+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6952,7 +6981,7 @@
      "title": "Открытый Диктофон | Open mic & Jam",
      "username": "opendiktofon",
      "kind": "extra",
-     "last_post": "2026-12-29T16:42:37+03:00",
+     "last_post": "2026-12-31T18:26:38+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
