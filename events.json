@@ -334,7 +334,7 @@
     },
     {
      "key": "da3b4f44a099",
-     "title": "Новогодняя ночь Underground Experience",
+     "title": "Первая ночь года: Underground Experience на Севкабеле",
      "date": "2027-01-01",
      "time": "23:00",
      "place": "Клуб «Ритмы», Севкабель Порт",
@@ -422,7 +422,7 @@
      "date": "2027-01-02",
      "time": "23:00",
      "place": "SensCafe",
-     "price": "соло девушка 2500 ₽, соло парень 3500 ₽, пара 5000 ₽",
+     "price": "соло парень 3500 ₽, девушка 2500 ₽, пара 5000 ₽",
      "link": "https://t.me/sensualcafe/8976",
      "source": "Пост в канале",
      "signup_url": null,
@@ -477,8 +477,8 @@
      "key": "98baece12f16",
      "title": "Иммерсивное шоу «Рождество. Ожившие традиции»",
      "date": "2027-01-02",
-     "time": "17:00",
-     "place": "Невский пр., 74–76, 4 этаж",
+     "time": "14:00",
+     "place": "Невский пр. 74-76, 4 этаж (вход рядом с Музеем Магии)",
      "price": "1800 ₽",
      "link": "https://za-narisovannym-ochagom.timepad.ru/event/4345781/",
      "source": "Страница на Таймпаде",
@@ -501,11 +501,38 @@
      "found": "2026-12-06T16:30:03+03:00"
     },
     {
+     "key": "e0978b0fc6cf",
+     "title": "Иммерсивное шоу «Преступление. Наказание?»",
+     "date": "2027-01-02",
+     "time": "21:00",
+     "place": "Невский пр. 74-76, 4 этаж (вход рядом с Музеем Магии)",
+     "price": "1400 ₽",
+     "link": "https://za-narisovannym-ochagom.timepad.ru/event/3422389/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://za-narisovannym-ochagom.timepad.ru/event/3422389/",
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "За Нарисованным Очагом",
+     "author_url": "https://za-narisovannym-ochagom.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/81453fba46c13f00.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "e0978b0fc6cf"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T19:00:00+03:00"
+    },
+    {
      "key": "1e8d60038c29",
      "title": "Оливье-пати: марафон контакта и танца",
      "date": "2027-01-03",
      "time": "11:00",
-     "place": "СПб, у м. «Лиговский проспект»",
+     "place": "у м. «Лиговский проспект»",
      "price": null,
      "link": "https://t.me/tantratime_spb/1928",
      "source": "Пост в канале",
@@ -519,10 +546,11 @@
      "author_url": "https://t.me/tantratime_spb",
      "image": "https://piofant.github.io/pupa/img/686c34aaf36a3ed6.jpg",
      "hot": true,
-     "hot_reason": "разовый десятичасовой марафон",
+     "hot_reason": "разовый 10-часовой марафон",
      "keys": [
       "1e8d60038c29",
-      "b3ae69496500"
+      "b3ae69496500",
+      "9b812b536175"
      ],
      "known": null,
      "about": "Десятичасовой марафон контакта и танца с Дмитрием Арно: свободные танцы, телесные и дыхательные практики, парные и групповые игры, чаепитие. Опыт не нужен, можно прийти одному или в паре. 18+.",
@@ -583,6 +611,34 @@
      "found": "2026-12-21T20:30:00+03:00"
     },
     {
+     "key": "0bc3edd78b9c",
+     "title": "Stand up в SensCafe: вечер историй",
+     "date": "2027-01-03",
+     "time": "18:00",
+     "place": "SensCafe",
+     "price": "соло мужчина 3000 ₽, девушка 2000 ₽, пара 4000 ₽",
+     "link": "https://t.me/sensualcafe/8999",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body",
+      "circles",
+      "watch"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "0bc3edd78b9c"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T19:00:00+03:00"
+    },
+    {
      "key": "66ac42bde59d",
      "title": "Стендап: вечер историй из секс-позитива",
      "date": "2027-01-03",
@@ -615,11 +671,11 @@
     },
     {
      "key": "93446a27267c",
-     "title": "Тактильная вечеринка «Новогодние эксперименты»",
+     "title": "Тактильная вечеринка «Новогодние эксперименты» в SensCafe",
      "date": "2027-01-03",
      "time": "23:00",
      "place": "SensCafe",
-     "price": "6000 ₽ соло мужчина (3500 ₽ в день события — 7000 ₽)",
+     "price": "мужчина соло 6000 ₽ (7000 ₽ в день события), девушка 3000 ₽…",
      "link": "https://t.me/sensualcafe/8967",
      "source": "Пост в канале",
      "signup_url": null,
@@ -631,12 +687,13 @@
      "author_url": "https://t.me/sensualcafe",
      "image": "https://piofant.github.io/pupa/img/17895a1a432664aa.jpg",
      "hot": true,
-     "hot_reason": "30 гостей, баланс 50/50, ночь раз в год",
+     "hot_reason": "новогодний формат, до 30 гостей",
      "keys": [
       "93446a27267c",
       "a46ec80bb6be",
       "3d28fd035da1",
-      "0959f324d62e"
+      "0959f324d62e",
+      "c2fdad8cc3f1"
      ],
      "known": null,
      "about": "Тактильная вечеринка: сенсориум при свечах, массаж, ваксплей и тактильные практики. Участвуют мастера.",
@@ -809,6 +866,32 @@
      "known": null,
      "about": "Творческая мастерская в библиотеке: создание личной карты желаний из образов и слов. Работа с подборками картинок, текстами и приёмами композиции. Специальная подготовка не нужна.",
      "found": "2026-12-17T12:30:00+03:00"
+    },
+    {
+     "key": "d6c292f40111",
+     "title": "Тренинг взаимодействия",
+     "date": "2027-01-03",
+     "time": "16:00",
+     "place": "Проспект Стачек 72",
+     "price": "бесплатно",
+     "link": "https://trening-vzaimodeystviya.timepad.ru/event/4363031/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://trening-vzaimodeystviya.timepad.ru/event/4363031/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "Тренинг Взаимодействия",
+     "author_url": "https://t.me/znamya_spb",
+     "image": "https://piofant.github.io/pupa/img/db41eefba5d85554.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "d6c292f40111"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-25T16:30:00+03:00"
     },
     {
      "key": "0107ba0e3a9e",
@@ -6167,7 +6250,7 @@
      "username": null,
      "kind": "timepad",
      "last_post": "2026-12-31T16:30:00+03:00",
-     "events": 118,
+     "events": 120,
      "cats": [
       "craft",
       "watch",
@@ -6183,7 +6266,7 @@
      "username": "sensualcafe",
      "kind": "folder",
      "last_post": "2026-12-31T08:02:58+03:00",
-     "events": 19,
+     "events": 20,
      "cats": [
       "body",
       "circles"
