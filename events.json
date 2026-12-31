@@ -7201,7 +7201,8 @@
       "5f429d33cf2e",
       "637d4d0f7d50",
       "35cd9eabd688",
-      "b315503e5487"
+      "b315503e5487",
+      "f202513a28c7"
      ],
      "known": null,
      "about": null,
@@ -7556,7 +7557,8 @@
       "9349a1765740",
       "2cede12ab146",
       "64142e30a1b3",
-      "d12642896e1c"
+      "d12642896e1c",
+      "5755f16177b4"
      ],
      "known": null,
      "about": "Новогодний фестиваль контактной импровизации на природе: танцы, общение и отдых. Заезд и регистрация в главном корпусе, размещение в коттеджах.",
@@ -11195,6 +11197,32 @@
      "found": "2026-12-06T12:45:13+03:00"
     },
     {
+     "key": "8aee4ed92ac6",
+     "title": "Трогательный Практикум",
+     "date": "2027-01-19",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/lemoorcloob/1015",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "LeMoor Cloob инфо",
+     "author_url": "https://t.me/lemoorcloob",
+     "image": null,
+     "hot": true,
+     "hot_reason": "раз в полтора-два месяца",
+     "keys": [
+      "8aee4ed92ac6"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2026-12-31T20:45:06+03:00"
+    },
+    {
      "key": "7dde125875ac",
      "title": "Открытый микрофон-квартирник Chilit",
      "date": "2027-01-19",
@@ -13318,7 +13346,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-31T16:45:00+03:00",
+     "last_post": "2026-12-31T20:45:06+03:00",
      "events": 162,
      "cats": [
       "craft",
@@ -13377,7 +13405,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-31T12:16:55+03:00",
+     "last_post": "2026-12-31T19:26:09+03:00",
      "events": 8,
      "cats": [
       "body"
@@ -13391,7 +13419,7 @@
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
-     "last_post": "2026-12-29T13:53:07+03:00",
+     "last_post": "2026-12-31T17:39:54+03:00",
      "events": 7,
      "cats": [
       "theatre",
@@ -13406,7 +13434,7 @@
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-30T18:54:12+03:00",
+     "last_post": "2026-12-31T18:36:49+03:00",
      "events": 5,
      "cats": [
       "craft",
@@ -13417,6 +13445,22 @@
      "known": null,
      "about": "🪩 м. Бауманская/Комсомольская 🤗 Регулярные душевные мероприятия ☕ Аренда для частных мероприятий ✏️ Для психологов/тренеров/массажистов 🕯️114м², несколько зон, мягкий пол, кухня, душ ▫️комфортно для групп до 45 человек Бронирование у @Nora_admin_space",
      "image": "https://piofant.github.io/pupa/img/bb9e9c94c0e7f25f.jpg"
+    },
+    {
+     "title": "LeMoor Cloob инфо",
+     "username": "lemoorcloob",
+     "kind": "folder",
+     "last_post": "2026-12-31T19:39:13+03:00",
+     "events": 3,
+     "cats": [
+      "body",
+      "circles",
+      "calm"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
+     "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
     },
     {
      "title": "Срамота 18+",
@@ -13438,7 +13482,7 @@
      "title": "18+ Канал Шибаришной",
      "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-29T18:31:35+03:00",
+     "last_post": "2026-12-31T20:05:45+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -13449,22 +13493,6 @@
      "known": null,
      "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
      "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
-    },
-    {
-     "title": "LeMoor Cloob инфо",
-     "username": "lemoorcloob",
-     "kind": "folder",
-     "last_post": "2026-12-30T23:18:32+03:00",
-     "events": 2,
-     "cats": [
-      "body",
-      "circles",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
-     "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
     },
     {
      "title": "Банка джема",
@@ -13500,7 +13528,7 @@
      "title": "Postдрама — театр-школа",
      "username": "postdrama",
      "kind": "extra",
-     "last_post": "2026-12-26T17:58:52+03:00",
+     "last_post": "2026-12-31T17:32:10+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -13597,7 +13625,7 @@
      "title": "Sense Cuddle Канал",
      "username": "sensecuddle",
      "kind": "folder",
-     "last_post": "2026-12-18T19:06:53+03:00",
+     "last_post": "2026-12-31T17:46:11+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -13669,7 +13697,7 @@
      "title": "Кнут и Пряник 18+",
      "username": "knutundprianik",
      "kind": "folder",
-     "last_post": "2026-12-23T17:40:32+03:00",
+     "last_post": "2026-12-31T18:31:29+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -13681,7 +13709,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-30T11:00:31+03:00",
+     "last_post": "2026-12-31T17:33:07+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
