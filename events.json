@@ -1767,6 +1767,33 @@
      "found": "2026-12-28T12:30:10+03:00"
     },
     {
+     "key": "4d544c9adc64",
+     "title": "Бункер-тайм 6 в SensCafe",
+     "date": "2027-01-07",
+     "time": "19:00",
+     "place": "SensCafe",
+     "price": "тариф кафе + свободный донат",
+     "link": "https://t.me/sensualcafe/9005",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "circles",
+      "theatre"
+     ],
+     "adult": false,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4d544c9adc64"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-01T13:00:00+03:00"
+    },
+    {
      "key": "c3ed2b4b4ae1",
      "title": "Рождественская картина акрилом",
      "date": "2027-01-07",
@@ -6047,7 +6074,7 @@
      "username": "sensualcafe",
      "kind": "folder",
      "last_post": "2026-12-31T08:02:58+03:00",
-     "events": 18,
+     "events": 19,
      "cats": [
       "body",
       "circles"
@@ -6875,16 +6902,18 @@
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body"
+      "body",
+      "dance"
      ],
      "adult": true,
      "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "author_url": "https://t.me/bizarreclubmsk",
      "image": "https://piofant.github.io/pupa/img/50bc6b051816cf39.jpg",
-     "hot": false,
-     "hot_reason": "",
+     "hot": true,
+     "hot_reason": "ночь открытых дверей, только сегодня",
      "keys": [
-      "3b98e4f649e4"
+      "3b98e4f649e4",
+      "d52ffee8cdea"
      ],
      "known": null,
      "about": null,
@@ -7456,6 +7485,33 @@
      "known": null,
      "about": "Стендап-концерт команды «Ржулики» в Доме винтажной музыки. Вход за донаты, нужна регистрация.",
      "found": "2026-12-26T16:45:00+03:00"
+    },
+    {
+     "key": "66516cbdcf16",
+     "title": "Музыкотерапия: управление тревогой и стрессом",
+     "date": "2027-01-04",
+     "time": "14:00",
+     "place": "Культурный центр «Циферблат», 1-я Тверская-Ямская 16/23с1, Москва",
+     "price": "бесплатно",
+     "link": "https://treningi-2026.timepad.ru/event/4385956/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://treningi-2026.timepad.ru/event/4385956/",
+     "cats": [
+      "music",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Тренинги",
+     "author_url": "https://treningi-2026.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/450007980278e912.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "66516cbdcf16"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-01T12:45:00+03:00"
     },
     {
      "key": "8f907e421e2e",
@@ -10107,6 +10163,33 @@
      "found": "2026-11-30T08:45:13+03:00"
     },
     {
+     "key": "691640e55fa8",
+     "title": "Музыкотерапия: управление тревогой и стрессом",
+     "date": "2027-01-15",
+     "time": "19:00",
+     "place": "Культурный центр «Циферблат», 1-я Тверская-Ямская 16/23с1, Москва",
+     "price": "бесплатно",
+     "link": "https://treningi-2026.timepad.ru/event/4385956/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://treningi-2026.timepad.ru/event/4385956/",
+     "cats": [
+      "music",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Тренинги",
+     "author_url": "https://treningi-2026.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/450007980278e912.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "691640e55fa8"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-01T12:45:00+03:00"
+    },
+    {
      "key": "33697a2f67bc",
      "title": "Плейбэк-перформанс «Дорогие сердцу игрушки»",
      "date": "2027-01-15",
@@ -12358,6 +12441,33 @@
      "found": "2026-12-15T08:45:00+03:00"
     },
     {
+     "key": "17c68440b778",
+     "title": "Музыкотерапия: управление тревогой и стрессом",
+     "date": "2027-01-29",
+     "time": "19:00",
+     "place": "Культурный центр «Циферблат», 1-я Тверская-Ямская 16/23с1, Москва",
+     "price": "бесплатно",
+     "link": "https://treningi-2026.timepad.ru/event/4385956/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://treningi-2026.timepad.ru/event/4385956/",
+     "cats": [
+      "music",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Тренинги",
+     "author_url": "https://treningi-2026.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/450007980278e912.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "17c68440b778"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-01T12:45:00+03:00"
+    },
+    {
      "key": "fc30a50f346a",
      "title": "Спектакль-лекция «О Красоте»",
      "date": "2027-01-29",
@@ -12921,8 +13031,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2027-01-01T08:45:01+03:00",
-     "events": 161,
+     "last_post": "2027-01-01T12:45:00+03:00",
+     "events": 164,
      "cats": [
       "craft",
       "watch"
@@ -12980,7 +13090,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2026-12-31T19:26:09+03:00",
+     "last_post": "2027-01-01T12:38:45+03:00",
      "events": 8,
      "cats": [
       "body"
