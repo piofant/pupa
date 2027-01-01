@@ -9295,6 +9295,32 @@
      "found": "2026-12-29T12:45:02+03:00"
     },
     {
+     "key": "922b35bf3a94",
+     "title": "Гитарник в баре Лампопо",
+     "date": "2027-01-09",
+     "time": "20:00",
+     "place": "бар Лампопо",
+     "price": null,
+     "link": "https://t.me/gitarnik_msk/858",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Гитарник",
+     "author_url": "https://t.me/gitarnik_msk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "922b35bf3a94"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-01T20:45:00+03:00"
+    },
+    {
      "key": "c4d9d3aca9c6",
      "title": "Стендап «Ржуликов»",
      "date": "2027-01-09",
@@ -11731,6 +11757,32 @@
      "found": "2026-12-26T16:45:00+03:00"
     },
     {
+     "key": "bf98b077ea67",
+     "title": "Гитарник в баре Лампопо",
+     "date": "2027-01-23",
+     "time": "20:00",
+     "place": "бар Лампопо",
+     "price": null,
+     "link": "https://t.me/gitarnik_msk/858",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "author": "Гитарник",
+     "author_url": "https://t.me/gitarnik_msk",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "bf98b077ea67"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-01T20:45:00+03:00"
+    },
+    {
      "key": "c1edc39bd1d9",
      "title": "Спектакль «Микрополь» в FoShoo",
      "date": "2027-01-23",
@@ -13194,7 +13246,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2027-01-01T16:45:06+03:00",
+     "last_post": "2027-01-01T20:45:00+03:00",
      "events": 164,
      "cats": [
       "craft",
@@ -13342,6 +13394,20 @@
      "image": "https://piofant.github.io/pupa/img/a466dec030a67f87.jpg"
     },
     {
+     "title": "Гитарник",
+     "username": "gitarnik_msk",
+     "kind": "extra",
+     "last_post": "2027-01-01T17:09:59+03:00",
+     "events": 2,
+     "cats": [
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Гитарник собирает людей вокруг музыки: кто-то выходит играть, кто-то приходит послушать, а вместе получается самый уютный вечер 🫂 По всем вопросам: @julsrxo Мы есть во Вконтакте: https://vk.ru/gitarnik_moscow Наш английский клуб: https://t.me/engspbud",
+     "image": "https://piofant.github.io/pupa/img/92be1ca4e9fa6ac5.jpg"
+    },
+    {
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
@@ -13375,7 +13441,7 @@
      "title": "Лампопо | кинорюмочная",
      "username": "lampopo_bar",
      "kind": "extra",
-     "last_post": "2026-12-28T15:07:27+03:00",
+     "last_post": "2027-01-01T17:07:53+03:00",
      "events": 1,
      "cats": [
       "watch"
@@ -13458,22 +13524,10 @@
      "image": "https://piofant.github.io/pupa/img/75f991d1be1752ec.jpg"
     },
     {
-     "title": "Гитарник",
-     "username": "gitarnik_msk",
-     "kind": "extra",
-     "last_post": "2026-12-31T23:11:17+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Гитарник собирает людей вокруг музыки: кто-то выходит играть, кто-то приходит послушать, а вместе получается самый уютный вечер 🫂 По всем вопросам: @julsrxo Мы есть во Вконтакте: https://vk.ru/gitarnik_moscow Наш английский клуб: https://t.me/engspbud",
-     "image": "https://piofant.github.io/pupa/img/92be1ca4e9fa6ac5.jpg"
-    },
-    {
      "title": "Дорога Единорога",
      "username": "UnicornRoad",
      "kind": "extra",
-     "last_post": "2026-12-30T17:07:01+03:00",
+     "last_post": "2027-01-01T18:03:56+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -13557,7 +13611,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2026-12-30T11:55:30+03:00",
+     "last_post": "2027-01-01T20:27:02+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
