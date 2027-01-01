@@ -1,5 +1,5 @@
 {
- "today": "2026-12-31",
+ "today": "2027-01-01",
  "city": "spb",
  "cats": [
   {
@@ -62,253 +62,6 @@
    "name": "Петербург",
    "events": [
     {
-     "key": "ad4d2a99527c",
-     "title": "Новогодний бикрам вдвоём",
-     "date": "2026-12-31",
-     "time": "11:00",
-     "place": "ТОТ ЙОГА ЦЕНТР, Сенная",
-     "price": null,
-     "link": "https://t.me/totyoga/3105",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "ТОТ ЙОГА ЦЕНТР",
-     "author_url": "https://t.me/totyoga",
-     "image": "https://piofant.github.io/pupa/img/f1c46416af47907a.jpg",
-     "hot": true,
-     "hot_reason": "новогодний формат раз в год",
-     "keys": [
-      "ad4d2a99527c"
-     ],
-     "known": null,
-     "about": "Новогодний формат бикрам-йоги: Олег Васин и Елена Бетина ведут один класс одновременно. Динамичная практика, прогревающая тело. Второй год подряд.",
-     "found": "2026-12-27T12:30:02+03:00"
-    },
-    {
-     "key": "ffb39a028e57",
-     "title": "Сильная йога с Валерой Бражниковым",
-     "date": "2026-12-31",
-     "time": "13:00",
-     "place": "ТОТ ЙОГА ЦЕНТР, Сенная",
-     "price": null,
-     "link": "https://t.me/totyoga/3105",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "ТОТ ЙОГА ЦЕНТР",
-     "author_url": "https://t.me/totyoga",
-     "image": "https://piofant.github.io/pupa/img/f1c46416af47907a.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "ffb39a028e57"
-     ],
-     "known": null,
-     "about": "Занятие силовой йоги с Валерой Бражниковым по авторской последовательности, в которой можно проверить свои силы.",
-     "found": "2026-12-27T12:30:02+03:00"
-    },
-    {
-     "key": "ad271a7289b4",
-     "title": "Обнимательный Новый год",
-     "date": "2026-12-31",
-     "time": "21:00",
-     "place": "район Сенной",
-     "price": "билет с парной скидкой",
-     "link": "https://t.me/cuddlepiter/5561",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "dance",
-      "music"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": "https://piofant.github.io/pupa/img/f4389163366d4df0.jpg",
-     "hot": true,
-     "hot_reason": "новогодняя ночь, 70 мест, мало мужских",
-     "keys": [
-      "ad271a7289b4",
-      "3fba91347eb7",
-      "dabd70af5102",
-      "70e74f01af42",
-      "9f8dd6ee3497",
-      "0fede1b4cdda",
-      "1e4c5e52831a",
-      "d0baa97a2a1f",
-      "2600d1497367"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-11-18T16:30:01+03:00"
-    },
-    {
-     "key": "fafdf8ee3b71",
-     "title": "Новогодняя ночь в SensCafe",
-     "date": "2026-12-31",
-     "time": "22:30",
-     "place": "SensCafe",
-     "price": "6500 ₽ соло / 11 000 ₽ пара",
-     "link": "https://t.me/sensualcafe/8777",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "circles"
-     ],
-     "adult": true,
-     "author": "SensCafe 18+",
-     "author_url": "https://t.me/sensualcafe",
-     "image": "https://piofant.github.io/pupa/img/3fe5d768f97f0d9f.jpg",
-     "hot": true,
-     "hot_reason": "раз в год, запись заранее",
-     "keys": [
-      "fafdf8ee3b71",
-      "055888696f07",
-      "e221ca559534",
-      "7072f8bc80f5",
-      "66f227007706",
-      "d1cded427417",
-      "c3cab837ba83",
-      "d811f9985947",
-      "12d76616c7e9",
-      "87e6bf2eefc0"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-11-18T08:30:00+03:00"
-    },
-    {
-     "key": "b272aa0e5c56",
-     "title": "Горячие классы йоги «Провожаем старый год»",
-     "date": "2026-12-31",
-     "time": null,
-     "place": "ТОТ Йога Центр, Сенная",
-     "price": null,
-     "link": "https://t.me/totyoga/3063",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "author": "ТОТ ЙОГА ЦЕНТР",
-     "author_url": "https://t.me/totyoga",
-     "image": "https://piofant.github.io/pupa/img/65758fd255c9836a.jpg",
-     "hot": true,
-     "hot_reason": "формат только в последний день года",
-     "keys": [
-      "b272aa0e5c56"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-01T16:30:00+03:00"
-    },
-    {
-     "key": "86af92dbfddc",
-     "title": "Сакральный Новый год в Sacred Jam",
-     "date": "2026-12-31",
-     "time": "18:18",
-     "place": null,
-     "price": null,
-     "link": "https://t.me/sacredjam/3973",
-     "source": "Пост в канале",
-     "signup_url": "https://t.me/sacredjam/4050",
-     "cats": [
-      "music",
-      "dance",
-      "theatre"
-     ],
-     "adult": false,
-     "author": "Sacred Jam — междисциплинарный джем",
-     "author_url": "https://t.me/sacredjam",
-     "image": "https://piofant.github.io/pupa/img/73922f1ca1ad3daa.jpg",
-     "hot": true,
-     "hot_reason": "разовая новогодняя ночь, нужен образ",
-     "keys": [
-      "86af92dbfddc",
-      "e1297a3df426",
-      "e77e33ff5e35",
-      "b77d6e31eb64",
-      "bb2d03d120ba",
-      "f2e75321071a"
-     ],
-     "known": null,
-     "about": "Новогодняя мистерия-карнавал в ночь на 1 января 2027 года: музыка, живой звук, маски. Программа из трёх «врат»: отпустить старый год, полночь, зажечь новое карнавалом.",
-     "found": "2026-12-12T12:30:00+03:00"
-    },
-    {
-     "key": "86c3c975e200",
-     "title": "Ecstatic New Year в Livebody",
-     "date": "2026-12-31",
-     "time": "20:00",
-     "place": "Livebody, Кузнечный пер. 6, 3 этаж",
-     "price": "10900 ₽ в день мероприятия (7900–8900 ₽ раньше)",
-     "link": "https://t.me/ecstaticdancespb/2474",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "calm",
-      "music"
-     ],
-     "adult": false,
-     "author": "TANTRA🤍TIME | Санкт-Петербург",
-     "author_url": "https://t.me/ecstaticdancespb",
-     "image": "https://piofant.github.io/pupa/img/6d6c218a579692b7.jpg",
-     "hot": true,
-     "hot_reason": "новогодняя ночь раз в год, билеты дорожают",
-     "keys": [
-      "86c3c975e200",
-      "40505aa9198d",
-      "dfcd771d368f",
-      "363c7d73e198",
-      "98933b0e37b8",
-      "5e4e449b9573",
-      "b5e4fafaada8",
-      "f1fec149f9e6",
-      "f1f71bb918c6",
-      "9edc2fa7bc27"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-11-17T20:30:01+03:00"
-    },
-    {
-     "key": "56c4ff9a15c2",
-     "title": "Last Night on Earth: новогодняя ночь в клубе",
-     "date": "2026-12-31",
-     "time": "23:00",
-     "place": "клуб Ласточка",
-     "price": null,
-     "link": "https://t.me/triglinki/10741",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance"
-     ],
-     "adult": false,
-     "author": "Triglinki • art-residence",
-     "author_url": "https://t.me/triglinki",
-     "image": "https://piofant.github.io/pupa/img/4999d0fcd8a12c65.jpg",
-     "hot": true,
-     "hot_reason": "разовая новогодняя ночь",
-     "keys": [
-      "56c4ff9a15c2"
-     ],
-     "known": null,
-     "about": "Новогодняя ночь в клубе «Ласточка» в апокалиптическом стиле: танцевальная программа с музыкальным лайнапом, программа держится в секрете. Формат 18+.",
-     "found": "2026-12-06T20:30:00+03:00"
-    },
-    {
      "key": "aa484627711c",
      "title": "Выезд Obni(me) с обнимашками",
      "date": "2027-01-01",
@@ -336,7 +89,7 @@
     },
     {
      "key": "da3b4f44a099",
-     "title": "Первая ночь года: Underground Experience на Севкабеле",
+     "title": "Первая ночь года: Underground Experience",
      "date": "2027-01-01",
      "time": "23:00",
      "place": "Клуб «Ритмы», Севкабель Порт",
@@ -985,7 +738,7 @@
      "title": "Гитарник в лофте Букацудо",
      "date": "2027-01-04",
      "time": "18:00",
-     "place": "Лофт Букацудо, ул. Швецова 23Б, м. Нарвская",
+     "place": "СПб, ул. Швецова 23Б, лофт Букацудо (м. Нарвская)",
      "price": "400 ₽",
      "link": "https://t.me/gitarniki_spb/903",
      "source": "Пост в канале",
@@ -1009,10 +762,10 @@
     },
     {
      "key": "6fe55b3175ed",
-     "title": "Импро-тренинг с Алексом Микеровым",
+     "title": "Импров-тренинг Spokane с Алексом Микеровым",
      "date": "2027-01-04",
      "time": "14:00",
-     "place": "эМпров Театр, Малый пр. П.С., 89",
+     "place": "эМпров Театр, Малый пр. П.С., 89, 2 этаж",
      "price": null,
      "link": "https://t.me/improvplus/950",
      "source": "Пост в канале",
@@ -1021,11 +774,11 @@
       "theatre"
      ],
      "adult": false,
-     "author": "эМпров Театр",
+     "author": "Импров+",
      "author_url": "https://t.me/improvplus",
      "image": "https://piofant.github.io/pupa/img/20853dc480cecfda.jpg",
      "hot": true,
-     "hot_reason": "приезжий тренер, скидка до 31 декабря",
+     "hot_reason": "приезжий педагог, всего два дня",
      "keys": [
       "6fe55b3175ed",
       "620f989de970",
@@ -2598,25 +2351,25 @@
     },
     {
      "key": "b1fe0a16d2a2",
-     "title": "Экстатичная поэзия",
+     "title": "Рождественская экстатичная поэзия",
      "date": "2027-01-09",
      "time": "17:30",
-     "place": "Сообщество «ВСмысле», Гороховая G47, 3 этаж",
-     "price": "зритель 1000 ₽; выступающий от 1200 ₽",
+     "place": "Санкт-Петербург, «В смысле» (vsmysle)",
+     "price": null,
      "link": "https://t.me/ecstaticeventsspb/351",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "circles",
-      "music",
-      "watch"
+      "watch",
+      "music"
      ],
      "adult": false,
-     "author": "TANTRA🤍TIME | Санкт-Петербург",
+     "author": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
      "author_url": "https://t.me/ecstaticeventsspb",
      "image": "https://piofant.github.io/pupa/img/976b3768e8c0da33.jpg",
      "hot": true,
-     "hot_reason": "всего 18 мест для выступающих",
+     "hot_reason": "разовый вечер, мало зрительских мест",
      "keys": [
       "b1fe0a16d2a2",
       "759a8d7f11e2",
@@ -2741,7 +2494,7 @@
     },
     {
      "key": "2ca29b2a2250",
-     "title": "Часовая предварительная встреча по випассане",
+     "title": "Часовая предварительная встреча Випассаны",
      "date": "2027-01-09",
      "time": "10:00",
      "place": null,
@@ -3866,13 +3619,14 @@
      "title": "Арт-практика: знакомство с теневой стороной",
      "date": "2027-01-15",
      "time": "18:00",
-     "place": "ул. Псковская, 14, Молодёжный клуб «Эллада»",
+     "place": "Санкт-Петербург, ул. Псковская, д. 14 (Клуб юных моряков, первый этаж)",
      "price": "бесплатно",
      "link": "https://mk-ellada-event.timepad.ru/event/4384996/",
      "source": "Страница на Таймпаде",
      "signup_url": "https://mk-ellada-event.timepad.ru/event/4384996/",
      "cats": [
-      "craft"
+      "craft",
+      "circles"
      ],
      "adult": false,
      "author": "Молодежный клуб «Эллада»",
@@ -4845,10 +4599,10 @@
     },
     {
      "key": "f7fd14f966f9",
-     "title": "«Ночь перед Рождеством» — спектакль театра-студии МРАМОР",
+     "title": "Спектакль «Ночь перед Рождеством» от студии МРАМОР",
      "date": "2027-01-22",
      "time": "19:00",
-     "place": "Набережная Адмиралтейского канала 27",
+     "place": "Театралка, Набережная Адмиралтейского канала 27",
      "price": "бесплатно",
      "link": "https://teatralka-tsentr-stsenich.timepad.ru/event/4376585/",
      "source": "Страница на Таймпаде",
@@ -6276,7 +6030,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-31T20:30:07+03:00",
+     "last_post": "2027-01-01T08:30:00+03:00",
      "events": 120,
      "cats": [
       "craft",
@@ -6293,7 +6047,7 @@
      "username": "sensualcafe",
      "kind": "folder",
      "last_post": "2026-12-31T08:02:58+03:00",
-     "events": 19,
+     "events": 18,
      "cats": [
       "body",
       "circles"
@@ -6308,7 +6062,7 @@
      "username": "triglinki",
      "kind": "extra",
      "last_post": "2026-12-31T15:56:53+03:00",
-     "events": 14,
+     "events": 13,
      "cats": [
       "watch",
       "music",
@@ -6323,7 +6077,7 @@
      "title": "Точка Импро",
      "username": "tochkaBest",
      "kind": "extra",
-     "last_post": "2026-12-31T11:48:29+03:00",
+     "last_post": "2026-12-31T22:57:08+03:00",
      "events": 13,
      "cats": [
       "theatre"
@@ -6337,8 +6091,8 @@
      "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
      "username": "cuddlepiter",
      "kind": "folder",
-     "last_post": "2026-12-31T17:37:19+03:00",
-     "events": 10,
+     "last_post": "2026-12-31T23:56:38+03:00",
+     "events": 9,
      "cats": [
       "body"
      ],
@@ -6376,21 +6130,6 @@
      "known": null,
      "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
      "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
-    },
-    {
-     "title": "ТОТ ЙОГА ЦЕНТР",
-     "username": "totyoga",
-     "kind": "extra",
-     "last_post": "2026-12-31T17:54:29+03:00",
-     "events": 6,
-     "cats": [
-      "body",
-      "calm"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
-     "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
     },
     {
      "title": "Стендап и импро школа Меерсона",
@@ -6438,20 +6177,20 @@
      "image": "https://piofant.github.io/pupa/img/b984d59b52cfc417.jpg"
     },
     {
-     "title": "Ecstatic Dance Spb",
-     "username": "ecstaticdancespb",
+     "title": "ТОТ ЙОГА ЦЕНТР",
+     "username": "totyoga",
      "kind": "extra",
-     "last_post": "2026-12-30T14:36:17+03:00",
-     "events": 2,
+     "last_post": "2026-12-31T17:54:29+03:00",
+     "events": 3,
      "cats": [
-      "dance",
-      "music",
-      "calm"
+      "calm",
+      "body",
+      "watch"
      ],
      "adult": false,
      "known": null,
-     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице ☀️ Актуальные анонсы в закрепах ✨ Чат для объединения, общения и обратной связи - t.me/edplemy 🌎 Наш сайт - https://ecstaticspb.ru",
-     "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
+     "about": "Более 24 направлений йоги + горячая йога в самом сердце Петербурга 🧡 📍Коломенская, 14 👩🏼‍💻 админ: @Yogatot 📍Московский, 4 (горячий зал) 👩🏻‍💻 админ: @yogatotseno САЙТ yogatot.ru ЧАТ https://t.me/+460346imBMVmOWRi",
+     "image": "https://piofant.github.io/pupa/img/eb0ea69e510b4bc1.jpg"
     },
     {
      "title": "LIFE IS ECSTATIC by Vankavanka (Ecstatic dance в Санкт-Петербурге)",
@@ -6547,6 +6286,21 @@
      "image": "https://piofant.github.io/pupa/img/358ae2a99ff6d858.jpg"
     },
     {
+     "title": "Ecstatic Dance Spb",
+     "username": "ecstaticdancespb",
+     "kind": "extra",
+     "last_post": "2026-12-30T14:36:17+03:00",
+     "events": 1,
+     "cats": [
+      "dance",
+      "music"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице ☀️ Актуальные анонсы в закрепах ✨ Чат для объединения, общения и обратной связи - t.me/edplemy 🌎 Наш сайт - https://ecstaticspb.ru",
+     "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
+    },
+    {
      "title": "Ecstatic Events SPb",
      "username": "ecstaticeventsspb",
      "kind": "extra",
@@ -6554,8 +6308,8 @@
      "events": 1,
      "cats": [
       "circles",
-      "music",
-      "watch"
+      "watch",
+      "music"
      ],
      "adult": false,
      "known": null,
@@ -6596,7 +6350,7 @@
      "title": "Playground.SPb 18+",
      "username": "playground_spb",
      "kind": "folder",
-     "last_post": "2026-12-30T19:29:52+03:00",
+     "last_post": "2026-12-31T23:45:06+03:00",
      "events": 1,
      "cats": [
       "body"
@@ -6605,22 +6359,6 @@
      "known": null,
      "about": "Внимание! 18+ Подписываясь на канал, Вы подтверждаете, что Вам есть 18. Канал клуба Playground (СПб). Новости и анонсы мероприятий🤗 Бот @playgroundclub_bot Запись: @pg_manager Инфо: www.vk.com/playground_public @playground_info #сообщения #анонсы",
      "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
-    },
-    {
-     "title": "Sacred Jam — междисциплинарный джем",
-     "username": "sacredjam",
-     "kind": "extra",
-     "last_post": "2026-12-31T18:13:42+03:00",
-     "events": 1,
-     "cats": [
-      "music",
-      "dance",
-      "theatre"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Мой путь: https://t.me/sacredjam/3528 Междисциплинарный джем Синтез всех видов искусств через настоящий момент Ремонтники реальности забыли что они ремонтники и у них украли инструменты. Им нужно вспомнить кто они, найти свои инструменты и заняться делом",
-     "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
     },
     {
      "title": "SHADOW ECSTATIC DANCE SPB",
@@ -6702,7 +6440,7 @@
      "title": "Шамина шарит — дайджест импрова",
      "username": "shamina_sharit",
      "kind": "extra",
-     "last_post": "2026-12-31T14:34:52+03:00",
+     "last_post": "2027-01-01T00:04:41+03:00",
      "events": 1,
      "cats": [
       "watch",
@@ -6729,7 +6467,7 @@
      "title": "BRIF — фестиваль импровизации",
      "username": "BRIF_improv",
      "kind": "extra",
-     "last_post": "2026-12-18T22:57:26+03:00",
+     "last_post": "2027-01-01T00:14:21+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6784,6 +6522,18 @@
      "known": null,
      "about": "Первое Primal-сообщество в России Создаём пространства, где взрослые исследуют себя и других через тело и игру Ветка экосистемы @play_events Чат сообщества: https://t.me/+0o9h-6nFSfgyMTJi Менеджер: @playevent_manager СПб | Мск | Екб 🔞Строго 18+",
      "image": "https://piofant.github.io/pupa/img/bf77a8b62ce56b51.jpg"
+    },
+    {
+     "title": "Sacred Jam — междисциплинарный джем",
+     "username": "sacredjam",
+     "kind": "extra",
+     "last_post": "2026-12-31T18:13:42+03:00",
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null,
+     "about": "Мой путь: https://t.me/sacredjam/3528 Междисциплинарный джем Синтез всех видов искусств через настоящий момент Ремонтники реальности забыли что они ремонтники и у них украли инструменты. Им нужно вспомнить кто они, найти свои инструменты и заняться делом",
+     "image": "https://piofant.github.io/pupa/img/dc410d0a8d22f77f.jpg"
     },
     {
      "title": "Sensual Party 6 февраля",
@@ -7077,7 +6827,7 @@
      "title": "эМпров Театр",
      "username": "mprovtheatre",
      "kind": "extra",
-     "last_post": "2026-12-27T16:31:02+03:00",
+     "last_post": "2026-12-31T21:16:49+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -7114,181 +6864,6 @@
   "msk": {
    "name": "Москва",
    "events": [
-    {
-     "key": "9d5d0cb664b6",
-     "title": "Контактный Новый год 2027 в Yogaplatforma",
-     "date": "2026-12-31",
-     "time": "20:00",
-     "place": "Yogaplatforma, Спартаковский пер., 2с1, 6-й подъезд, 3-й этаж",
-     "price": "3500 ₽ (4000 ₽ при оплате 31 декабря)",
-     "link": "https://t.me/cimsk/7622",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "body",
-      "circles"
-     ],
-     "adult": false,
-     "author": "Контактная Импровизация в Москве",
-     "author_url": "https://t.me/cimsk",
-     "image": "https://piofant.github.io/pupa/img/d1c1174c6bc48f5d.jpg",
-     "hot": true,
-     "hot_reason": "новогодняя ночь раз в год",
-     "keys": [
-      "9d5d0cb664b6",
-      "710690ee71f0",
-      "dbb2b4d623e0",
-      "92bf81dfc330"
-     ],
-     "known": "Йогаплатформа",
-     "about": null,
-     "found": "2026-11-24T20:45:06+03:00"
-    },
-    {
-     "key": "39e584f1db39",
-     "title": "Новогодний тактильник",
-     "date": "2026-12-31",
-     "time": null,
-     "place": "Тактильный Дом",
-     "price": null,
-     "link": "https://t.me/feel_family_studio/1071",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "circles",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Тактильный Дом (пространство чувственного опыта)",
-     "author_url": "https://t.me/feel_family_studio",
-     "image": null,
-     "hot": true,
-     "hot_reason": "раз в год, 31 декабря",
-     "keys": [
-      "39e584f1db39"
-     ],
-     "known": "Тактильный Дом",
-     "about": "Новогодняя вечеринка без застолья и алкоголя: объятия и каддл, сенсориум, лёгкие практики по консенту, зона отдыха, творческие перформансы и шоу. Проводится в пятый раз.",
-     "found": "2026-12-13T16:45:03+03:00"
-    },
-    {
-     "key": "c6c52ca7d2f5",
-     "title": "Новый год в клубе Bizarre",
-     "date": "2026-12-31",
-     "time": "22:00",
-     "place": "Москва, Ленинская Слобода 19к2, клуб Bizarre",
-     "price": null,
-     "link": "https://t.me/shibarish/5012",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body",
-      "dance",
-      "watch"
-     ],
-     "adult": true,
-     "author": "18+ Канал Шибаришной",
-     "author_url": "https://t.me/shibarish",
-     "image": "https://piofant.github.io/pupa/img/8daf2a32b45b97d2.jpg",
-     "hot": true,
-     "hot_reason": "новогодняя ночь раз в год",
-     "keys": [
-      "c6c52ca7d2f5",
-      "9dcc4724b2ce",
-      "4d85a9dbab95",
-      "5f429d33cf2e",
-      "637d4d0f7d50",
-      "35cd9eabd688",
-      "b315503e5487",
-      "f202513a28c7"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-20T12:45:00+03:00"
-    },
-    {
-     "key": "8a9b2db93944",
-     "title": "Новогодний отель: шибари-вечеринка",
-     "date": "2026-12-31",
-     "time": null,
-     "place": null,
-     "price": "2000 ₽ с персоны, 3500 ₽ с пары (после 13.12 дороже на 1000…",
-     "link": "https://t.me/shibarish/4984",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "author": "18+ Канал Шибаришной",
-     "author_url": "https://t.me/shibarish",
-     "image": "https://piofant.github.io/pupa/img/46d49a447299c78d.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "8a9b2db93944"
-     ],
-     "known": null,
-     "about": "Новогодняя шибари-вечеринка в формате «отеля» 18+ с подарками и развлечениями. Есть обычные и VIP-билеты, можно забронировать столик.",
-     "found": "2026-12-13T16:45:03+03:00"
-    },
-    {
-     "key": "8db0958b057e",
-     "title": "Коза-дереза: Новый год в «Небылицах»",
-     "date": "2026-12-31",
-     "time": "21:30",
-     "place": "Бар «Небылицы», Валовая 32/75 с2",
-     "price": null,
-     "link": "https://t.me/shamina_sharit/3873",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "circles",
-      "dance",
-      "watch"
-     ],
-     "adult": false,
-     "author": "Шамина шарит — дайджест импрова",
-     "author_url": "https://t.me/shamina_sharit",
-     "image": "https://piofant.github.io/pupa/img/7c7480c137584110.jpg",
-     "hot": true,
-     "hot_reason": "новогодняя ночь раз в год",
-     "keys": [
-      "8db0958b057e",
-      "14e6e9223312"
-     ],
-     "known": null,
-     "about": "Народный праздник по мотивам Коляды в баре: колядки хором, сжигание прошлого года, игра в ряженых, гадания, розыгрыш призов и DJ-сет.",
-     "found": "2026-12-16T16:45:08+03:00"
-    },
-    {
-     "key": "c5059df9e601",
-     "title": "Мастер-класс: венок из искусственной хвои",
-     "date": "2026-12-31",
-     "time": "15:00",
-     "place": "Магазин «Флаувау», Мясницкая 14/2 с.1",
-     "price": "3900 ₽",
-     "link": "https://flauvau.timepad.ru/event/4320115/",
-     "source": "Страница на Таймпаде",
-     "signup_url": "https://flauvau.timepad.ru/event/4320115/",
-     "cats": [
-      "craft"
-     ],
-     "adult": false,
-     "author": "Флаувау",
-     "author_url": "https://flauvau.timepad.ru/",
-     "image": "https://piofant.github.io/pupa/img/73b025dd99ff6f25.jpg",
-     "hot": false,
-     "hot_reason": "",
-     "keys": [
-      "c5059df9e601"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-11-23T12:45:07+03:00"
-    },
     {
      "key": "3b98e4f649e4",
      "title": "Bizarre: День открытых дверей",
@@ -13346,8 +12921,8 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2026-12-31T20:45:06+03:00",
-     "events": 162,
+     "last_post": "2027-01-01T08:45:01+03:00",
+     "events": 161,
      "cats": [
       "craft",
       "watch"
@@ -13377,7 +12952,7 @@
      "username": "cimsk",
      "kind": "folder",
      "last_post": "2026-12-31T12:04:07+03:00",
-     "events": 13,
+     "events": 12,
      "cats": [
       "dance",
       "body"
@@ -13391,7 +12966,7 @@
      "title": "Obni(me) Москва",
      "username": "cuddle_moscow",
      "kind": "extra",
-     "last_post": "2026-12-31T00:05:07+03:00",
+     "last_post": "2026-12-31T23:56:47+03:00",
      "events": 9,
      "cats": [
       "body"
@@ -13466,7 +13041,7 @@
      "title": "Срамота 18+",
      "username": "sram_sram18",
      "kind": "folder",
-     "last_post": "2026-12-30T18:03:48+03:00",
+     "last_post": "2026-12-31T21:03:08+03:00",
      "events": 3,
      "cats": [
       "body",
@@ -13477,22 +13052,6 @@
      "known": null,
      "about": "Мероприятия 18+ 💕 По вопросам размещения объявлений в канале — @adm_sram",
      "image": "https://piofant.github.io/pupa/img/5da87c8008a0da38.jpg"
-    },
-    {
-     "title": "18+ Канал Шибаришной",
-     "username": "shibarish",
-     "kind": "folder",
-     "last_post": "2026-12-31T20:05:45+03:00",
-     "events": 2,
-     "cats": [
-      "body",
-      "dance",
-      "watch"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
-     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "Банка джема",
@@ -13513,7 +13072,7 @@
      "title": "Уютное пространство",
      "username": "uyutnoeprostranstvoo",
      "kind": "extra",
-     "last_post": "2026-12-31T13:20:38+03:00",
+     "last_post": "2026-12-31T21:04:48+03:00",
      "events": 2,
      "cats": [
       "body",
@@ -13554,36 +13113,16 @@
      "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
-     "title": "Тактильный Дом (пространство чувственного опыта)",
-     "username": "feel_family_studio",
+     "title": "18+ Канал Шибаришной",
+     "username": "shibarish",
      "kind": "folder",
-     "last_post": "2026-12-30T10:51:58+03:00",
-     "events": 1,
-     "cats": [
-      "body",
-      "circles",
-      "watch"
-     ],
-     "adult": false,
-     "known": "Тактильный Дом",
-     "about": "(дом, в котором тебя обнимут) ⦙развиваем тактильность ⦙раскрываем чувственность ⇢ проводим: • телесные практики и терапию, • сессии внимательных прикосновений • тактильные вечеринки ⇢ @tactil_dom (карта) связь: @mseverjan",
-     "image": "https://piofant.github.io/pupa/img/edcf57836e9fec8b.jpg"
-    },
-    {
-     "title": "Шамина шарит — дайджест импрова",
-     "username": "shamina_sharit",
-     "kind": "extra",
-     "last_post": "2026-12-31T14:34:52+03:00",
-     "events": 1,
-     "cats": [
-      "circles",
-      "dance",
-      "watch"
-     ],
+     "last_post": "2026-12-31T20:05:45+03:00",
+     "events": 0,
+     "cats": [],
      "adult": false,
      "known": null,
-     "about": "Все о мире рус.импрова - дайджесты, полезные материалы, история, развитие в регионах, заметки с шоу🫰и мЭмы😜 Весь контент 18+ и не менее🔞 Связь - @ira_shamrock Исполнительный продюсер; импров-суетолог; живу ради прикола, сцены и денег. И похвалы😄",
-     "image": "https://piofant.github.io/pupa/img/5816b4aa1e60bbd2.jpg"
+     "about": "Место, где вы можете попробовать различные практики (и не только их!), найти единомышленников и воплотить смелые фантазии ❤️‍🔥 Билеты: @at_shibarish Москва",
+     "image": "https://piofant.github.io/pupa/img/9c1e4733c8713c56.jpg"
     },
     {
      "title": "FLUR",
@@ -13649,7 +13188,7 @@
      "title": "Гитарник",
      "username": "gitarnik_msk",
      "kind": "extra",
-     "last_post": "2026-12-25T23:19:18+03:00",
+     "last_post": "2026-12-31T23:11:17+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -13709,7 +13248,7 @@
      "title": "ПБ•Клуб — Знакомства в Москве.",
      "username": "pb_dating",
      "kind": "folder",
-     "last_post": "2026-12-31T17:33:07+03:00",
+     "last_post": "2027-01-01T06:03:50+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -13733,7 +13272,7 @@
      "title": "Пятая Пятница",
      "username": "fifth_friday",
      "kind": "folder",
-     "last_post": "2026-12-17T18:03:24+03:00",
+     "last_post": "2026-12-31T23:57:01+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -13764,6 +13303,18 @@
      "known": null,
      "about": "Место, где встречают своих Для записи и по вопросам @residence_me IG: @residence_me_",
      "image": "https://piofant.github.io/pupa/img/94220bad355cbca7.jpg"
+    },
+    {
+     "title": "Тактильный Дом (пространство чувственного опыта)",
+     "username": "feel_family_studio",
+     "kind": "folder",
+     "last_post": "2026-12-30T10:51:58+03:00",
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": "Тактильный Дом",
+     "about": "(дом, в котором тебя обнимут) ⦙развиваем тактильность ⦙раскрываем чувственность ⇢ проводим: • телесные практики и терапию, • сессии внимательных прикосновений • тактильные вечеринки ⇢ @tactil_dom (карта) связь: @mseverjan",
+     "image": "https://piofant.github.io/pupa/img/edcf57836e9fec8b.jpg"
     },
     {
      "title": "ТЕНЬ",
@@ -13812,6 +13363,18 @@
      "known": null,
      "about": "Спектакли, выставки, концерты и лекции. Бесплатно или дёшево. Очень субъективная подборка событий и лайфхаков в Москве. Для связи: @habumbik",
      "image": "https://piofant.github.io/pupa/img/9f429906870d1498.jpg"
+    },
+    {
+     "title": "Шамина шарит — дайджест импрова",
+     "username": "shamina_sharit",
+     "kind": "extra",
+     "last_post": "2027-01-01T00:04:41+03:00",
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null,
+     "about": "Все о мире рус.импрова - дайджесты, полезные материалы, история, развитие в регионах, заметки с шоу🫰и мЭмы😜 Весь контент 18+ и не менее🔞 Связь - @ira_shamrock Исполнительный продюсер; импров-суетолог; живу ради прикола, сцены и денег. И похвалы😄",
+     "image": "https://piofant.github.io/pupa/img/5816b4aa1e60bbd2.jpg"
     }
    ]
   }
