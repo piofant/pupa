@@ -818,6 +818,34 @@
      "found": "2026-12-31T16:30:00+03:00"
     },
     {
+     "key": "edcc710ed9fa",
+     "title": "Ecstatic Tribe за городом",
+     "date": "2027-01-04",
+     "time": null,
+     "place": "комплекс «Русская красавица»",
+     "price": null,
+     "link": "https://t.me/ecstaticdancespb/2497",
+     "source": "Пост в канале",
+     "signup_url": "https://votmoydom.ru/novyigod-so-vkusom",
+     "cats": [
+      "dance",
+      "music",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Ecstatic Dance Spb",
+     "author_url": "https://t.me/ecstaticdancespb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "выезд, разовый формат",
+     "keys": [
+      "edcc710ed9fa"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-02T15:00:00+03:00"
+    },
+    {
      "key": "6fe55b3175ed",
      "title": "Импров-тренинг Spokane с Алексом Микеровым",
      "date": "2027-01-04",
@@ -2006,6 +2034,32 @@
      "known": null,
      "about": null,
      "found": "2027-01-01T13:00:00+03:00"
+    },
+    {
+     "key": "cd413bf285a7",
+     "title": "White Ecstatic Dance в LiveBody",
+     "date": "2027-01-07",
+     "time": "18:30",
+     "place": "LiveBody",
+     "price": null,
+     "link": "https://t.me/ecstaticdancespb/2497",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "dance"
+     ],
+     "adult": false,
+     "author": "Ecstatic Dance Spb",
+     "author_url": "https://t.me/ecstaticdancespb",
+     "image": null,
+     "hot": true,
+     "hot_reason": "рождественский формат, 5 билетов первой волны",
+     "keys": [
+      "cd413bf285a7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-02T15:00:00+03:00"
     },
     {
      "key": "c3ed2b4b4ae1",
@@ -3695,6 +3749,33 @@
      "found": "2026-12-10T16:30:13+03:00"
     },
     {
+     "key": "c3c0e7c5ad72",
+     "title": "Иммерсивный суд: Последний выбор",
+     "date": "2027-01-14",
+     "time": "19:00",
+     "place": "Рузовская, 21",
+     "price": null,
+     "link": "https://t.me/triglinki/10995",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "theatre",
+      "watch"
+     ],
+     "adult": false,
+     "author": "Triglinki • art-residence",
+     "author_url": "https://t.me/triglinki",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый иммерсивный формат, нужны билеты",
+     "keys": [
+      "c3c0e7c5ad72"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-02T15:00:00+03:00"
+    },
+    {
      "key": "3a3230e56cbd",
      "title": "Импро-шоу «Вопрос в другом»",
      "date": "2027-01-14",
@@ -4415,6 +4496,34 @@
      "known": null,
      "about": "Шестичасовой интенсив по экспрессивному сотворчеству: перформанс, дыхательные практики, импровизация, ритуал и символ. Встречи с Никитой Васильевым, Владимиром Антиповым и актёром БДТ Андреем Феськовым. Нужна видеовизитка и отбор.",
      "found": "2026-12-28T20:30:00+03:00"
+    },
+    {
+     "key": "cd9bc26e6cd3",
+     "title": "Песенный круг и какао",
+     "date": "2027-01-17",
+     "time": "19:00",
+     "place": "Anima Space",
+     "price": null,
+     "link": "https://t.me/ecstaticdancespb/2497",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "music",
+      "circles",
+      "calm"
+     ],
+     "adult": false,
+     "author": "Ecstatic Dance Spb",
+     "author_url": "https://t.me/ecstaticdancespb",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "cd9bc26e6cd3"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-02T15:00:00+03:00"
     },
     {
      "key": "ca7c93ff145c",
@@ -6598,7 +6707,7 @@
      "username": "triglinki",
      "kind": "extra",
      "last_post": "2027-01-01T16:10:32+03:00",
-     "events": 18,
+     "events": 19,
      "cats": [
       "watch",
       "craft",
@@ -6666,6 +6775,23 @@
      "known": null,
      "about": "Афиша мероприятий по телесным и духовным практикам: • Тантра • Медитации • Ретриты • Массаж • Саундхилинг • Йога • Экстатик дэнс • Арт-терапия По всем вопросам: @pr_tantratime",
      "image": "https://piofant.github.io/pupa/img/e3df09c1d94a9556.jpg"
+    },
+    {
+     "title": "Ecstatic Dance Spb",
+     "username": "ecstaticdancespb",
+     "kind": "extra",
+     "last_post": "2027-01-01T15:35:40+03:00",
+     "events": 4,
+     "cats": [
+      "dance",
+      "music",
+      "calm",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице ☀️ Актуальные анонсы в закрепах ✨ Чат для объединения, общения и обратной связи - t.me/edplemy 🌎 Наш сайт - https://ecstaticspb.ru",
+     "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
     },
     {
      "title": "Стендап и импро школа Меерсона",
@@ -6835,21 +6961,6 @@
      "known": null,
      "about": "мы — творческое объединение. ваши лучшие партнеры. ваши любимые мастера, верхи, низы, свитчи, тумблеры, массажисты, теоретики и практики. ваши новые лучшие друзья. — санкт-петербург по всем вопросам: @bastion_connection",
      "image": "https://piofant.github.io/pupa/img/358ae2a99ff6d858.jpg"
-    },
-    {
-     "title": "Ecstatic Dance Spb",
-     "username": "ecstaticdancespb",
-     "kind": "extra",
-     "last_post": "2027-01-01T15:35:40+03:00",
-     "events": 1,
-     "cats": [
-      "dance",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Ecstatic Dance СПб / главное сообщество свободного танца в северной столице ☀️ Актуальные анонсы в закрепах ✨ Чат для объединения, общения и обратной связи - t.me/edplemy 🌎 Наш сайт - https://ecstaticspb.ru",
-     "image": "https://piofant.github.io/pupa/img/4256b17be9632e04.jpg"
     },
     {
      "title": "Ecstatic Events SPb",
