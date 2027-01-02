@@ -950,6 +950,32 @@
      "found": "2026-12-27T12:30:02+03:00"
     },
     {
+     "key": "c3b27fa7d5c0",
+     "title": "Практикум «Как мы подводим итоги года?»",
+     "date": "2027-01-04",
+     "time": "14:00",
+     "place": "Антикафе «Хорошее место», 7-я Советская улица, 9/20",
+     "price": "бесплатно",
+     "link": "https://neznakom.timepad.ru/event/4386514/",
+     "source": "Страница на Таймпаде",
+     "signup_url": "https://neznakom.timepad.ru/event/4386514/",
+     "cats": [
+      "circles"
+     ],
+     "adult": false,
+     "author": "НеЗнакомые Люди",
+     "author_url": "https://neznakom.timepad.ru/",
+     "image": "https://piofant.github.io/pupa/img/cad2773dad801c78.jpg",
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "c3b27fa7d5c0"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-02T13:00:00+03:00"
+    },
+    {
      "key": "f491e9c77cf7",
      "title": "Роспись новогодних игрушек",
      "date": "2027-01-04",
@@ -3246,7 +3272,7 @@
      "title": "Акробатический спектакль «Похитители мечт»",
      "date": "2027-01-10",
      "time": "17:00",
-     "place": "Кожевенная линия, 34Е, Севкабель Порт, театр «Холод улиц»",
+     "place": "Театрально-акробатическая база «Холод улиц», Севкабель Порт, Кожевенная линия, 34Е",
      "price": "1000–2000 ₽",
      "link": "https://teatr-kholod-ulits.timepad.ru/event/4379078/",
      "source": "Страница на Таймпаде",
@@ -3301,7 +3327,7 @@
      "title": "Пластический спектакль «Секонд Хенд»",
      "date": "2027-01-10",
      "time": "19:30",
-     "place": "Кожевенная линия, 34Е, Севкабель Порт, театр «Холод улиц»",
+     "place": "Театрально-акробатическая база «Холод улиц», Севкабель Порт, Кожевенная линия, 34Е",
      "price": "1200 ₽",
      "link": "https://teatr-kholod-ulits.timepad.ru/event/4379088/",
      "source": "Страница на Таймпаде",
@@ -6514,7 +6540,7 @@
      "username": null,
      "kind": "timepad",
      "last_post": "2027-01-02T12:30:00+03:00",
-     "events": 131,
+     "events": 132,
      "cats": [
       "watch",
       "craft",
@@ -7393,7 +7419,8 @@
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "bbef486ca1cc"
+      "bbef486ca1cc",
+      "e9a443a405dd"
      ],
      "known": null,
      "about": null,
@@ -8291,6 +8318,32 @@
      "known": null,
      "about": "Ночная вечеринка в стиле киберпанка: взаимодействие с марионетками, битва на машинах любви, кибер-дуэли, огненные и электропрактики, костюмы из изоленты, квест «Плохая кукла», танцпол с Alex U.",
      "found": "2026-12-25T20:45:07+03:00"
+    },
+    {
+     "key": "4640b586d767",
+     "title": "Каддл-пати у Ники",
+     "date": "2027-01-05",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/da_budet_cuddle/1922",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Каддл пати Марии Зобниной и команды",
+     "author_url": "https://t.me/da_budet_cuddle",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "4640b586d767"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-02T12:45:00+03:00"
     },
     {
      "key": "7b429b97dbc0",
@@ -9294,6 +9347,32 @@
      "known": null,
      "about": null,
      "found": "2026-12-29T08:45:16+03:00"
+    },
+    {
+     "key": "321ea802b6b7",
+     "title": "Каддл-пати у Лены",
+     "date": "2027-01-08",
+     "time": null,
+     "place": null,
+     "price": null,
+     "link": "https://t.me/da_budet_cuddle/1922",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "author": "Каддл пати Марии Зобниной и команды",
+     "author_url": "https://t.me/da_budet_cuddle",
+     "image": null,
+     "hot": false,
+     "hot_reason": "",
+     "keys": [
+      "321ea802b6b7"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-02T12:45:00+03:00"
     },
     {
      "key": "4d978037ab17",
@@ -13538,7 +13617,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2027-01-02T08:45:00+03:00",
+     "last_post": "2027-01-02T12:45:00+03:00",
      "events": 164,
      "cats": [
       "craft",
@@ -13612,7 +13691,7 @@
      "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
      "username": "bizarreclubmsk",
      "kind": "folder",
-     "last_post": "2027-01-01T12:38:45+03:00",
+     "last_post": "2027-01-02T09:15:10+03:00",
      "events": 7,
      "cats": [
       "body"
@@ -13654,6 +13733,21 @@
      "known": null,
      "about": "Коммуникативный клуб. Проводим живые встречи в Москве и онлайн: игровые, психологические, тактильные. У нас есть: интересные знакомства, психология, этичное общение, культура согласия, личные границы. Новичок? Жми сюда: https://t.me/lemoorcloob/721",
      "image": "https://piofant.github.io/pupa/img/87625d3e7e5d32f3.jpg"
+    },
+    {
+     "title": "Каддл пати Марии Зобниной и команды",
+     "username": "da_budet_cuddle",
+     "kind": "extra",
+     "last_post": "2027-01-02T11:46:18+03:00",
+     "events": 3,
+     "cats": [
+      "body",
+      "circles"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
+     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
      "title": "Срамота 18+",
@@ -13729,21 +13823,6 @@
      "known": null,
      "about": "Школа postдрама ­– Школа, в которой вы научитесь основам актерского мастерства, ораторскому искусству и пластической выразительности.",
      "image": "https://piofant.github.io/pupa/img/962686d3ba04e672.jpg"
-    },
-    {
-     "title": "Каддл пати Марии Зобниной и команды",
-     "username": "da_budet_cuddle",
-     "kind": "extra",
-     "last_post": "2027-01-02T07:44:01+03:00",
-     "events": 1,
-     "cats": [
-      "body",
-      "circles"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
-     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
      "title": "18+ Канал Шибаришной",
@@ -13905,7 +13984,7 @@
      "title": "РанДом Культуры — коммуны Москвы",
      "username": "random_culture",
      "kind": "extra",
-     "last_post": "2027-01-01T20:27:02+03:00",
+     "last_post": "2027-01-02T11:15:03+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
