@@ -1,5 +1,5 @@
 {
- "today": "2027-01-01",
+ "today": "2027-01-02",
  "city": "spb",
  "cats": [
   {
@@ -61,60 +61,6 @@
   "spb": {
    "name": "Петербург",
    "events": [
-    {
-     "key": "aa484627711c",
-     "title": "Выезд Obni(me) с обнимашками",
-     "date": "2027-01-01",
-     "time": null,
-     "place": null,
-     "price": null,
-     "link": "https://t.me/cuddlepiter/5663",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "author": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "author_url": "https://t.me/cuddlepiter",
-     "image": null,
-     "hot": true,
-     "hot_reason": "освободилось место на выезд",
-     "keys": [
-      "aa484627711c"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-30T09:00:01+03:00"
-    },
-    {
-     "key": "da3b4f44a099",
-     "title": "Первая ночь года: Underground Experience",
-     "date": "2027-01-01",
-     "time": "23:00",
-     "place": "Клуб «Ритмы», Севкабель Порт",
-     "price": null,
-     "link": "https://t.me/shadow_ecstatic/470",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "dance",
-      "watch",
-      "music"
-     ],
-     "adult": false,
-     "author": "SHADOW ECSTATIC DANCE SPB",
-     "author_url": "https://t.me/shadow_ecstatic",
-     "image": "https://piofant.github.io/pupa/img/24ff949af8908b71.jpg",
-     "hot": true,
-     "hot_reason": "разовая новогодняя ночь",
-     "keys": [
-      "da3b4f44a099"
-     ],
-     "known": null,
-     "about": "Неформальная встреча в новогоднюю ночь: виниловый сет DJ Слона, театральный перформанс Театра «Колонна» с техно-прочтением «Божественной комедии» Данте. Музыка, танцы и общение без особых задач.",
-     "found": "2026-12-31T12:30:02+03:00"
-    },
     {
      "key": "840a9424b541",
      "title": "Обнимательная встреча",
@@ -1404,6 +1350,32 @@
      "known": null,
      "about": "Классическая обнимательная встреча: про тепло, нежность, заботу и бережный тактильный контакт. Формат подходит новичкам.",
      "found": "2026-12-25T12:30:04+03:00"
+    },
+    {
+     "key": "c1e0b64e1698",
+     "title": "Эротический новогодний квест в SensCafe",
+     "date": "2027-01-06",
+     "time": "19:00",
+     "place": "SensCafe",
+     "price": "соло м 3000 ₽, соло ж 2000 ₽, пара 4000 ₽",
+     "link": "https://t.me/sensualcafe/9008",
+     "source": "Пост в канале",
+     "signup_url": null,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "author": "SensCafe 18+",
+     "author_url": "https://t.me/sensualcafe",
+     "image": null,
+     "hot": true,
+     "hot_reason": "разовый новогодний квест",
+     "keys": [
+      "c1e0b64e1698"
+     ],
+     "known": null,
+     "about": null,
+     "found": "2027-01-02T09:00:01+03:00"
     },
     {
      "key": "02c73b089c56",
@@ -4900,7 +4872,7 @@
      "title": "Спектакль «Баба Шанель»",
      "date": "2027-01-23",
      "time": "18:00",
-     "place": "Театр «Два Мира», ул. Уральская, 1, корп. 2, лит. Б (БЦ UROK)",
+     "place": "Учебный театр «Два Мира», ул. Уральская 1к2, БЦ UROK",
      "price": "850 ₽",
      "link": "https://uchebnyy-teatr-dva-mira.timepad.ru/event/4355025/",
      "source": "Страница на Таймпаде",
@@ -6194,7 +6166,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2027-01-01T20:30:01+03:00",
+     "last_post": "2027-01-02T08:30:14+03:00",
      "events": 120,
      "cats": [
       "craft",
@@ -6211,7 +6183,7 @@
      "username": "sensualcafe",
      "kind": "folder",
      "last_post": "2027-01-01T17:03:01+03:00",
-     "events": 19,
+     "events": 20,
      "cats": [
       "body",
       "circles"
@@ -6252,20 +6224,6 @@
      "image": "https://piofant.github.io/pupa/img/25448278caa2ccf2.jpg"
     },
     {
-     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
-     "username": "cuddlepiter",
-     "kind": "folder",
-     "last_post": "2027-01-01T08:48:27+03:00",
-     "events": 9,
-     "cats": [
-      "body"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
-     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
-    },
-    {
      "title": "Дом Радио",
      "username": "domradio_online",
      "kind": "folder",
@@ -6279,6 +6237,20 @@
      "known": null,
      "about": "Дом Радио — центр культуры, резиденция оркестра, хора musicAeterna и танцевальной труппы musicAeterna Dance Санкт-Петербург Невский проспект, 62 Сайт: dom.radio",
      "image": "https://piofant.github.io/pupa/img/54369fbc02b62178.jpg"
+    },
+    {
+     "title": "Obni(me) СПБ | Обнимательные встречи| Cuddle piter",
+     "username": "cuddlepiter",
+     "kind": "folder",
+     "last_post": "2027-01-01T08:48:27+03:00",
+     "events": 8,
+     "cats": [
+      "body"
+     ],
+     "adult": false,
+     "known": null,
+     "about": "Обнимательные встречи в Питере 🙋🏾‍♀️🙋🏼‍♂️ЗАПИСЬ у админов: @obnime_bot 👁 Мы в Москве https://t.me/cuddle_moscow 👥 ВК: https://vk.com/cuddle_piter",
+     "image": "https://piofant.github.io/pupa/img/ced7f54eb5fbf85c.jpg"
     },
     {
      "title": "TANTRA🤍TIME | Санкт-Петербург",
@@ -6525,22 +6497,6 @@
      "image": "https://piofant.github.io/pupa/img/e6dd393c4e1e1191.jpg"
     },
     {
-     "title": "SHADOW ECSTATIC DANCE SPB",
-     "username": "shadow_ecstatic",
-     "kind": "extra",
-     "last_post": "2026-12-31T10:04:49+03:00",
-     "events": 1,
-     "cats": [
-      "dance",
-      "watch",
-      "music"
-     ],
-     "adult": false,
-     "known": null,
-     "about": "Анонсы мероприятий Shadow Ecstatic Dance Экстатик-сеты от наших проводников: 🎧 https://t.me/shadow_ecstatic_sets 🗣️ Чат для общения: https://t.me/shadowecstatic",
-     "image": "https://piofant.github.io/pupa/img/58453e4263a15bc0.jpg"
-    },
-    {
      "title": "Гитарники СПб",
      "username": "gitarniki_spb",
      "kind": "extra",
@@ -6712,6 +6668,18 @@
      "image": "https://piofant.github.io/pupa/img/220d538dd598ff55.jpg"
     },
     {
+     "title": "SHADOW ECSTATIC DANCE SPB",
+     "username": "shadow_ecstatic",
+     "kind": "extra",
+     "last_post": "2026-12-31T10:04:49+03:00",
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null,
+     "about": "Анонсы мероприятий Shadow Ecstatic Dance Экстатик-сеты от наших проводников: 🎧 https://t.me/shadow_ecstatic_sets 🗣️ Чат для общения: https://t.me/shadowecstatic",
+     "image": "https://piofant.github.io/pupa/img/58453e4263a15bc0.jpg"
+    },
+    {
      "title": "Антиквартирник | Каюты Уюта",
      "username": "antikvartirnik",
      "kind": "extra",
@@ -6799,7 +6767,7 @@
      "title": "Каледонский Лес",
      "username": "kl_les",
      "kind": "folder",
-     "last_post": "2027-01-01T19:00:39+03:00",
+     "last_post": "2027-01-01T20:33:32+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -6823,7 +6791,7 @@
      "title": "Мари и кофе",
      "username": "mariicoffee",
      "kind": "extra",
-     "last_post": "2026-12-22T20:09:35+03:00",
+     "last_post": "2027-01-01T23:46:06+03:00",
      "events": 0,
      "cats": [],
      "adult": false,
@@ -7029,58 +6997,31 @@
    "name": "Москва",
    "events": [
     {
-     "key": "3b98e4f649e4",
-     "title": "Bizarre: День открытых дверей",
-     "date": "2027-01-01",
-     "time": "23:00",
-     "place": "Клуб Bizarre, Ленинская Слобода 19к2",
-     "price": null,
-     "link": "https://t.me/bizarreclubmsk/8775",
+     "key": "e7f0f454dac7",
+     "title": "Длинный каддл в Норе",
+     "date": "2027-01-02",
+     "time": "16:30",
+     "place": "Пространство Нора",
+     "price": "3300 ₽, парный билет со скидкой 200 ₽ каждому",
+     "link": "https://t.me/da_budet_cuddle/1921",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
       "body",
-      "dance"
-     ],
-     "adult": true,
-     "author": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "author_url": "https://t.me/bizarreclubmsk",
-     "image": "https://piofant.github.io/pupa/img/50bc6b051816cf39.jpg",
-     "hot": true,
-     "hot_reason": "ночь открытых дверей, только сегодня",
-     "keys": [
-      "3b98e4f649e4",
-      "d52ffee8cdea"
-     ],
-     "known": null,
-     "about": null,
-     "found": "2026-12-29T08:45:16+03:00"
-    },
-    {
-     "key": "a6935a1b6a11",
-     "title": "Новогодний вечер в кинорюмочной Лампопо",
-     "date": "2027-01-01",
-     "time": "20:00",
-     "place": "Лампопо, кинорюмочная",
-     "price": "вход свободный",
-     "link": "https://t.me/lampopo_bar/697",
-     "source": "Пост в канале",
-     "signup_url": null,
-     "cats": [
-      "watch"
+      "circles"
      ],
      "adult": false,
-     "author": "Лампопо | кинорюмочная",
-     "author_url": "https://t.me/lampopo_bar",
-     "image": "https://piofant.github.io/pupa/img/f84d9ee3c6a33eae.jpg",
+     "author": "Каддл пати Марии Зобниной и команды",
+     "author_url": "https://t.me/da_budet_cuddle",
+     "image": null,
      "hot": false,
      "hot_reason": "",
      "keys": [
-      "a6935a1b6a11"
+      "e7f0f454dac7"
      ],
      "known": null,
      "about": null,
-     "found": "2026-12-26T08:45:05+03:00"
+     "found": "2027-01-02T08:45:00+03:00"
     },
     {
      "key": "bbef486ca1cc",
@@ -7242,19 +7183,19 @@
      "found": "2026-12-11T12:45:01+03:00"
     },
     {
-     "key": "30772d724188",
-     "title": "Продлёнка: новогодние сказки под одеялом",
+     "key": "3bcacc096de1",
+     "title": "Новогодняя «Продлёнка»: игры и сказки",
      "date": "2027-01-03",
      "time": "17:30",
      "place": "Пространство Нора",
      "price": "2300 ₽",
-     "link": "https://t.me/LoftNora/1630",
+     "link": "https://t.me/LoftNora/1707",
      "source": "Пост в канале",
      "signup_url": null,
      "cats": [
-      "body",
-      "calm",
-      "craft"
+      "watch",
+      "craft",
+      "body"
      ],
      "adult": false,
      "author": "Пространство Нора",
@@ -7263,6 +7204,7 @@
      "hot": true,
      "hot_reason": "новогодний выпуск, приходит Дед Мороз",
      "keys": [
+      "3bcacc096de1",
       "30772d724188"
      ],
      "known": null,
@@ -13246,7 +13188,7 @@
      "title": "Таймпад",
      "username": null,
      "kind": "timepad",
-     "last_post": "2027-01-01T20:45:00+03:00",
+     "last_post": "2027-01-02T08:45:00+03:00",
      "events": 164,
      "cats": [
       "craft",
@@ -13276,7 +13218,7 @@
      "title": "Контактная Импровизация в Москве",
      "username": "cimsk",
      "kind": "folder",
-     "last_post": "2027-01-01T13:26:01+03:00",
+     "last_post": "2027-01-01T22:53:28+03:00",
      "events": 13,
      "cats": [
       "dance",
@@ -13302,20 +13244,6 @@
      "image": "https://piofant.github.io/pupa/img/0a8800e9c67b7406.jpg"
     },
     {
-     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
-     "username": "bizarreclubmsk",
-     "kind": "folder",
-     "last_post": "2027-01-01T12:38:45+03:00",
-     "events": 8,
-     "cats": [
-      "body"
-     ],
-     "adult": true,
-     "known": null,
-     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
-     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
-    },
-    {
      "title": "FoShoo — любительский театр",
      "username": "fo_shoo",
      "kind": "extra",
@@ -13331,12 +13259,27 @@
      "image": "https://piofant.github.io/pupa/img/4da45f09c25b0063.jpg"
     },
     {
+     "title": "Свингер клуб Bizarre, Ленинская Слобода 19к2",
+     "username": "bizarreclubmsk",
+     "kind": "folder",
+     "last_post": "2027-01-01T12:38:45+03:00",
+     "events": 7,
+     "cats": [
+      "body"
+     ],
+     "adult": true,
+     "known": null,
+     "about": "Ночной свингер-клуб для взрослых 18+ Записаться на мероприятие @Bizarre_Support Наши мероприятия: https://t.me/bizarre_afisha Правила клуба: https://t.me/bizarreprivateclub Наши чаты t.me/bizarrechats",
+     "image": "https://piofant.github.io/pupa/img/fb17d987d1bc3332.jpg"
+    },
+    {
      "title": "Пространство Нора",
      "username": "LoftNora",
      "kind": "folder",
-     "last_post": "2026-12-31T18:36:49+03:00",
+     "last_post": "2027-01-02T08:08:01+03:00",
      "events": 5,
      "cats": [
+      "watch",
       "craft",
       "body",
       "music"
@@ -13382,7 +13325,7 @@
      "title": "Банка джема",
      "username": "banka_jam",
      "kind": "extra",
-     "last_post": "2026-12-28T19:50:46+03:00",
+     "last_post": "2027-01-01T21:17:01+03:00",
      "events": 2,
      "cats": [
       "watch",
@@ -13438,18 +13381,19 @@
      "image": "https://piofant.github.io/pupa/img/962686d3ba04e672.jpg"
     },
     {
-     "title": "Лампопо | кинорюмочная",
-     "username": "lampopo_bar",
+     "title": "Каддл пати Марии Зобниной и команды",
+     "username": "da_budet_cuddle",
      "kind": "extra",
-     "last_post": "2027-01-01T17:07:53+03:00",
+     "last_post": "2027-01-02T07:44:01+03:00",
      "events": 1,
      "cats": [
-      "watch"
+      "body",
+      "circles"
      ],
      "adult": false,
      "known": null,
-     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
-     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
+     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
+     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
     },
     {
      "title": "18+ Канал Шибаришной",
@@ -13536,18 +13480,6 @@
      "image": "https://piofant.github.io/pupa/img/e917174eaeb4760d.jpg"
     },
     {
-     "title": "Каддл пати Марии Зобниной и команды",
-     "username": "da_budet_cuddle",
-     "kind": "extra",
-     "last_post": "2026-12-31T13:40:57+03:00",
-     "events": 0,
-     "cats": [],
-     "adult": false,
-     "known": null,
-     "about": "Обнимательные вечеринки команды Марии Зобниной в Москве. С вами на связи Ника, Вова и Лена – наши ведущие🥰 Правила и расписание ищите в закрепах!",
-     "image": "https://piofant.github.io/pupa/img/4ab0d56f1806e114.jpg"
-    },
-    {
      "title": "Клуб «Быть РАзным»",
      "username": "be_various",
      "kind": "extra",
@@ -13570,6 +13502,18 @@
      "known": null,
      "about": "Помогаем почувствовать себя свободнее, увереннее и счастливее в близости 🩷 knutundprianik.ru — онлайн-пространство о сексе, удовольствии и близости Задать вопрос: @knutundprianik_official",
      "image": "https://piofant.github.io/pupa/img/1699e308e60dc696.jpg"
+    },
+    {
+     "title": "Лампопо | кинорюмочная",
+     "username": "lampopo_bar",
+     "kind": "extra",
+     "last_post": "2027-01-01T17:07:53+03:00",
+     "events": 0,
+     "cats": [],
+     "adult": false,
+     "known": null,
+     "about": "Кино и видеоигры в уютном подвале, как сходить в компы, только еще и выпить можно! 🍾 открыты с 14:00 до 4:00 🪄 рождественский б-р, 22/23, стр. 1",
+     "image": "https://piofant.github.io/pupa/img/6b518e2b4d159cbd.jpg"
     },
     {
      "title": "ПБ•Клуб — Знакомства в Москве.",
